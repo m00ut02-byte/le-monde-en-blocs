@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import base64
 import json
+import os
 import re
 import subprocess
 import sys
@@ -26,19 +27,29 @@ RACINE = Path(__file__).resolve().parents[2]
 API = "https://api.elevenlabs.io"
 
 
-def cle() -> str:
+def cle() -> str | None:
+    """Clé lue dans .env, sinon dans la variable ELEVENLABS_API_KEY. Dans une session cloud Claude Code
+    (CLAUDE_CODE_REMOTE), la clé est un « secret réseau » que le proxy ajoute lui-même aux requêtes : on n'en envoie pas."""
     env = RACINE / ".env"
     if env.exists():
         for ligne in env.read_text(encoding="utf-8").splitlines():
             m = re.match(r"\s*ELEVENLABS_API_KEY\s*=\s*(\S+)", ligne)
             if m:
                 return m.group(1).strip("\"'")
+    if os.environ.get("ELEVENLABS_API_KEY"):
+        return os.environ["ELEVENLABS_API_KEY"]
+    if os.environ.get("CLAUDE_CODE_REMOTE"):
+        return None
     sys.exit("Clé absente : ajoute ELEVENLABS_API_KEY=... dans le fichier .env à la racine du projet.")
 
 
 def appel(methode: str, chemin: str, corps: dict | None = None, delai: int = 300):
     donnees = json.dumps(corps).encode("utf-8") if corps is not None else None
-    req = urllib.request.Request(API + chemin, data=donnees, method=methode, headers={"xi-api-key": cle(), "Content-Type": "application/json"})
+    entetes = {"Content-Type": "application/json"}
+    k = cle()
+    if k:
+        entetes["xi-api-key"] = k
+    req = urllib.request.Request(API + chemin, data=donnees, method=methode, headers=entetes)
     try:
         with urllib.request.urlopen(req, timeout=delai) as r:
             return json.loads(r.read())
