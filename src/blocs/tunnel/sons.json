@@ -1,0 +1,1058 @@
+{
+ "oiseaux_prairie": {
+  "fichier": "blocs/tunnel/son/oiseaux_prairie.wav",
+  "duree_s": 8.0,
+  "description": "Oiseaux de prairie un matin d'été : trois espèces qui se répondent, pépiements, brise douce. Boucle de 8 s.",
+  "plans": "S01, S05 (fond de la prairie, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.5,
+  "lufs_i": -11.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.7
+ },
+ "caillou_puits": {
+  "fichier": "blocs/tunnel/son/caillou_puits.wav",
+  "duree_s": 3.4,
+  "description": "Caillou lâché dans un puits sans fond : « tic » du départ (0,0 s), il cogne les parois de plus en plus loin et sourd, sifflement grave qui s'éloigne, JAMAIS d'impact : tout s'éteint (3,4 s).",
+  "plans": "S01 le voyageur penché laisse tomber un caillou (caler le départ sur la main qui lâche)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.8,
+  "lufs_i": -18.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "depart": 0.0
+  },
+  "gain_db_conseille": -6.2
+ },
+ "zip_globe": {
+  "fichier": "blocs/tunnel/son/zip_globe.wav",
+  "duree_s": 0.8,
+  "description": "Le trait transperce le globe : « zzzip » aigu de gauche à droite (0,0-0,5 s) et « tic » de la sortie à 0,52 s (0,8 s).",
+  "plans": "S01 sur « à travers la Terre » : le trait qui traverse le globe",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -10.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "entree": 0.0,
+   "sortie": 0.52
+  },
+  "gain_db_conseille": -11.0
+ },
+ "crayon_tunnel": {
+  "fichier": "blocs/tunnel/son/crayon_tunnel.wav",
+  "duree_s": 2.0,
+  "description": "Le crayon trace le tunnel : tap de mine (0,0 s), long trait de graphite avec deux hésitations (0,05-1,7 s), tap final à 1,78 s (2,0 s).",
+  "plans": "S02 le tunnel se dessine de haut en bas (caler le début sur le premier trait)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "fin": 1.78
+  },
+  "gain_db_conseille": -9.2
+ },
+ "forage_minuscule": {
+  "fichier": "blocs/tunnel/son/forage_minuscule.wav",
+  "duree_s": 2.6,
+  "description": "Forage record : petit moteur ridicule, « ting » de démarrage (0,0 s), pop-pop-pop aigrelet, hoquet à 1,4 s, il s'essouffle et fait « pff » (2,6 s).",
+  "plans": "S03 la tour de forage minuscule sur le haut de la coupe",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "demarre": 0.0,
+   "hoquet": 1.4,
+   "pff": 2.18
+  },
+  "gain_db_conseille": -11.1
+ },
+ "noyau_grondement": {
+  "fichier": "blocs/tunnel/son/noyau_grondement.wav",
+  "duree_s": 8.0,
+  "description": "Grondement chaud du noyau : sous-grave qui respire (42 Hz), lave sourde, braises. Boucle de 8 s, presque rien au-dessus de 400 Hz.",
+  "plans": "S04 le noyau qui pulse ; S07 le centre (très bas, avant le silence)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.1,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.1
+ },
+ "thermometre_eclate": {
+  "fichier": "blocs/tunnel/son/thermometre_eclate.wav",
+  "duree_s": 2.6,
+  "description": "Le thermomètre : le mercure monte en sifflant et tremblant (0,0-1,6 s), il éclate (1,6 s) : craquement, pluie d'éclats de verre, petit « pop » (2,6 s).",
+  "plans": "S04 « ≈ 5 500 °C » : le thermomètre éclate (caler 1,6 s sur l'éclatement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -4.7,
+  "lufs_i": -8.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "eclat": 1.6
+  },
+  "gain_db_conseille": -15.3
+ },
+ "elan_pas": {
+  "fichier": "blocs/tunnel/son/elan_pas.wav",
+  "duree_s": 0.85,
+  "description": "Élan : deux pas dans l'herbe, le second plus appuyé (0,85 s). Pas à 0,0 s et 0,27 s.",
+  "plans": "S05 le voyageur prend son élan",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -15.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pas": [
+    0.0,
+    0.27
+   ]
+  },
+  "gain_db_conseille": -8.0
+ },
+ "plongeon": {
+  "fichier": "blocs/tunnel/son/plongeon.wav",
+  "duree_s": 1.6,
+  "description": "Plongeon : « hop ! » étouffé (0,0-0,17 s) puis souffle d'air qui s'engouffre vers le grave (1,6 s). Saut à 0,16 s.",
+  "plans": "S05 sur « sautes » (caler 0,16 s sur le décollage)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "hop": 0.0,
+   "saut": 0.16
+  },
+  "gain_db_conseille": -9.5
+ },
+ "vent_chute_monte": {
+  "fichier": "blocs/tunnel/son/vent_chute_monte.wav",
+  "duree_s": 3.0,
+  "description": "Vent de chute qui MONTE en hauteur (150 -> 2 700 Hz) et en force sur 3,0 s, plein vent à la fin, arrêt net.",
+  "plans": "S06 la chute accélère (3,0 s : caler la FIN sur « 28 000 KM/H » / la coupe vers S07)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 3.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "vent_chute_descend": {
+  "fichier": "blocs/tunnel/son/vent_chute_descend.wav",
+  "duree_s": 3.0,
+  "description": "Vent qui REDESCEND en hauteur et en force sur 3,0 s : plein vent puis presque rien (freinage).",
+  "plans": "S08 la Terre freine (caler le DÉBUT sur « freine, »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "centre_suspendu": {
+  "fichier": "blocs/tunnel/son/centre_suspendu.wav",
+  "duree_s": 1.5,
+  "description": "Passage du centre : son suspendu et cristallin, quasi silence, qui flotte 1,5 s (partiels de verre aigus qui battent, voile d'air). TRÈS doux.",
+  "plans": "S07 le centre : apesanteur, « 0 KG » (mixer à -28 dB ou plus, musique coupée)",
+  "categorie": "habillage",
+  "lufs_m_max": -5.5,
+  "lufs_i": -8.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "milieu": 0.75
+  },
+  "gain_db_conseille": -28.0
+ },
+ "relance_whoosh": {
+  "fichier": "blocs/tunnel/son/relance_whoosh.wav",
+  "duree_s": 1.8,
+  "description": "Relance au centre : claque d'air (0,0 s), choc sous-grave (0,03 s), grand whoosh qui part vers le haut, « zing » (1,8 s).",
+  "plans": "S07 sur « Mais tu fonces » : la vitesse reprend d'un coup (caler 0,03 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.8,
+  "lufs_i": -17.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.03
+  },
+  "gain_db_conseille": -10.2
+ },
+ "main_attrape": {
+  "fichier": "blocs/tunnel/son/main_attrape.wav",
+  "duree_s": 0.5,
+  "description": "La main attrape le bord : « tap » mat de gant de cuir sur la pierre, grains de sable (0,5 s). Impact à 0,0 s.",
+  "plans": "S09 sur « le bord » : la main se referme sur le bord du trou",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.7,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.3
+ },
+ "vagues_nuit": {
+  "fichier": "blocs/tunnel/son/vagues_nuit.wav",
+  "duree_s": 10.0,
+  "description": "Vagues douces de nuit sur la plage : houle lente (6 s et 4 s), écume discrète. Boucle de 10 s.",
+  "plans": "S09, S10 (fond de l'île, bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.5,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.0
+ },
+ "grillons_tropicaux": {
+  "fichier": "blocs/tunnel/son/grillons_tropicaux.wav",
+  "duree_s": 8.0,
+  "description": "Grillons et rainettes de nuit tropicale : trilles lents, deux bandes d'insectes, rainette lointaine. Boucle de 8 s.",
+  "plans": "S09, S10 (fond de l'île)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.3,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.1
+ },
+ "crabe_clics": {
+  "fichier": "blocs/tunnel/son/crabe_clics.wav",
+  "duree_s": 1.7,
+  "description": "Le crabe : pinces « tic-tic » (0,0 s), petite course de clics menus (0,55-1,2 s), « clic-clic » final (1,45 s) (1,7 s).",
+  "plans": "S09 le crabe qui regarde le voyageur",
+  "categorie": "bruitage",
+  "lufs_m_max": -25.6,
+  "lufs_i": -31.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pinces": 0.0,
+   "course": 0.55,
+   "final": 1.45
+  },
+  "gain_db_conseille": 0.0
+ },
+ "chrono_tictac": {
+  "fichier": "blocs/tunnel/son/chrono_tictac.wav",
+  "duree_s": 3.8,
+  "description": "Chronomètre : tic-tac qui accélère (0,0-2,0 s), « clac » mécanique à 2,1 s puis « ding » clair (do6) à 2,12 s (3,8 s).",
+  "plans": "S10 le chronomètre claque sur « 42:00 » (caler 2,1 s sur le « 42:00 »)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.4,
+  "lufs_i": -18.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 2.1,
+   "ding": 2.12
+  },
+  "gain_db_conseille": -11.6
+ },
+ "pop_42_a": {
+  "fichier": "blocs/tunnel/son/pop_42_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop de la pastille « 42 », première hauteur (do5, 0,5 s). Alterner a -> d : quatre hauteurs montantes (do, mi, sol, do).",
+  "plans": "S11 les pastilles « 42 » qui apparaissent sur les tunnels (a, b, c, d dans l'ordre)",
+  "categorie": "habillage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -18.5,
+  "crete_vraie_dbfs": -3.3,
+  "repere_s": {
+   "pop": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "pop_42_b": {
+  "fichier": "blocs/tunnel/son/pop_42_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop de la pastille « 42 », deuxième hauteur (mi5).",
+  "plans": "S11 (2e pastille)",
+  "categorie": "habillage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -18.5,
+  "crete_vraie_dbfs": -1.5,
+  "repere_s": {
+   "pop": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "pop_42_c": {
+  "fichier": "blocs/tunnel/son/pop_42_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop de la pastille « 42 », troisième hauteur (sol5).",
+  "plans": "S11 (3e pastille)",
+  "categorie": "habillage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -18.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "pop_42_d": {
+  "fichier": "blocs/tunnel/son/pop_42_d.wav",
+  "duree_s": 0.5,
+  "description": "Pop de la pastille « 42 », quatrième hauteur (do6).",
+  "plans": "S11 (4e pastille)",
+  "categorie": "habillage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -18.4,
+  "crete_vraie_dbfs": -2.7,
+  "repere_s": {
+   "pop": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "pelleteuse_creuse": {
+  "fichier": "blocs/tunnel/son/pelleteuse_creuse.wav",
+  "duree_s": 4.4,
+  "description": "La pelleteuse creuse : diesel qui monte à chaque effort, plainte hydraulique, godet qui racle (0,8-1,9 s et 2,1-2,55 s), il se vide à 2,95 s (4,4 s). (repris de la vidéo 5)",
+  "plans": "S01 la pelleteuse de la prairie qui s'active ; S03 elle regarde son godet (très bas)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "racle": [
+    0.8,
+    2.1
+   ],
+   "vide": 2.95
+  },
+  "gain_db_conseille": -9.1
+ },
+ "sable_tombe": {
+  "fichier": "blocs/tunnel/son/sable_tombe.wav",
+  "duree_s": 1.0,
+  "description": "Un godet de sable qui se vide : cascade de grains + coup sourd (1,0 s). (repris de la vidéo 5)",
+  "plans": "S05 poussière et gravats au bord du trou quand le voyageur saute ; S09 sable de l'île",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -11.5
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/tunnel/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris de la vidéo 5)",
+  "plans": "S06 compteur de vitesse 28 000 KM/H (un tic par palier)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/tunnel/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris de la vidéo 5)",
+  "plans": "S06 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement": {
+  "fichier": "blocs/tunnel/son/tics_roulement.wav",
+  "duree_s": 2.0,
+  "description": "Le compteur déroule : tics de plus en plus serrés (14 -> 30/s) qui finissent NET au bout du fichier (2,0 s) : caler la FIN sur le ding. (repris de la vidéo 5)",
+  "plans": "S06 le compteur grimpe (finir sur le dernier chiffre) ; S02 « 12 742 KM »",
+  "categorie": "habillage",
+  "lufs_m_max": -20.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.0
+  },
+  "gain_db_conseille": -2.6
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/tunnel/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris de la vidéo 5)",
+  "plans": "S02 la ligne de mesure qui se déroule ; S06",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "ding_compteur": {
+  "fichier": "blocs/tunnel/son/ding_compteur.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » clair de compteur : sol6 + sa quinte, 2,4 s. Frappe à 0,0 s (dans la tonalité de do de la musique). (repris de la vidéo 5)",
+  "plans": "S06 « 28 000 KM/H » atteint ; S10 « 42:00 » si on veut un ding plus long",
+  "categorie": "habillage",
+  "lufs_m_max": -3.4,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.6
+ },
+ "tampon_claque": {
+  "fichier": "blocs/tunnel/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s. (repris de la vidéo 5)",
+  "plans": "S11 étiquettes, « 42 » tamponné ; S04 « ≈ 5 500 °C »",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "question_pop": {
+  "fichier": "blocs/tunnel/son/question_pop.wav",
+  "duree_s": 1.1,
+  "description": "Le « ? » : pop rond (0,0 s), « boing » interrogatif qui monte, petit pop final resté en l'air (0,64 s) (1,1 s). (repris de la vidéo 5)",
+  "plans": "S01 « ? » de Mondo ; S11 si une étiquette interroge",
+  "categorie": "habillage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "point": 0.64
+  },
+  "gain_db_conseille": -14.3
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/tunnel/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris de la vidéo 5)",
+  "plans": "S01, S05, S07, S11 : l'entrée de Mondo (les 4 moments)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/tunnel/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris de la vidéo 5)",
+  "plans": "Coupes S01->S02, S03->S04, S08->S09, S10->S11",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/tunnel/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris de la vidéo 5)",
+  "plans": "Coupes S02->S03, S04->S05, S05->S06, S06->S07",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/tunnel/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris de la vidéo 5)",
+  "plans": "S01 recul dans l'espace sur « à travers la Terre » ; S11 recul final sur le globe",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "musique": {
+  "fichier": "blocs/tunnel/son/musique.wav",
+  "duree_s": 42.6,
+  "description": "Musique de toute la vidéo, composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et la fin.",
+  "plans": "S01 à S11 (éteinte avant la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -17.4,
+  "lra_lu": 4.5,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -10.5,
+  "gain_db_conseille": -6.6,
+  "sonie_par_section_lufs": {
+   "A": -16.9,
+   "B": -16.5,
+   "C": -17.0,
+   "D": -16.1,
+   "E": -26.9,
+   "F": -15.3,
+   "G": -19.3,
+   "H": -19.3,
+   "I": -17.8
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/tunnel/son/musique_percussions.wav",
+  "duree_s": 42.6,
+  "description": "Piste séparée de la musique : caisse claire discrète, grosse caisse, woodblock, tek, cymbale douce, souffles de montée. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -26.2,
+  "lufs_m_max": -18.8
+ },
+ "musique_basse": {
+  "fichier": "blocs/tunnel/son/musique_basse.wav",
+  "duree_s": 42.6,
+  "description": "Piste séparée de la musique : basse ronde qui marche, basson malicieux. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -23.0,
+  "lufs_m_max": -12.2
+ },
+ "musique_melodie": {
+  "fichier": "blocs/tunnel/son/musique_melodie.wav",
+  "duree_s": 42.6,
+  "description": "Piste séparée de la musique : pizzicati, marimba, clarinette, cor doux, harpe, glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -19.9,
+  "lufs_m_max": -11.5
+ },
+ "musique_nappe": {
+  "fichier": "blocs/tunnel/son/musique_nappe.wav",
+  "duree_s": 42.6,
+  "description": "Piste séparée de la musique : cordes tenues et nappe aérienne du centre. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -21.3,
+  "lufs_m_max": -15.2
+ },
+ "_musique": {
+  "fichier": "blocs/tunnel/son/musique.wav",
+  "duree_s": 42.6,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur (curieux, élan, course, île, résolution), la mineur (la chaleur), suspension aérienne au centre",
+  "temps_forts_s": [
+   1.2,
+   3.467,
+   5.7,
+   9.933,
+   12.767,
+   14.267,
+   16.367,
+   17.667,
+   20.133,
+   18.8,
+   21.833,
+   24.033,
+   26.267,
+   31.967,
+   34.5,
+   40.0
+  ],
+  "temps_forts": [
+   {
+    "nom": "trou",
+    "s": 1.2,
+    "image": 36,
+    "note": "« trou » : plop de pizzicati graves"
+   },
+   {
+    "nom": "terre",
+    "s": 3.467,
+    "image": 104,
+    "note": "« Terre ? » : sol 7 suspendu, harpe et clarinette (la question reste en l'air)"
+   },
+   {
+    "nom": "treize_mille",
+    "s": 5.7,
+    "image": 171,
+    "note": "« treize mille » : le marimba monte avec la distance"
+   },
+   {
+    "nom": "egratignure",
+    "s": 9.933,
+    "image": 298,
+    "note": "« égratignure. » : basson qui se dégonfle (wah wah waaah)"
+   },
+   {
+    "nom": "chaud",
+    "s": 12.767,
+    "image": 383,
+    "note": "« chaud » : la nappe et le roulement montent (tension amusée)"
+   },
+   {
+    "nom": "soleil",
+    "s": 14.267,
+    "image": 428,
+    "note": "« Soleil. » : accord de mi 7, harpe, glockenspiel, cymbale"
+   },
+   {
+    "nom": "elan",
+    "s": 16.367,
+    "image": 491,
+    "note": "« Tu » : le roulement et la gamme s'élancent"
+   },
+   {
+    "nom": "saute",
+    "s": 17.667,
+    "image": 530,
+    "note": "« sautes ! » : GRAND ÉLAN, harpe en glissando, cors, grosse caisse, cymbale"
+   },
+   {
+    "nom": "vingt_huit",
+    "s": 20.133,
+    "image": 604,
+    "note": "« vingt-huit mille » : harpe et cor, la course s'emballe"
+   },
+   {
+    "nom": "course",
+    "s": 18.8,
+    "image": 564,
+    "note": "S06 : course ascendante (gamme de plus en plus serrée, basse qui monte, roulement), coupée net avant le centre"
+   },
+   {
+    "nom": "suspension",
+    "s": 21.833,
+    "image": 655,
+    "note": "S07 : suspension totale au centre (nappe aérienne + glockenspiels qui flottent)"
+   },
+   {
+    "nom": "fonces",
+    "s": 24.033,
+    "image": 721,
+    "note": "« Mais » : la relance, accord plein, harpe, cors, grosse caisse, course de marimba"
+   },
+   {
+    "nom": "freine",
+    "s": 26.267,
+    "image": 788,
+    "note": "« freine, » : cor doux, cordes chaudes, la descente ralentit (ritardando)"
+   },
+   {
+    "nom": "bord",
+    "s": 31.967,
+    "image": 959,
+    "note": "« bord. » : il l'attrape ; harpe et glockenspiel, soupir de soulagement"
+   },
+   {
+    "nom": "42",
+    "s": 34.5,
+    "image": 1035,
+    "note": "« 42 » : le chronomètre claque, accord de do majeur et fanfare"
+   },
+   {
+    "nom": "aussi",
+    "s": 40.0,
+    "image": 1200,
+    "note": "« aussi. » : accord de do majeur final, clin d'oeil de pizzicati (sol - do)"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "titre": "curieux et joueur (S01-S03)",
+    "debut_s": 0.0,
+    "fin_s": 10.9,
+    "debut_image": 0,
+    "fin_image": 327,
+    "pas_s": [
+     0.433,
+     0.447,
+     0.47,
+     0.483
+    ],
+    "note": "do majeur, basse qui marche, pizzicati et marimba ; la question reste en l'air sur « Terre ? » ; marimba qui monte avec les kilomètres ; basson qui se dégonfle sur « égratignure »"
+   },
+   {
+    "nom": "B",
+    "titre": "tension amusée sur la chaleur (S04)",
+    "debut_s": 10.9,
+    "fin_s": 15.1,
+    "debut_image": 327,
+    "fin_image": 453,
+    "pas_s": [
+     0.533,
+     0.444,
+     0.375,
+     0.417
+    ],
+    "note": "la mineur, basse en pédale, pizzicati sournois, nappe et roulement qui montent, accord de mi 7 sur « Soleil. »"
+   },
+   {
+    "nom": "C",
+    "titre": "imaginons, le grand élan (S05)",
+    "debut_s": 15.1,
+    "fin_s": 18.8,
+    "debut_image": 453,
+    "fin_image": 564,
+    "pas_s": null,
+    "note": "harpe magique sur « imaginons », roulement et gamme, GRAND ÉLAN sur « sautes ! »"
+   },
+   {
+    "nom": "D",
+    "titre": "la course ascendante (S06)",
+    "debut_s": 18.8,
+    "fin_s": 21.833,
+    "debut_image": 564,
+    "fin_image": 655,
+    "pas_s": null,
+    "note": "marimba et pizzicati de plus en plus serrés, basse qui monte, roulement, coupée net avant le centre"
+   },
+   {
+    "nom": "E",
+    "titre": "suspension au centre (S07)",
+    "debut_s": 21.833,
+    "fin_s": 23.983,
+    "debut_image": 655,
+    "fin_image": 720,
+    "pas_s": null,
+    "note": "quasi silence : nappe aérienne et glockenspiels qui flottent"
+   },
+   {
+    "nom": "F",
+    "titre": "la relance (S07)",
+    "debut_s": 23.983,
+    "fin_s": 25.367,
+    "debut_image": 720,
+    "fin_image": 761,
+    "pas_s": null,
+    "note": "« Mais tu fonces » : accord plein, harpe, cors, grosse caisse, course de marimba"
+   },
+   {
+    "nom": "G",
+    "titre": "descente apaisée (S08)",
+    "debut_s": 25.367,
+    "fin_s": 28.5,
+    "debut_image": 761,
+    "fin_image": 855,
+    "pas_s": null,
+    "note": "ritardando : notes de plus en plus espacées, cor doux, cordes chaudes"
+   },
+   {
+    "nom": "H",
+    "titre": "émerveillement sur l'île (S09)",
+    "debut_s": 28.5,
+    "fin_s": 33.167,
+    "debut_image": 855,
+    "fin_image": 995,
+    "pas_s": [
+     0.544,
+     0.611,
+     0.6
+    ],
+    "note": "Fmaj7 / Em7 / Am7 / G : cordes, harpe, glockenspiel (les étoiles), clarinette ; soupir sur « bord. »"
+   },
+   {
+    "nom": "I",
+    "titre": "résolution joyeuse (S10-S11)",
+    "debut_s": 33.167,
+    "fin_s": 41.2,
+    "debut_image": 995,
+    "fin_image": 1236,
+    "pas_s": [
+     0.444,
+     0.478,
+     0.517,
+     0.4,
+     0.4
+    ],
+    "note": "do majeur vif : marimba, pizzicati, fanfare sur « 42 », accord final sur « aussi. », clin d'oeil, éteinte avant la fin de marque"
+   }
+  ],
+  "grilles": {
+   "A": {
+    "ancres": [
+     [
+      0.0,
+      0
+     ],
+     [
+      3.467,
+      8
+     ],
+     [
+      5.7,
+      13
+     ],
+     [
+      9.933,
+      22
+     ],
+     [
+      10.9,
+      24
+     ]
+    ],
+    "pas_s": [
+     0.433,
+     0.447,
+     0.47,
+     0.483
+    ]
+   },
+   "B": {
+    "ancres": [
+     [
+      10.9,
+      0
+     ],
+     [
+      11.433,
+      1
+     ],
+     [
+      12.767,
+      4
+     ],
+     [
+      14.267,
+      8
+     ],
+     [
+      15.1,
+      10
+     ]
+    ],
+    "pas_s": [
+     0.533,
+     0.444,
+     0.375,
+     0.417
+    ]
+   },
+   "H": {
+    "ancres": [
+     [
+      28.5,
+      0
+     ],
+     [
+      30.133,
+      3
+     ],
+     [
+      31.967,
+      6
+     ],
+     [
+      33.167,
+      8
+     ]
+    ],
+    "pas_s": [
+     0.544,
+     0.611,
+     0.6
+    ]
+   },
+   "I": {
+    "ancres": [
+     [
+      33.167,
+      0
+     ],
+     [
+      34.5,
+      3
+     ],
+     [
+      35.933,
+      6
+     ],
+     [
+      38.0,
+      10
+     ],
+     [
+      38.8,
+      12
+     ],
+     [
+      40.0,
+      15
+     ]
+    ],
+    "pas_s": [
+     0.444,
+     0.478,
+     0.517,
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "sources": {
+   "minutage": "mots de la voix (aucun repère de chapitre)",
+   "mots": {
+    "terre": 3.47,
+    "sautes": 17.67,
+    "mais": 24.03,
+    "freine": 26.27,
+    "bord": 31.97,
+    "42": 34.5,
+    "aussi": 40.0
+   }
+  },
+  "gains_section_db": {
+   "A": -3.9,
+   "B": -7.7,
+   "C": -9.0,
+   "D": -8.2,
+   "E": -16.5,
+   "F": -11.7,
+   "G": -10.9,
+   "H": -10.0,
+   "I": -5.6
+  },
+  "fin_musique_s": 41.2,
+  "fin_musique_image": 1236,
+  "niveau_apres_fin_dbfs": -240.0,
+  "stems": {
+   "percussions": "blocs/tunnel/son/musique_percussions.wav",
+   "basse": "blocs/tunnel/son/musique_basse.wav",
+   "melodie": "blocs/tunnel/son/musique_melodie.wav",
+   "nappe": "blocs/tunnel/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -35.9,
+   "basse": -25.8,
+   "melodie": -23.1,
+   "nappe": -26.1
+  },
+  "minutage": {
+   "duration": 1278,
+   "shots": {
+    "S01": [
+     0,
+     127
+    ],
+    "S02": [
+     127,
+     215
+    ],
+    "S03": [
+     215,
+     327
+    ],
+    "S04": [
+     327,
+     453
+    ],
+    "S05": [
+     453,
+     564
+    ],
+    "S06": [
+     564,
+     655
+    ],
+    "S07": [
+     655,
+     761
+    ],
+    "S08": [
+     761,
+     855
+    ],
+    "S09": [
+     855,
+     995
+    ],
+    "S10": [
+     995,
+     1078
+    ],
+    "S11": [
+     1078,
+     1236
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     117
+    ],
+    "L02": [
+     133,
+     207
+    ],
+    "L03": [
+     221,
+     319
+    ],
+    "L04": [
+     333,
+     439
+    ],
+    "L05": [
+     459,
+     542
+    ],
+    "L06": [
+     570,
+     647
+    ],
+    "L07": [
+     661,
+     747
+    ],
+    "L08": [
+     767,
+     843
+    ],
+    "L09": [
+     861,
+     967
+    ],
+    "L10": [
+     1001,
+     1066
+    ],
+    "L11": [
+     1084,
+     1206
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). La musique est DÉJÀ éteinte à fin_musique_s (= début de la fin de marque, fondu de 0,9 s) : rien à couper. Si le minutage change : python audio/tunnel_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/tunnel_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (pop_42 a-d, tic a-b, whoosh a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30)"
+ }
+}

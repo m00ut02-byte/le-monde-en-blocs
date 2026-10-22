@@ -1,0 +1,24 @@
+# Secrets : la clé ElevenLabs reste sur la machine (dans le cloud : secret réseau de l'environnement)
+.env
+.env.*
+
+# Dépendances (réinstallées par npm ci)
+node_modules/
+
+# Atelier de rendu et livrables (trop lourds, régénérables)
+out/
+A PUBLIER/
+_bundle/
+prof.out
+
+# Mixages finaux régénérables par audio/<vidéo>_mix.py
+public/blocs/*/mix.wav
+
+# Réglages locaux de Claude Code
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

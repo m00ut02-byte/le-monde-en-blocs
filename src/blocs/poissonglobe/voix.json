@@ -1,0 +1,1019 @@
+{
+ "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+ "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+ "provisoire": false,
+ "prise": "public/blocs/poissonglobe/voix_eleven/narration.mp3",
+ "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+ "lignes": [
+  {
+   "id": "L01",
+   "texte": "Au large du Japon, des plongeurs découvrent un cercle parfait… dessiné dans le sable.",
+   "affiche": "Au large du Japon, des plongeurs découvrent un cercle parfait… dessiné dans le sable.",
+   "fichier": "blocs/poissonglobe/voix/L01.wav",
+   "debut_s": 0.075,
+   "duree_s": 4.88,
+   "mots": [
+    {
+     "mot": "Au",
+     "debut_s": 0.03,
+     "fin_s": 0.176
+    },
+    {
+     "mot": "large",
+     "debut_s": 0.176,
+     "fin_s": 0.496
+    },
+    {
+     "mot": "du",
+     "debut_s": 0.496,
+     "fin_s": 0.656
+    },
+    {
+     "mot": "Japon,",
+     "debut_s": 0.656,
+     "fin_s": 1.335
+    },
+    {
+     "mot": "des",
+     "debut_s": 1.335,
+     "fin_s": 1.536
+    },
+    {
+     "mot": "plongeurs",
+     "debut_s": 1.536,
+     "fin_s": 1.976
+    },
+    {
+     "mot": "découvrent",
+     "debut_s": 1.976,
+     "fin_s": 2.336
+    },
+    {
+     "mot": "un",
+     "debut_s": 2.336,
+     "fin_s": 2.496
+    },
+    {
+     "mot": "cercle",
+     "debut_s": 2.496,
+     "fin_s": 3.016
+    },
+    {
+     "mot": "parfait…",
+     "debut_s": 3.016,
+     "fin_s": 3.765
+    },
+    {
+     "mot": "dessiné",
+     "debut_s": 3.765,
+     "fin_s": 4.336
+    },
+    {
+     "mot": "dans",
+     "debut_s": 4.336,
+     "fin_s": 4.456
+    },
+    {
+     "mot": "le",
+     "debut_s": 4.456,
+     "fin_s": 4.576
+    },
+    {
+     "mot": "sable.",
+     "debut_s": 4.576,
+     "fin_s": 4.8
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "texte": "Deux mètres de large, des rayons réguliers, et un labyrinthe au centre.",
+   "affiche": "2 mètres de large, des rayons réguliers, et un labyrinthe au centre.",
+   "fichier": "blocs/poissonglobe/voix/L02.wav",
+   "debut_s": 5.36,
+   "duree_s": 3.975,
+   "mots": [
+    {
+     "mot": "2",
+     "debut_s": 0.171,
+     "fin_s": 0.251
+    },
+    {
+     "mot": "mètres",
+     "debut_s": 0.251,
+     "fin_s": 0.611
+    },
+    {
+     "mot": "de",
+     "debut_s": 0.611,
+     "fin_s": 0.851
+    },
+    {
+     "mot": "large,",
+     "debut_s": 0.851,
+     "fin_s": 1.295
+    },
+    {
+     "mot": "des",
+     "debut_s": 1.295,
+     "fin_s": 1.531
+    },
+    {
+     "mot": "rayons",
+     "debut_s": 1.531,
+     "fin_s": 1.811
+    },
+    {
+     "mot": "réguliers,",
+     "debut_s": 1.811,
+     "fin_s": 2.615
+    },
+    {
+     "mot": "et",
+     "debut_s": 2.615,
+     "fin_s": 2.731
+    },
+    {
+     "mot": "un",
+     "debut_s": 2.731,
+     "fin_s": 2.891
+    },
+    {
+     "mot": "labyrinthe",
+     "debut_s": 2.891,
+     "fin_s": 3.451
+    },
+    {
+     "mot": "au",
+     "debut_s": 3.451,
+     "fin_s": 3.795
+    },
+    {
+     "mot": "centre.",
+     "debut_s": 3.795,
+     "fin_s": 3.895
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "texte": "Puis un autre. Et encore un autre. Pendant quinze ans, personne ne sait qui les fait.",
+   "affiche": "Puis un autre. Et encore un autre. Pendant 15 ans, personne ne sait qui les fait.",
+   "fichier": "blocs/poissonglobe/voix/L03.wav",
+   "debut_s": 9.59,
+   "duree_s": 4.59,
+   "mots": [
+    {
+     "mot": "Puis",
+     "debut_s": 0.102,
+     "fin_s": 0.266
+    },
+    {
+     "mot": "un",
+     "debut_s": 0.266,
+     "fin_s": 0.426
+    },
+    {
+     "mot": "autre.",
+     "debut_s": 0.426,
+     "fin_s": 1.165
+    },
+    {
+     "mot": "Et",
+     "debut_s": 1.165,
+     "fin_s": 1.226
+    },
+    {
+     "mot": "encore",
+     "debut_s": 1.226,
+     "fin_s": 1.626
+    },
+    {
+     "mot": "un",
+     "debut_s": 1.626,
+     "fin_s": 1.786
+    },
+    {
+     "mot": "autre.",
+     "debut_s": 1.786,
+     "fin_s": 2.335
+    },
+    {
+     "mot": "Pendant",
+     "debut_s": 2.335,
+     "fin_s": 2.746
+    },
+    {
+     "mot": "15",
+     "debut_s": 2.746,
+     "fin_s": 3.106
+    },
+    {
+     "mot": "ans,",
+     "debut_s": 3.106,
+     "fin_s": 3.573
+    },
+    {
+     "mot": "personne",
+     "debut_s": 3.573,
+     "fin_s": 3.866
+    },
+    {
+     "mot": "ne",
+     "debut_s": 3.866,
+     "fin_s": 3.986
+    },
+    {
+     "mot": "sait",
+     "debut_s": 3.986,
+     "fin_s": 4.146
+    },
+    {
+     "mot": "qui",
+     "debut_s": 4.146,
+     "fin_s": 4.266
+    },
+    {
+     "mot": "les",
+     "debut_s": 4.266,
+     "fin_s": 4.41
+    },
+    {
+     "mot": "fait.",
+     "debut_s": 4.41,
+     "fin_s": 4.51
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "texte": "Les courants ? Des plongeurs farceurs ? Ou… des extraterrestres ?",
+   "affiche": "Les courants ? Des plongeurs farceurs ? Ou… des extraterrestres ?",
+   "fichier": "blocs/poissonglobe/voix/L04.wav",
+   "debut_s": 14.49,
+   "duree_s": 4.315,
+   "mots": [
+    {
+     "mot": "Les",
+     "debut_s": 0.08,
+     "fin_s": 0.24
+    },
+    {
+     "mot": "courants ?",
+     "debut_s": 0.24,
+     "fin_s": 0.965
+    },
+    {
+     "mot": "Des",
+     "debut_s": 0.965,
+     "fin_s": 1.16
+    },
+    {
+     "mot": "plongeurs",
+     "debut_s": 1.16,
+     "fin_s": 1.52
+    },
+    {
+     "mot": "farceurs ?",
+     "debut_s": 1.52,
+     "fin_s": 2.39
+    },
+    {
+     "mot": "Ou…",
+     "debut_s": 2.39,
+     "fin_s": 3.035
+    },
+    {
+     "mot": "des",
+     "debut_s": 3.035,
+     "fin_s": 3.36
+    },
+    {
+     "mot": "extraterrestres ?",
+     "debut_s": 3.36,
+     "fin_s": 4.235
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "texte": "En deux mille onze, un photographe sous-marin surprend enfin l'artiste.",
+   "affiche": "En 2011, un photographe sous-marin surprend enfin l'artiste.",
+   "fichier": "blocs/poissonglobe/voix/L05.wav",
+   "debut_s": 18.575,
+   "duree_s": 3.635,
+   "mots": [
+    {
+     "mot": "En",
+     "debut_s": 0.085,
+     "fin_s": 0.205
+    },
+    {
+     "mot": "2011,",
+     "debut_s": 0.205,
+     "fin_s": 0.965
+    },
+    {
+     "mot": "un",
+     "debut_s": 0.965,
+     "fin_s": 1.205
+    },
+    {
+     "mot": "photographe",
+     "debut_s": 1.205,
+     "fin_s": 1.645
+    },
+    {
+     "mot": "sous-marin",
+     "debut_s": 1.645,
+     "fin_s": 2.165
+    },
+    {
+     "mot": "surprend",
+     "debut_s": 2.165,
+     "fin_s": 2.725
+    },
+    {
+     "mot": "enfin",
+     "debut_s": 2.725,
+     "fin_s": 3.045
+    },
+    {
+     "mot": "l'artiste.",
+     "debut_s": 3.045,
+     "fin_s": 3.555
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "texte": "Un poisson-globe… de DOUZE centimètres.",
+   "affiche": "Un poisson-globe… de 12 centimètres.",
+   "fichier": "blocs/poissonglobe/voix/L06.wav",
+   "debut_s": 22.37,
+   "duree_s": 2.53,
+   "mots": [
+    {
+     "mot": "Un",
+     "debut_s": 0.133,
+     "fin_s": 0.333
+    },
+    {
+     "mot": "poisson-globe…",
+     "debut_s": 0.333,
+     "fin_s": 1.145
+    },
+    {
+     "mot": "de",
+     "debut_s": 1.145,
+     "fin_s": 1.573
+    },
+    {
+     "mot": "12",
+     "debut_s": 1.573,
+     "fin_s": 1.893
+    },
+    {
+     "mot": "centimètres.",
+     "debut_s": 1.893,
+     "fin_s": 2.45
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "texte": "À notre échelle, c'est comme creuser un cercle de trente mètres… à la nage.",
+   "affiche": "À notre échelle, c'est comme creuser un cercle de 30 mètres… à la nage.",
+   "fichier": "blocs/poissonglobe/voix/L07.wav",
+   "debut_s": 25.095,
+   "duree_s": 3.65,
+   "mots": [
+    {
+     "mot": "À",
+     "debut_s": 0.124,
+     "fin_s": 0.209
+    },
+    {
+     "mot": "notre",
+     "debut_s": 0.209,
+     "fin_s": 0.369
+    },
+    {
+     "mot": "échelle,",
+     "debut_s": 0.369,
+     "fin_s": 0.929
+    },
+    {
+     "mot": "c'est",
+     "debut_s": 0.929,
+     "fin_s": 1.049
+    },
+    {
+     "mot": "comme",
+     "debut_s": 1.049,
+     "fin_s": 1.289
+    },
+    {
+     "mot": "creuser",
+     "debut_s": 1.289,
+     "fin_s": 1.569
+    },
+    {
+     "mot": "un",
+     "debut_s": 1.569,
+     "fin_s": 1.729
+    },
+    {
+     "mot": "cercle",
+     "debut_s": 1.729,
+     "fin_s": 2.049
+    },
+    {
+     "mot": "de",
+     "debut_s": 2.049,
+     "fin_s": 2.209
+    },
+    {
+     "mot": "30",
+     "debut_s": 2.209,
+     "fin_s": 2.529
+    },
+    {
+     "mot": "mètres…",
+     "debut_s": 2.529,
+     "fin_s": 3.01
+    },
+    {
+     "mot": "à",
+     "debut_s": 3.01,
+     "fin_s": 3.169
+    },
+    {
+     "mot": "la",
+     "debut_s": 3.169,
+     "fin_s": 3.329
+    },
+    {
+     "mot": "nage.",
+     "debut_s": 3.329,
+     "fin_s": 3.57
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "texte": "Il se colle au fond et laboure le sable avec ses nageoires, sillon après sillon.",
+   "affiche": "Il se colle au fond et laboure le sable avec ses nageoires, sillon après sillon.",
+   "fichier": "blocs/poissonglobe/voix/L08.wav",
+   "debut_s": 28.995,
+   "duree_s": 3.9,
+   "mots": [
+    {
+     "mot": "Il",
+     "debut_s": 0.223,
+     "fin_s": 0.31
+    },
+    {
+     "mot": "se",
+     "debut_s": 0.31,
+     "fin_s": 0.43
+    },
+    {
+     "mot": "colle",
+     "debut_s": 0.43,
+     "fin_s": 0.63
+    },
+    {
+     "mot": "au",
+     "debut_s": 0.63,
+     "fin_s": 0.75
+    },
+    {
+     "mot": "fond",
+     "debut_s": 0.75,
+     "fin_s": 1.03
+    },
+    {
+     "mot": "et",
+     "debut_s": 1.03,
+     "fin_s": 1.19
+    },
+    {
+     "mot": "laboure",
+     "debut_s": 1.19,
+     "fin_s": 1.51
+    },
+    {
+     "mot": "le",
+     "debut_s": 1.51,
+     "fin_s": 1.67
+    },
+    {
+     "mot": "sable",
+     "debut_s": 1.67,
+     "fin_s": 1.91
+    },
+    {
+     "mot": "avec",
+     "debut_s": 1.91,
+     "fin_s": 2.11
+    },
+    {
+     "mot": "ses",
+     "debut_s": 2.11,
+     "fin_s": 2.27
+    },
+    {
+     "mot": "nageoires,",
+     "debut_s": 2.27,
+     "fin_s": 2.87
+    },
+    {
+     "mot": "sillon",
+     "debut_s": 2.87,
+     "fin_s": 3.35
+    },
+    {
+     "mot": "après",
+     "debut_s": 3.35,
+     "fin_s": 3.67
+    },
+    {
+     "mot": "sillon.",
+     "debut_s": 3.67,
+     "fin_s": 3.82
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "texte": "Jour et nuit, sans pause, pendant plus d'une semaine.",
+   "affiche": "Jour et nuit, sans pause, pendant plus d'une semaine.",
+   "fichier": "blocs/poissonglobe/voix/L09.wav",
+   "debut_s": 33.05,
+   "duree_s": 3.055,
+   "mots": [
+    {
+     "mot": "Jour",
+     "debut_s": 0.247,
+     "fin_s": 0.415
+    },
+    {
+     "mot": "et",
+     "debut_s": 0.415,
+     "fin_s": 0.535
+    },
+    {
+     "mot": "nuit,",
+     "debut_s": 0.535,
+     "fin_s": 1.135
+    },
+    {
+     "mot": "sans",
+     "debut_s": 1.135,
+     "fin_s": 1.415
+    },
+    {
+     "mot": "pause,",
+     "debut_s": 1.415,
+     "fin_s": 1.695
+    },
+    {
+     "mot": "pendant",
+     "debut_s": 1.695,
+     "fin_s": 2.015
+    },
+    {
+     "mot": "plus",
+     "debut_s": 2.015,
+     "fin_s": 2.335
+    },
+    {
+     "mot": "d'une",
+     "debut_s": 2.335,
+     "fin_s": 2.655
+    },
+    {
+     "mot": "semaine.",
+     "debut_s": 2.655,
+     "fin_s": 2.975
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "texte": "Puis il décore : des éclats de coquillages, posés sur les crêtes.",
+   "affiche": "Puis il décore : des éclats de coquillages, posés sur les crêtes.",
+   "fichier": "blocs/poissonglobe/voix/L10.wav",
+   "debut_s": 36.22,
+   "duree_s": 3.225,
+   "mots": [
+    {
+     "mot": "Puis",
+     "debut_s": 0.125,
+     "fin_s": 0.285
+    },
+    {
+     "mot": "il",
+     "debut_s": 0.285,
+     "fin_s": 0.445
+    },
+    {
+     "mot": "décore :",
+     "debut_s": 0.445,
+     "fin_s": 1.03
+    },
+    {
+     "mot": "des",
+     "debut_s": 1.03,
+     "fin_s": 1.325
+    },
+    {
+     "mot": "éclats",
+     "debut_s": 1.325,
+     "fin_s": 1.565
+    },
+    {
+     "mot": "de",
+     "debut_s": 1.565,
+     "fin_s": 1.672
+    },
+    {
+     "mot": "coquillages,",
+     "debut_s": 1.672,
+     "fin_s": 2.285
+    },
+    {
+     "mot": "posés",
+     "debut_s": 2.285,
+     "fin_s": 2.685
+    },
+    {
+     "mot": "sur",
+     "debut_s": 2.685,
+     "fin_s": 2.805
+    },
+    {
+     "mot": "les",
+     "debut_s": 2.805,
+     "fin_s": 2.925
+    },
+    {
+     "mot": "crêtes.",
+     "debut_s": 2.925,
+     "fin_s": 3.145
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "texte": "Tout ça… pour une femelle.",
+   "affiche": "Tout ça… pour une femelle.",
+   "fichier": "blocs/poissonglobe/voix/L11.wav",
+   "debut_s": 39.64,
+   "duree_s": 1.555,
+   "mots": [
+    {
+     "mot": "Tout",
+     "debut_s": 0.145,
+     "fin_s": 0.308
+    },
+    {
+     "mot": "ça…",
+     "debut_s": 0.308,
+     "fin_s": 0.755
+    },
+    {
+     "mot": "pour",
+     "debut_s": 0.755,
+     "fin_s": 1.028
+    },
+    {
+     "mot": "une",
+     "debut_s": 1.028,
+     "fin_s": 1.188
+    },
+    {
+     "mot": "femelle.",
+     "debut_s": 1.188,
+     "fin_s": 1.475
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "texte": "Elle inspecte l'œuvre. Si elle lui plaît, elle pond au centre.",
+   "affiche": "Elle inspecte l'œuvre. Si elle lui plaît, elle pond au centre.",
+   "fichier": "blocs/poissonglobe/voix/L12.wav",
+   "debut_s": 41.415,
+   "duree_s": 2.83,
+   "mots": [
+    {
+     "mot": "Elle",
+     "debut_s": 0.128,
+     "fin_s": 0.213
+    },
+    {
+     "mot": "inspecte",
+     "debut_s": 0.213,
+     "fin_s": 0.653
+    },
+    {
+     "mot": "l'œuvre.",
+     "debut_s": 0.653,
+     "fin_s": 1.105
+    },
+    {
+     "mot": "Si",
+     "debut_s": 1.105,
+     "fin_s": 1.333
+    },
+    {
+     "mot": "elle",
+     "debut_s": 1.333,
+     "fin_s": 1.453
+    },
+    {
+     "mot": "lui",
+     "debut_s": 1.453,
+     "fin_s": 1.653
+    },
+    {
+     "mot": "plaît,",
+     "debut_s": 1.653,
+     "fin_s": 1.98
+    },
+    {
+     "mot": "elle",
+     "debut_s": 1.98,
+     "fin_s": 2.293
+    },
+    {
+     "mot": "pond",
+     "debut_s": 2.293,
+     "fin_s": 2.413
+    },
+    {
+     "mot": "au",
+     "debut_s": 2.413,
+     "fin_s": 2.533
+    },
+    {
+     "mot": "centre.",
+     "debut_s": 2.533,
+     "fin_s": 2.75
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "texte": "Et le plus fou : le labyrinthe n'est pas qu'un décor, il calme le courant autour des œufs.",
+   "affiche": "Et le plus fou : le labyrinthe n'est pas qu'un décor, il calme le courant autour des œufs.",
+   "fichier": "blocs/poissonglobe/voix/L13.wav",
+   "debut_s": 44.425,
+   "duree_s": 4.335,
+   "mots": [
+    {
+     "mot": "Et",
+     "debut_s": 0.162,
+     "fin_s": 0.206
+    },
+    {
+     "mot": "le",
+     "debut_s": 0.206,
+     "fin_s": 0.326
+    },
+    {
+     "mot": "plus",
+     "debut_s": 0.326,
+     "fin_s": 0.566
+    },
+    {
+     "mot": "fou :",
+     "debut_s": 0.566,
+     "fin_s": 0.9
+    },
+    {
+     "mot": "le",
+     "debut_s": 0.9,
+     "fin_s": 1.126
+    },
+    {
+     "mot": "labyrinthe",
+     "debut_s": 1.126,
+     "fin_s": 1.686
+    },
+    {
+     "mot": "n'est",
+     "debut_s": 1.686,
+     "fin_s": 1.886
+    },
+    {
+     "mot": "pas",
+     "debut_s": 1.886,
+     "fin_s": 2.006
+    },
+    {
+     "mot": "qu'un",
+     "debut_s": 2.006,
+     "fin_s": 2.166
+    },
+    {
+     "mot": "décor,",
+     "debut_s": 2.166,
+     "fin_s": 2.71
+    },
+    {
+     "mot": "il",
+     "debut_s": 2.71,
+     "fin_s": 3.046
+    },
+    {
+     "mot": "calme",
+     "debut_s": 3.046,
+     "fin_s": 3.366
+    },
+    {
+     "mot": "le",
+     "debut_s": 3.366,
+     "fin_s": 3.526
+    },
+    {
+     "mot": "courant",
+     "debut_s": 3.526,
+     "fin_s": 3.766
+    },
+    {
+     "mot": "autour",
+     "debut_s": 3.766,
+     "fin_s": 4.086
+    },
+    {
+     "mot": "des",
+     "debut_s": 4.086,
+     "fin_s": 4.155
+    },
+    {
+     "mot": "œufs.",
+     "debut_s": 4.155,
+     "fin_s": 4.255
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "texte": "Le mâle les garde jusqu'à l'éclosion.",
+   "affiche": "Le mâle les garde jusqu'à l'éclosion.",
+   "fichier": "blocs/poissonglobe/voix/L14.wav",
+   "debut_s": 48.905,
+   "duree_s": 1.955,
+   "mots": [
+    {
+     "mot": "Le",
+     "debut_s": 0.166,
+     "fin_s": 0.286
+    },
+    {
+     "mot": "mâle",
+     "debut_s": 0.286,
+     "fin_s": 0.486
+    },
+    {
+     "mot": "les",
+     "debut_s": 0.486,
+     "fin_s": 0.646
+    },
+    {
+     "mot": "garde",
+     "debut_s": 0.646,
+     "fin_s": 1.126
+    },
+    {
+     "mot": "jusqu'à",
+     "debut_s": 1.126,
+     "fin_s": 1.446
+    },
+    {
+     "mot": "l'éclosion.",
+     "debut_s": 1.446,
+     "fin_s": 1.875
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "texte": "Puis il s'en va, et laisse la mer effacer son chef-d'œuvre.",
+   "affiche": "Puis il s'en va, et laisse la mer effacer son chef-d'œuvre.",
+   "fichier": "blocs/poissonglobe/voix/L15.wav",
+   "debut_s": 51.065,
+   "duree_s": 2.63,
+   "mots": [
+    {
+     "mot": "Puis",
+     "debut_s": 0.163,
+     "fin_s": 0.328
+    },
+    {
+     "mot": "il",
+     "debut_s": 0.328,
+     "fin_s": 0.461
+    },
+    {
+     "mot": "s'en",
+     "debut_s": 0.461,
+     "fin_s": 0.808
+    },
+    {
+     "mot": "va,",
+     "debut_s": 0.808,
+     "fin_s": 1.101
+    },
+    {
+     "mot": "et",
+     "debut_s": 1.101,
+     "fin_s": 1.168
+    },
+    {
+     "mot": "laisse",
+     "debut_s": 1.168,
+     "fin_s": 1.408
+    },
+    {
+     "mot": "la",
+     "debut_s": 1.408,
+     "fin_s": 1.528
+    },
+    {
+     "mot": "mer",
+     "debut_s": 1.528,
+     "fin_s": 1.768
+    },
+    {
+     "mot": "effacer",
+     "debut_s": 1.768,
+     "fin_s": 2.128
+    },
+    {
+     "mot": "son",
+     "debut_s": 2.128,
+     "fin_s": 2.248
+    },
+    {
+     "mot": "chef-d'œuvre.",
+     "debut_s": 2.248,
+     "fin_s": 2.55
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "texte": "La prochaine fois, il recommencera tout. À zéro.",
+   "affiche": "La prochaine fois, il recommencera tout. À zéro.",
+   "fichier": "blocs/poissonglobe/voix/L16.wav",
+   "debut_s": 54.03,
+   "duree_s": 2.885,
+   "mots": [
+    {
+     "mot": "La",
+     "debut_s": 0.236,
+     "fin_s": 0.323
+    },
+    {
+     "mot": "prochaine",
+     "debut_s": 0.323,
+     "fin_s": 0.643
+    },
+    {
+     "mot": "fois,",
+     "debut_s": 0.643,
+     "fin_s": 1.12
+    },
+    {
+     "mot": "il",
+     "debut_s": 1.12,
+     "fin_s": 1.363
+    },
+    {
+     "mot": "recommencera",
+     "debut_s": 1.363,
+     "fin_s": 1.923
+    },
+    {
+     "mot": "tout.",
+     "debut_s": 1.923,
+     "fin_s": 2.483
+    },
+    {
+     "mot": "À",
+     "debut_s": 2.483,
+     "fin_s": 2.643
+    },
+    {
+     "mot": "zéro.",
+     "debut_s": 2.643,
+     "fin_s": 2.805
+    }
+   ]
+  }
+ ]
+}

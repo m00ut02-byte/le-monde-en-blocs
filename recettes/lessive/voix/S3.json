@@ -1,0 +1,58 @@
+{
+ "fichier": "S3_c0_L0.0.wav",
+ "duree": 3.37,
+ "voix": "don-ssa",
+ "texte": "Remue une à deux minutes, jusqu'à ce que tout fonde.",
+ "mots": [
+  {
+   "mot": "Remue",
+   "debut": 0.0,
+   "fin": 0.56
+  },
+  {
+   "mot": "une",
+   "debut": 0.56,
+   "fin": 0.8
+  },
+  {
+   "mot": "à",
+   "debut": 0.8,
+   "fin": 0.96
+  },
+  {
+   "mot": "deux",
+   "debut": 0.96,
+   "fin": 1.12
+  },
+  {
+   "mot": "minutes,",
+   "debut": 1.12,
+   "fin": 1.84
+  },
+  {
+   "mot": "jusqu'à",
+   "debut": 1.84,
+   "fin": 2.24
+  },
+  {
+   "mot": "ce",
+   "debut": 2.24,
+   "fin": 2.4
+  },
+  {
+   "mot": "que",
+   "debut": 2.4,
+   "fin": 2.56
+  },
+  {
+   "mot": "tout",
+   "debut": 2.56,
+   "fin": 2.72
+  },
+  {
+   "mot": "fonde.",
+   "debut": 2.72,
+   "fin": 3.12
+  }
+ ]
+}

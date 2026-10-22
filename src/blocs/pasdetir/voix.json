@@ -1,0 +1,1394 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/pasdetir/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Si tu poses ta fusée sur une dalle de béton, tu as un pas de tir.",
+      "affiche": "Si tu poses ta fusée sur une dalle de béton, tu as un pas de tir.",
+      "fichier": "blocs/pasdetir/voix/L01.wav",
+      "debut_s": 0.01,
+      "duree_s": 3.145,
+      "mots": [
+        {
+          "mot": "Si",
+          "debut_s": 0.08,
+          "fin_s": 0.16
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.16,
+          "fin_s": 0.32
+        },
+        {
+          "mot": "poses",
+          "debut_s": 0.32,
+          "fin_s": 0.56
+        },
+        {
+          "mot": "ta",
+          "debut_s": 0.56,
+          "fin_s": 0.693
+        },
+        {
+          "mot": "fusée",
+          "debut_s": 0.693,
+          "fin_s": 0.96
+        },
+        {
+          "mot": "sur",
+          "debut_s": 0.96,
+          "fin_s": 1.08
+        },
+        {
+          "mot": "une",
+          "debut_s": 1.08,
+          "fin_s": 1.2
+        },
+        {
+          "mot": "dalle",
+          "debut_s": 1.2,
+          "fin_s": 1.36
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.36,
+          "fin_s": 1.52
+        },
+        {
+          "mot": "béton,",
+          "debut_s": 1.52,
+          "fin_s": 2.0
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.0,
+          "fin_s": 2.2
+        },
+        {
+          "mot": "as",
+          "debut_s": 2.2,
+          "fin_s": 2.4
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.4,
+          "fin_s": 2.56
+        },
+        {
+          "mot": "pas",
+          "debut_s": 2.56,
+          "fin_s": 2.68
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.68,
+          "fin_s": 2.8
+        },
+        {
+          "mot": "tir.",
+          "debut_s": 2.8,
+          "fin_s": 3.065
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Mais au décollage, la flamme pulvérise le béton, et les morceaux mitraillent la fusée.",
+      "affiche": "Mais au décollage, la flamme pulvérise le béton, et les morceaux mitraillent la fusée.",
+      "fichier": "blocs/pasdetir/voix/L02.wav",
+      "debut_s": 3.305,
+      "duree_s": 3.905,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.138,
+          "fin_s": 0.185
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.185,
+          "fin_s": 0.305
+        },
+        {
+          "mot": "décollage,",
+          "debut_s": 0.305,
+          "fin_s": 0.865
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.865,
+          "fin_s": 1.065
+        },
+        {
+          "mot": "flamme",
+          "debut_s": 1.065,
+          "fin_s": 1.385
+        },
+        {
+          "mot": "pulvérise",
+          "debut_s": 1.385,
+          "fin_s": 1.905
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.905,
+          "fin_s": 2.065
+        },
+        {
+          "mot": "béton,",
+          "debut_s": 2.065,
+          "fin_s": 2.465
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.465,
+          "fin_s": 2.545
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.545,
+          "fin_s": 2.665
+        },
+        {
+          "mot": "morceaux",
+          "debut_s": 2.665,
+          "fin_s": 3.145
+        },
+        {
+          "mot": "mitraillent",
+          "debut_s": 3.145,
+          "fin_s": 3.465
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.465,
+          "fin_s": 3.585
+        },
+        {
+          "mot": "fusée.",
+          "debut_s": 3.585,
+          "fin_s": 3.825
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Alors tu creuses une tranchée sous la fusée, avec un déflecteur qui envoie la flamme sur le côté.",
+      "affiche": "Alors tu creuses une tranchée sous la fusée, avec un déflecteur qui envoie la flamme sur le côté.",
+      "fichier": "blocs/pasdetir/voix/L03.wav",
+      "debut_s": 7.365,
+      "duree_s": 4.255,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.085,
+          "fin_s": 0.325
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.325,
+          "fin_s": 0.445
+        },
+        {
+          "mot": "creuses",
+          "debut_s": 0.445,
+          "fin_s": 0.685
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.685,
+          "fin_s": 0.765
+        },
+        {
+          "mot": "tranchée",
+          "debut_s": 0.765,
+          "fin_s": 1.205
+        },
+        {
+          "mot": "sous",
+          "debut_s": 1.205,
+          "fin_s": 1.365
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.365,
+          "fin_s": 1.485
+        },
+        {
+          "mot": "fusée,",
+          "debut_s": 1.485,
+          "fin_s": 1.925
+        },
+        {
+          "mot": "avec",
+          "debut_s": 1.925,
+          "fin_s": 2.165
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.165,
+          "fin_s": 2.285
+        },
+        {
+          "mot": "déflecteur",
+          "debut_s": 2.285,
+          "fin_s": 2.885
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.885,
+          "fin_s": 3.045
+        },
+        {
+          "mot": "envoie",
+          "debut_s": 3.045,
+          "fin_s": 3.325
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.325,
+          "fin_s": 3.445
+        },
+        {
+          "mot": "flamme",
+          "debut_s": 3.445,
+          "fin_s": 3.725
+        },
+        {
+          "mot": "sur",
+          "debut_s": 3.725,
+          "fin_s": 3.845
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.845,
+          "fin_s": 3.965
+        },
+        {
+          "mot": "côté.",
+          "debut_s": 3.965,
+          "fin_s": 4.175
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Mais le bruit est si fort que ses vibrations peuvent casser la fusée.",
+      "affiche": "Mais le bruit est si fort que ses vibrations peuvent casser la fusée.",
+      "fichier": "blocs/pasdetir/voix/L04.wav",
+      "debut_s": 11.755,
+      "duree_s": 2.925,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.095,
+          "fin_s": 0.215
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.215,
+          "fin_s": 0.295
+        },
+        {
+          "mot": "bruit",
+          "debut_s": 0.295,
+          "fin_s": 0.575
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.575,
+          "fin_s": 0.775
+        },
+        {
+          "mot": "si",
+          "debut_s": 0.775,
+          "fin_s": 1.015
+        },
+        {
+          "mot": "fort",
+          "debut_s": 1.015,
+          "fin_s": 1.215
+        },
+        {
+          "mot": "que",
+          "debut_s": 1.215,
+          "fin_s": 1.335
+        },
+        {
+          "mot": "ses",
+          "debut_s": 1.335,
+          "fin_s": 1.455
+        },
+        {
+          "mot": "vibrations",
+          "debut_s": 1.455,
+          "fin_s": 1.895
+        },
+        {
+          "mot": "peuvent",
+          "debut_s": 1.895,
+          "fin_s": 2.135
+        },
+        {
+          "mot": "casser",
+          "debut_s": 2.135,
+          "fin_s": 2.455
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.455,
+          "fin_s": 2.575
+        },
+        {
+          "mot": "fusée.",
+          "debut_s": 2.575,
+          "fin_s": 2.845
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Alors tu inondes le pas de tir : plus d'un million de litres d'eau en quelques secondes. Le gros nuage blanc, c'est de la vapeur, pas de la fumée.",
+      "affiche": "Alors tu inondes le pas de tir : plus d'un million de litres d'eau en quelques secondes. Le gros nuage blanc, c'est de la vapeur, pas de la fumée.",
+      "fichier": "blocs/pasdetir/voix/L05.wav",
+      "debut_s": 14.84,
+      "duree_s": 6.785,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.198,
+          "fin_s": 0.45
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.45,
+          "fin_s": 0.61
+        },
+        {
+          "mot": "inondes",
+          "debut_s": 0.61,
+          "fin_s": 1.037
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.037,
+          "fin_s": 1.13
+        },
+        {
+          "mot": "pas",
+          "debut_s": 1.13,
+          "fin_s": 1.21
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.21,
+          "fin_s": 1.33
+        },
+        {
+          "mot": "tir :",
+          "debut_s": 1.33,
+          "fin_s": 1.99
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.99,
+          "fin_s": 2.09
+        },
+        {
+          "mot": "d'un",
+          "debut_s": 2.09,
+          "fin_s": 2.45
+        },
+        {
+          "mot": "million",
+          "debut_s": 2.45,
+          "fin_s": 2.65
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.65,
+          "fin_s": 2.77
+        },
+        {
+          "mot": "litres",
+          "debut_s": 2.77,
+          "fin_s": 3.09
+        },
+        {
+          "mot": "d'eau",
+          "debut_s": 3.09,
+          "fin_s": 3.37
+        },
+        {
+          "mot": "en",
+          "debut_s": 3.37,
+          "fin_s": 3.57
+        },
+        {
+          "mot": "quelques",
+          "debut_s": 3.57,
+          "fin_s": 3.97
+        },
+        {
+          "mot": "secondes.",
+          "debut_s": 3.97,
+          "fin_s": 4.435
+        },
+        {
+          "mot": "Le",
+          "debut_s": 4.435,
+          "fin_s": 4.663
+        },
+        {
+          "mot": "gros",
+          "debut_s": 4.663,
+          "fin_s": 4.81
+        },
+        {
+          "mot": "nuage",
+          "debut_s": 4.81,
+          "fin_s": 5.09
+        },
+        {
+          "mot": "blanc,",
+          "debut_s": 5.09,
+          "fin_s": 5.45
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 5.45,
+          "fin_s": 5.53
+        },
+        {
+          "mot": "de",
+          "debut_s": 5.53,
+          "fin_s": 5.61
+        },
+        {
+          "mot": "la",
+          "debut_s": 5.61,
+          "fin_s": 5.69
+        },
+        {
+          "mot": "vapeur,",
+          "debut_s": 5.69,
+          "fin_s": 6.21
+        },
+        {
+          "mot": "pas",
+          "debut_s": 6.21,
+          "fin_s": 6.33
+        },
+        {
+          "mot": "de",
+          "debut_s": 6.33,
+          "fin_s": 6.41
+        },
+        {
+          "mot": "la",
+          "debut_s": 6.41,
+          "fin_s": 6.49
+        },
+        {
+          "mot": "fumée.",
+          "debut_s": 6.49,
+          "fin_s": 6.705
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Mais il faut remplir les réservoirs jusqu'à la dernière minute. Alors tu montes une tour à côté, avec des bras qui la ravitaillent.",
+      "affiche": "Mais il faut remplir les réservoirs jusqu'à la dernière minute. Alors tu montes une tour à côté, avec des bras qui la ravitaillent.",
+      "fichier": "blocs/pasdetir/voix/L06.wav",
+      "debut_s": 21.76,
+      "duree_s": 5.485,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.09,
+          "fin_s": 0.21
+        },
+        {
+          "mot": "il",
+          "debut_s": 0.21,
+          "fin_s": 0.33
+        },
+        {
+          "mot": "faut",
+          "debut_s": 0.33,
+          "fin_s": 0.49
+        },
+        {
+          "mot": "remplir",
+          "debut_s": 0.49,
+          "fin_s": 0.73
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.73,
+          "fin_s": 0.89
+        },
+        {
+          "mot": "réservoirs",
+          "debut_s": 0.89,
+          "fin_s": 1.343
+        },
+        {
+          "mot": "jusqu'à",
+          "debut_s": 1.343,
+          "fin_s": 1.61
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.61,
+          "fin_s": 1.85
+        },
+        {
+          "mot": "dernière",
+          "debut_s": 1.85,
+          "fin_s": 2.45
+        },
+        {
+          "mot": "minute.",
+          "debut_s": 2.45,
+          "fin_s": 2.755
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.755,
+          "fin_s": 3.05
+        },
+        {
+          "mot": "tu",
+          "debut_s": 3.05,
+          "fin_s": 3.21
+        },
+        {
+          "mot": "montes",
+          "debut_s": 3.21,
+          "fin_s": 3.397
+        },
+        {
+          "mot": "une",
+          "debut_s": 3.397,
+          "fin_s": 3.53
+        },
+        {
+          "mot": "tour",
+          "debut_s": 3.53,
+          "fin_s": 3.69
+        },
+        {
+          "mot": "à",
+          "debut_s": 3.69,
+          "fin_s": 3.743
+        },
+        {
+          "mot": "côté,",
+          "debut_s": 3.743,
+          "fin_s": 4.17
+        },
+        {
+          "mot": "avec",
+          "debut_s": 4.17,
+          "fin_s": 4.41
+        },
+        {
+          "mot": "des",
+          "debut_s": 4.41,
+          "fin_s": 4.61
+        },
+        {
+          "mot": "bras",
+          "debut_s": 4.61,
+          "fin_s": 4.77
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.77,
+          "fin_s": 4.85
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.85,
+          "fin_s": 4.97
+        },
+        {
+          "mot": "ravitaillent.",
+          "debut_s": 4.97,
+          "fin_s": 5.405
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Mais une fusée, c'est une grande tige de métal : la foudre adore. Alors tu l'entoures de paratonnerres.",
+      "affiche": "Mais une fusée, c'est une grande tige de métal : la foudre adore. Alors tu l'entoures de paratonnerres.",
+      "fichier": "blocs/pasdetir/voix/L07.wav",
+      "debut_s": 27.42,
+      "duree_s": 5.15,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.175,
+          "fin_s": 0.23
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.23,
+          "fin_s": 0.35
+        },
+        {
+          "mot": "fusée,",
+          "debut_s": 0.35,
+          "fin_s": 0.83
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 0.83,
+          "fin_s": 0.99
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.99,
+          "fin_s": 1.15
+        },
+        {
+          "mot": "grande",
+          "debut_s": 1.15,
+          "fin_s": 1.47
+        },
+        {
+          "mot": "tige",
+          "debut_s": 1.47,
+          "fin_s": 1.67
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.67,
+          "fin_s": 1.75
+        },
+        {
+          "mot": "métal :",
+          "debut_s": 1.75,
+          "fin_s": 2.295
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.295,
+          "fin_s": 2.59
+        },
+        {
+          "mot": "foudre",
+          "debut_s": 2.59,
+          "fin_s": 2.99
+        },
+        {
+          "mot": "adore.",
+          "debut_s": 2.99,
+          "fin_s": 3.65
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 3.65,
+          "fin_s": 4.03
+        },
+        {
+          "mot": "tu",
+          "debut_s": 4.03,
+          "fin_s": 4.137
+        },
+        {
+          "mot": "l'entoures",
+          "debut_s": 4.137,
+          "fin_s": 4.47
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.47,
+          "fin_s": 4.59
+        },
+        {
+          "mot": "paratonnerres.",
+          "debut_s": 4.59,
+          "fin_s": 5.07
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Mais si un moteur démarre mal, la fusée part de travers. Alors tu la retiens avec des pinces, qui ne la lâchent que quand tout pousse à fond.",
+      "affiche": "Mais si un moteur démarre mal, la fusée part de travers. Alors tu la retiens avec des pinces, qui ne la lâchent que quand tout pousse à fond.",
+      "fichier": "blocs/pasdetir/voix/L08.wav",
+      "debut_s": 32.75,
+      "duree_s": 6.195,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.209,
+          "fin_s": 0.26
+        },
+        {
+          "mot": "si",
+          "debut_s": 0.26,
+          "fin_s": 0.38
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.38,
+          "fin_s": 0.46
+        },
+        {
+          "mot": "moteur",
+          "debut_s": 0.46,
+          "fin_s": 0.78
+        },
+        {
+          "mot": "démarre",
+          "debut_s": 0.78,
+          "fin_s": 1.18
+        },
+        {
+          "mot": "mal,",
+          "debut_s": 1.18,
+          "fin_s": 1.42
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.42,
+          "fin_s": 1.58
+        },
+        {
+          "mot": "fusée",
+          "debut_s": 1.58,
+          "fin_s": 1.94
+        },
+        {
+          "mot": "part",
+          "debut_s": 1.94,
+          "fin_s": 2.06
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.06,
+          "fin_s": 2.18
+        },
+        {
+          "mot": "travers.",
+          "debut_s": 2.18,
+          "fin_s": 2.8
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.8,
+          "fin_s": 3.14
+        },
+        {
+          "mot": "tu",
+          "debut_s": 3.14,
+          "fin_s": 3.22
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.22,
+          "fin_s": 3.34
+        },
+        {
+          "mot": "retiens",
+          "debut_s": 3.34,
+          "fin_s": 3.66
+        },
+        {
+          "mot": "avec",
+          "debut_s": 3.66,
+          "fin_s": 3.82
+        },
+        {
+          "mot": "des",
+          "debut_s": 3.82,
+          "fin_s": 3.98
+        },
+        {
+          "mot": "pinces,",
+          "debut_s": 3.98,
+          "fin_s": 4.38
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.38,
+          "fin_s": 4.46
+        },
+        {
+          "mot": "ne",
+          "debut_s": 4.46,
+          "fin_s": 4.58
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.58,
+          "fin_s": 4.7
+        },
+        {
+          "mot": "lâchent",
+          "debut_s": 4.7,
+          "fin_s": 5.1
+        },
+        {
+          "mot": "que",
+          "debut_s": 5.1,
+          "fin_s": 5.22
+        },
+        {
+          "mot": "quand",
+          "debut_s": 5.22,
+          "fin_s": 5.5
+        },
+        {
+          "mot": "tout",
+          "debut_s": 5.5,
+          "fin_s": 5.713
+        },
+        {
+          "mot": "pousse",
+          "debut_s": 5.713,
+          "fin_s": 5.98
+        },
+        {
+          "mot": "à",
+          "debut_s": 5.98,
+          "fin_s": 6.015
+        },
+        {
+          "mot": "fond.",
+          "debut_s": 6.015,
+          "fin_s": 6.115
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Mais l'hydrogène qui s'échappe peut exploser sous la fusée. Alors tu allumes des cierges magiques géants qui le brûlent avant le départ.",
+      "affiche": "Mais l'hydrogène qui s'échappe peut exploser sous la fusée. Alors tu allumes des cierges magiques géants qui le brûlent avant le départ.",
+      "fichier": "blocs/pasdetir/voix/L09.wav",
+      "debut_s": 39.11,
+      "duree_s": 5.89,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.1,
+          "fin_s": 0.207
+        },
+        {
+          "mot": "l'hydrogène",
+          "debut_s": 0.207,
+          "fin_s": 0.7
+        },
+        {
+          "mot": "qui",
+          "debut_s": 0.7,
+          "fin_s": 0.82
+        },
+        {
+          "mot": "s'échappe",
+          "debut_s": 0.82,
+          "fin_s": 1.3
+        },
+        {
+          "mot": "peut",
+          "debut_s": 1.3,
+          "fin_s": 1.54
+        },
+        {
+          "mot": "exploser",
+          "debut_s": 1.54,
+          "fin_s": 2.06
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.06,
+          "fin_s": 2.18
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.18,
+          "fin_s": 2.3
+        },
+        {
+          "mot": "fusée.",
+          "debut_s": 2.3,
+          "fin_s": 2.795
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.795,
+          "fin_s": 3.18
+        },
+        {
+          "mot": "tu",
+          "debut_s": 3.18,
+          "fin_s": 3.26
+        },
+        {
+          "mot": "allumes",
+          "debut_s": 3.26,
+          "fin_s": 3.54
+        },
+        {
+          "mot": "des",
+          "debut_s": 3.54,
+          "fin_s": 3.66
+        },
+        {
+          "mot": "cierges",
+          "debut_s": 3.66,
+          "fin_s": 4.02
+        },
+        {
+          "mot": "magiques",
+          "debut_s": 4.02,
+          "fin_s": 4.34
+        },
+        {
+          "mot": "géants",
+          "debut_s": 4.34,
+          "fin_s": 4.74
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.74,
+          "fin_s": 4.9
+        },
+        {
+          "mot": "le",
+          "debut_s": 4.9,
+          "fin_s": 5.02
+        },
+        {
+          "mot": "brûlent",
+          "debut_s": 5.02,
+          "fin_s": 5.26
+        },
+        {
+          "mot": "avant",
+          "debut_s": 5.26,
+          "fin_s": 5.42
+        },
+        {
+          "mot": "le",
+          "debut_s": 5.42,
+          "fin_s": 5.54
+        },
+        {
+          "mot": "départ.",
+          "debut_s": 5.54,
+          "fin_s": 5.81
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Mais comment amener une fusée de plusieurs milliers de tonnes jusque-là ? Avec un engin à chenilles qui roule moins vite qu'un piéton.",
+      "affiche": "Mais comment amener une fusée de plusieurs milliers de tonnes jusque-là ? Avec un engin à chenilles qui roule moins vite qu'un piéton.",
+      "fichier": "blocs/pasdetir/voix/L10.wav",
+      "debut_s": 45.17,
+      "duree_s": 5.905,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.258,
+          "fin_s": 0.36
+        },
+        {
+          "mot": "comment",
+          "debut_s": 0.36,
+          "fin_s": 0.6
+        },
+        {
+          "mot": "amener",
+          "debut_s": 0.6,
+          "fin_s": 0.84
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.84,
+          "fin_s": 1.0
+        },
+        {
+          "mot": "fusée",
+          "debut_s": 1.0,
+          "fin_s": 1.32
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.32,
+          "fin_s": 1.52
+        },
+        {
+          "mot": "plusieurs",
+          "debut_s": 1.52,
+          "fin_s": 1.96
+        },
+        {
+          "mot": "milliers",
+          "debut_s": 1.96,
+          "fin_s": 2.36
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.36,
+          "fin_s": 2.52
+        },
+        {
+          "mot": "tonnes",
+          "debut_s": 2.52,
+          "fin_s": 2.72
+        },
+        {
+          "mot": "jusque-là ?",
+          "debut_s": 2.72,
+          "fin_s": 3.385
+        },
+        {
+          "mot": "Avec",
+          "debut_s": 3.385,
+          "fin_s": 3.72
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.72,
+          "fin_s": 3.88
+        },
+        {
+          "mot": "engin",
+          "debut_s": 3.88,
+          "fin_s": 4.12
+        },
+        {
+          "mot": "à",
+          "debut_s": 4.12,
+          "fin_s": 4.2
+        },
+        {
+          "mot": "chenilles",
+          "debut_s": 4.2,
+          "fin_s": 4.6
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.6,
+          "fin_s": 4.76
+        },
+        {
+          "mot": "roule",
+          "debut_s": 4.76,
+          "fin_s": 5.0
+        },
+        {
+          "mot": "moins",
+          "debut_s": 5.0,
+          "fin_s": 5.2
+        },
+        {
+          "mot": "vite",
+          "debut_s": 5.2,
+          "fin_s": 5.36
+        },
+        {
+          "mot": "qu'un",
+          "debut_s": 5.36,
+          "fin_s": 5.56
+        },
+        {
+          "mot": "piéton.",
+          "debut_s": 5.56,
+          "fin_s": 5.825
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Mais sous un tel poids, le goudron s'écraserait. Alors la route est faite de cailloux de rivière, qui encaissent le poids.",
+      "affiche": "Mais sous un tel poids, le goudron s'écraserait. Alors la route est faite de cailloux de rivière, qui encaissent le poids.",
+      "fichier": "blocs/pasdetir/voix/L11.wav",
+      "debut_s": 51.23,
+      "duree_s": 5.05,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.209,
+          "fin_s": 0.273
+        },
+        {
+          "mot": "sous",
+          "debut_s": 0.273,
+          "fin_s": 0.46
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.46,
+          "fin_s": 0.66
+        },
+        {
+          "mot": "tel",
+          "debut_s": 0.66,
+          "fin_s": 0.82
+        },
+        {
+          "mot": "poids,",
+          "debut_s": 0.82,
+          "fin_s": 1.207
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.207,
+          "fin_s": 1.313
+        },
+        {
+          "mot": "goudron",
+          "debut_s": 1.313,
+          "fin_s": 1.633
+        },
+        {
+          "mot": "s'écraserait.",
+          "debut_s": 1.633,
+          "fin_s": 2.355
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.355,
+          "fin_s": 2.66
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.66,
+          "fin_s": 2.78
+        },
+        {
+          "mot": "route",
+          "debut_s": 2.78,
+          "fin_s": 2.98
+        },
+        {
+          "mot": "est",
+          "debut_s": 2.98,
+          "fin_s": 3.06
+        },
+        {
+          "mot": "faite",
+          "debut_s": 3.06,
+          "fin_s": 3.26
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.26,
+          "fin_s": 3.42
+        },
+        {
+          "mot": "cailloux",
+          "debut_s": 3.42,
+          "fin_s": 3.62
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.62,
+          "fin_s": 3.78
+        },
+        {
+          "mot": "rivière,",
+          "debut_s": 3.78,
+          "fin_s": 4.247
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.247,
+          "fin_s": 4.38
+        },
+        {
+          "mot": "encaissent",
+          "debut_s": 4.38,
+          "fin_s": 4.74
+        },
+        {
+          "mot": "le",
+          "debut_s": 4.74,
+          "fin_s": 4.86
+        },
+        {
+          "mot": "poids.",
+          "debut_s": 4.86,
+          "fin_s": 4.97
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Et tu construis tout ça au bord de l'océan, près de l'équateur : la Terre qui tourne donne un élan gratuit à ta fusée. Félicitations, tu as construit un pas de tir.",
+      "affiche": "Et tu construis tout ça au bord de l'océan, près de l'équateur : la Terre qui tourne donne un élan gratuit à ta fusée. Félicitations, tu as construit un pas de tir.",
+      "fichier": "blocs/pasdetir/voix/L12.wav",
+      "debut_s": 56.445,
+      "duree_s": 8.015,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.118,
+          "fin_s": 0.205
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.205,
+          "fin_s": 0.365
+        },
+        {
+          "mot": "construis",
+          "debut_s": 0.365,
+          "fin_s": 0.805
+        },
+        {
+          "mot": "tout",
+          "debut_s": 0.805,
+          "fin_s": 1.045
+        },
+        {
+          "mot": "ça",
+          "debut_s": 1.045,
+          "fin_s": 1.245
+        },
+        {
+          "mot": "au",
+          "debut_s": 1.245,
+          "fin_s": 1.405
+        },
+        {
+          "mot": "bord",
+          "debut_s": 1.405,
+          "fin_s": 1.605
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.605,
+          "fin_s": 1.685
+        },
+        {
+          "mot": "l'océan,",
+          "debut_s": 1.685,
+          "fin_s": 2.258
+        },
+        {
+          "mot": "près",
+          "debut_s": 2.258,
+          "fin_s": 2.405
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.405,
+          "fin_s": 2.472
+        },
+        {
+          "mot": "l'équateur :",
+          "debut_s": 2.472,
+          "fin_s": 3.205
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.205,
+          "fin_s": 3.445
+        },
+        {
+          "mot": "Terre",
+          "debut_s": 3.445,
+          "fin_s": 3.645
+        },
+        {
+          "mot": "qui",
+          "debut_s": 3.645,
+          "fin_s": 3.805
+        },
+        {
+          "mot": "tourne",
+          "debut_s": 3.805,
+          "fin_s": 4.085
+        },
+        {
+          "mot": "donne",
+          "debut_s": 4.085,
+          "fin_s": 4.245
+        },
+        {
+          "mot": "un",
+          "debut_s": 4.245,
+          "fin_s": 4.365
+        },
+        {
+          "mot": "élan",
+          "debut_s": 4.365,
+          "fin_s": 4.605
+        },
+        {
+          "mot": "gratuit",
+          "debut_s": 4.605,
+          "fin_s": 5.085
+        },
+        {
+          "mot": "à",
+          "debut_s": 5.085,
+          "fin_s": 5.138
+        },
+        {
+          "mot": "ta",
+          "debut_s": 5.138,
+          "fin_s": 5.245
+        },
+        {
+          "mot": "fusée.",
+          "debut_s": 5.245,
+          "fin_s": 5.845
+        },
+        {
+          "mot": "Félicitations,",
+          "debut_s": 5.845,
+          "fin_s": 6.735
+        },
+        {
+          "mot": "tu",
+          "debut_s": 6.735,
+          "fin_s": 6.927
+        },
+        {
+          "mot": "as",
+          "debut_s": 6.927,
+          "fin_s": 7.087
+        },
+        {
+          "mot": "construit",
+          "debut_s": 7.087,
+          "fin_s": 7.407
+        },
+        {
+          "mot": "un",
+          "debut_s": 7.407,
+          "fin_s": 7.527
+        },
+        {
+          "mot": "pas",
+          "debut_s": 7.527,
+          "fin_s": 7.607
+        },
+        {
+          "mot": "de",
+          "debut_s": 7.607,
+          "fin_s": 7.727
+        },
+        {
+          "mot": "tir.",
+          "debut_s": 7.727,
+          "fin_s": 7.935
+        }
+      ]
+    }
+  ]
+}

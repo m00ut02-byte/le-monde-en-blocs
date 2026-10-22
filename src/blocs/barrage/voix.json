@@ -1,0 +1,629 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/barrage/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Ce barrage de castors se voit depuis L'ESPACE.",
+      "affiche": "Ce barrage de castors se voit depuis l'espace.",
+      "fichier": "blocs/barrage/voix/L01.wav",
+      "debut_s": 0.0,
+      "duree_s": 2.6,
+      "mots": [
+        {
+          "mot": "Ce",
+          "debut_s": 0.234,
+          "fin_s": 0.281
+        },
+        {
+          "mot": "barrage",
+          "debut_s": 0.281,
+          "fin_s": 0.641
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.641,
+          "fin_s": 0.721
+        },
+        {
+          "mot": "castors",
+          "debut_s": 0.721,
+          "fin_s": 1.201
+        },
+        {
+          "mot": "se",
+          "debut_s": 1.201,
+          "fin_s": 1.361
+        },
+        {
+          "mot": "voit",
+          "debut_s": 1.361,
+          "fin_s": 1.601
+        },
+        {
+          "mot": "depuis",
+          "debut_s": 1.601,
+          "fin_s": 1.841
+        },
+        {
+          "mot": "l'espace.",
+          "debut_s": 1.841,
+          "fin_s": 2.52
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "800 mètres — le plus long du monde !",
+      "affiche": "800 mètres : le plus long du monde.",
+      "fichier": "blocs/barrage/voix/L02.wav",
+      "debut_s": 2.78,
+      "duree_s": 2.39,
+      "mots": [
+        {
+          "mot": "800",
+          "debut_s": 0.101,
+          "fin_s": 0.421
+        },
+        {
+          "mot": "mètres :",
+          "debut_s": 0.421,
+          "fin_s": 1.168
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.168,
+          "fin_s": 1.301
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.301,
+          "fin_s": 1.621
+        },
+        {
+          "mot": "long",
+          "debut_s": 1.621,
+          "fin_s": 1.861
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.861,
+          "fin_s": 2.021
+        },
+        {
+          "mot": "monde.",
+          "debut_s": 2.021,
+          "fin_s": 2.31
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Et pourtant… personne ne le connaissait.",
+      "affiche": "Et pourtant, personne ne le connaissait.",
+      "fichier": "blocs/barrage/voix/L03.wav",
+      "debut_s": 5.365,
+      "duree_s": 2.19,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.145,
+          "fin_s": 0.236
+        },
+        {
+          "mot": "pourtant,",
+          "debut_s": 0.236,
+          "fin_s": 1.02
+        },
+        {
+          "mot": "personne",
+          "debut_s": 1.02,
+          "fin_s": 1.476
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.476,
+          "fin_s": 1.556
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.556,
+          "fin_s": 1.676
+        },
+        {
+          "mot": "connaissait.",
+          "debut_s": 1.676,
+          "fin_s": 2.11
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "En 2007, un chercheur le repère… sur Google Earth !",
+      "affiche": "En 2007, un chercheur le repère… sur Google Earth.",
+      "fichier": "blocs/barrage/voix/L04.wav",
+      "debut_s": 7.84,
+      "duree_s": 3.255,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.151,
+          "fin_s": 0.188
+        },
+        {
+          "mot": "2007,",
+          "debut_s": 0.188,
+          "fin_s": 0.881
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.881,
+          "fin_s": 1.041
+        },
+        {
+          "mot": "chercheur",
+          "debut_s": 1.041,
+          "fin_s": 1.441
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.441,
+          "fin_s": 1.641
+        },
+        {
+          "mot": "repère…",
+          "debut_s": 1.641,
+          "fin_s": 2.14
+        },
+        {
+          "mot": "sur",
+          "debut_s": 2.14,
+          "fin_s": 2.401
+        },
+        {
+          "mot": "Google",
+          "debut_s": 2.401,
+          "fin_s": 2.801
+        },
+        {
+          "mot": "Earth.",
+          "debut_s": 2.801,
+          "fin_s": 3.175
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Il est perdu au fond du parc Wood Buffalo — sans route, ni sentier.",
+      "affiche": "Il est perdu au fond du parc Wood Buffalo, sans route ni sentier.",
+      "fichier": "blocs/barrage/voix/L05.wav",
+      "debut_s": 11.21,
+      "duree_s": 3.855,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.072,
+          "fin_s": 0.232
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.232,
+          "fin_s": 0.432
+        },
+        {
+          "mot": "perdu",
+          "debut_s": 0.432,
+          "fin_s": 0.712
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.712,
+          "fin_s": 0.912
+        },
+        {
+          "mot": "fond",
+          "debut_s": 0.912,
+          "fin_s": 1.112
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.112,
+          "fin_s": 1.272
+        },
+        {
+          "mot": "parc",
+          "debut_s": 1.272,
+          "fin_s": 1.592
+        },
+        {
+          "mot": "Wood",
+          "debut_s": 1.592,
+          "fin_s": 1.832
+        },
+        {
+          "mot": "Buffalo,",
+          "debut_s": 1.832,
+          "fin_s": 2.475
+        },
+        {
+          "mot": "sans",
+          "debut_s": 2.475,
+          "fin_s": 2.792
+        },
+        {
+          "mot": "route",
+          "debut_s": 2.792,
+          "fin_s": 3.272
+        },
+        {
+          "mot": "ni",
+          "debut_s": 3.272,
+          "fin_s": 3.432
+        },
+        {
+          "mot": "sentier.",
+          "debut_s": 3.432,
+          "fin_s": 3.775
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Pour le bâtir : des branches, de la boue… et des dents orange, durcies au FER.",
+      "affiche": "Pour le bâtir : des branches, de la boue… et des dents orange, durcies au fer.",
+      "fichier": "blocs/barrage/voix/L06.wav",
+      "debut_s": 15.29,
+      "duree_s": 4.37,
+      "mots": [
+        {
+          "mot": "Pour",
+          "debut_s": 0.142,
+          "fin_s": 0.192
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.192,
+          "fin_s": 0.272
+        },
+        {
+          "mot": "bâtir :",
+          "debut_s": 0.272,
+          "fin_s": 0.992
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.992,
+          "fin_s": 1.312
+        },
+        {
+          "mot": "branches,",
+          "debut_s": 1.312,
+          "fin_s": 1.645
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.645,
+          "fin_s": 1.752
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.752,
+          "fin_s": 1.912
+        },
+        {
+          "mot": "boue…",
+          "debut_s": 1.912,
+          "fin_s": 2.32
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.32,
+          "fin_s": 2.472
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.472,
+          "fin_s": 2.632
+        },
+        {
+          "mot": "dents",
+          "debut_s": 2.632,
+          "fin_s": 2.872
+        },
+        {
+          "mot": "orange,",
+          "debut_s": 2.872,
+          "fin_s": 3.432
+        },
+        {
+          "mot": "durcies",
+          "debut_s": 3.432,
+          "fin_s": 3.832
+        },
+        {
+          "mot": "au",
+          "debut_s": 3.832,
+          "fin_s": 3.992
+        },
+        {
+          "mot": "fer.",
+          "debut_s": 3.992,
+          "fin_s": 4.29
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Le but ? Un lac assez profond pour que l'entrée de la hutte reste sous l'eau… même sous la glace.",
+      "affiche": "Le but : un lac assez profond pour que l'entrée de la hutte reste sous l'eau, même sous la glace.",
+      "fichier": "blocs/barrage/voix/L07.wav",
+      "debut_s": 19.845,
+      "duree_s": 4.74,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.079,
+          "fin_s": 0.279
+        },
+        {
+          "mot": "but :",
+          "debut_s": 0.279,
+          "fin_s": 0.695
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.695,
+          "fin_s": 0.959
+        },
+        {
+          "mot": "lac",
+          "debut_s": 0.959,
+          "fin_s": 1.199
+        },
+        {
+          "mot": "assez",
+          "debut_s": 1.199,
+          "fin_s": 1.439
+        },
+        {
+          "mot": "profond",
+          "debut_s": 1.439,
+          "fin_s": 1.839
+        },
+        {
+          "mot": "pour",
+          "debut_s": 1.839,
+          "fin_s": 1.959
+        },
+        {
+          "mot": "que",
+          "debut_s": 1.959,
+          "fin_s": 2.079
+        },
+        {
+          "mot": "l'entrée",
+          "debut_s": 2.079,
+          "fin_s": 2.399
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.399,
+          "fin_s": 2.506
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.506,
+          "fin_s": 2.612
+        },
+        {
+          "mot": "hutte",
+          "debut_s": 2.612,
+          "fin_s": 2.959
+        },
+        {
+          "mot": "reste",
+          "debut_s": 2.959,
+          "fin_s": 3.199
+        },
+        {
+          "mot": "sous",
+          "debut_s": 3.199,
+          "fin_s": 3.412
+        },
+        {
+          "mot": "l'eau,",
+          "debut_s": 3.412,
+          "fin_s": 3.59
+        },
+        {
+          "mot": "même",
+          "debut_s": 3.59,
+          "fin_s": 4.026
+        },
+        {
+          "mot": "sous",
+          "debut_s": 4.026,
+          "fin_s": 4.159
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.159,
+          "fin_s": 4.319
+        },
+        {
+          "mot": "glace.",
+          "debut_s": 4.319,
+          "fin_s": 4.66
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "En 1980, il n'existait pas. Dix ans plus tard… il était là.",
+      "affiche": "En 1980, il n'existait pas. 10 ans plus tard, il était là.",
+      "fichier": "blocs/barrage/voix/L08.wav",
+      "debut_s": 24.8,
+      "duree_s": 4.1,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.087,
+          "fin_s": 0.167
+        },
+        {
+          "mot": "1980,",
+          "debut_s": 0.167,
+          "fin_s": 1.21
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.21,
+          "fin_s": 1.394
+        },
+        {
+          "mot": "n'existait",
+          "debut_s": 1.394,
+          "fin_s": 1.927
+        },
+        {
+          "mot": "pas.",
+          "debut_s": 1.927,
+          "fin_s": 2.345
+        },
+        {
+          "mot": "10",
+          "debut_s": 2.345,
+          "fin_s": 2.607
+        },
+        {
+          "mot": "ans",
+          "debut_s": 2.607,
+          "fin_s": 2.727
+        },
+        {
+          "mot": "plus",
+          "debut_s": 2.727,
+          "fin_s": 2.927
+        },
+        {
+          "mot": "tard,",
+          "debut_s": 2.927,
+          "fin_s": 3.475
+        },
+        {
+          "mot": "il",
+          "debut_s": 3.475,
+          "fin_s": 3.727
+        },
+        {
+          "mot": "était",
+          "debut_s": 3.727,
+          "fin_s": 3.92
+        },
+        {
+          "mot": "là.",
+          "debut_s": 3.92,
+          "fin_s": 4.02
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Bâti par des générations de castors.",
+      "affiche": "Bâti par des générations de castors.",
+      "fichier": "blocs/barrage/voix/L09.wav",
+      "debut_s": 29.04,
+      "duree_s": 2.21,
+      "mots": [
+        {
+          "mot": "Bâti",
+          "debut_s": 0.167,
+          "fin_s": 0.567
+        },
+        {
+          "mot": "par",
+          "debut_s": 0.567,
+          "fin_s": 0.847
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.847,
+          "fin_s": 1.007
+        },
+        {
+          "mot": "générations",
+          "debut_s": 1.007,
+          "fin_s": 1.567
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.567,
+          "fin_s": 1.767
+        },
+        {
+          "mot": "castors.",
+          "debut_s": 1.767,
+          "fin_s": 2.13
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Le premier humain à marcher dessus ? C'était en 2014.",
+      "affiche": "Le premier humain à marcher dessus ? C'était en 2014.",
+      "fichier": "blocs/barrage/voix/L10.wav",
+      "debut_s": 31.435,
+      "duree_s": 3.135,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.092,
+          "fin_s": 0.252
+        },
+        {
+          "mot": "premier",
+          "debut_s": 0.252,
+          "fin_s": 0.532
+        },
+        {
+          "mot": "humain",
+          "debut_s": 0.532,
+          "fin_s": 0.732
+        },
+        {
+          "mot": "à",
+          "debut_s": 0.732,
+          "fin_s": 0.785
+        },
+        {
+          "mot": "marcher",
+          "debut_s": 0.785,
+          "fin_s": 1.052
+        },
+        {
+          "mot": "dessus ?",
+          "debut_s": 1.052,
+          "fin_s": 1.95
+        },
+        {
+          "mot": "C'était",
+          "debut_s": 1.95,
+          "fin_s": 2.292
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.292,
+          "fin_s": 2.372
+        },
+        {
+          "mot": "2014.",
+          "debut_s": 2.372,
+          "fin_s": 3.055
+        }
+      ]
+    }
+  ]
+}

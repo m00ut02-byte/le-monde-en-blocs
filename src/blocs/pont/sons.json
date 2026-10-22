@@ -1,0 +1,1281 @@
+{
+ "toc_a": {
+  "fichier": "blocs/pont/son/toc_a.wav",
+  "duree_s": 0.6,
+  "description": "LEITMOTIV « TOC » de pierre, prise a (grave, sol3) : un bloc de granit se pose net, corps tonal court, « poc » médium, second contact « calé ». Impact à 0,0 s. Alterner a / b / c (accord de do).",
+  "plans": "S05 blocs qui partent, S07 blocs qui se posent, S11 chute ; partout où un bloc se pose ou se retire",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.9,
+  "lufs_i": -16.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -2.1
+ },
+ "toc_b": {
+  "fichier": "blocs/pont/son/toc_b.wav",
+  "duree_s": 0.6,
+  "description": "LEITMOTIV « TOC », prise b (médium, do4).",
+  "plans": "S05, S07, S11 (alterner)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.9,
+  "lufs_i": -16.4,
+  "crete_vraie_dbfs": -1.5,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -2.1
+ },
+ "toc_c": {
+  "fichier": "blocs/pont/son/toc_c.wav",
+  "duree_s": 0.6,
+  "description": "LEITMOTIV « TOC », prise c (clair, mi4).",
+  "plans": "S05, S07, S11 (alterner)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.9,
+  "lufs_i": -16.4,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -2.1
+ },
+ "toc_court_a": {
+  "fichier": "blocs/pont/son/toc_court_a.wav",
+  "duree_s": 0.26,
+  "description": "« Toc » court et léger, prise a (0,26 s), pour poser des blocs en série.",
+  "plans": "S05 démontage, S07 remontage (enchaîner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.9,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -2.6,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "toc_court_b": {
+  "fichier": "blocs/pont/son/toc_court_b.wav",
+  "duree_s": 0.26,
+  "description": "« Toc » court, prise b.",
+  "plans": "S05, S07",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.9,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "toc_court_c": {
+  "fichier": "blocs/pont/son/toc_court_c.wav",
+  "duree_s": 0.26,
+  "description": "« Toc » court, prise c.",
+  "plans": "S05, S07",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.9,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -3.3,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "toc_lourd": {
+  "fichier": "blocs/pont/son/toc_lourd.wav",
+  "duree_s": 1.3,
+  "description": "Gros « toc » de fin de chantier : le même bloc en dix fois plus gros (grave, poussière, gravats), 1,3 s. Impact à 0,0 s.",
+  "plans": "S07 dernier bloc du pont ; S08 le pont posé sur le sable",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -9.7,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -3.3
+ },
+ "toc_rafale": {
+  "fichier": "blocs/pont/son/toc_rafale.wav",
+  "duree_s": 3.2,
+  "description": "Rafale de « toc » courts de plus en plus serrés (0,34 s -> 0,07 s, hauteurs variées, gauche/droite) puis un toc plein : le pont se démonte / se remonte vite (3,2 s). Instants dans `repere_s.coups`.",
+  "plans": "S05 le pont se démonte ; S07 les arches se remontent (caler le début sur le début du mouvement)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -11.8,
+  "lufs_i": -16.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coups": [
+    0.04,
+    0.38,
+    0.676,
+    0.933,
+    1.157,
+    1.352,
+    1.521,
+    1.669,
+    1.797,
+    1.909,
+    2.006,
+    2.13
+   ],
+   "dernier": 2.13
+  },
+  "gain_db_conseille": -1.2
+ },
+ "bloc_retire_a": {
+  "fichier": "blocs/pont/son/bloc_retire_a.wav",
+  "duree_s": 0.75,
+  "description": "Un bloc qu'on retire : frottement de pierre qui monte puis « tok » clair du décollement à 0,3 s (0,75 s).",
+  "plans": "S05 chaque bloc qui part (caler 0,3 s sur le décollement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "decolle": 0.3
+  },
+  "gain_db_conseille": -7.5
+ },
+ "bloc_retire_b": {
+  "fichier": "blocs/pont/son/bloc_retire_b.wav",
+  "duree_s": 0.75,
+  "description": "Un bloc qu'on retire, prise b (un peu plus clair).",
+  "plans": "S05 (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -13.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "decolle": 0.3
+  },
+  "gain_db_conseille": -7.5
+ },
+ "bloc_cale": {
+  "fichier": "blocs/pont/son/bloc_cale.wav",
+  "duree_s": 0.55,
+  "description": "Le bloc se cale dans le puzzle : glissement, « tok » plein, « clic » sec d'emboîtement (0,06 s) et étincelle de glock (0,55 s).",
+  "plans": "S07 le bloc « 7 » se cale ; S11 si un numéro s'allume",
+  "categorie": "habillage",
+  "lufs_m_max": -10.6,
+  "lufs_i": -15.8,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "clic": 0.06
+  },
+  "gain_db_conseille": -12.4
+ },
+ "pancarte_plantee": {
+  "fichier": "blocs/pont/son/pancarte_plantee.wav",
+  "duree_s": 1.4,
+  "description": "La pancarte « VENDU » plantée : coup de bois sec et coup sourd à 0,0 s, rebond à 0,1 s, la planche vibre jusqu'à ~0,9 s (1,4 s).",
+  "plans": "S01 l'Américain plante la pancarte (impact à 0,0 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.3,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.7
+ },
+ "bus_ronron": {
+  "fichier": "blocs/pont/son/bus_ronron.wav",
+  "duree_s": 2.8,
+  "description": "Le bus à impériale passe sur le pont : ronron de diesel qui accélère un peu, de gauche à droite (2,8 s).",
+  "plans": "S01 le bus passe ; S02 le bus fait la grimace",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -9.1
+ },
+ "klaxon_ancien": {
+  "fichier": "blocs/pont/son/klaxon_ancien.wav",
+  "duree_s": 1.05,
+  "description": "Klaxon à poire de vieux bus : « pou-ouh », un coup bref (0,0 s) et un long plus grave (0,25 s) (1,05 s).",
+  "plans": "S02 le bus qui grimace en passant ; S01 si le bus klaxonne",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.4,
+  "lufs_i": -10.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup1": 0.0,
+   "coup2": 0.25
+  },
+  "gain_db_conseille": -10.6
+ },
+ "clapot_tamise": {
+  "fichier": "blocs/pont/son/clapot_tamise.wav",
+  "duree_s": 6.0,
+  "description": "Clapot de la Tamise contre la pierre : vaguelettes, bulles, filet d'eau. Boucle de 6 s.",
+  "plans": "S01-S03 (fond), S10 si l'eau du lac",
+  "categorie": "ambiance",
+  "lufs_m_max": -15.1,
+  "lufs_i": -18.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.8
+ },
+ "ambiance_londres": {
+  "fichier": "blocs/pont/son/ambiance_londres.wav",
+  "duree_s": 12.0,
+  "description": "Londres dans la brume : grondement de ville lointain, voitures, clapot, deux cornes de bateau très loin (3,0 et 8,2 s). Boucle de 12 s.",
+  "plans": "S01-S03 (fond, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.0,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.0
+ },
+ "pont_enfonce_a": {
+  "fichier": "blocs/pont/son/pont_enfonce_a.wav",
+  "duree_s": 1.9,
+  "description": "Le pont s'enfonce d'un cran (lourd, 1,9 s) : craquement de pierre, coup sourd à 0,12 s (pic du grondement à 0,3 s), eau qui gicle, bulles qui remontent.",
+  "plans": "S02 chaque cran de la descente (1er et 3e)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.8,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "creux": 0.12,
+   "pic": 0.3
+  },
+  "gain_db_conseille": -8.2
+ },
+ "pont_enfonce_b": {
+  "fichier": "blocs/pont/son/pont_enfonce_b.wav",
+  "duree_s": 1.3,
+  "description": "Le pont s'enfonce d'un cran, version plus légère (1,3 s).",
+  "plans": "S02 2e cran",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.7,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "creux": 0.12
+  },
+  "gain_db_conseille": -9.3
+ },
+ "poignee_main": {
+  "fichier": "blocs/pont/son/poignee_main.wav",
+  "duree_s": 0.6,
+  "description": "Poignée de main sur le parapet : deux claques douces (0,0 et 0,1 s) puis trois secousses feutrées (0,6 s).",
+  "plans": "S03 la poignée de main",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.8,
+  "lufs_i": -21.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claque": 0.0,
+   "secousses": [
+    0.2,
+    0.3,
+    0.4
+   ]
+  },
+  "gain_db_conseille": -4.2
+ },
+ "ding_caisse": {
+  "fichier": "blocs/pont/son/ding_caisse.wav",
+  "duree_s": 2.1,
+  "description": "« Ka-ching » de caisse enregistreuse : cliquetis (0,0 s), tiroir qui jaillit, cloche claire à 0,12 s qui sonne 2 s (2,1 s).",
+  "plans": "S03 compteur « 2 460 000 $ » (caler la cloche, 0,12 s, sur l'arrivée du dernier chiffre)",
+  "categorie": "habillage",
+  "lufs_m_max": -6.4,
+  "lufs_i": -10.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "cloche": 0.12
+  },
+  "gain_db_conseille": -16.6
+ },
+ "billets_envol": {
+  "fichier": "blocs/pont/son/billets_envol.wav",
+  "duree_s": 1.9,
+  "description": "Les billets s'envolent de la valise : verrou (0,0 s), bouffée d'air, essaim de feuilles qui voltigent et retombent (1,9 s).",
+  "plans": "S03 la valise s'ouvre (caler le début sur l'ouverture)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ouverture": 0.0
+  },
+  "gain_db_conseille": -11.1
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/pont/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b.",
+  "plans": "S03 compteur de dollars, S05 compteur de blocs",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/pont/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a.",
+  "plans": "S03, S05",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement": {
+  "fichier": "blocs/pont/son/tics_roulement.wav",
+  "duree_s": 2.0,
+  "description": "Le compteur déroule : tics de plus en plus serrés (14 -> 30/s) qui finissent NET au bout du fichier (2,0 s) : caler la FIN sur le ding.",
+  "plans": "S03 compteur de dollars (finir sur ding_caisse) ; S05 « 10 000 BLOCS » (finir sur ding_compteur)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.0
+  },
+  "gain_db_conseille": -2.6
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/pont/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE.",
+  "plans": "S05 (si le compteur monte en une seconde)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "ding_compteur": {
+  "fichier": "blocs/pont/son/ding_compteur.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » clair de compteur : sol6 + sa quinte, 2,4 s. Frappe à 0,0 s (dans la tonalité de do de la musique).",
+  "plans": "S05 « 10 000 BLOCS »",
+  "categorie": "habillage",
+  "lufs_m_max": -3.4,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.6
+ },
+ "corde_grince": {
+  "fichier": "blocs/pont/son/corde_grince.wav",
+  "duree_s": 1.6,
+  "description": "Corde épaisse qui grince sous la tension : trois grincements (0,0 / 0,5 / 0,95 s) de plus en plus tendus (1,6 s).",
+  "plans": "S04 l'Américain tire le pont à la corde",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "grincements": [
+    0.0,
+    0.5,
+    0.95
+   ]
+  },
+  "gain_db_conseille": -6.9
+ },
+ "corde_grince_court": {
+  "fichier": "blocs/pont/son/corde_grince_court.wav",
+  "duree_s": 0.6,
+  "description": "Un seul grincement de corde (0,6 s).",
+  "plans": "S04 un à-coup",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.5,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "grincement": 0.0
+  },
+  "gain_db_conseille": -3.5
+ },
+ "boing_effort": {
+  "fichier": "blocs/pont/son/boing_effort.wav",
+  "duree_s": 0.9,
+  "description": "« Boing » discret de l'effort raté : la corde se détend, ressort doux qui retombe (0,9 s). Impact à 0,0 s.",
+  "plans": "S04 l'Américain essoufflé, rien ne bouge (très bas)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.7,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -13.3
+ },
+ "pinceau_x3": {
+  "fichier": "blocs/pont/son/pinceau_x3.wav",
+  "duree_s": 1.6,
+  "description": "Trois coups de pinceau pour numéroter un bloc : « shhk » à 0,0 / 0,48 / 0,98 s (1,6 s).",
+  "plans": "S05 le très gros plan : l'ouvrier peint le numéro",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coups": [
+    0.0,
+    0.48,
+    0.98
+   ]
+  },
+  "gain_db_conseille": -8.8
+ },
+ "pinceau_un": {
+  "fichier": "blocs/pont/son/pinceau_un.wav",
+  "duree_s": 0.5,
+  "description": "Un seul coup de pinceau (0,5 s).",
+  "plans": "S05 les numéros qu'on peint sur les piles",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.2,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.01
+  },
+  "gain_db_conseille": -9.8
+ },
+ "corne_cargo": {
+  "fichier": "blocs/pont/son/corne_cargo.wav",
+  "duree_s": 3.4,
+  "description": "Corne de cargo : deux tuyaux en quinte qui montent en 0,2 s, tiennent, s'éteignent avec écho de port (3,4 s). Plein à 0,25 s.",
+  "plans": "S06 vignette 1 (le cargo)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -11.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "plein": 0.25
+  },
+  "gain_db_conseille": -9.5
+ },
+ "vagues_mer": {
+  "fichier": "blocs/pont/son/vagues_mer.wav",
+  "duree_s": 10.0,
+  "description": "Vagues de l'océan : houle en deux rythmes (5 s et 3,3 s), écume. Boucle de 10 s.",
+  "plans": "S06 vignette 1 et vignette 2 (globe, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.2,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.0
+ },
+ "camion_passe": {
+  "fichier": "blocs/pont/son/camion_passe.wav",
+  "duree_s": 4.5,
+  "description": "Un camion à plateau passe de gauche à droite : diesel qui peine, pneus sur les cailloux, deux secousses du bloc (4,5 s).",
+  "plans": "S06 vignette 3 ; S07 arrivée d'un camion",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.1,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -8.9
+ },
+ "camions_convoi": {
+  "fichier": "blocs/pont/son/camions_convoi.wav",
+  "duree_s": 7.0,
+  "description": "La file de camions : trois camions qui passent à la queue leu leu (0,0 / 1,4 / 2,9 s) (7,0 s).",
+  "plans": "S06 vignette 3 (file de camions dans le désert)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.6,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "camions": [
+    0.0,
+    1.4,
+    2.9
+   ]
+  },
+  "gain_db_conseille": -9.4
+ },
+ "vent_desert": {
+  "fichier": "blocs/pont/son/vent_desert.wav",
+  "duree_s": 10.0,
+  "description": "Vent chaud du désert : rafales molles, un sifflement sourd, sable qui grésille. Boucle de 10 s.",
+  "plans": "S06 vignette 3, S07 à S09 (fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.1
+ },
+ "grillon_desert": {
+  "fichier": "blocs/pont/son/grillon_desert.wav",
+  "duree_s": 8.0,
+  "description": "Grillons de plein jour : trilles secs, six insectes désynchronisés. Boucle de 8 s.",
+  "plans": "S07, S08 (fond ; S08 : plus présents pour le gag)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.2,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.4
+ },
+ "pelleteuse_creuse": {
+  "fichier": "blocs/pont/son/pelleteuse_creuse.wav",
+  "duree_s": 4.4,
+  "description": "La pelleteuse creuse : diesel qui monte à chaque effort, plainte hydraulique, godet qui racle (0,8-1,9 s et 2,1-2,55 s), il se vide à 2,95 s (4,4 s).",
+  "plans": "S09 les pelleteuses sous les arches (caler 2,95 s sur le godet qui se vide)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "racle": [
+    0.8,
+    2.1
+   ],
+   "vide": 2.95
+  },
+  "gain_db_conseille": -9.1
+ },
+ "sable_tombe": {
+  "fichier": "blocs/pont/son/sable_tombe.wav",
+  "duree_s": 1.0,
+  "description": "Un godet de sable qui se vide : cascade de grains + coup sourd (1,0 s).",
+  "plans": "S09 blocs de sable qui sautent",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -11.5
+ },
+ "vanne_ouvre": {
+  "fichier": "blocs/pont/son/vanne_ouvre.wav",
+  "duree_s": 2.7,
+  "description": "La vanne s'ouvre : volant de métal qui grince (0-0,95 s), « clong » à 1,1 s, l'eau se met à couler (2,7 s).",
+  "plans": "S09 sur « l'eau » : la vanne au loin (caler 1,1 s sur la butée)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.6,
+  "lufs_i": -15.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clong": 1.1
+  },
+  "gain_db_conseille": -9.4
+ },
+ "grande_vague_eau": {
+  "fichier": "blocs/pont/son/grande_vague_eau.wav",
+  "duree_s": 5.4,
+  "description": "La grande vague d'eau arrive : grondement qui monte (0-3,4 s), éclaboussure de la crête à 3,4 s, l'eau file en bouillonnant et s'apaise (5,4 s).",
+  "plans": "S09 la vague bleue file sous le pont (caler 3,4 s sur la crête sous le pont)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -14.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 3.4
+  },
+  "gain_db_conseille": -11.0
+ },
+ "bateau_moteur": {
+  "fichier": "blocs/pont/son/bateau_moteur.wav",
+  "duree_s": 4.0,
+  "description": "Le petit bateau passe sous le pont : « pop-pop-pop » de petit moteur, clapot, « pouët » à 2,5 s (4,0 s).",
+  "plans": "S09 le bateau passe aussitôt dessous",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.7,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pouet": 2.5
+  },
+  "gain_db_conseille": -9.3
+ },
+ "eau_monte": {
+  "fichier": "blocs/pont/son/eau_monte.wav",
+  "duree_s": 3.2,
+  "description": "L'eau monte autour du pont : souffle qui enfle, bulles qui s'accélèrent (3,2 s). Repris de la vidéo 3.",
+  "plans": "S09 le canal se remplit ; S10 si l'eau frémit encore",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -6.3
+ },
+ "declic_appareil_a": {
+  "fichier": "blocs/pont/son/declic_appareil_a.wav",
+  "duree_s": 0.55,
+  "description": "Déclic d'appareil photo : miroir (0,0 s), obturateur (0,05 s), petit moteur de la pellicule (0,55 s).",
+  "plans": "S10 les touristes photographient le pont (alterner a / b, décalés)",
+  "categorie": "habillage",
+  "lufs_m_max": -16.3,
+  "lufs_i": -20.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "declic": 0.0
+  },
+  "gain_db_conseille": -6.7
+ },
+ "declic_appareil_b": {
+  "fichier": "blocs/pont/son/declic_appareil_b.wav",
+  "duree_s": 0.3,
+  "description": "Déclic d'appareil photo, sans moteur (0,3 s).",
+  "plans": "S10 (rafale de photos : poser b plusieurs fois)",
+  "categorie": "habillage",
+  "lufs_m_max": -19.7,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "declic": 0.0
+  },
+  "gain_db_conseille": -3.3
+ },
+ "tampon_claque": {
+  "fichier": "blocs/pont/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s.",
+  "plans": "S01 tampon « 1968 » ; S10 tampon « 1971 »",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "question_pop": {
+  "fichier": "blocs/pont/son/question_pop.wav",
+  "duree_s": 1.1,
+  "description": "Le « ? » : pop rond (0,0 s), « boing » interrogatif qui monte, petit pop final resté en l'air (0,64 s) (1,1 s).",
+  "plans": "S04 le grand « ? »",
+  "categorie": "habillage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "point": 0.64
+  },
+  "gain_db_conseille": -14.3
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/pont/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s).",
+  "plans": "S01, S04, S08, S11 : l'entrée de Mondo",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/pont/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue).",
+  "plans": "Coupes S02->S03, S04->S05...",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/pont/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue).",
+  "plans": "Coupes S06->S07, S09->S10, S10->S11",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/pont/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s.",
+  "plans": "S04 grand recul sur le pont entier ; S11 recul final",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "musique": {
+  "fichier": "blocs/pont/son/musique.wav",
+  "duree_s": 43.733,
+  "description": "Musique de toute la vidéo, composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et la fin.",
+  "plans": "S01 à S11 (éteinte avant la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -20.0,
+  "lra_lu": 4.9,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -11.2,
+  "gain_db_conseille": -4.0,
+  "sonie_par_section_lufs": {
+   "A": -19.6,
+   "B": -20.3,
+   "C": -19.8,
+   "D": -21.1,
+   "E": -18.9,
+   "F": -20.3
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/pont/son/musique_percussions.wav",
+  "duree_s": 43.733,
+  "description": "Piste séparée de la musique : caisse claire discrète, grosse caisse, woodblock (galop), tek, cymbale douce, souffles de montée. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -31.1,
+  "lufs_m_max": -22.2
+ },
+ "musique_basse": {
+  "fichier": "blocs/pont/son/musique_basse.wav",
+  "duree_s": 43.733,
+  "description": "Piste séparée de la musique : basse ronde qui marche, basson malicieux. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -26.9,
+  "lufs_m_max": -21.1
+ },
+ "musique_melodie": {
+  "fichier": "blocs/pont/son/musique_melodie.wav",
+  "duree_s": 43.733,
+  "description": "Piste séparée de la musique : pizzicati, marimba, guitare twang, clarinette, cor doux, harpe, glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -21.4,
+  "lufs_m_max": -11.9
+ },
+ "musique_nappe": {
+  "fichier": "blocs/pont/son/musique_nappe.wav",
+  "duree_s": 43.733,
+  "description": "Piste séparée de la musique : cordes tenues (S10, S11). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -22.7,
+  "lufs_m_max": -18.9
+ },
+ "_musique": {
+  "fichier": "blocs/pont/son/musique.wav",
+  "duree_s": 43.733,
+  "premier_temps_s": 0.0,
+  "tonalite": "la mineur (Londres), mi mineur / ré mineur (la question, les blocs), do majeur (le voyage, l'eau, la résolution), western en la mineur (l'Arizona)",
+  "temps_forts_s": [
+   3.8,
+   7.133,
+   9.487,
+   12.8,
+   13.3,
+   15.7,
+   17.1,
+   18.667,
+   20.533,
+   21.767,
+   24.433,
+   24.793,
+   28.967,
+   30.433,
+   32.4,
+   36.967,
+   38.5,
+   41.067
+  ],
+  "temps_forts": [
+   {
+    "nom": "londres",
+    "s": 3.8,
+    "image": 114,
+    "note": "« Londres. » : accord de la mineur plein (pizzicati, harpe, glockenspiel, grosse caisse)"
+   },
+   {
+    "nom": "vente",
+    "s": 7.133,
+    "image": 214,
+    "note": "« vente. » : roulement de caisse claire et accord pizzicato"
+   },
+   {
+    "nom": "dollars",
+    "s": 9.487,
+    "image": 285,
+    "note": "« dollars. » : accord de do éclatant, harpe, glockenspiel (le ka-ching) — source : repère ding_caisse de CUES_C1 + décalage du fichier"
+   },
+   {
+    "nom": "trois_cents",
+    "s": 12.8,
+    "image": 384,
+    "note": "« 300 » : accord de mi mineur 7 en pizzicati, marimba qui monte"
+   },
+   {
+    "nom": "metres",
+    "s": 13.3,
+    "image": 399,
+    "note": "« mètres ? » : clarinette qui monte et reste en l'air (la question)"
+   },
+   {
+    "nom": "blocs",
+    "s": 15.7,
+    "image": 471,
+    "note": "« blocs » : accord de ré mineur plein (le thème des blocs)"
+   },
+   {
+    "nom": "numerote",
+    "s": 17.1,
+    "image": 513,
+    "note": "« numéroté. » : gamme de marimba, roulement, accord de la 7 plein"
+   },
+   {
+    "nom": "cargo",
+    "s": 18.667,
+    "image": 560,
+    "note": "« cargo, » : cor grave tenu"
+   },
+   {
+    "nom": "camions",
+    "s": 20.533,
+    "image": 616,
+    "note": "« camions. » : accord de sol 7 (on enchaîne sur l'Arizona)"
+   },
+   {
+    "nom": "arizona",
+    "s": 21.767,
+    "image": 653,
+    "note": "« Arizona, » : bascule western (guitare twang, appel de clarinette la - mi)"
+   },
+   {
+    "nom": "geant",
+    "s": 24.433,
+    "image": 733,
+    "note": "« géant. » : accord de la mineur sec (guitare, pizzicati, marimba)"
+   },
+   {
+    "nom": "cale",
+    "s": 24.793,
+    "image": 744,
+    "note": "le bloc « 7 » se cale (étincelle de glockenspiel) — source : repère bloc_cale de CUES_C3 + décalage du fichier"
+   },
+   {
+    "nom": "dessous",
+    "s": 28.967,
+    "image": 869,
+    "note": "« dessous. » : wah-wah du basson et de la clarinette qui descendent"
+   },
+   {
+    "nom": "creuse",
+    "s": 30.433,
+    "image": 913,
+    "note": "« creusé » : accord de fa, pelleteuse en bois"
+   },
+   {
+    "nom": "vague",
+    "s": 32.4,
+    "image": 972,
+    "note": "l'eau arrive sous le pont : grand accord de do, harpe, cymbale — source : mot « pont. »"
+   },
+   {
+    "nom": "carte_postale",
+    "s": 36.967,
+    "image": 1109,
+    "note": "« d'Arizona. » : la carte postale, harpe et glockenspiel (do majeur chaud)"
+   },
+   {
+    "nom": "monument",
+    "s": 38.5,
+    "image": 1155,
+    "note": "« monument, » : cor et clarinette tendres"
+   },
+   {
+    "nom": "rangés",
+    "s": 41.067,
+    "image": 1232,
+    "note": "« rangés. » : accord de do majeur final (toc, toc, toc puis tout le monde), clin d'oeil de pizzicati"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "titre": "Londres, le coup de bluff (S01-S03)",
+    "debut_s": 0.0,
+    "fin_s": 10.267,
+    "debut_image": 0,
+    "fin_image": 308,
+    "pas_s": [
+     0.475,
+     0.476,
+     0.471,
+     0.39
+    ],
+    "note": "basse qui marche en la mineur, pizzicati, marimba, accord plein sur « Londres. » et sur le ding de « dollars. »"
+   },
+   {
+    "nom": "B",
+    "titre": "comment emporter un pont (S04-S05)",
+    "debut_s": 10.267,
+    "fin_s": 17.933,
+    "debut_image": 308,
+    "fin_image": 538,
+    "pas_s": [
+     0.507,
+     0.567,
+     0.6,
+     0.567,
+     0.467,
+     0.417
+    ],
+    "note": "suspendu en mi mineur (la question reste en l'air), puis ré mineur conspirateur : « dix mille blocs, chacun numéroté »"
+   },
+   {
+    "nom": "C",
+    "titre": "le voyage (S06)",
+    "debut_s": 17.933,
+    "fin_s": 21.1,
+    "debut_image": 538,
+    "fin_image": 633,
+    "pas_s": [
+     0.396
+    ],
+    "note": "croches de marimba en do majeur, basse qui marche, cor grave sur « cargo », sol 7 sur « camions. »"
+   },
+   {
+    "nom": "D",
+    "titre": "l'Arizona (S07-S08)",
+    "debut_s": 21.1,
+    "fin_s": 29.633,
+    "debut_image": 633,
+    "fin_image": 889,
+    "pas_s": [
+     0.521,
+     0.485
+    ],
+    "note": "western : guitare twang et galop de bois en la mineur, appel de clarinette ; puzzle de marimba ; S08 : sifflet solitaire et wah-wah"
+   },
+   {
+    "nom": "E",
+    "titre": "on creuse (S09)",
+    "debut_s": 29.633,
+    "fin_s": 33.733,
+    "debut_image": 889,
+    "fin_image": 1012,
+    "pas_s": [
+     0.4,
+     0.522,
+     0.4,
+     0.444
+    ],
+    "note": "do majeur vif : pelleteuses en bois, harpe qui monte avec la vague, grand accord sous le pont, air de pizzicati pour le bateau"
+   },
+   {
+    "nom": "F",
+    "titre": "la carte postale et la chute (S10-S11)",
+    "debut_s": 33.733,
+    "fin_s": 42.333,
+    "debut_image": 1012,
+    "fin_image": 1270,
+    "pas_s": null,
+    "note": "résolution chaude : cordes, cor, harpe ; « blocs bien rangés. » sur les trois hauteurs du toc ; accord de do final, éteint avant la fin de marque"
+   }
+  ],
+  "grilles": {
+   "A": {
+    "ancres": [
+     [
+      0.0,
+      0
+     ],
+     [
+      3.8,
+      8
+     ],
+     [
+      7.133,
+      15
+     ],
+     [
+      9.487,
+      20
+     ],
+     [
+      10.267,
+      22
+     ]
+    ],
+    "pas_s": [
+     0.475,
+     0.476,
+     0.471,
+     0.39
+    ]
+   },
+   "B": {
+    "ancres": [
+     [
+      10.267,
+      0
+     ],
+     [
+      12.8,
+      5
+     ],
+     [
+      13.933,
+      7
+     ],
+     [
+      15.133,
+      9
+     ],
+     [
+      15.7,
+      10
+     ],
+     [
+      17.1,
+      13
+     ],
+     [
+      17.933,
+      15
+     ]
+    ],
+    "pas_s": [
+     0.507,
+     0.567,
+     0.6,
+     0.567,
+     0.467,
+     0.417
+    ]
+   },
+   "C": {
+    "ancres": [
+     [
+      17.933,
+      0
+     ],
+     [
+      21.1,
+      8
+     ]
+    ],
+    "pas_s": [
+     0.396
+    ]
+   },
+   "D": {
+    "ancres": [
+     [
+      21.1,
+      0
+     ],
+     [
+      25.267,
+      8
+     ],
+     [
+      29.633,
+      17
+     ]
+    ],
+    "pas_s": [
+     0.521,
+     0.485
+    ]
+   },
+   "E": {
+    "ancres": [
+     [
+      29.633,
+      0
+     ],
+     [
+      30.433,
+      2
+     ],
+     [
+      32.0,
+      5
+     ],
+     [
+      32.4,
+      6
+     ],
+     [
+      33.733,
+      9
+     ]
+    ],
+    "pas_s": [
+     0.4,
+     0.522,
+     0.4,
+     0.444
+    ]
+   }
+  },
+  "sources": {
+   "ding_S03": "repère ding_caisse de CUES_C1 + décalage du fichier",
+   "cale_S07": "repère bloc_cale de CUES_C3 + décalage du fichier",
+   "vague_S09": "mot « pont. »"
+  },
+  "gains_section_db": {
+   "A": -5.8,
+   "B": -7.6,
+   "C": -5.3,
+   "D": -5.8,
+   "E": -8.0,
+   "F": -8.5
+  },
+  "fin_musique_s": 42.333,
+  "fin_musique_image": 1270,
+  "niveau_apres_fin_dbfs": -240.0,
+  "stems": {
+   "percussions": "blocs/pont/son/musique_percussions.wav",
+   "basse": "blocs/pont/son/musique_basse.wav",
+   "melodie": "blocs/pont/son/musique_melodie.wav",
+   "nappe": "blocs/pont/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -37.1,
+   "basse": -28.9,
+   "melodie": -24.5,
+   "nappe": -32.3
+  },
+  "minutage": {
+   "duration": 1312,
+   "shots": {
+    "S01": [
+     0,
+     137
+    ],
+    "S02": [
+     137,
+     229
+    ],
+    "S03": [
+     229,
+     308
+    ],
+    "S04": [
+     308,
+     418
+    ],
+    "S05": [
+     418,
+     538
+    ],
+    "S06": [
+     538,
+     633
+    ],
+    "S07": [
+     633,
+     758
+    ],
+    "S08": [
+     758,
+     889
+    ],
+    "S09": [
+     889,
+     1012
+    ],
+    "S10": [
+     1012,
+     1138
+    ],
+    "S11": [
+     1138,
+     1270
+    ]
+   },
+   "voix": {
+    "L01": [
+     4,
+     129
+    ],
+    "L02": [
+     143,
+     223
+    ],
+    "L03": [
+     235,
+     294
+    ],
+    "L04": [
+     314,
+     410
+    ],
+    "L05": [
+     424,
+     528
+    ],
+    "L06": [
+     544,
+     625
+    ],
+    "L07": [
+     639,
+     742
+    ],
+    "L08": [
+     764,
+     879
+    ],
+    "L09": [
+     895,
+     978
+    ],
+    "L10": [
+     1018,
+     1128
+    ],
+    "L11": [
+     1144,
+     1240
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). La musique est DÉJÀ éteinte à fin_musique_s (= début de la fin de marque, fondu de 0,9 s) : rien à couper. Si le minutage ou les repères changent : python audio/pont_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/pont_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (toc a-c, toc_court a-c, bloc_retire a-b, tic a-b, whoosh a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30)"
+ }
+}

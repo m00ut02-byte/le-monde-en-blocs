@@ -1,0 +1,107 @@
+{
+ "voix": "don-ssa",
+ "video": "out/lessive_v2_video.mp4",
+ "bande_son": "recettes/lessive/lessive.wav",
+ "sortie": "out/lessive_v2_voix.mp4",
+ "segments": [
+  {
+   "id": "H",
+   "debut": 0.4,
+   "fin_max": 4.5,
+   "texte": "Cent euros par an ? Trop cher ! Version maison ? Neuf centimes la machine !",
+   "lenteur": -1.0,
+   "graine": 1,
+   "fichier": "recettes/lessive/voix/H.wav",
+   "duck": 8
+  },
+  {
+   "id": "T",
+   "debut": 4.55,
+   "fin_max": 6.9,
+   "texte": "Lessive maison, la recette en trente secondes !",
+   "lenteur": -1.0,
+   "graine": 3,
+   "fichier": "recettes/lessive/voix/T.wav",
+   "duck": 8
+  },
+  {
+   "id": "S1",
+   "debut": 7.6,
+   "fin_max": 11.3,
+   "texte": "Un litre d'eau chaude. Bien chaude, pas bouillante.",
+   "lenteur": 0.0,
+   "graine": 1,
+   "fichier": "recettes/lessive/voix/S1.wav",
+   "duck": 11
+  },
+  {
+   "id": "S2",
+   "debut": 11.4,
+   "fin_max": 15.3,
+   "texte": "Quarante grammes de savon de Marseille, râpé en copeaux.",
+   "lenteur": 0.0,
+   "graine": 1,
+   "fichier": "recettes/lessive/voix/S2.wav",
+   "duck": 13
+  },
+  {
+   "id": "S3",
+   "debut": 15.4,
+   "fin_max": 19.3,
+   "texte": "Remue une à deux minutes, jusqu'à ce que tout fonde.",
+   "lenteur": 0.0,
+   "graine": 1,
+   "fichier": "recettes/lessive/voix/S3.wav",
+   "duck": 10
+  },
+  {
+   "id": "S4",
+   "debut": 19.4,
+   "fin_max": 23.3,
+   "texte": "Gants, lunettes ! Une cuillère à soupe de cristaux de soude, à tiède.",
+   "lenteur": -1.0,
+   "graine": 1,
+   "fichier": "recettes/lessive/voix/S4.wav",
+   "duck": 9,
+   "coupe_debut": 0.08
+  },
+  {
+   "id": "S5",
+   "debut": 23.4,
+   "fin_max": 27.3,
+   "texte": "Une nuit de repos. Ça épaissit, puis tu mixes !",
+   "lenteur": 0.0,
+   "graine": 3,
+   "fichier": "recettes/lessive/voix/S5.wav",
+   "duck": 13
+  },
+  {
+   "id": "S6",
+   "debut": 27.4,
+   "fin_max": 30.8,
+   "texte": "Si tu veux, dix gouttes d'huile essentielle de lavande, à froid.",
+   "lenteur": -1.0,
+   "graine": 1,
+   "fichier": "recettes/lessive/voix/S6.wav",
+   "duck": 9
+  },
+  {
+   "id": "F",
+   "debut": 30.8,
+   "fin_max": 34.0,
+   "texte": "C'est prêt ! Quatre-vingts millilitres par machine. Secoue avant !",
+   "lenteur": -1.5,
+   "graine": 6,
+   "fichier": "recettes/lessive/voix/F.wav",
+   "duck": 8
+  }
+ ],
+ "zones": [
+  {
+   "de": 1.95,
+   "a": 3.0,
+   "duck": 4,
+   "pourquoi": "laisser passer le trombone de l'accroche"
+  }
+ ]
+}

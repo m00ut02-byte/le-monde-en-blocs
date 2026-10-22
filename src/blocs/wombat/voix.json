@@ -1,0 +1,709 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/wombat/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Le wombat est le SEUL animal au monde… qui fait des crottes en CUBES.",
+      "affiche": "Le wombat est le seul animal au monde qui fait des crottes en cubes.",
+      "fichier": "blocs/wombat/voix/L01.wav",
+      "debut_s": 0.0,
+      "duree_s": 3.965,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.171,
+          "fin_s": 0.254
+        },
+        {
+          "mot": "wombat",
+          "debut_s": 0.254,
+          "fin_s": 0.814
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.814,
+          "fin_s": 1.014
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.014,
+          "fin_s": 1.214
+        },
+        {
+          "mot": "seul",
+          "debut_s": 1.214,
+          "fin_s": 1.374
+        },
+        {
+          "mot": "animal",
+          "debut_s": 1.374,
+          "fin_s": 1.734
+        },
+        {
+          "mot": "au",
+          "debut_s": 1.734,
+          "fin_s": 1.854
+        },
+        {
+          "mot": "monde",
+          "debut_s": 1.854,
+          "fin_s": 2.265
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.265,
+          "fin_s": 2.494
+        },
+        {
+          "mot": "fait",
+          "debut_s": 2.494,
+          "fin_s": 2.654
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.654,
+          "fin_s": 2.854
+        },
+        {
+          "mot": "crottes",
+          "debut_s": 2.854,
+          "fin_s": 3.334
+        },
+        {
+          "mot": "en",
+          "debut_s": 3.334,
+          "fin_s": 3.534
+        },
+        {
+          "mot": "cubes.",
+          "debut_s": 3.534,
+          "fin_s": 3.885
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "De vrais cubes — près de CENT par jour !",
+      "affiche": "De vrais cubes : près de 100 par jour.",
+      "fichier": "blocs/wombat/voix/L02.wav",
+      "debut_s": 4.06,
+      "duree_s": 2.635,
+      "mots": [
+        {
+          "mot": "De",
+          "debut_s": 0.262,
+          "fin_s": 0.354
+        },
+        {
+          "mot": "vrais",
+          "debut_s": 0.354,
+          "fin_s": 0.754
+        },
+        {
+          "mot": "cubes :",
+          "debut_s": 0.754,
+          "fin_s": 1.25
+        },
+        {
+          "mot": "près",
+          "debut_s": 1.25,
+          "fin_s": 1.474
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.474,
+          "fin_s": 1.794
+        },
+        {
+          "mot": "100",
+          "debut_s": 1.794,
+          "fin_s": 2.034
+        },
+        {
+          "mot": "par",
+          "debut_s": 2.034,
+          "fin_s": 2.194
+        },
+        {
+          "mot": "jour.",
+          "debut_s": 2.194,
+          "fin_s": 2.555
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Il les pose en hauteur — sur des pierres et des souches.",
+      "affiche": "Il les pose en hauteur, sur des pierres et des souches.",
+      "fichier": "blocs/wombat/voix/L03.wav",
+      "debut_s": 6.895,
+      "duree_s": 2.4,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.084,
+          "fin_s": 0.244
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.244,
+          "fin_s": 0.404
+        },
+        {
+          "mot": "pose",
+          "debut_s": 0.404,
+          "fin_s": 0.524
+        },
+        {
+          "mot": "en",
+          "debut_s": 0.524,
+          "fin_s": 0.604
+        },
+        {
+          "mot": "hauteur,",
+          "debut_s": 0.604,
+          "fin_s": 1.324
+        },
+        {
+          "mot": "sur",
+          "debut_s": 1.324,
+          "fin_s": 1.444
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.444,
+          "fin_s": 1.564
+        },
+        {
+          "mot": "pierres",
+          "debut_s": 1.564,
+          "fin_s": 1.804
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.804,
+          "fin_s": 1.924
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.924,
+          "fin_s": 2.044
+        },
+        {
+          "mot": "souches.",
+          "debut_s": 2.044,
+          "fin_s": 2.32
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Sans doute pour marquer son territoire : un cube… ça ne roule pas.",
+      "affiche": "Sans doute pour marquer son territoire : un cube, ça ne roule pas.",
+      "fichier": "blocs/wombat/voix/L04.wav",
+      "debut_s": 9.47,
+      "duree_s": 3.605,
+      "mots": [
+        {
+          "mot": "Sans",
+          "debut_s": 0.221,
+          "fin_s": 0.282
+        },
+        {
+          "mot": "doute",
+          "debut_s": 0.282,
+          "fin_s": 0.469
+        },
+        {
+          "mot": "pour",
+          "debut_s": 0.469,
+          "fin_s": 0.629
+        },
+        {
+          "mot": "marquer",
+          "debut_s": 0.629,
+          "fin_s": 0.949
+        },
+        {
+          "mot": "son",
+          "debut_s": 0.949,
+          "fin_s": 1.069
+        },
+        {
+          "mot": "territoire :",
+          "debut_s": 1.069,
+          "fin_s": 1.745
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.745,
+          "fin_s": 1.989
+        },
+        {
+          "mot": "cube,",
+          "debut_s": 1.989,
+          "fin_s": 2.43
+        },
+        {
+          "mot": "ça",
+          "debut_s": 2.43,
+          "fin_s": 2.669
+        },
+        {
+          "mot": "ne",
+          "debut_s": 2.669,
+          "fin_s": 2.749
+        },
+        {
+          "mot": "roule",
+          "debut_s": 2.749,
+          "fin_s": 2.949
+        },
+        {
+          "mot": "pas.",
+          "debut_s": 2.949,
+          "fin_s": 3.525
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Mais comment fabriquer des COINS… avec un tuyau rond ?",
+      "affiche": "Mais comment fabriquer des coins avec un tuyau rond ?",
+      "fichier": "blocs/wombat/voix/L05.wav",
+      "debut_s": 13.165,
+      "duree_s": 2.71,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.043,
+          "fin_s": 0.174
+        },
+        {
+          "mot": "comment",
+          "debut_s": 0.174,
+          "fin_s": 0.374
+        },
+        {
+          "mot": "fabriquer",
+          "debut_s": 0.374,
+          "fin_s": 0.894
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.894,
+          "fin_s": 1.094
+        },
+        {
+          "mot": "coins",
+          "debut_s": 1.094,
+          "fin_s": 1.57
+        },
+        {
+          "mot": "avec",
+          "debut_s": 1.57,
+          "fin_s": 1.894
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.894,
+          "fin_s": 2.014
+        },
+        {
+          "mot": "tuyau",
+          "debut_s": 2.014,
+          "fin_s": 2.454
+        },
+        {
+          "mot": "rond ?",
+          "debut_s": 2.454,
+          "fin_s": 2.63
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "On a longtemps cru à une sortie carrée. Raté : elle est ronde.",
+      "affiche": "On a longtemps cru à une sortie carrée. Raté : elle est ronde.",
+      "fichier": "blocs/wombat/voix/L06.wav",
+      "debut_s": 16.045,
+      "duree_s": 3.05,
+      "mots": [
+        {
+          "mot": "On",
+          "debut_s": 0.133,
+          "fin_s": 0.177
+        },
+        {
+          "mot": "a",
+          "debut_s": 0.177,
+          "fin_s": 0.297
+        },
+        {
+          "mot": "longtemps",
+          "debut_s": 0.297,
+          "fin_s": 0.577
+        },
+        {
+          "mot": "cru",
+          "debut_s": 0.577,
+          "fin_s": 0.777
+        },
+        {
+          "mot": "à",
+          "debut_s": 0.777,
+          "fin_s": 0.884
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.884,
+          "fin_s": 1.017
+        },
+        {
+          "mot": "sortie",
+          "debut_s": 1.017,
+          "fin_s": 1.31
+        },
+        {
+          "mot": "carrée.",
+          "debut_s": 1.31,
+          "fin_s": 1.765
+        },
+        {
+          "mot": "Raté :",
+          "debut_s": 1.765,
+          "fin_s": 2.46
+        },
+        {
+          "mot": "elle",
+          "debut_s": 2.46,
+          "fin_s": 2.617
+        },
+        {
+          "mot": "est",
+          "debut_s": 2.617,
+          "fin_s": 2.777
+        },
+        {
+          "mot": "ronde.",
+          "debut_s": 2.777,
+          "fin_s": 2.97
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Le secret est dans son intestin — DIX mètres de long.",
+      "affiche": "Le secret est dans son intestin : 10 mètres de long.",
+      "fichier": "blocs/wombat/voix/L07.wav",
+      "debut_s": 19.235,
+      "duree_s": 2.945,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.215,
+          "fin_s": 0.467
+        },
+        {
+          "mot": "secret",
+          "debut_s": 0.467,
+          "fin_s": 0.747
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.747,
+          "fin_s": 0.827
+        },
+        {
+          "mot": "dans",
+          "debut_s": 0.827,
+          "fin_s": 1.067
+        },
+        {
+          "mot": "son",
+          "debut_s": 1.067,
+          "fin_s": 1.307
+        },
+        {
+          "mot": "intestin :",
+          "debut_s": 1.307,
+          "fin_s": 1.885
+        },
+        {
+          "mot": "10",
+          "debut_s": 1.885,
+          "fin_s": 2.307
+        },
+        {
+          "mot": "mètres",
+          "debut_s": 2.307,
+          "fin_s": 2.667
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.667,
+          "fin_s": 2.765
+        },
+        {
+          "mot": "long.",
+          "debut_s": 2.765,
+          "fin_s": 2.865
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Vers la fin, ses parois sont dures ici… souples là.",
+      "affiche": "Vers la fin, ses parois sont dures ici, souples là.",
+      "fichier": "blocs/wombat/voix/L08.wav",
+      "debut_s": 22.325,
+      "duree_s": 2.925,
+      "mots": [
+        {
+          "mot": "Vers",
+          "debut_s": 0.25,
+          "fin_s": 0.337
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.337,
+          "fin_s": 0.73
+        },
+        {
+          "mot": "fin,",
+          "debut_s": 0.73,
+          "fin_s": 0.924
+        },
+        {
+          "mot": "ses",
+          "debut_s": 0.924,
+          "fin_s": 1.057
+        },
+        {
+          "mot": "parois",
+          "debut_s": 1.057,
+          "fin_s": 1.377
+        },
+        {
+          "mot": "sont",
+          "debut_s": 1.377,
+          "fin_s": 1.577
+        },
+        {
+          "mot": "dures",
+          "debut_s": 1.577,
+          "fin_s": 1.777
+        },
+        {
+          "mot": "ici,",
+          "debut_s": 1.777,
+          "fin_s": 2.285
+        },
+        {
+          "mot": "souples",
+          "debut_s": 2.285,
+          "fin_s": 2.737
+        },
+        {
+          "mot": "là.",
+          "debut_s": 2.737,
+          "fin_s": 2.845
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "À chaque contraction, les zones dures sculptent les COINS.",
+      "affiche": "À chaque contraction, les zones dures sculptent les coins.",
+      "fichier": "blocs/wombat/voix/L09.wav",
+      "debut_s": 25.4,
+      "duree_s": 2.705,
+      "mots": [
+        {
+          "mot": "À",
+          "debut_s": 0.216,
+          "fin_s": 0.263
+        },
+        {
+          "mot": "chaque",
+          "debut_s": 0.263,
+          "fin_s": 0.463
+        },
+        {
+          "mot": "contraction,",
+          "debut_s": 0.463,
+          "fin_s": 1.29
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.29,
+          "fin_s": 1.463
+        },
+        {
+          "mot": "zones",
+          "debut_s": 1.463,
+          "fin_s": 1.663
+        },
+        {
+          "mot": "dures",
+          "debut_s": 1.663,
+          "fin_s": 1.983
+        },
+        {
+          "mot": "sculptent",
+          "debut_s": 1.983,
+          "fin_s": 2.383
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.383,
+          "fin_s": 2.503
+        },
+        {
+          "mot": "coins.",
+          "debut_s": 2.503,
+          "fin_s": 2.625
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "La découverte a reçu un prix : celui de la science qui fait rire… puis réfléchir.",
+      "affiche": "La découverte a reçu un prix : celui de la science qui fait rire, puis réfléchir.",
+      "fichier": "blocs/wombat/voix/L10.wav",
+      "debut_s": 28.27,
+      "duree_s": 3.99,
+      "mots": [
+        {
+          "mot": "La",
+          "debut_s": 0.148,
+          "fin_s": 0.233
+        },
+        {
+          "mot": "découverte",
+          "debut_s": 0.233,
+          "fin_s": 0.673
+        },
+        {
+          "mot": "a",
+          "debut_s": 0.673,
+          "fin_s": 0.793
+        },
+        {
+          "mot": "reçu",
+          "debut_s": 0.793,
+          "fin_s": 1.033
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.033,
+          "fin_s": 1.353
+        },
+        {
+          "mot": "prix :",
+          "debut_s": 1.353,
+          "fin_s": 1.713
+        },
+        {
+          "mot": "celui",
+          "debut_s": 1.713,
+          "fin_s": 1.873
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.873,
+          "fin_s": 1.993
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.993,
+          "fin_s": 2.153
+        },
+        {
+          "mot": "science",
+          "debut_s": 2.153,
+          "fin_s": 2.433
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.433,
+          "fin_s": 2.553
+        },
+        {
+          "mot": "fait",
+          "debut_s": 2.553,
+          "fin_s": 2.713
+        },
+        {
+          "mot": "rire,",
+          "debut_s": 2.713,
+          "fin_s": 3.18
+        },
+        {
+          "mot": "puis",
+          "debut_s": 3.18,
+          "fin_s": 3.433
+        },
+        {
+          "mot": "réfléchir.",
+          "debut_s": 3.433,
+          "fin_s": 3.91
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Dans la nature aussi… quelqu'un fabrique des blocs.",
+      "affiche": "Dans la nature aussi, quelqu'un fabrique des blocs.",
+      "fichier": "blocs/wombat/voix/L11.wav",
+      "debut_s": 32.395,
+      "duree_s": 2.57,
+      "mots": [
+        {
+          "mot": "Dans",
+          "debut_s": 0.183,
+          "fin_s": 0.268
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.268,
+          "fin_s": 0.508
+        },
+        {
+          "mot": "nature",
+          "debut_s": 0.508,
+          "fin_s": 0.788
+        },
+        {
+          "mot": "aussi,",
+          "debut_s": 0.788,
+          "fin_s": 1.315
+        },
+        {
+          "mot": "quelqu'un",
+          "debut_s": 1.315,
+          "fin_s": 1.788
+        },
+        {
+          "mot": "fabrique",
+          "debut_s": 1.788,
+          "fin_s": 2.108
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.108,
+          "fin_s": 2.228
+        },
+        {
+          "mot": "blocs.",
+          "debut_s": 2.228,
+          "fin_s": 2.49
+        }
+      ]
+    }
+  ]
+}

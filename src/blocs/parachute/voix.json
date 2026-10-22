@@ -1,0 +1,634 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/parachute/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "En mille neuf cent quarante-huit, l'Idaho a PARACHUTÉ des castors… depuis un avion.",
+      "affiche": "En 1948, l'Idaho a parachuté des castors depuis un avion.",
+      "fichier": "blocs/parachute/voix/L01.wav",
+      "debut_s": 0.0,
+      "duree_s": 4.495,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.094,
+          "fin_s": 0.174
+        },
+        {
+          "mot": "1948,",
+          "debut_s": 0.174,
+          "fin_s": 1.374
+        },
+        {
+          "mot": "l'Idaho",
+          "debut_s": 1.374,
+          "fin_s": 1.854
+        },
+        {
+          "mot": "a",
+          "debut_s": 1.854,
+          "fin_s": 2.014
+        },
+        {
+          "mot": "parachuté",
+          "debut_s": 2.014,
+          "fin_s": 2.494
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.494,
+          "fin_s": 2.854
+        },
+        {
+          "mot": "castors",
+          "debut_s": 2.854,
+          "fin_s": 3.41
+        },
+        {
+          "mot": "depuis",
+          "debut_s": 3.41,
+          "fin_s": 3.934
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.934,
+          "fin_s": 4.094
+        },
+        {
+          "mot": "avion.",
+          "debut_s": 4.094,
+          "fin_s": 4.415
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Soixante-seize castors — lâchés en pleine montagne !",
+      "affiche": "76 castors, lâchés en pleine montagne.",
+      "fichier": "blocs/parachute/voix/L02.wav",
+      "debut_s": 4.62,
+      "duree_s": 3.105,
+      "mots": [
+        {
+          "mot": "76",
+          "debut_s": 0.194,
+          "fin_s": 0.834
+        },
+        {
+          "mot": "castors,",
+          "debut_s": 0.834,
+          "fin_s": 1.495
+        },
+        {
+          "mot": "lâchés",
+          "debut_s": 1.495,
+          "fin_s": 2.074
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.074,
+          "fin_s": 2.274
+        },
+        {
+          "mot": "pleine",
+          "debut_s": 2.274,
+          "fin_s": 2.514
+        },
+        {
+          "mot": "montagne.",
+          "debut_s": 2.514,
+          "fin_s": 3.025
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Pourquoi ? Près des maisons, ils inondaient TOUT.",
+      "affiche": "Pourquoi ? Près des maisons, ils inondaient tout.",
+      "fichier": "blocs/parachute/voix/L03.wav",
+      "debut_s": 7.92,
+      "duree_s": 2.71,
+      "mots": [
+        {
+          "mot": "Pourquoi ?",
+          "debut_s": 0.241,
+          "fin_s": 0.735
+        },
+        {
+          "mot": "Près",
+          "debut_s": 0.735,
+          "fin_s": 0.934
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.934,
+          "fin_s": 1.054
+        },
+        {
+          "mot": "maisons,",
+          "debut_s": 1.054,
+          "fin_s": 1.565
+        },
+        {
+          "mot": "ils",
+          "debut_s": 1.565,
+          "fin_s": 1.854
+        },
+        {
+          "mot": "inondaient",
+          "debut_s": 1.854,
+          "fin_s": 2.414
+        },
+        {
+          "mot": "tout.",
+          "debut_s": 2.414,
+          "fin_s": 2.63
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Il fallait les emmener loin — là où aucune route ne va.",
+      "affiche": "Il fallait les emmener loin, là où aucune route ne va.",
+      "fichier": "blocs/parachute/voix/L04.wav",
+      "debut_s": 10.73,
+      "duree_s": 2.82,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.084,
+          "fin_s": 0.244
+        },
+        {
+          "mot": "fallait",
+          "debut_s": 0.244,
+          "fin_s": 0.484
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.484,
+          "fin_s": 0.644
+        },
+        {
+          "mot": "emmener",
+          "debut_s": 0.644,
+          "fin_s": 0.964
+        },
+        {
+          "mot": "loin,",
+          "debut_s": 0.964,
+          "fin_s": 1.524
+        },
+        {
+          "mot": "là",
+          "debut_s": 1.524,
+          "fin_s": 1.684
+        },
+        {
+          "mot": "où",
+          "debut_s": 1.684,
+          "fin_s": 1.924
+        },
+        {
+          "mot": "aucune",
+          "debut_s": 1.924,
+          "fin_s": 2.244
+        },
+        {
+          "mot": "route",
+          "debut_s": 2.244,
+          "fin_s": 2.444
+        },
+        {
+          "mot": "ne",
+          "debut_s": 2.444,
+          "fin_s": 2.564
+        },
+        {
+          "mot": "va.",
+          "debut_s": 2.564,
+          "fin_s": 2.74
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "À dos de mule ? Les castors surchauffaient… les mules paniquaient.",
+      "affiche": "À dos de mule ? Les castors surchauffaient, les mules paniquaient.",
+      "fichier": "blocs/parachute/voix/L05.wav",
+      "debut_s": 13.755,
+      "duree_s": 3.265,
+      "mots": [
+        {
+          "mot": "À",
+          "debut_s": 0.247,
+          "fin_s": 0.311
+        },
+        {
+          "mot": "dos",
+          "debut_s": 0.311,
+          "fin_s": 0.37
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.37,
+          "fin_s": 0.423
+        },
+        {
+          "mot": "mule ?",
+          "debut_s": 0.423,
+          "fin_s": 0.945
+        },
+        {
+          "mot": "Les",
+          "debut_s": 0.945,
+          "fin_s": 1.143
+        },
+        {
+          "mot": "castors",
+          "debut_s": 1.143,
+          "fin_s": 1.503
+        },
+        {
+          "mot": "surchauffaient,",
+          "debut_s": 1.503,
+          "fin_s": 2.26
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.26,
+          "fin_s": 2.543
+        },
+        {
+          "mot": "mules",
+          "debut_s": 2.543,
+          "fin_s": 2.823
+        },
+        {
+          "mot": "paniquaient.",
+          "debut_s": 2.823,
+          "fin_s": 3.185
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Mais des parachutes de la guerre — il en restait PLEIN.",
+      "affiche": "Mais des parachutes de la guerre, il en restait plein.",
+      "fichier": "blocs/parachute/voix/L06.wav",
+      "debut_s": 17.21,
+      "duree_s": 2.535,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.248,
+          "fin_s": 0.368
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.368,
+          "fin_s": 0.488
+        },
+        {
+          "mot": "parachutes",
+          "debut_s": 0.488,
+          "fin_s": 0.848
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.848,
+          "fin_s": 0.968
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.968,
+          "fin_s": 1.048
+        },
+        {
+          "mot": "guerre,",
+          "debut_s": 1.048,
+          "fin_s": 1.53
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.53,
+          "fin_s": 1.728
+        },
+        {
+          "mot": "en",
+          "debut_s": 1.728,
+          "fin_s": 1.848
+        },
+        {
+          "mot": "restait",
+          "debut_s": 1.848,
+          "fin_s": 2.248
+        },
+        {
+          "mot": "plein.",
+          "debut_s": 2.248,
+          "fin_s": 2.455
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Un garde invente une caisse qui s'ouvre toute seule… au sol.",
+      "affiche": "Un garde invente une caisse qui s'ouvre toute seule au sol.",
+      "fichier": "blocs/parachute/voix/L07.wav",
+      "debut_s": 19.92,
+      "duree_s": 2.94,
+      "mots": [
+        {
+          "mot": "Un",
+          "debut_s": 0.098,
+          "fin_s": 0.258
+        },
+        {
+          "mot": "garde",
+          "debut_s": 0.258,
+          "fin_s": 0.498
+        },
+        {
+          "mot": "invente",
+          "debut_s": 0.498,
+          "fin_s": 0.845
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.845,
+          "fin_s": 0.978
+        },
+        {
+          "mot": "caisse",
+          "debut_s": 0.978,
+          "fin_s": 1.218
+        },
+        {
+          "mot": "qui",
+          "debut_s": 1.218,
+          "fin_s": 1.378
+        },
+        {
+          "mot": "s'ouvre",
+          "debut_s": 1.378,
+          "fin_s": 1.778
+        },
+        {
+          "mot": "toute",
+          "debut_s": 1.778,
+          "fin_s": 1.978
+        },
+        {
+          "mot": "seule",
+          "debut_s": 1.978,
+          "fin_s": 2.415
+        },
+        {
+          "mot": "au",
+          "debut_s": 2.415,
+          "fin_s": 2.658
+        },
+        {
+          "mot": "sol.",
+          "debut_s": 2.658,
+          "fin_s": 2.86
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Son testeur : un vieux castor, Geronimo — largué encore… et encore.",
+      "affiche": "Son testeur : un vieux castor, Geronimo, largué encore et encore.",
+      "fichier": "blocs/parachute/voix/L08.wav",
+      "debut_s": 23.015,
+      "duree_s": 4.75,
+      "mots": [
+        {
+          "mot": "Son",
+          "debut_s": 0.187,
+          "fin_s": 0.374
+        },
+        {
+          "mot": "testeur :",
+          "debut_s": 0.374,
+          "fin_s": 0.925
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.925,
+          "fin_s": 1.214
+        },
+        {
+          "mot": "vieux",
+          "debut_s": 1.214,
+          "fin_s": 1.574
+        },
+        {
+          "mot": "castor,",
+          "debut_s": 1.574,
+          "fin_s": 2.134
+        },
+        {
+          "mot": "Geronimo,",
+          "debut_s": 2.134,
+          "fin_s": 2.82
+        },
+        {
+          "mot": "largué",
+          "debut_s": 2.82,
+          "fin_s": 3.414
+        },
+        {
+          "mot": "encore",
+          "debut_s": 3.414,
+          "fin_s": 4.085
+        },
+        {
+          "mot": "et",
+          "debut_s": 4.085,
+          "fin_s": 4.294
+        },
+        {
+          "mot": "encore.",
+          "debut_s": 4.294,
+          "fin_s": 4.67
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "À la fin, il retournait tout seul dans sa caisse.",
+      "affiche": "À la fin, il retournait tout seul dans sa caisse.",
+      "fichier": "blocs/parachute/voix/L09.wav",
+      "debut_s": 27.985,
+      "duree_s": 2.555,
+      "mots": [
+        {
+          "mot": "À",
+          "debut_s": 0.124,
+          "fin_s": 0.204
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.204,
+          "fin_s": 0.564
+        },
+        {
+          "mot": "fin,",
+          "debut_s": 0.564,
+          "fin_s": 0.871
+        },
+        {
+          "mot": "il",
+          "debut_s": 0.871,
+          "fin_s": 1.004
+        },
+        {
+          "mot": "retournait",
+          "debut_s": 1.004,
+          "fin_s": 1.484
+        },
+        {
+          "mot": "tout",
+          "debut_s": 1.484,
+          "fin_s": 1.684
+        },
+        {
+          "mot": "seul",
+          "debut_s": 1.684,
+          "fin_s": 1.884
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.884,
+          "fin_s": 2.044
+        },
+        {
+          "mot": "sa",
+          "debut_s": 2.044,
+          "fin_s": 2.204
+        },
+        {
+          "mot": "caisse.",
+          "debut_s": 2.204,
+          "fin_s": 2.475
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Bilan : UN SEUL castor perdu, sur soixante-seize.",
+      "affiche": "Bilan : un seul castor perdu sur 76.",
+      "fichier": "blocs/parachute/voix/L10.wav",
+      "debut_s": 30.695,
+      "duree_s": 3.03,
+      "mots": [
+        {
+          "mot": "Bilan :",
+          "debut_s": 0.187,
+          "fin_s": 0.69
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.69,
+          "fin_s": 1.014
+        },
+        {
+          "mot": "seul",
+          "debut_s": 1.014,
+          "fin_s": 1.294
+        },
+        {
+          "mot": "castor",
+          "debut_s": 1.294,
+          "fin_s": 1.654
+        },
+        {
+          "mot": "perdu",
+          "debut_s": 1.654,
+          "fin_s": 2.134
+        },
+        {
+          "mot": "sur",
+          "debut_s": 2.134,
+          "fin_s": 2.334
+        },
+        {
+          "mot": "76.",
+          "debut_s": 2.334,
+          "fin_s": 2.95
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Et Geronimo ? Premier à sauter pour de bon… avec trois femelles.",
+      "affiche": "Et Geronimo ? Premier à sauter pour de bon, avec trois femelles.",
+      "fichier": "blocs/parachute/voix/L11.wav",
+      "debut_s": 33.86,
+      "duree_s": 3.47,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.222,
+          "fin_s": 0.329
+        },
+        {
+          "mot": "Geronimo ?",
+          "debut_s": 0.329,
+          "fin_s": 1.01
+        },
+        {
+          "mot": "Premier",
+          "debut_s": 1.01,
+          "fin_s": 1.489
+        },
+        {
+          "mot": "à",
+          "debut_s": 1.489,
+          "fin_s": 1.569
+        },
+        {
+          "mot": "sauter",
+          "debut_s": 1.569,
+          "fin_s": 1.849
+        },
+        {
+          "mot": "pour",
+          "debut_s": 1.849,
+          "fin_s": 2.009
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.009,
+          "fin_s": 2.169
+        },
+        {
+          "mot": "bon,",
+          "debut_s": 2.169,
+          "fin_s": 2.51
+        },
+        {
+          "mot": "avec",
+          "debut_s": 2.51,
+          "fin_s": 2.849
+        },
+        {
+          "mot": "trois",
+          "debut_s": 2.849,
+          "fin_s": 3.049
+        },
+        {
+          "mot": "femelles.",
+          "debut_s": 3.049,
+          "fin_s": 3.39
+        }
+      ]
+    }
+  ]
+}

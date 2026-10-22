@@ -1,0 +1,63 @@
+{
+ "fichier": "S6_L1.0_g1.wav",
+ "duree": 3.21,
+ "voix": "don-ssa",
+ "texte": "Si tu veux, dix gouttes d'huile essentielle de lavande, à froid.",
+ "mots": [
+  {
+   "mot": "Si",
+   "debut": 0.0,
+   "fin": 0.24
+  },
+  {
+   "mot": "tu",
+   "debut": 0.24,
+   "fin": 0.4
+  },
+  {
+   "mot": "veux,",
+   "debut": 0.4,
+   "fin": 0.8
+  },
+  {
+   "mot": "dix",
+   "debut": 0.8,
+   "fin": 0.96
+  },
+  {
+   "mot": "gouttes",
+   "debut": 0.96,
+   "fin": 1.28
+  },
+  {
+   "mot": "d'huile",
+   "debut": 1.28,
+   "fin": 1.6
+  },
+  {
+   "mot": "essentielle",
+   "debut": 1.6,
+   "fin": 1.84
+  },
+  {
+   "mot": "de",
+   "debut": 1.84,
+   "fin": 2.0
+  },
+  {
+   "mot": "lavande,",
+   "debut": 2.0,
+   "fin": 2.48
+  },
+  {
+   "mot": "à",
+   "debut": 2.48,
+   "fin": 2.64
+  },
+  {
+   "mot": "froid.",
+   "debut": 2.64,
+   "fin": 2.96
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "fichier": "Fa_L1.5_g6.wav",
+ "duree": 3.27,
+ "voix": "don-ssa",
+ "texte": "C'est prêt ! Quatre-vingts millilitres par machine. Secoue avant !",
+ "mots": [
+  {
+   "mot": "C'est",
+   "debut": 0.0,
+   "fin": 0.4
+  },
+  {
+   "mot": "prêt !",
+   "debut": 0.4,
+   "fin": 0.8
+  },
+  {
+   "mot": "Quatre-vingts",
+   "debut": 0.8,
+   "fin": 1.52
+  },
+  {
+   "mot": "millilitres",
+   "debut": 1.52,
+   "fin": 1.76
+  },
+  {
+   "mot": "par",
+   "debut": 1.76,
+   "fin": 1.92
+  },
+  {
+   "mot": "machine.",
+   "debut": 1.92,
+   "fin": 2.32
+  },
+  {
+   "mot": "Secoue",
+   "debut": 2.32,
+   "fin": 2.64
+  },
+  {
+   "mot": "avant !",
+   "debut": 2.64,
+   "fin": 3.02
+  }
+ ]
+}

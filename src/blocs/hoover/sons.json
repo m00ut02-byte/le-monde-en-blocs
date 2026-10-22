@@ -1,0 +1,1572 @@
+{
+ "fleuve_gronde": {
+  "fichier": "blocs/hoover/son/fleuve_gronde.wav",
+  "duree_s": 10.0,
+  "description": "Le fleuve Colorado qui gronde au fond du canyon : grondement d'eau brune, roulement, glouglous. Boucle de 10 s.",
+  "plans": "S02 fond du plan (le fleuve brun-rouge) ; S03 avant les tunnels ; S01 très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.8,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.0
+ },
+ "fleuve_lointain": {
+  "fichier": "blocs/hoover/son/fleuve_lointain.wav",
+  "duree_s": 10.0,
+  "description": "Le fleuve vu de loin, sourd et feutré. Boucle de 10 s.",
+  "plans": "S01 sous le barrage ; S16 fond très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.0,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.6
+ },
+ "vent_chaud_canyon": {
+  "fichier": "blocs/hoover/son/vent_chaud_canyon.wav",
+  "duree_s": 10.0,
+  "description": "Vent chaud du canyon en rafales sourdes, cigales qui grésillent au loin. Boucle de 10 s.",
+  "plans": "S02 (fond du plan), S06, S07 (la chaleur), S04 très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.3,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.7
+ },
+ "cigales_chaleur": {
+  "fichier": "blocs/hoover/son/cigales_chaleur.wav",
+  "duree_s": 8.0,
+  "description": "Cigales seules, midi écrasant. Boucle de 8 s.",
+  "plans": "S02 au moment de l'ouvrier qui s'éponge ; S06 (chaleur)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.5,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -14.5
+ },
+ "ambiance_couchant": {
+  "fichier": "blocs/hoover/son/ambiance_couchant.wav",
+  "duree_s": 10.0,
+  "description": "Le canyon au couchant : vent doux et fleuve lointain, rien d'aigu. Boucle de 10 s.",
+  "plans": "S01 (fond), S14 (le lac), S16 (le barrage aujourd'hui)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.2,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.9
+ },
+ "ambiance_chantier_lointain": {
+  "fichier": "blocs/hoover/son/ambiance_chantier_lointain.wav",
+  "duree_s": 12.0,
+  "description": "Chantier au loin : outils étouffés, chaînes qui tintent, vent. Boucle de 12 s.",
+  "plans": "S05, S09, S13 (fond, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.0,
+  "lufs_i": -17.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -14.7
+ },
+ "tunnel_engouffre": {
+  "fichier": "blocs/hoover/son/tunnel_engouffre.wav",
+  "duree_s": 6.0,
+  "description": "L'eau s'engouffre dans un tunnel géant : roulement creux qui monte sur 2,6 s, résonances du tube, écho de roche (6,0 s, pas une boucle).",
+  "plans": "S03 les 4 bouches qui avalent le fleuve (début du plan, tenir jusqu'à l'assèchement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -13.5,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -8.7
+ },
+ "corde_balance": {
+  "fichier": "blocs/hoover/son/corde_balance.wav",
+  "duree_s": 4.8,
+  "description": "Un ouvrier qui se balance au bout de sa corde : trois va-et-vient (1,6 s), souffle d'air au bas de la course, grincement aux extrémités. Boucle de 4,8 s.",
+  "plans": "S04 les acrobates suspendus (fond du plan)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.5,
+  "lufs_i": -18.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.3
+ },
+ "marteau_piqueur_rafale": {
+  "fichier": "blocs/hoover/son/marteau_piqueur_rafale.wav",
+  "duree_s": 3.4,
+  "description": "Rafale de marteau-piqueur : démarrage progressif en 0,2 s (début à 0,1 s), 27 coups par seconde, arrêt à 3,05 s (3,4 s).",
+  "plans": "S04 un acrobate attaque la roche avant d'allumer la mèche",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.2,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.1,
+   "fin": 3.05
+  },
+  "gain_db_conseille": -7.8
+ },
+ "marteau_piqueur_boucle": {
+  "fichier": "blocs/hoover/son/marteau_piqueur_boucle.wav",
+  "duree_s": 3.0,
+  "description": "Marteau-piqueur en continu, 27 coups/s. Boucle de 3 s.",
+  "plans": "S04 fond (très bas, plusieurs acrobates au loin)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.5,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.8
+ },
+ "meche_gresille": {
+  "fichier": "blocs/hoover/son/meche_gresille.wav",
+  "duree_s": 3.2,
+  "description": "Mèche de dynamite qui brûle : sifflement d'étincelles, crépitements serrés (3,2 s). Début à 0,0 s, s'éteint vers 3,05 s.",
+  "plans": "S04 l'ouvrier allume la mèche (caler 0,0 s sur l'allumage)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.6,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "fin": 3.05
+  },
+  "gain_db_conseille": -12.4
+ },
+ "dynamite_detonation": {
+  "fichier": "blocs/hoover/son/dynamite_detonation.wav",
+  "duree_s": 6.0,
+  "description": "Détonation SOURDE de dynamite : coup grave étouffé à 0,0 s, onde de choc, cascade de rochers qui roulent (0,35-4,3 s), poussière (6,0 s).",
+  "plans": "S04 l'explosion sur la falaise (caler 0,0 s sur la bouffée de poussière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "boom": 0.0,
+   "rochers": 0.35
+  },
+  "gain_db_conseille": -9.9
+ },
+ "rochers_roulent": {
+  "fichier": "blocs/hoover/son/rochers_roulent.wav",
+  "duree_s": 4.2,
+  "description": "Un rocher dévale la pente : grondement de gravier, rebonds de plus en plus serrés (0,25 / 0,72 / 1,13 s ...), cailloux (4,2 s).",
+  "plans": "S04 les rochers qui dégringolent (après la dynamite) ; S07 morceaux de façade",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.8,
+  "lufs_i": -15.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "rebond1": 0.25
+  },
+  "gain_db_conseille": -7.2
+ },
+ "cable_benne": {
+  "fichier": "blocs/hoover/son/cable_benne.wav",
+  "duree_s": 6.0,
+  "description": "Le câble de la benne sous charge : grincement grave tenu de la poulie, brins qui claquent. Boucle de 6 s.",
+  "plans": "S05 la benne qui descend au bout du câble (tout le plan)",
+  "categorie": "ambiance",
+  "lufs_m_max": -16.8,
+  "lufs_i": -19.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -12.9
+ },
+ "benne_verse": {
+  "fichier": "blocs/hoover/son/benne_verse.wav",
+  "duree_s": 4.0,
+  "description": "La benne verse son béton : verrou qui claque à 0,0 s, jet épais 0,25-2,9 s, paquet qui s'affale à 2,9 s, gouttes (4,0 s).",
+  "plans": "S05 la benne se renverse sur « béton » (caler 0,0 s sur le basculement ; l'affaissement tombe 2,9 s après)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.4,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "verrou": 0.0,
+   "jet": 0.25,
+   "affale": 2.9
+  },
+  "gain_db_conseille": -8.6
+ },
+ "beton_chaud_gresille": {
+  "fichier": "blocs/hoover/son/beton_chaud_gresille.wav",
+  "duree_s": 6.0,
+  "description": "Béton frais qui chauffe : friture douce, crépitements épars, ronflement de chaleur, petits tink de dilatation. Boucle de 6 s.",
+  "plans": "S06 gros plan du béton qui fume ; S07 le monolithe (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.9,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.9
+ },
+ "thermometre_monte": {
+  "fichier": "blocs/hoover/son/thermometre_monte.wav",
+  "duree_s": 2.7,
+  "description": "Le thermomètre monte dans le rouge : glissando tendu de 380 à 2100 Hz, bulles de mercure, « ting » à 2,55 s (2,7 s). CALER LE TING sur le haut du thermomètre.",
+  "plans": "S06 le thermomètre (démarrer ~2,5 s avant qu'il atteigne le rouge)",
+  "categorie": "bruitage",
+  "lufs_m_max": -4.2,
+  "lufs_i": -7.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ting": 2.55
+  },
+  "gain_db_conseille": -15.8
+ },
+ "monolithe_chauffe": {
+  "fichier": "blocs/hoover/son/monolithe_chauffe.wav",
+  "duree_s": 5.0,
+  "description": "Le monolithe rougeoie : bourdonnement grave qui enfle, friture, craquements de plus en plus nombreux, cloc sourd à 4,6 s (5,0 s).",
+  "plans": "S07 début du plan jusqu'aux fissures (début à la coupe)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.4,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "cloc": 4.6
+  },
+  "gain_db_conseille": -8.6
+ },
+ "fissure_craque_a": {
+  "fichier": "blocs/hoover/son/fissure_craque_a.wav",
+  "duree_s": 1.3,
+  "description": "Un craquement de béton : claquement sec à 0,0 s, toc creux, craquements qui filent (1,3 s). Prise a.",
+  "plans": "S07 chaque fissure qui s'ouvre (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.7,
+  "lufs_i": -23.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -5.3
+ },
+ "fissure_craque_b": {
+  "fichier": "blocs/hoover/son/fissure_craque_b.wav",
+  "duree_s": 1.3,
+  "description": "Craquement de béton, prise b (plus grave).",
+  "plans": "S07 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.7,
+  "lufs_i": -22.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -5.3
+ },
+ "fissure_craque_c": {
+  "fichier": "blocs/hoover/son/fissure_craque_c.wav",
+  "duree_s": 1.3,
+  "description": "Craquement de béton, prise c (plus sec).",
+  "plans": "S07 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.7,
+  "lufs_i": -22.4,
+  "crete_vraie_dbfs": -1.5,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -5.3
+ },
+ "fissures_courent": {
+  "fichier": "blocs/hoover/son/fissures_courent.wav",
+  "duree_s": 3.2,
+  "description": "Les fissures courent sur la façade : craquements de plus en plus serrés et aigus (0-1,8 s) puis trois morceaux qui tombent (1,95 / 2,2 / 2,65 s) (3,2 s).",
+  "plans": "S07 sur « fissurant de partout » (caler 0,0 s ~0,2 s avant « fissurant » ; les morceaux tombent sur « partout »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.4,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "chutes": [
+    1.95,
+    2.2,
+    2.65
+   ]
+  },
+  "gain_db_conseille": -7.6
+ },
+ "eboulement_facade": {
+  "fichier": "blocs/hoover/son/eboulement_facade.wav",
+  "duree_s": 4.4,
+  "description": "Un pan de béton s'effondre : craquement à 0,0 s, grondement, blocs qui s'écrasent (0,4-3,2 s), poussière (4,4 s).",
+  "plans": "S07 fin du plan (des morceaux tombent) ; en renfort de fissures_courent",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.1,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "craque": 0.0
+  },
+  "gain_db_conseille": -7.9
+ },
+ "blocs_clac_a": {
+  "fichier": "blocs/hoover/son/blocs_clac_a.wav",
+  "duree_s": 0.35,
+  "description": "LEITMOTIV : UN bloc de béton qui se cale : « tak » sec et dur à 0,0 s, corps de pierre, « tonk » sourd (0,35 s). Prise a, la plus grave. Alterner a / b / c.",
+  "plans": "S08 le monolithe se redécoupe ; S09 chaque couche posée ; S14 colonnes qui montent ; S16 dernier clac",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -15.1,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -3.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "blocs_clac_b": {
+  "fichier": "blocs/hoover/son/blocs_clac_b.wav",
+  "duree_s": 0.35,
+  "description": "LEITMOTIV : clac de bloc, prise b (médium).",
+  "plans": "idem (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -15.1,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "blocs_clac_c": {
+  "fichier": "blocs/hoover/son/blocs_clac_c.wav",
+  "duree_s": 0.35,
+  "description": "LEITMOTIV : clac de bloc, prise c (la plus claire).",
+  "plans": "idem (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -15.1,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "blocs_clac_rafale": {
+  "fichier": "blocs/hoover/son/blocs_clac_rafale.wav",
+  "duree_s": 2.3,
+  "description": "LA CASCADE de S08 : 14 clacs de gauche à droite (0,0-1,1 s) qui s'accélèrent, gros tonk de clôture à 1,25 s, poussière (2,3 s).",
+  "plans": "S08 sur « blocs » : le monolithe se découpe en damier (le tonk de clôture à 1,25 s tombe quand le damier est complet)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.6,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "premier": 0.0,
+   "tonk": 1.25
+  },
+  "gain_db_conseille": 0.0
+ },
+ "colonnes_montent": {
+  "fichier": "blocs/hoover/son/colonnes_montent.wav",
+  "duree_s": 4.0,
+  "description": "Accéléré de S14 : des dizaines de clacs de plus en plus aigus et serrés (0-3,3 s), grondement qui enfle, scintillement final (3,35 s) (4,0 s).",
+  "plans": "S14 début du plan (les colonnes montent jusqu'au sommet ; le scintillement tombe sur le sommet atteint)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -15.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 3.35
+  },
+  "gain_db_conseille": -8.3
+ },
+ "eau_glacee_tuyau": {
+  "fichier": "blocs/hoover/son/eau_glacee_tuyau.wav",
+  "duree_s": 6.0,
+  "description": "L'eau glacée circule dans un tuyau : écoulement lisse, gargouillis, résonances métalliques et tintements de givre. Boucle de 6 s.",
+  "plans": "S10 le serpentin bleu (fond du plan) ; S12 le réseau de tuyaux",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.3,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.9
+ },
+ "tuyaux_allument": {
+  "fichier": "blocs/hoover/son/tuyaux_allument.wav",
+  "duree_s": 3.0,
+  "description": "Le réseau de tuyaux bleus s'allume : 14 tings pentatoniques qui montent en accélérant (0-2,2 s), souffle d'eau, accord glacé à 2,3 s (3,0 s).",
+  "plans": "S12 sur « tuyaux » (caler 0,0 s sur le premier tuyau qui s'allume ; l'accord tombe quand « 900 KM » est complet)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.7,
+  "lufs_i": -11.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "accord": 2.3
+  },
+  "gain_db_conseille": -12.3
+ },
+ "tuyau_clong_a": {
+  "fichier": "blocs/hoover/son/tuyau_clong_a.wav",
+  "duree_s": 1.5,
+  "description": "Coup sur un tuyau d'acier plein d'eau : « clong » creux à 0,0 s, résonance 1 s (1,5 s). Prise a.",
+  "plans": "S10 le serpentin posé sur la couche ; S13 le tuyau plein",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.4,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.4,
+  "repere_s": {
+   "clong": 0.0
+  },
+  "gain_db_conseille": -11.6
+ },
+ "tuyau_clong_b": {
+  "fichier": "blocs/hoover/son/tuyau_clong_b.wav",
+  "duree_s": 1.5,
+  "description": "Coup sur un tuyau, prise b (plus aigu).",
+  "plans": "S10, S13 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.4,
+  "lufs_i": -15.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clong": 0.0
+  },
+  "gain_db_conseille": -11.6
+ },
+ "vapeur_froide": {
+  "fichier": "blocs/hoover/son/vapeur_froide.wav",
+  "duree_s": 3.6,
+  "description": "Vapeur froide de l'usine : souffle clair qui monte en 0,25 s, retombe en 2 s, tintements de givre (3,6 s).",
+  "plans": "S11 début (usine en plein soleil, vapeur froide) ; S10 l'eau glacée arrive",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.1
+ },
+ "pain_glace_glisse": {
+  "fichier": "blocs/hoover/son/pain_glace_glisse.wav",
+  "duree_s": 1.9,
+  "description": "Un pain de glace glisse sur le sol : raclement humide 0,0-1,25 s, couinement, tonk d'arrêt à 1,35 s, craquement de glace (1,9 s).",
+  "plans": "S11 les pains de glace qui glissent dehors (un par pain, décalés)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.0,
+  "lufs_i": -12.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arret": 1.35
+  },
+  "gain_db_conseille": -9.0
+ },
+ "usine_ronron": {
+  "fichier": "blocs/hoover/son/usine_ronron.wav",
+  "duree_s": 8.0,
+  "description": "L'usine à glace : compresseurs (50 Hz + harmoniques), halètement à 2,5 Hz, ventilateurs, air froid. Boucle de 8 s.",
+  "plans": "S11 tout le plan (fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.0,
+  "lufs_i": -10.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.1
+ },
+ "pompe_manivelle": {
+  "fichier": "blocs/hoover/son/pompe_manivelle.wav",
+  "duree_s": 3.2,
+  "description": "Pompe à manivelle : deux tours (1,6 s), cliquet sur 7 crans, couinement, aspiration, gros poum du piston à 0,8 s et 2,4 s. Boucle de 3,2 s.",
+  "plans": "S13 la pompe pousse le coulis (tout le plan, poum = piston)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.5,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "repere_s": {
+   "poum": [
+    0.8,
+    2.4
+   ]
+  },
+  "gain_db_conseille": -14.2
+ },
+ "pompe_coulis_remplit": {
+  "fichier": "blocs/hoover/son/pompe_coulis_remplit.wav",
+  "duree_s": 4.2,
+  "description": "Le coulis remplit un tuyau : gloups épais à 3,5/s de plus en plus aigus (0-3,5 s), souffle de pression, BLOUP final à 3,75 s (4,2 s).",
+  "plans": "S13 les tuyaux qui se remplissent un à un (le bloup = tuyau plein)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.3,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "bloup": 3.75
+  },
+  "gain_db_conseille": -9.7
+ },
+ "pas_beton_frais_a": {
+  "fichier": "blocs/hoover/son/pas_beton_frais_a.wav",
+  "duree_s": 0.85,
+  "description": "Un pas lourd dans le béton frais : splotch épais, succion (0,85 s). Prise a.",
+  "plans": "S15 l'ouvrier enjambe le coffrage (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.3
+ },
+ "pas_beton_frais_b": {
+  "fichier": "blocs/hoover/son/pas_beton_frais_b.wav",
+  "duree_s": 0.85,
+  "description": "Un pas dans le béton frais, prise b.",
+  "plans": "S15 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -2.1,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.3
+ },
+ "legende_cloche": {
+  "fichier": "blocs/hoover/son/legende_cloche.wav",
+  "duree_s": 5.2,
+  "description": "Cloche de légende, mystérieuse : coup grave à 0,0 s qui chante 4 s, tierce mineure, écho de caverne (5,2 s).",
+  "plans": "S15 début du plan, sur « légende » (caler 0,0 s sur la lumière qui s'assombrit)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.0
+  },
+  "gain_db_conseille": -10.9
+ },
+ "legende_accent": {
+  "fichier": "blocs/hoover/son/legende_accent.wav",
+  "duree_s": 2.2,
+  "description": "Accent de légende : cloche médium à 0,0 s et scintillement frileux (2,2 s).",
+  "plans": "S15 sur « ouvriers coulés dans le béton » (silhouette)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "legende_revient": {
+  "fichier": "blocs/hoover/son/legende_revient.wav",
+  "duree_s": 2.4,
+  "description": "La lumière normale revient : souffle montant, carillon majeur clair (0,18-0,5 s) et cloche chaude (2,4 s).",
+  "plans": "S15 sur « Impossible » (caler 0,18 s sur le retour de la lumière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.3,
+  "lufs_i": -11.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "carillon": 0.18
+  },
+  "gain_db_conseille": -11.7
+ },
+ "legende_ambiance": {
+  "fichier": "blocs/hoover/son/legende_ambiance.wav",
+  "duree_s": 8.0,
+  "description": "Fond de légende : nappe sombre fa mineur qui respire, murmure de vent, frissons aigus rares. Boucle de 8 s.",
+  "plans": "S15 début du plan jusqu'à « Impossible » (couper net sur le retour de lumière)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.7
+ },
+ "reflet_glace": {
+  "fichier": "blocs/hoover/son/reflet_glace.wav",
+  "duree_s": 2.4,
+  "description": "Le reflet glacé qui court sur la façade : souffle scintillant de gauche à droite (pic à 1,0 s), tintements de givre qui montent (2,4 s).",
+  "plans": "S01 sur « refroidir » (caler 0,3 s sur le départ du reflet bleu)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.5,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.3,
+   "pic": 1.0
+  },
+  "gain_db_conseille": -12.5
+ },
+ "scintillement": {
+  "fichier": "blocs/hoover/son/scintillement.wav",
+  "duree_s": 2.0,
+  "description": "Scintillement cristallin : une quinzaine de tintements aigus qui montent et s'éparpillent (2,0 s).",
+  "plans": "S16 les étincelles « ça durcit encore » ; S14 le lac qui brille",
+  "categorie": "habillage",
+  "lufs_m_max": -6.7,
+  "lufs_i": -8.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -16.3
+ },
+ "scintillement_court": {
+  "fichier": "blocs/hoover/son/scintillement_court.wav",
+  "duree_s": 0.9,
+  "description": "Petit scintillement (0,9 s).",
+  "plans": "S10 l'eau devient glacée ; S12 chaque tuyau ; S09 règle 1,50 M",
+  "categorie": "habillage",
+  "lufs_m_max": -8.8,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "durcit_ticks": {
+  "fichier": "blocs/hoover/son/durcit_ticks.wav",
+  "duree_s": 5.0,
+  "description": "Le béton qui durcit encore : petits tic-tic chauds et minuscules, reflets doux. Boucle de 5 s.",
+  "plans": "S16 sous « continue de durcir » (très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -7.8,
+  "lufs_i": -11.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.8
+ },
+ "mondo_ohoh": {
+  "fichier": "blocs/hoover/son/mondo_ohoh.wav",
+  "duree_s": 1.1,
+  "description": "Mondo grimace « oh oh » : deux notes de marimba qui descendent (0,0 et 0,28 s), petit frisson (1,1 s).",
+  "plans": "S05 Mondo surgit inquiet (caler 0,0 s sur la grimace)",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.9,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "oh": 0.0,
+   "oh2": 0.28
+  },
+  "gain_db_conseille": -14.1
+ },
+ "mondo_clin": {
+  "fichier": "blocs/hoover/son/mondo_clin.wav",
+  "duree_s": 0.8,
+  "description": "Clin d'œil complice de Mondo : deux plings qui montent (0,0 et 0,13 s) (0,8 s).",
+  "plans": "S08 Mondo fait un clin d'œil sur « en blocs »",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.8,
+  "lufs_i": -6.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ping": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "mondo_grelotte": {
+  "fichier": "blocs/hoover/son/mondo_grelotte.wav",
+  "duree_s": 1.9,
+  "description": "Mondo grelotte : dents qui claquent (0,0-1,5 s), tremblement de vibraphone, souffle « brrr » (1,9 s).",
+  "plans": "S11 Mondo grelotte avec son glaçon sur la lune (début à son apparition)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -15.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.3
+ },
+ "mondo_sourit": {
+  "fichier": "blocs/hoover/son/mondo_sourit.wav",
+  "duree_s": 0.9,
+  "description": "Mondo sourit : trois notes chaudes de marimba qui montent (0,9 s).",
+  "plans": "S16 Mondo sourit et reste pour la fin de marque",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.9
+ },
+ "pouce_ting": {
+  "fichier": "blocs/hoover/son/pouce_ting.wav",
+  "duree_s": 1.0,
+  "description": "Le pouce levé de l'ouvrier : ting de cloche claire et petit pop joyeux à 0,0 s (1,0 s).",
+  "plans": "S13 l'ouvrier lève le pouce (caler 0,0 s sur le pouce)",
+  "categorie": "habillage",
+  "lufs_m_max": -7.4,
+  "lufs_i": -12.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ting": 0.0
+  },
+  "gain_db_conseille": -15.6
+ },
+ "eclats_pierre": {
+  "fichier": "blocs/hoover/son/eclats_pierre.wav",
+  "duree_s": 1.4,
+  "description": "Éclats de calcaire qui retombent et rebondissent sur la roche (0,05-1,1 s), filet de sable (repris de la vidéo 1).",
+  "plans": "S04 éclats qui retombent après la dynamite ; S03 le roc qui se détache",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.6,
+  "lufs_i": -16.3,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -5.4
+ },
+ "souffle_poussiere": {
+  "fichier": "blocs/hoover/son/souffle_poussiere.wav",
+  "duree_s": 0.9,
+  "description": "Bouffée de poussière seule (sans choc), large en stéréo, 0,9 s (reprise de la vidéo 1).",
+  "plans": "S04 bouffée de poussière après l'explosion ; S07 poussière de la façade fissurée",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.3
+ },
+ "tampon_claque": {
+  "fichier": "blocs/hoover/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s. (repris des vidéos précédentes)",
+  "plans": "S02 tampon « 1931 » ; S14 tampon « 1935 » ; S15 tampon « FAUX » (caler 0,0 s sur la pose)",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "question_pop": {
+  "fichier": "blocs/hoover/son/question_pop.wav",
+  "duree_s": 1.1,
+  "description": "Le « ? » : pop rond (0,0 s), « boing » interrogatif qui monte, petit pop final resté en l'air (0,64 s) (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S05 si un « ? » apparaît à côté de Mondo (sinon mondo_ohoh)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "point": 0.64
+  },
+  "gain_db_conseille": -14.3
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/hoover/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S05, S08, S11, S16 : l'entrée de Mondo (les quatre moments ; pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/hoover/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12, S13->S14 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/hoover/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11, S12->S13, S14->S15 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/hoover/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S01 poussée de caméra qui s'éloigne ; S14 le lac monte si besoin (sommet à 1,3 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/hoover/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris des vidéos précédentes)",
+  "plans": "S09 « 200 COLONNES », S11 « 1 000 T / JOUR », S12 « 900 KM » : un tic par palier",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/hoover/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris des vidéos précédentes)",
+  "plans": "S09, S11, S12 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement": {
+  "fichier": "blocs/hoover/son/tics_roulement.wav",
+  "duree_s": 2.0,
+  "description": "Le compteur déroule : tics de plus en plus serrés (14 -> 30/s) qui finissent NET au bout du fichier (2,0 s) : caler la FIN sur le ding. (repris des vidéos précédentes)",
+  "plans": "S07 le compteur d'années jusqu'à « 125 ANS » (caler la FIN sur ding_compteur) ; S16 « 90 ANS »",
+  "categorie": "habillage",
+  "lufs_m_max": -20.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.0
+  },
+  "gain_db_conseille": -2.6
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/hoover/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris des vidéos précédentes)",
+  "plans": "S09 « 200 », S12 « 900 KM » (caler la FIN sur ding_compteur)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "ding_compteur": {
+  "fichier": "blocs/hoover/son/ding_compteur.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » clair de compteur : sol6 + sa quinte, 2,4 s. Frappe à 0,0 s (dans la tonalité de do de la musique). (repris des vidéos précédentes)",
+  "plans": "S07 « 125 ANS » arrivé ; S09, S11, S12 chiffre arrivé",
+  "categorie": "habillage",
+  "lufs_m_max": -3.4,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.6
+ },
+ "corde_grince": {
+  "fichier": "blocs/hoover/son/corde_grince.wav",
+  "duree_s": 1.6,
+  "description": "Corde épaisse qui grince sous la tension : trois grincements (0,0 / 0,5 / 0,95 s) de plus en plus tendus (1,6 s). (repris des vidéos précédentes)",
+  "plans": "S04 la corde d'un acrobate qui tire (trois grincements) ; S05 le câble de la benne",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "grincements": [
+    0.0,
+    0.5,
+    0.95
+   ]
+  },
+  "gain_db_conseille": -6.9
+ },
+ "eau_monte": {
+  "fichier": "blocs/hoover/son/eau_monte.wav",
+  "duree_s": 3.2,
+  "description": "L'eau monte autour du pont : souffle qui enfle, bulles qui s'accélèrent (3,2 s). Repris de la vidéo 3. (repris des vidéos précédentes)",
+  "plans": "S14 le lac qui monte derrière le barrage",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -6.3
+ },
+ "grande_vague_eau": {
+  "fichier": "blocs/hoover/son/grande_vague_eau.wav",
+  "duree_s": 5.4,
+  "description": "La grande vague d'eau arrive : grondement qui monte (0-3,4 s), éclaboussure de la crête à 3,4 s, l'eau file en bouillonnant et s'apaise (5,4 s). (repris des vidéos précédentes)",
+  "plans": "S03 le fleuve avalé par les tunnels (sommet à 3,4 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -14.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 3.4
+  },
+  "gain_db_conseille": -11.0
+ },
+ "betonniere": {
+  "fichier": "blocs/hoover/son/betonniere.wav",
+  "duree_s": 8.0,
+  "description": "Bétonnière en marche : tambour, gravier, moteur qui tousse. Boucle de 8 s. (repris des vidéos précédentes)",
+  "plans": "S05 fond de chantier avant la benne (gain bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.8,
+  "lufs_i": -12.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.3
+ },
+ "beton_coule": {
+  "fichier": "blocs/hoover/son/beton_coule.wav",
+  "duree_s": 4.5,
+  "description": "Béton qui coule de la goulotte : jet épais (0,2-3,8 s), gargouillis, éclaboussures molles (4,5 s). (repris des vidéos précédentes)",
+  "plans": "S05 le béton qui se déverse (en renfort de benne_verse) ; S09 la couche coulée dans le coffrage ; S13 coulis",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.15
+  },
+  "gain_db_conseille": -9.2
+ },
+ "truelle": {
+  "fichier": "blocs/hoover/son/truelle.wav",
+  "duree_s": 2.2,
+  "description": "Dernier coup de truelle : trois passages doux de métal sur du béton frais (0,05-1,5 s), tape plate (1,75 s). Tape à 1,75 s. (repris des vidéos précédentes)",
+  "plans": "S14 / S16 coup de truelle final (tape à 1,75 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.8,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tape": 1.75
+  },
+  "gain_db_conseille": -8.2
+ },
+ "ding_trophee": {
+  "fichier": "blocs/hoover/son/ding_trophee.wav",
+  "duree_s": 2.2,
+  "description": "« Ding » du trophée : deux cloches qui montent, éclat de fête (2,2 s). Premier à 0,0 s, plein à 0,12 s. (repris des vidéos précédentes)",
+  "plans": "S14 « 2 ANS D'AVANCE » arrivé (ding plein à 0,12 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -6.6,
+  "lufs_i": -10.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.12
+  },
+  "gain_db_conseille": -16.4
+ },
+ "brillance_vitrine": {
+  "fichier": "blocs/hoover/son/brillance_vitrine.wav",
+  "duree_s": 1.8,
+  "description": "Le cube brille dans sa vitrine : cinq notes de glockenspiel qui montent et se perdent (1,8 s). (repris des vidéos précédentes)",
+  "plans": "S16 le barrage brille au couchant, petite fanfare de cristal",
+  "categorie": "habillage",
+  "lufs_m_max": -5.8,
+  "lufs_i": -8.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -17.2
+ },
+ "compteur_grimpe": {
+  "fichier": "blocs/hoover/son/compteur_grimpe.wav",
+  "duree_s": 1.8,
+  "description": "Le compteur grimpe à toute vitesse : tics secs de 20 à 48 par seconde dont la hauteur monte, « tak » de verrouillage sur le tout dernier instant (1,8 s). CALER LA FIN sur l'arrivée du chiffre. (repris des vidéos précédentes)",
+  "plans": "S07 « 125 ANS » (caler la FIN sur l'arrivée du chiffre) ; S09 « 200 » ; S11 « 1 000 » ; S12 « 900 »",
+  "categorie": "habillage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -21.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.8
+  },
+  "gain_db_conseille": -9.3
+ },
+ "compteur_grimpe_court": {
+  "fichier": "blocs/hoover/son/compteur_grimpe_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE : caler la FIN sur l'arrivée du chiffre. (repris des vidéos précédentes)",
+  "plans": "S09, S12 (version 1,0 s), S14 « 2 ANS »",
+  "categorie": "habillage",
+  "lufs_m_max": -15.1,
+  "lufs_i": -21.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -7.9
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/hoover/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S03 étiquette « 4 TUNNELS » ; S11 « 1 000 T / JOUR »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/hoover/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "S09 étiquette « 200 COLONNES » ; S12 « 900 KM »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_c": {
+  "fichier": "blocs/hoover/son/pop_etiquette_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise c (sol5). (repris des vidéos précédentes)",
+  "plans": "S14 étiquette « 2 ANS D'AVANCE » ; S15 ligne « 1,50 M »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -4.1,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "musique": {
+  "fichier": "blocs/hoover/son/musique.wav",
+  "duree_s": 72.5,
+  "description": "Musique de toute la vidéo (épique de chantier : cuivres sourds, enclumes et tambours ; tension S05-S07 ; malice S08-S13 ; triomphe S14 ; frisson S15 ; chaleur S16), composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et la coupure.",
+  "plans": "S01 à S16 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -16.0,
+  "lra_lu": 5.6,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -9.7,
+  "gain_db_conseille": -8.0,
+  "sonie_par_section_lufs": {
+   "A": -14.2,
+   "B": -15.6,
+   "C": -17.6,
+   "D": -16.2,
+   "E": -13.1,
+   "F": -17.7,
+   "G": -16.2
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/hoover/son/musique_percussions.wav",
+  "duree_s": 72.5,
+  "description": "Piste séparée de la musique : grosse caisse, tambour, enclumes et tôles, troncs, claquoirs, bois, cymbales. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S16",
+  "categorie": "musique",
+  "lufs_i": -26.7,
+  "lufs_m_max": -17.5
+ },
+ "musique_basse": {
+  "fichier": "blocs/hoover/son/musique_basse.wav",
+  "duree_s": 72.5,
+  "description": "Piste séparée de la musique : basse ronde (pédale grave de ré, pulsation). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S16",
+  "categorie": "musique",
+  "lufs_i": -22.2,
+  "lufs_m_max": -16.6
+ },
+ "musique_melodie": {
+  "fichier": "blocs/hoover/son/musique_melodie.wav",
+  "duree_s": 72.5,
+  "description": "Piste séparée de la musique : pizzicati, marimba, glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S16",
+  "categorie": "musique",
+  "lufs_i": -18.5,
+  "lufs_m_max": -10.7
+ },
+ "musique_nappe": {
+  "fichier": "blocs/hoover/son/musique_nappe.wav",
+  "duree_s": 72.5,
+  "description": "Piste séparée de la musique : cuivres sourds, cors, cordes tenues. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S16",
+  "categorie": "musique",
+  "lufs_i": -17.2,
+  "lufs_m_max": -12.7
+ },
+ "_musique": {
+  "fichier": "blocs/hoover/son/musique.wav",
+  "duree_s": 72.5,
+  "premier_temps_s": 0.0,
+  "tonalite": "ré mineur (S01-S07), fa majeur (S08-S16)",
+  "tempos_bpm": {
+   "S01": 87.1,
+   "S02": 89.4,
+   "S03": 90.0,
+   "S04": 90.8,
+   "S05": 65.5,
+   "S08": 111.5,
+   "S09": 115.6,
+   "S10": 117.8,
+   "S11": 109.6,
+   "S12": 104.9,
+   "S13": 123.5,
+   "S14": 100.0,
+   "S16": 67.4
+  },
+  "temps_forts_s": [
+   0.27,
+   1.7,
+   3.067,
+   4.133,
+   10.6,
+   19.767,
+   23.833,
+   26.2,
+   30.167,
+   32.033,
+   34.967,
+   36.667,
+   38.067,
+   43.467,
+   47.3,
+   49.033,
+   54.467,
+   51.733,
+   56.567,
+   58.367,
+   59.333,
+   62.233,
+   69.067,
+   64.867
+  ],
+  "temps_forts": [
+   {
+    "nom": "hook",
+    "s": 0.27,
+    "image": 8,
+    "note": "S01 : coup de tambour grave sur « Ce barrage », cuivres sourds en ré mineur"
+   },
+   {
+    "nom": "125",
+    "s": 1.7,
+    "image": 51,
+    "note": "« 125 » : enclume, tambour grave, accord de sol mineur"
+   },
+   {
+    "nom": "refroidir",
+    "s": 3.067,
+    "image": 92,
+    "note": "« refroidir » : glockenspiel glacé qui monte, nappe claire"
+   },
+   {
+    "nom": "S02",
+    "s": 4.133,
+    "image": 124,
+    "note": "S02 : ré mineur, pulsation grave (92 bpm), thème des cuivres"
+   },
+   {
+    "nom": "tunnels",
+    "s": 10.6,
+    "image": 318,
+    "note": "« tunnels » : grand coup de tambour et accord de la majeur (tension)"
+   },
+   {
+    "nom": "dynamite",
+    "s": 19.767,
+    "image": 593,
+    "note": "« dynamite » : roulement de troncs puis grand coup grave"
+   },
+   {
+    "nom": "probleme",
+    "s": 23.833,
+    "image": 715,
+    "note": "« problème » : cuivres dissonants (ré / mi bémol), enclume"
+   },
+   {
+    "nom": "chauffe",
+    "s": 26.2,
+    "image": 786,
+    "note": "« chauffe » : enclume ; tics de plus en plus rapprochés (la chaleur monte)"
+   },
+   {
+    "nom": "125b",
+    "s": 30.167,
+    "image": 905,
+    "note": "S07 « 125 » : grand accord de ré mineur avec mi bémol, tambours, cymbale"
+   },
+   {
+    "nom": "fissurant",
+    "s": 32.033,
+    "image": 961,
+    "note": "« fissurant » : claquements de bois et tôles qui filent"
+   },
+   {
+    "nom": "idee",
+    "s": 34.967,
+    "image": 1049,
+    "note": "« idée » : trois notes de glockenspiel (la lumière de l'idée)"
+   },
+   {
+    "nom": "blocs",
+    "s": 36.667,
+    "image": 1100,
+    "note": "« blocs » : arpège de marimba qui monte, claquoir (le damier de colonnes)"
+   },
+   {
+    "nom": "200",
+    "s": 38.067,
+    "image": 1142,
+    "note": "« 200 » : volée de marimba qui monte"
+   },
+   {
+    "nom": "glacee",
+    "s": 43.467,
+    "image": 1304,
+    "note": "« glacée » : gamme de glockenspiel glacé qui monte"
+   },
+   {
+    "nom": "glace11",
+    "s": 47.3,
+    "image": 1419,
+    "note": "« glace » : trémolo de glockenspiel (frisson)"
+   },
+   {
+    "nom": "900",
+    "s": 49.033,
+    "image": 1471,
+    "note": "« 900 » : volée de marimba"
+   },
+   {
+    "nom": "beton13",
+    "s": 54.467,
+    "image": 1634,
+    "note": "« béton » (fin de S13) : le pouce levé, marimba et glock qui montent"
+   },
+   {
+    "nom": "S13",
+    "s": 51.733,
+    "image": 1552,
+    "note": "S13 : la pompe, pizz et claquoirs, malice à 120 bpm"
+   },
+   {
+    "nom": "1935",
+    "s": 56.567,
+    "image": 1697,
+    "note": "« 1935 » : cymbale, tambour, cuivres pleins (si bémol)"
+   },
+   {
+    "nom": "avance",
+    "s": 58.367,
+    "image": 1751,
+    "note": "« avance » : accord de fa majeur plein, cymbale (le triomphe)"
+   },
+   {
+    "nom": "legende",
+    "s": 59.333,
+    "image": 1780,
+    "note": "S15 : nappe de ré mineur très douce, glockenspiel frileux (la légende)"
+   },
+   {
+    "nom": "impossible",
+    "s": 62.233,
+    "image": 1867,
+    "note": "« Impossible » : la lumière revient, accord de fa majeur doux"
+   },
+   {
+    "nom": "durcir",
+    "s": 69.067,
+    "image": 2072,
+    "note": "« durcir » : notes de glockenspiel douces qui montent (le béton qui durcit encore)"
+   },
+   {
+    "nom": "S16",
+    "s": 64.867,
+    "image": 1946,
+    "note": "S16 : chaleur, cor et nappe en fa majeur, tempo lent (72 bpm), fondu à la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01",
+    "titre": "S01 : le hook",
+    "debut_s": 0.0,
+    "fin_s": 4.133,
+    "debut_image": 0,
+    "fin_image": 124,
+    "note": "pédale grave, cuivres sourds en ré mineur, enclume sur « 125 », givre sur « refroidir »"
+   },
+   {
+    "nom": "B",
+    "plan": "S02-S04",
+    "titre": "S02-S04 : épique et brûlant",
+    "debut_s": 4.133,
+    "fin_s": 20.8,
+    "debut_image": 124,
+    "fin_image": 624,
+    "note": "ostinato de basse, tambours graves, enclumes, thème des cuivres, grand coup sur « tunnels » et « dynamite »"
+   },
+   {
+    "nom": "C",
+    "plan": "S05-S07",
+    "titre": "S05-S07 : le problème",
+    "debut_s": 20.8,
+    "fin_s": 33.5,
+    "debut_image": 624,
+    "fin_image": 1005,
+    "note": "tension : pédale, battements, dissonance sur « problème », tics de chaleur, crescendo jusqu'à « 125 », claquements de fissures"
+   },
+   {
+    "nom": "D",
+    "plan": "S08-S13",
+    "titre": "S08-S13 : l'astuce",
+    "debut_s": 33.5,
+    "fin_s": 55.133,
+    "debut_image": 1005,
+    "fin_image": 1654,
+    "note": "malice : pizzicati, marimba, bois, glockenspiel de glace, pompe en rythme, pouce levé"
+   },
+   {
+    "nom": "E",
+    "plan": "S14",
+    "titre": "S14 : le triomphe",
+    "debut_s": 55.133,
+    "fin_s": 59.333,
+    "debut_image": 1654,
+    "fin_image": 1780,
+    "note": "cuivres pleins en fa majeur, tambours, cymbales, accords sur « 1935 » et « avance »"
+   },
+   {
+    "nom": "F",
+    "plan": "S15",
+    "titre": "S15 : la légende",
+    "debut_s": 59.333,
+    "fin_s": 64.867,
+    "debut_image": 1780,
+    "fin_image": 1946,
+    "note": "frisson léger : nappe sombre et glockenspiel frileux, puis la lumière revient en fa majeur sur « Impossible »"
+   },
+   {
+    "nom": "G",
+    "plan": "S16",
+    "titre": "S16 : chaleur",
+    "debut_s": 64.867,
+    "fin_s": 71.1,
+    "debut_image": 1946,
+    "fin_image": 2133,
+    "note": "cor, nappe et glockenspiel doux en fa majeur, fondu sur la fin de marque"
+   }
+  ],
+  "trous_de_silence": [],
+  "gains_section_db": {
+   "A": -5.9,
+   "B": -4.8,
+   "C": -6.8,
+   "D": -0.6,
+   "E": -6.5,
+   "F": -11.2,
+   "G": -10.5
+  },
+  "fin_musique_s": 71.1,
+  "fin_musique_image": 2133,
+  "coupe_musique_image": 2133,
+  "coupure_s": 71.1,
+  "coupure_image": 2133,
+  "stems": {
+   "percussions": "blocs/hoover/son/musique_percussions.wav",
+   "basse": "blocs/hoover/son/musique_basse.wav",
+   "melodie": "blocs/hoover/son/musique_melodie.wav",
+   "nappe": "blocs/hoover/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -30.5,
+   "basse": -26.6,
+   "melodie": -25.5,
+   "nappe": -20.6
+  },
+  "minutage": {
+   "duration": 2175,
+   "shots": {
+    "S01": [
+     0,
+     124
+    ],
+    "S02": [
+     124,
+     265
+    ],
+    "S03": [
+     265,
+     505
+    ],
+    "S04": [
+     505,
+     624
+    ],
+    "S05": [
+     624,
+     734
+    ],
+    "S06": [
+     734,
+     837
+    ],
+    "S07": [
+     837,
+     1005
+    ],
+    "S08": [
+     1005,
+     1118
+    ],
+    "S09": [
+     1118,
+     1227
+    ],
+    "S10": [
+     1227,
+     1334
+    ],
+    "S11": [
+     1334,
+     1449
+    ],
+    "S12": [
+     1449,
+     1552
+    ],
+    "S13": [
+     1552,
+     1654
+    ],
+    "S14": [
+     1654,
+     1780
+    ],
+    "S15": [
+     1780,
+     1946
+    ],
+    "S16": [
+     1946,
+     2133
+    ]
+   },
+   "voix": {
+    "L01": [
+     4,
+     113
+    ],
+    "L02": [
+     130,
+     259
+    ],
+    "L03": [
+     271,
+     499
+    ],
+    "L04": [
+     511,
+     610
+    ],
+    "L05": [
+     630,
+     728
+    ],
+    "L06": [
+     740,
+     831
+    ],
+    "L07": [
+     843,
+     993
+    ],
+    "L08": [
+     1011,
+     1112
+    ],
+    "L09": [
+     1124,
+     1221
+    ],
+    "L10": [
+     1233,
+     1316
+    ],
+    "L11": [
+     1340,
+     1443
+    ],
+    "L12": [
+     1455,
+     1546
+    ],
+    "L13": [
+     1558,
+     1644
+    ],
+    "L14": [
+     1660,
+     1766
+    ],
+    "L15": [
+     1786,
+     1930
+    ],
+    "L16": [
+     1952,
+     2088
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). Le repère `_coupe_musique` recommandé est à l'image coupe_musique_image (= début de la fin de marque) : la musique s'y éteint déjà en fondu de 0,35 s, le repère (chapitre C4 : { id: 'c4_coupe', image: FIN_MARQUE.from, son: '_coupe_musique' }) la coupe net par sécurité. Si timing.ts change : python audio/hoover_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/hoover_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (clac a-b-c, fissure a-b-c, clong a-b, pas a-b, tic a-b, whoosh a-b, pop a-b-c) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30). Les sons « caler la FIN » (compteur_grimpe*, tics_roulement*) : image = image d'arrivée - round(duree_s * 30)",
+  "coupe_musique": "repère spécial `_coupe_musique` (pas un fichier) : la musique se coupe net à son image ; recommandé = _musique.coupe_musique_image",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C2: Cue[] = [{ id: 'c2_boom', image: motDe('L04', 'dynamite') - im(sons.dynamite_detonation.repere_s.boom), son: 'dynamite_detonation' }];",
+  "regeneration": "python audio/hoover_sons.py --seulement musique   (après un changement de timing.ts)"
+ }
+}

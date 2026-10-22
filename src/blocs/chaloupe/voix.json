@@ -1,0 +1,1024 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/chaloupe/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Il y a trop de monde dans cette chaloupe. Et quelqu'un va devoir passer par-dessus bord.",
+      "affiche": "Il y a trop de monde dans cette chaloupe. Et quelqu'un va devoir passer par-dessus bord.",
+      "fichier": "blocs/chaloupe/voix/L01.wav",
+      "debut_s": 0.04,
+      "duree_s": 4.39,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.048,
+          "fin_s": 0.168
+        },
+        {
+          "mot": "y",
+          "debut_s": 0.168,
+          "fin_s": 0.288
+        },
+        {
+          "mot": "a",
+          "debut_s": 0.288,
+          "fin_s": 0.408
+        },
+        {
+          "mot": "trop",
+          "debut_s": 0.408,
+          "fin_s": 0.648
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.648,
+          "fin_s": 0.768
+        },
+        {
+          "mot": "monde",
+          "debut_s": 0.768,
+          "fin_s": 0.981
+        },
+        {
+          "mot": "dans",
+          "debut_s": 0.981,
+          "fin_s": 1.141
+        },
+        {
+          "mot": "cette",
+          "debut_s": 1.141,
+          "fin_s": 1.328
+        },
+        {
+          "mot": "chaloupe.",
+          "debut_s": 1.328,
+          "fin_s": 2.18
+        },
+        {
+          "mot": "Et",
+          "debut_s": 2.18,
+          "fin_s": 2.488
+        },
+        {
+          "mot": "quelqu'un",
+          "debut_s": 2.488,
+          "fin_s": 2.848
+        },
+        {
+          "mot": "va",
+          "debut_s": 2.848,
+          "fin_s": 2.968
+        },
+        {
+          "mot": "devoir",
+          "debut_s": 2.968,
+          "fin_s": 3.328
+        },
+        {
+          "mot": "passer",
+          "debut_s": 3.328,
+          "fin_s": 3.608
+        },
+        {
+          "mot": "par-dessus",
+          "debut_s": 3.608,
+          "fin_s": 4.008
+        },
+        {
+          "mot": "bord.",
+          "debut_s": 4.008,
+          "fin_s": 4.31
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Avril mille huit cent quarante et un. Le William Brown emmène des émigrants vers l'Amérique… et percute un iceberg.",
+      "affiche": "Avril 1841. Le William Brown emmène des émigrants vers l'Amérique… et percute un iceberg.",
+      "fichier": "blocs/chaloupe/voix/L02.wav",
+      "debut_s": 5.135,
+      "duree_s": 5.29,
+      "mots": [
+        {
+          "mot": "Avril",
+          "debut_s": 0.076,
+          "fin_s": 0.396
+        },
+        {
+          "mot": "1841.",
+          "debut_s": 0.396,
+          "fin_s": 1.665
+        },
+        {
+          "mot": "Le",
+          "debut_s": 1.665,
+          "fin_s": 1.836
+        },
+        {
+          "mot": "William",
+          "debut_s": 1.836,
+          "fin_s": 2.236
+        },
+        {
+          "mot": "Brown",
+          "debut_s": 2.236,
+          "fin_s": 2.476
+        },
+        {
+          "mot": "emmène",
+          "debut_s": 2.476,
+          "fin_s": 2.796
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.796,
+          "fin_s": 2.956
+        },
+        {
+          "mot": "émigrants",
+          "debut_s": 2.956,
+          "fin_s": 3.316
+        },
+        {
+          "mot": "vers",
+          "debut_s": 3.316,
+          "fin_s": 3.436
+        },
+        {
+          "mot": "l'Amérique…",
+          "debut_s": 3.436,
+          "fin_s": 4.185
+        },
+        {
+          "mot": "et",
+          "debut_s": 4.185,
+          "fin_s": 4.436
+        },
+        {
+          "mot": "percute",
+          "debut_s": 4.436,
+          "fin_s": 4.676
+        },
+        {
+          "mot": "un",
+          "debut_s": 4.676,
+          "fin_s": 4.796
+        },
+        {
+          "mot": "iceberg.",
+          "debut_s": 4.796,
+          "fin_s": 5.21
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Le capitaine file dans un petit canot. Quarante et une personnes s'entassent dans la chaloupe.",
+      "affiche": "Le capitaine file dans un petit canot. Quarante et une personnes s'entassent dans la chaloupe.",
+      "fichier": "blocs/chaloupe/voix/L03.wav",
+      "debut_s": 10.73,
+      "duree_s": 4.14,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.072,
+          "fin_s": 0.161
+        },
+        {
+          "mot": "capitaine",
+          "debut_s": 0.161,
+          "fin_s": 0.721
+        },
+        {
+          "mot": "file",
+          "debut_s": 0.721,
+          "fin_s": 0.921
+        },
+        {
+          "mot": "dans",
+          "debut_s": 0.921,
+          "fin_s": 1.121
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.121,
+          "fin_s": 1.281
+        },
+        {
+          "mot": "petit",
+          "debut_s": 1.281,
+          "fin_s": 1.561
+        },
+        {
+          "mot": "canot.",
+          "debut_s": 1.561,
+          "fin_s": 2.07
+        },
+        {
+          "mot": "Quarante",
+          "debut_s": 2.07,
+          "fin_s": 2.441
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.441,
+          "fin_s": 2.521
+        },
+        {
+          "mot": "une",
+          "debut_s": 2.521,
+          "fin_s": 2.641
+        },
+        {
+          "mot": "personnes",
+          "debut_s": 2.641,
+          "fin_s": 3.068
+        },
+        {
+          "mot": "s'entassent",
+          "debut_s": 3.068,
+          "fin_s": 3.468
+        },
+        {
+          "mot": "dans",
+          "debut_s": 3.468,
+          "fin_s": 3.561
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.561,
+          "fin_s": 3.681
+        },
+        {
+          "mot": "chaloupe.",
+          "debut_s": 3.681,
+          "fin_s": 4.06
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "La mer grossit. La chaloupe prend l'eau. On écope avec les mains, avec les chapeaux.",
+      "affiche": "La mer grossit. La chaloupe prend l'eau. On écope avec les mains, avec les chapeaux.",
+      "fichier": "blocs/chaloupe/voix/L04.wav",
+      "debut_s": 15.055,
+      "duree_s": 4.165,
+      "mots": [
+        {
+          "mot": "La",
+          "debut_s": 0.078,
+          "fin_s": 0.238
+        },
+        {
+          "mot": "mer",
+          "debut_s": 0.238,
+          "fin_s": 0.398
+        },
+        {
+          "mot": "grossit.",
+          "debut_s": 0.398,
+          "fin_s": 1.045
+        },
+        {
+          "mot": "La",
+          "debut_s": 1.045,
+          "fin_s": 1.198
+        },
+        {
+          "mot": "chaloupe",
+          "debut_s": 1.198,
+          "fin_s": 1.598
+        },
+        {
+          "mot": "prend",
+          "debut_s": 1.598,
+          "fin_s": 1.758
+        },
+        {
+          "mot": "l'eau.",
+          "debut_s": 1.758,
+          "fin_s": 2.15
+        },
+        {
+          "mot": "On",
+          "debut_s": 2.15,
+          "fin_s": 2.358
+        },
+        {
+          "mot": "écope",
+          "debut_s": 2.358,
+          "fin_s": 2.638
+        },
+        {
+          "mot": "avec",
+          "debut_s": 2.638,
+          "fin_s": 2.878
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.878,
+          "fin_s": 2.998
+        },
+        {
+          "mot": "mains,",
+          "debut_s": 2.998,
+          "fin_s": 3.358
+        },
+        {
+          "mot": "avec",
+          "debut_s": 3.358,
+          "fin_s": 3.598
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.598,
+          "fin_s": 3.718
+        },
+        {
+          "mot": "chapeaux.",
+          "debut_s": 3.718,
+          "fin_s": 4.085
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Alors le second donne un ordre : alléger la chaloupe. Les hommes d'abord.",
+      "affiche": "Alors le second donne un ordre : alléger la chaloupe. Les hommes d'abord.",
+      "fichier": "blocs/chaloupe/voix/L05.wav",
+      "debut_s": 19.39,
+      "duree_s": 3.89,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.063,
+          "fin_s": 0.303
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.303,
+          "fin_s": 0.463
+        },
+        {
+          "mot": "second",
+          "debut_s": 0.463,
+          "fin_s": 0.783
+        },
+        {
+          "mot": "donne",
+          "debut_s": 0.783,
+          "fin_s": 0.943
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.943,
+          "fin_s": 1.103
+        },
+        {
+          "mot": "ordre :",
+          "debut_s": 1.103,
+          "fin_s": 1.715
+        },
+        {
+          "mot": "alléger",
+          "debut_s": 1.715,
+          "fin_s": 2.143
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.143,
+          "fin_s": 2.303
+        },
+        {
+          "mot": "chaloupe.",
+          "debut_s": 2.303,
+          "fin_s": 2.975
+        },
+        {
+          "mot": "Les",
+          "debut_s": 2.975,
+          "fin_s": 3.223
+        },
+        {
+          "mot": "hommes",
+          "debut_s": 3.223,
+          "fin_s": 3.45
+        },
+        {
+          "mot": "d'abord.",
+          "debut_s": 3.45,
+          "fin_s": 3.81
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Un marin, Alexander Holmes, obéit. Un par un, il pousse des passagers dans l'eau glacée.",
+      "affiche": "Un marin, Alexander Holmes, obéit. Un par un, il pousse des passagers dans l'eau glacée.",
+      "fichier": "blocs/chaloupe/voix/L06.wav",
+      "debut_s": 23.515,
+      "duree_s": 4.895,
+      "mots": [
+        {
+          "mot": "Un",
+          "debut_s": 0.098,
+          "fin_s": 0.258
+        },
+        {
+          "mot": "marin,",
+          "debut_s": 0.258,
+          "fin_s": 0.76
+        },
+        {
+          "mot": "Alexander",
+          "debut_s": 0.76,
+          "fin_s": 1.378
+        },
+        {
+          "mot": "Holmes,",
+          "debut_s": 1.378,
+          "fin_s": 1.938
+        },
+        {
+          "mot": "obéit.",
+          "debut_s": 1.938,
+          "fin_s": 2.645
+        },
+        {
+          "mot": "Un",
+          "debut_s": 2.645,
+          "fin_s": 2.898
+        },
+        {
+          "mot": "par",
+          "debut_s": 2.898,
+          "fin_s": 3.058
+        },
+        {
+          "mot": "un,",
+          "debut_s": 3.058,
+          "fin_s": 3.458
+        },
+        {
+          "mot": "il",
+          "debut_s": 3.458,
+          "fin_s": 3.591
+        },
+        {
+          "mot": "pousse",
+          "debut_s": 3.591,
+          "fin_s": 3.778
+        },
+        {
+          "mot": "des",
+          "debut_s": 3.778,
+          "fin_s": 3.978
+        },
+        {
+          "mot": "passagers",
+          "debut_s": 3.978,
+          "fin_s": 4.285
+        },
+        {
+          "mot": "dans",
+          "debut_s": 4.285,
+          "fin_s": 4.378
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 4.378,
+          "fin_s": 4.538
+        },
+        {
+          "mot": "glacée.",
+          "debut_s": 4.538,
+          "fin_s": 4.815
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "L'un d'eux, Frank, supplie : juste jusqu'au matin. Ses deux sœurs le suivent dans la mer.",
+      "affiche": "L'un d'eux, Frank, supplie : juste jusqu'au matin. Ses deux sœurs le suivent dans la mer.",
+      "fichier": "blocs/chaloupe/voix/L07.wav",
+      "debut_s": 28.7,
+      "duree_s": 4.72,
+      "mots": [
+        {
+          "mot": "L'un",
+          "debut_s": 0.113,
+          "fin_s": 0.273
+        },
+        {
+          "mot": "d'eux,",
+          "debut_s": 0.273,
+          "fin_s": 1.046
+        },
+        {
+          "mot": "Frank,",
+          "debut_s": 1.046,
+          "fin_s": 1.313
+        },
+        {
+          "mot": "supplie :",
+          "debut_s": 1.313,
+          "fin_s": 1.915
+        },
+        {
+          "mot": "juste",
+          "debut_s": 1.915,
+          "fin_s": 2.433
+        },
+        {
+          "mot": "jusqu'au",
+          "debut_s": 2.433,
+          "fin_s": 2.793
+        },
+        {
+          "mot": "matin.",
+          "debut_s": 2.793,
+          "fin_s": 3.3
+        },
+        {
+          "mot": "Ses",
+          "debut_s": 3.3,
+          "fin_s": 3.513
+        },
+        {
+          "mot": "deux",
+          "debut_s": 3.513,
+          "fin_s": 3.713
+        },
+        {
+          "mot": "sœurs",
+          "debut_s": 3.713,
+          "fin_s": 3.953
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.953,
+          "fin_s": 4.073
+        },
+        {
+          "mot": "suivent",
+          "debut_s": 4.073,
+          "fin_s": 4.3
+        },
+        {
+          "mot": "dans",
+          "debut_s": 4.3,
+          "fin_s": 4.433
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.433,
+          "fin_s": 4.54
+        },
+        {
+          "mot": "mer.",
+          "debut_s": 4.54,
+          "fin_s": 4.64
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Au moins quatorze passagers passent ainsi par-dessus bord.",
+      "affiche": "Au moins 14 passagers passent ainsi par-dessus bord.",
+      "fichier": "blocs/chaloupe/voix/L08.wav",
+      "debut_s": 33.755,
+      "duree_s": 2.53,
+      "mots": [
+        {
+          "mot": "Au",
+          "debut_s": 0.151,
+          "fin_s": 0.218
+        },
+        {
+          "mot": "moins",
+          "debut_s": 0.218,
+          "fin_s": 0.458
+        },
+        {
+          "mot": "14",
+          "debut_s": 0.458,
+          "fin_s": 0.898
+        },
+        {
+          "mot": "passagers",
+          "debut_s": 0.898,
+          "fin_s": 1.458
+        },
+        {
+          "mot": "passent",
+          "debut_s": 1.458,
+          "fin_s": 1.738
+        },
+        {
+          "mot": "ainsi",
+          "debut_s": 1.738,
+          "fin_s": 1.938
+        },
+        {
+          "mot": "par-dessus",
+          "debut_s": 1.938,
+          "fin_s": 2.338
+        },
+        {
+          "mot": "bord.",
+          "debut_s": 2.338,
+          "fin_s": 2.45
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Et au petit matin… un navire apparaît à l'horizon. Tous ceux qui restent sont sauvés.",
+      "affiche": "Et au petit matin… un navire apparaît à l'horizon. Tous ceux qui restent sont sauvés.",
+      "fichier": "blocs/chaloupe/voix/L09.wav",
+      "debut_s": 36.68,
+      "duree_s": 4.32,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.35,
+          "fin_s": 0.417
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.417,
+          "fin_s": 0.497
+        },
+        {
+          "mot": "petit",
+          "debut_s": 0.497,
+          "fin_s": 0.617
+        },
+        {
+          "mot": "matin…",
+          "debut_s": 0.617,
+          "fin_s": 1.28
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.28,
+          "fin_s": 1.537
+        },
+        {
+          "mot": "navire",
+          "debut_s": 1.537,
+          "fin_s": 1.817
+        },
+        {
+          "mot": "apparaît",
+          "debut_s": 1.817,
+          "fin_s": 2.164
+        },
+        {
+          "mot": "à",
+          "debut_s": 2.164,
+          "fin_s": 2.217
+        },
+        {
+          "mot": "l'horizon.",
+          "debut_s": 2.217,
+          "fin_s": 2.93
+        },
+        {
+          "mot": "Tous",
+          "debut_s": 2.93,
+          "fin_s": 3.137
+        },
+        {
+          "mot": "ceux",
+          "debut_s": 3.137,
+          "fin_s": 3.337
+        },
+        {
+          "mot": "qui",
+          "debut_s": 3.337,
+          "fin_s": 3.537
+        },
+        {
+          "mot": "restent",
+          "debut_s": 3.537,
+          "fin_s": 3.857
+        },
+        {
+          "mot": "sont",
+          "debut_s": 3.857,
+          "fin_s": 4.057
+        },
+        {
+          "mot": "sauvés.",
+          "debut_s": 4.057,
+          "fin_s": 4.24
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Quelques heures de plus… et personne n'aurait eu à sauter.",
+      "affiche": "Quelques heures de plus… et personne n'aurait eu à sauter.",
+      "fichier": "blocs/chaloupe/voix/L10.wav",
+      "debut_s": 41.26,
+      "duree_s": 2.75,
+      "mots": [
+        {
+          "mot": "Quelques",
+          "debut_s": 0.114,
+          "fin_s": 0.399
+        },
+        {
+          "mot": "heures",
+          "debut_s": 0.399,
+          "fin_s": 0.559
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.559,
+          "fin_s": 0.679
+        },
+        {
+          "mot": "plus…",
+          "debut_s": 0.679,
+          "fin_s": 1.38
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.38,
+          "fin_s": 1.719
+        },
+        {
+          "mot": "personne",
+          "debut_s": 1.719,
+          "fin_s": 1.999
+        },
+        {
+          "mot": "n'aurait",
+          "debut_s": 1.999,
+          "fin_s": 2.239
+        },
+        {
+          "mot": "eu",
+          "debut_s": 2.239,
+          "fin_s": 2.439
+        },
+        {
+          "mot": "à",
+          "debut_s": 2.439,
+          "fin_s": 2.492
+        },
+        {
+          "mot": "sauter.",
+          "debut_s": 2.492,
+          "fin_s": 2.67
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "À Philadelphie, les rescapés réclament justice. Holmes est le seul marin qu'on retrouve. Le seul jugé.",
+      "affiche": "À Philadelphie, les rescapés réclament justice. Holmes est le seul marin qu'on retrouve. Le seul jugé.",
+      "fichier": "blocs/chaloupe/voix/L11.wav",
+      "debut_s": 44.325,
+      "duree_s": 5.405,
+      "mots": [
+        {
+          "mot": "À",
+          "debut_s": 0.134,
+          "fin_s": 0.174
+        },
+        {
+          "mot": "Philadelphie,",
+          "debut_s": 0.174,
+          "fin_s": 0.947
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.947,
+          "fin_s": 1.054
+        },
+        {
+          "mot": "rescapés",
+          "debut_s": 1.054,
+          "fin_s": 1.534
+        },
+        {
+          "mot": "réclament",
+          "debut_s": 1.534,
+          "fin_s": 1.854
+        },
+        {
+          "mot": "justice.",
+          "debut_s": 1.854,
+          "fin_s": 2.555
+        },
+        {
+          "mot": "Holmes",
+          "debut_s": 2.555,
+          "fin_s": 3.014
+        },
+        {
+          "mot": "est",
+          "debut_s": 3.014,
+          "fin_s": 3.174
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.174,
+          "fin_s": 3.334
+        },
+        {
+          "mot": "seul",
+          "debut_s": 3.334,
+          "fin_s": 3.534
+        },
+        {
+          "mot": "marin",
+          "debut_s": 3.534,
+          "fin_s": 3.801
+        },
+        {
+          "mot": "qu'on",
+          "debut_s": 3.801,
+          "fin_s": 3.934
+        },
+        {
+          "mot": "retrouve.",
+          "debut_s": 3.934,
+          "fin_s": 4.52
+        },
+        {
+          "mot": "Le",
+          "debut_s": 4.52,
+          "fin_s": 4.854
+        },
+        {
+          "mot": "seul",
+          "debut_s": 4.854,
+          "fin_s": 5.174
+        },
+        {
+          "mot": "jugé.",
+          "debut_s": 5.174,
+          "fin_s": 5.325
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Verdict : six mois de prison. Le juge ajoute qu'il aurait fallu… tirer au sort.",
+      "affiche": "Verdict : 6 mois de prison. Le juge ajoute qu'il aurait fallu… tirer au sort.",
+      "fichier": "blocs/chaloupe/voix/L12.wav",
+      "debut_s": 49.87,
+      "duree_s": 4.23,
+      "mots": [
+        {
+          "mot": "Verdict :",
+          "debut_s": 0.149,
+          "fin_s": 0.77
+        },
+        {
+          "mot": "6",
+          "debut_s": 0.77,
+          "fin_s": 1.069
+        },
+        {
+          "mot": "mois",
+          "debut_s": 1.069,
+          "fin_s": 1.229
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.229,
+          "fin_s": 1.309
+        },
+        {
+          "mot": "prison.",
+          "debut_s": 1.309,
+          "fin_s": 1.84
+        },
+        {
+          "mot": "Le",
+          "debut_s": 1.84,
+          "fin_s": 2.109
+        },
+        {
+          "mot": "juge",
+          "debut_s": 2.109,
+          "fin_s": 2.309
+        },
+        {
+          "mot": "ajoute",
+          "debut_s": 2.309,
+          "fin_s": 2.589
+        },
+        {
+          "mot": "qu'il",
+          "debut_s": 2.589,
+          "fin_s": 2.749
+        },
+        {
+          "mot": "aurait",
+          "debut_s": 2.749,
+          "fin_s": 3.069
+        },
+        {
+          "mot": "fallu…",
+          "debut_s": 3.069,
+          "fin_s": 3.495
+        },
+        {
+          "mot": "tirer",
+          "debut_s": 3.495,
+          "fin_s": 3.869
+        },
+        {
+          "mot": "au",
+          "debut_s": 3.869,
+          "fin_s": 3.989
+        },
+        {
+          "mot": "sort.",
+          "debut_s": 3.989,
+          "fin_s": 4.15
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "texte": "Alors, Alexander Holmes : il a sauvé la chaloupe… ou c'est un meurtrier ?",
+      "affiche": "Alors, Alexander Holmes : il a sauvé la chaloupe… ou c'est un meurtrier ?",
+      "fichier": "blocs/chaloupe/voix/L13.wav",
+      "debut_s": 54.4,
+      "duree_s": 3.81,
+      "mots": [
+        {
+          "mot": "Alors,",
+          "debut_s": 0.213,
+          "fin_s": 0.666
+        },
+        {
+          "mot": "Alexander",
+          "debut_s": 0.666,
+          "fin_s": 1.226
+        },
+        {
+          "mot": "Holmes :",
+          "debut_s": 1.226,
+          "fin_s": 1.74
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.74,
+          "fin_s": 1.946
+        },
+        {
+          "mot": "a",
+          "debut_s": 1.946,
+          "fin_s": 2.053
+        },
+        {
+          "mot": "sauvé",
+          "debut_s": 2.053,
+          "fin_s": 2.266
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.266,
+          "fin_s": 2.426
+        },
+        {
+          "mot": "chaloupe…",
+          "debut_s": 2.426,
+          "fin_s": 2.885
+        },
+        {
+          "mot": "ou",
+          "debut_s": 2.885,
+          "fin_s": 3.066
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 3.066,
+          "fin_s": 3.226
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.226,
+          "fin_s": 3.359
+        },
+        {
+          "mot": "meurtrier ?",
+          "debut_s": 3.359,
+          "fin_s": 3.73
+        }
+      ]
+    }
+  ]
+}

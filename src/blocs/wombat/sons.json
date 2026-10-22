@@ -1,0 +1,1261 @@
+{
+ "pop_a": {
+  "fichier": "blocs/wombat/son/pop_a.wav",
+  "duree_s": 0.7,
+  "description": "LEITMOTIV « POP », prise a (ré5) : la bulle élastique du cube qui apparaît, un « bloup » boisé rond avec un petit rebond. Alterner a / b / c / d (de plus en plus haut).",
+  "plans": "S01 4e cube sur « cubes. » ; S03 chaque pile ; S09 le cube sort ; S11 le dernier cube",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -12.4,
+  "lufs_i": -18.2,
+  "crete_vraie_dbfs": -2.0,
+  "repere_s": {
+   "pop": 0.009
+  },
+  "gain_db_conseille": -0.6
+ },
+ "pop_b": {
+  "fichier": "blocs/wombat/son/pop_b.wav",
+  "duree_s": 0.7,
+  "description": "LEITMOTIV « POP », prise b (mi5).",
+  "plans": "S01-S03, S11 (alterner)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -12.4,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -1.3,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -0.6
+ },
+ "pop_c": {
+  "fichier": "blocs/wombat/son/pop_c.wav",
+  "duree_s": 0.7,
+  "description": "LEITMOTIV « POP », prise c (sol5).",
+  "plans": "S02, S03, S11 (alterner)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -12.4,
+  "lufs_i": -18.0,
+  "crete_vraie_dbfs": -2.1,
+  "repere_s": {
+   "pop": 0.007
+  },
+  "gain_db_conseille": -0.6
+ },
+ "pop_d": {
+  "fichier": "blocs/wombat/son/pop_d.wav",
+  "duree_s": 0.7,
+  "description": "LEITMOTIV « POP », prise d (la5), la plus aiguë et la plus guillerette.",
+  "plans": "S02, S03, S09 cube fini, S11 (alterner)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -12.4,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -0.6
+ },
+ "pop_rafale": {
+  "fichier": "blocs/wombat/son/pop_rafale.wav",
+  "duree_s": 2.3,
+  "description": "Rafale de 15 pops de plus en plus serrés (pentatonique de sol, gauche/droite) : le sentier se couvre de cubes. 2,3 s.",
+  "plans": "S02 recul sur le sentier couvert de cubes (caler le début sur le début du recul) ; S11 recul sur le sentier",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.9,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pops": [
+    0.05,
+    0.213,
+    0.364,
+    0.503,
+    0.64,
+    0.767,
+    0.887,
+    1.004,
+    1.106,
+    1.198,
+    1.293,
+    1.388,
+    1.476,
+    1.561,
+    1.636
+   ],
+   "dernier": 1.636
+  },
+  "gain_db_conseille": 0.0
+ },
+ "pas_feutres": {
+  "fichier": "blocs/wombat/son/pas_feutres.wav",
+  "duree_s": 2.5,
+  "description": "Wombat qui marche dans l'herbe sèche : six pas feutrés de 0,43 s, balancement gauche/droite (2,5 s).",
+  "plans": "S03 en début de plan ; S04 second wombat qui arrive (très bas) ; S11",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.3,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pas": [
+    0.0,
+    0.42,
+    0.86,
+    1.27,
+    1.72,
+    2.1
+   ],
+   "foulee": 0.43
+  },
+  "gain_db_conseille": -5.7
+ },
+ "trottine_wombat": {
+  "fichier": "blocs/wombat/son/trottine_wombat.wav",
+  "duree_s": 1.95,
+  "description": "Wombat qui trottine en se dandinant : huit petits pas toutes les 0,21 s, un lourd puis un léger (1,95 s).",
+  "plans": "S03 « Il les pose » (le long du sentier), S11",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.3,
+  "lufs_i": -16.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pas": [
+    0.0,
+    0.21,
+    0.42,
+    0.63,
+    0.84,
+    1.05,
+    1.26,
+    1.47
+   ],
+   "foulee": 0.42
+  },
+  "gain_db_conseille": -6.7
+ },
+ "machonne_herbe": {
+  "fichier": "blocs/wombat/son/machonne_herbe.wav",
+  "duree_s": 2.55,
+  "description": "Mâchonnement d'herbe sèche : un brin arraché puis sept coups de mâchoire croustillants (2,55 s). Sec, jamais mouillé.",
+  "plans": "S01 début (il mâchonne), S05 si le wombat grignote",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.9,
+  "lufs_i": -17.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "croc": [
+    0.2,
+    0.5,
+    0.8,
+    1.1,
+    1.55,
+    1.85,
+    2.15
+   ]
+  },
+  "gain_db_conseille": -5.1
+ },
+ "grognement_content": {
+  "fichier": "blocs/wombat/son/grognement_content.wav",
+  "duree_s": 0.85,
+  "description": "Petit grognement content : deux « hm » ronds qui montent (0,85 s), très doux.",
+  "plans": "S01 regard caméra, S03 satisfait après un pop, S11",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -11.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "hm1": 0.0,
+   "hm2": 0.32
+  },
+  "gain_db_conseille": -9.5
+ },
+ "reniflement": {
+  "fichier": "blocs/wombat/son/reniflement.wav",
+  "duree_s": 1.3,
+  "description": "Reniflements secs : trois coups d'air rapides, un long, une petite expiration (1,3 s).",
+  "plans": "S04 le second wombat renifle le cube",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "reniflements": [
+    0.0,
+    0.16,
+    0.32,
+    0.62
+   ]
+  },
+  "gain_db_conseille": -8.0
+ },
+ "baillement": {
+  "fichier": "blocs/wombat/son/baillement.wav",
+  "duree_s": 2.4,
+  "description": "Bâillement mignon : inspiration qui monte, petit couinement au sommet (1,03 s), longue expiration chantante (2,4 s).",
+  "plans": "S11 « il bâille » avant de rentrer",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.0,
+  "lufs_i": -12.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.03
+  },
+  "gain_db_conseille": -10.0
+ },
+ "rentre_terrier": {
+  "fichier": "blocs/wombat/son/rentre_terrier.wav",
+  "duree_s": 1.6,
+  "description": "Le wombat rentre au terrier : quatre pas qui s'étouffent, grattement de terre, dernier appui sourd (1,6 s).",
+  "plans": "S11 fin de plan",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.9,
+  "lufs_i": -16.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "disparu": 1.2
+  },
+  "gain_db_conseille": -7.1
+ },
+ "ambiance_crepuscule": {
+  "fichier": "blocs/wombat/son/ambiance_crepuscule.wav",
+  "duree_s": 16.0,
+  "description": "Bush au crépuscule, boucle de 16 s : grillons rapides, deux oiseaux lointains, brise. Très bas.",
+  "plans": "S01-S02 (fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.2,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.6
+ },
+ "ambiance_nuit": {
+  "fichier": "blocs/wombat/son/ambiance_nuit.wav",
+  "duree_s": 16.0,
+  "description": "Nuit de lune, boucle de 16 s : grillons lents, chouette lointaine (3,0 s et 10,5 s), brise.",
+  "plans": "S03-S04 (fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.2,
+  "lufs_i": -18.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.4
+ },
+ "ambiance_aube": {
+  "fichier": "blocs/wombat/son/ambiance_aube.wav",
+  "duree_s": 16.0,
+  "description": "Aube dans le bush, boucle de 16 s : chœur d'oiseaux, brise douce, plus de grillons.",
+  "plans": "S11 (fond jusqu'à la fin de marque, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -6.6,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.8
+ },
+ "rafale_vent": {
+  "fichier": "blocs/wombat/son/rafale_vent.wav",
+  "duree_s": 2.8,
+  "description": "Rafale de vent sur la pierre : monte vite, retombe, sifflement léger (2,8 s).",
+  "plans": "S04 « même quand le vent souffle » côté cube",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.5,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 0.9
+  },
+  "gain_db_conseille": -10.5
+ },
+ "boulette_roule": {
+  "fichier": "blocs/wombat/son/boulette_roule.wav",
+  "duree_s": 2.6,
+  "description": "La boulette roule sur la pierre en accélérant (0,0-1,45 s), « tic » au bord (1,45 s), tombe dans l'herbe à 1,62 s, petit rebond à 1,8 s (2,6 s).",
+  "plans": "S04 moitié gauche (la boulette) : caler 1,45 s sur le bord de la pierre",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.2,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "bord": 1.45,
+   "herbe": 1.62,
+   "rebond": 1.8
+  },
+  "gain_db_conseille": -5.8
+ },
+ "pate_tuyau": {
+  "fichier": "blocs/wombat/son/pate_tuyau.wav",
+  "duree_s": 1.6,
+  "description": "La pâte sort du tuyau : glissement rond, doux et neutre, « plop » mat quand elle se détache à 1,38 s (1,6 s).",
+  "plans": "S05 la pâte ronde sort du tuyau ; S09 le cube sort",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.1,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "detache": 1.38
+  },
+  "gain_db_conseille": -7.9
+ },
+ "craie_tableau": {
+  "fichier": "blocs/wombat/son/craie_tableau.wav",
+  "duree_s": 2.1,
+  "description": "Craie sur un tableau : un trait courbe (rond, 0,02-0,57 s), trois traits droits (0,7 / 1,1 / 1,45 s), tap final (2,1 s). Doux, sans crissement.",
+  "plans": "S05 Mondo dessine un rond puis un carré ; S06 le schéma naïf",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.4,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "rond": 0.02,
+   "traits": [
+    0.7,
+    1.1,
+    1.45
+   ],
+   "fin": 1.76
+  },
+  "gain_db_conseille": -10.6
+ },
+ "craie_court": {
+  "fichier": "blocs/wombat/son/craie_court.wav",
+  "duree_s": 0.6,
+  "description": "Un seul trait de craie avec son tap (0,6 s).",
+  "plans": "S06 souligné / mention « SORTIE CARRÉE ? »",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.3,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "trait": 0.03
+  },
+  "gain_db_conseille": -10.7
+ },
+ "tampon_rate": {
+  "fichier": "blocs/wombat/son/tampon_rate.wav",
+  "duree_s": 0.7,
+  "description": "Le tampon rouge « RATÉ » claque : coup sourd de caoutchouc, claque, rebond du manche (0,7 s). Impact à 0,0 s.",
+  "plans": "S06 sur « Raté : »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.8,
+  "lufs_i": -20.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.2
+ },
+ "wah_wah_deception": {
+  "fichier": "blocs/wombat/son/wah_wah_deception.wav",
+  "duree_s": 2.1,
+  "description": "OPTIONNEL, séparé du tampon : « wah-wah-wah-waaah » de trompette bouchée qui descend (2,1 s). Notes à 0,0 / 0,4 / 0,8 / 1,2 s.",
+  "plans": "S06 après le tampon, quand le carré devient rond / le wombat est gêné (très bas)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -10.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "notes": [
+    0.0,
+    0.4,
+    0.8,
+    1.2
+   ]
+  },
+  "gain_db_conseille": -14.5
+ },
+ "tube_allume": {
+  "fichier": "blocs/wombat/son/tube_allume.wav",
+  "duree_s": 3.9,
+  "description": "Le tube s'allume de la bouche à la queue : 11 notes de marimba + glock qui montent (sol majeur, gauche -> droite), halo qui monte ; dernière note à 2,8 s (3,9 s).",
+  "plans": "S07 l'allumage du serpentin : CALER 2,8 s sur l'instant où la queue s'allume",
+  "categorie": "habillage",
+  "lufs_m_max": -10.3,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "derniere_note": 2.8
+  },
+  "gain_db_conseille": -12.7
+ },
+ "ligne_mesure": {
+  "fichier": "blocs/wombat/son/ligne_mesure.wav",
+  "duree_s": 2.1,
+  "description": "La ligne de mesure se déroule : cliquetis de mètre ruban à 26 par seconde, arrêt sur un « tink » à 1,5 s (2,1 s).",
+  "plans": "S07 « 10 MÈTRES » : caler 1,5 s sur l'arrivée de la ligne au bout",
+  "categorie": "habillage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arret": 1.5
+  },
+  "gain_db_conseille": -14.9
+ },
+ "squish_a": {
+  "fichier": "blocs/wombat/son/squish_a.wav",
+  "duree_s": 0.5,
+  "description": "Pression élastique des contractions, prise a : « squish » de caoutchouc propre. Pression maximale au repère.",
+  "plans": "S09 chaque contraction (alterner a / b / c) ; S08 le curseur qui enfonce la zone souple",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pression": 0.015
+  },
+  "gain_db_conseille": -10.9
+ },
+ "squish_b": {
+  "fichier": "blocs/wombat/son/squish_b.wav",
+  "duree_s": 0.5,
+  "description": "Pression élastique, prise b (un peu plus aiguë).",
+  "plans": "S09, S08",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -13.8,
+  "crete_vraie_dbfs": -1.9,
+  "repere_s": {
+   "pression": 0.013
+  },
+  "gain_db_conseille": -10.9
+ },
+ "squish_c": {
+  "fichier": "blocs/wombat/son/squish_c.wav",
+  "duree_s": 0.5,
+  "description": "Pression élastique, prise c (un peu plus grave).",
+  "plans": "S09, S08",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pression": 0.018
+  },
+  "gain_db_conseille": -11.0
+ },
+ "clic_coin_a": {
+  "fichier": "blocs/wombat/son/clic_coin_a.wav",
+  "duree_s": 0.22,
+  "description": "Un coin se forme : « clic » net et sec (0,22 s).",
+  "plans": "S09 chaque coin qui se dessine (« CONTRACTION → COIN »)",
+  "categorie": "habillage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -3.7,
+  "repere_s": {
+   "clic": 0.002
+  },
+  "gain_db_conseille": -5.1
+ },
+ "clic_coin_b": {
+  "fichier": "blocs/wombat/son/clic_coin_b.wav",
+  "duree_s": 0.22,
+  "description": "Un coin se forme, prise b (un rien plus clair).",
+  "plans": "S09 (alterner a / b)",
+  "categorie": "habillage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clic": 0.001
+  },
+  "gain_db_conseille": -5.1
+ },
+ "applaudissements": {
+  "fichier": "blocs/wombat/son/applaudissements.wav",
+  "duree_s": 5.4,
+  "description": "Applaudissements d'une petite salle (14 personnes) : démarrent en 0,5 s, tiennent jusqu'à ~3,3 s, s'éteignent (5,4 s).",
+  "plans": "S10 la chercheuse reçoit le trophée, le wombat applaudit",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.8,
+  "lufs_i": -15.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "plein": 0.6,
+   "extinction": 3.3
+  },
+  "gain_db_conseille": -7.2
+ },
+ "flash_appareil_a": {
+  "fichier": "blocs/wombat/son/flash_appareil_a.wav",
+  "duree_s": 1.3,
+  "description": "Flash d'appareil photo ancien AVEC charge : sifflement de condensateur qui monte (0-0,55 s), déclic et éclat à 0,562 s (1,3 s).",
+  "plans": "S10 flash qui remet le trophée (caler 0,56 s sur l'éclat)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.8,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "flash": 0.562
+  },
+  "gain_db_conseille": -8.2
+ },
+ "flash_appareil_b": {
+  "fichier": "blocs/wombat/son/flash_appareil_b.wav",
+  "duree_s": 0.8,
+  "description": "Flash d'appareil photo ancien SANS charge : déclic et éclat à 0,0 s (0,8 s). Pour les flashs répétés.",
+  "plans": "S10 flashs en rafale (poser b plusieurs fois, décalés)",
+  "categorie": "habillage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -17.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "flash": 0.012
+  },
+  "gain_db_conseille": -10.5
+ },
+ "confettis": {
+  "fichier": "blocs/wombat/son/confettis.wav",
+  "duree_s": 2.6,
+  "description": "Canon à confettis : « fouf » d'air + pop joyeux à 0,012 s, pluie de papier qui voltige (2,6 s).",
+  "plans": "S10 confettis en blocs",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.4,
+  "lufs_i": -19.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.012
+  },
+  "gain_db_conseille": -7.6
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/wombat/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b.",
+  "plans": "S02 compteur de cubes",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/wombat/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a.",
+  "plans": "S02",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement": {
+  "fichier": "blocs/wombat/son/tics_roulement.wav",
+  "duree_s": 2.0,
+  "description": "Le compteur déroule : tics de plus en plus serrés (14 -> 30/s) qui finissent NET au bout du fichier (2,0 s) : caler la FIN sur le ding_compteur.",
+  "plans": "S02 compteur jusqu'à « 100 » (caler la fin sur le ding)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.0
+  },
+  "gain_db_conseille": -2.6
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/wombat/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE : caler la FIN sur le ding_compteur.",
+  "plans": "S02 (si le compteur monte en une seconde)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "ding_compteur": {
+  "fichier": "blocs/wombat/son/ding_compteur.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » final du compteur : sol6 + sa quinte, 2,4 s. Frappe à 0,0 s.",
+  "plans": "S02 « ≈ 100 PAR JOUR »",
+  "categorie": "habillage",
+  "lufs_m_max": -3.4,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.6
+ },
+ "ding_trophee": {
+  "fichier": "blocs/wombat/son/ding_trophee.wav",
+  "duree_s": 2.2,
+  "description": "« Ding » du trophée : deux cloches qui montent, éclat de fête (2,2 s). Premier à 0,0 s, plein à 0,12 s.",
+  "plans": "S10 le trophée est remis",
+  "categorie": "habillage",
+  "lufs_m_max": -6.6,
+  "lufs_i": -10.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.12
+  },
+  "gain_db_conseille": -16.4
+ },
+ "question_claque": {
+  "fichier": "blocs/wombat/son/question_claque.wav",
+  "duree_s": 1.6,
+  "description": "Le grand « ? » qui claque : tok de bois, « boing » qui monte, trois notes de marimba en suspens (1,6 s). Impact à 0,0 s.",
+  "plans": "S05 le « ? » au-dessus du tuyau",
+  "categorie": "habillage",
+  "lufs_m_max": -7.7,
+  "lufs_i": -10.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -15.3
+ },
+ "brillance_vitrine": {
+  "fichier": "blocs/wombat/son/brillance_vitrine.wav",
+  "duree_s": 1.8,
+  "description": "Le cube brille dans sa vitrine : cinq notes de glockenspiel qui montent et se perdent (1,8 s).",
+  "plans": "S02 début (cube qui tourne, règle « 2 CM »)",
+  "categorie": "habillage",
+  "lufs_m_max": -5.8,
+  "lufs_i": -8.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -17.2
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/wombat/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe, 1er : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue).",
+  "plans": "Coupes S01->S02 (le recul est un whoosh_recul), S03->S04, S05->S06...",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/wombat/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, 2e : un rien plus long et plus aigu (0,42 s + queue).",
+  "plans": "Coupes S07->S08, S09->S10, S10->S11",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/wombat/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s.",
+  "plans": "S02 recul sur le sentier ; S11 grand recul sur le sentier jalonné",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "musique": {
+  "fichier": "blocs/wombat/son/musique.wav",
+  "duree_s": 42.067,
+  "description": "Musique de toute la vidéo, composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et la fin.",
+  "plans": "S01 à S11 (éteinte avant la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -20.4,
+  "lra_lu": 6.6,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -11.1,
+  "gain_db_conseille": -3.6,
+  "sonie_par_section_lufs": {
+   "A": -20.5,
+   "B": -20.0,
+   "C": -21.1,
+   "D": -19.7,
+   "E": -21.1,
+   "F": -21.0
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/wombat/son/musique_percussions.wav",
+  "duree_s": 42.067,
+  "description": "Piste séparée de la musique : caisse claire discrète, grosse caisse, woodblock, tek, cymbale douce, souffles de montée. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -28.7,
+  "lufs_m_max": -19.9
+ },
+ "musique_basse": {
+  "fichier": "blocs/wombat/son/musique_basse.wav",
+  "duree_s": 42.067,
+  "description": "Piste séparée de la musique : basson malicieux et basse ronde. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -25.7,
+  "lufs_m_max": -18.1
+ },
+ "musique_melodie": {
+  "fichier": "blocs/wombat/son/musique_melodie.wav",
+  "duree_s": 42.067,
+  "description": "Piste séparée de la musique : pizzicati, marimba, clarinette, cor doux, harpe, glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -22.0,
+  "lufs_m_max": -11.8
+ },
+ "musique_nappe": {
+  "fichier": "blocs/wombat/son/musique_nappe.wav",
+  "duree_s": 42.067,
+  "description": "Piste séparée de la musique : cordes tenues (S05, S10, S11). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -23.6,
+  "lufs_m_max": -20.4
+ },
+ "_musique": {
+  "fichier": "blocs/wombat/son/musique.wav",
+  "duree_s": 42.067,
+  "premier_temps_s": 0.0,
+  "tonalite": "sol majeur (espiègle), mi mineur / suspendu pour la nuit et l'énigme",
+  "temps_forts_s": [
+   3.64,
+   6.7,
+   8.74,
+   13.533,
+   13.733,
+   17.7,
+   20.333,
+   21.333,
+   24.133,
+   27.233,
+   27.967,
+   29.348,
+   29.815,
+   30.715,
+   31.115,
+   33.967,
+   35.3,
+   36.033,
+   36.867,
+   39.3
+  ],
+  "temps_forts": [
+   {
+    "nom": "pop_cube",
+    "s": 3.64,
+    "image": 109,
+    "note": "4e cube (marimba + pizzicati + « oh ! » de clarinette) — source : repère pop_* de CUES_C1 + décalage du fichier"
+   },
+   {
+    "nom": "compteur100",
+    "s": 6.7,
+    "image": 201,
+    "note": "« ≈ 100 PAR JOUR » (accord plein, grosse caisse douce) — source : repère ding_compteur de CUES_C1"
+   },
+   {
+    "nom": "pop_S03_1",
+    "s": 8.74,
+    "image": 262,
+    "note": "pile de cubes sur une souche / une pierre : clin d'œil de marimba"
+   },
+   {
+    "nom": "boulette_roule",
+    "s": 13.533,
+    "image": 406,
+    "note": "« roule » : la boulette dégringole (marimba descendant)"
+   },
+   {
+    "nom": "cube_ne_roule_pas",
+    "s": 13.733,
+    "image": 412,
+    "note": "« pas. » : le cube reste (bois sec + pizzicato)"
+   },
+   {
+    "nom": "rond_question",
+    "s": 17.7,
+    "image": 531,
+    "note": "« rond ? » : la clarinette monte et reste en suspens"
+   },
+   {
+    "nom": "rate",
+    "s": 20.333,
+    "image": 610,
+    "note": "« Raté » : la musique se tait avant le tampon — source : repère tampon_rate de CUES_C3"
+   },
+   {
+    "nom": "wah_wah",
+    "s": 21.333,
+    "image": 640,
+    "note": "« ronde. » : le basson retombe (wah-wah)"
+   },
+   {
+    "nom": "dix_metres",
+    "s": 24.133,
+    "image": 724,
+    "note": "« 10 » : course de marimba, étincelle"
+   },
+   {
+    "nom": "dur",
+    "s": 27.233,
+    "image": 817,
+    "note": "« dures » : bois grave + basson (ferme)"
+   },
+   {
+    "nom": "souple",
+    "s": 27.967,
+    "image": 839,
+    "note": "« souples » : pizzicato aigu (léger)"
+   },
+   {
+    "nom": "pression_1",
+    "s": 29.348,
+    "image": 880,
+    "note": "une contraction = un temps fort (tek + bois + basson + marimba qui monte)"
+   },
+   {
+    "nom": "pression_2",
+    "s": 29.815,
+    "image": 894,
+    "note": "une contraction = un temps fort (tek + bois + basson + marimba qui monte)"
+   },
+   {
+    "nom": "pression_3",
+    "s": 30.715,
+    "image": 921,
+    "note": "une contraction = un temps fort (tek + bois + basson + marimba qui monte)"
+   },
+   {
+    "nom": "pression_4",
+    "s": 31.115,
+    "image": 933,
+    "note": "une contraction = un temps fort (tek + bois + basson + marimba qui monte)"
+   },
+   {
+    "nom": "prix",
+    "s": 33.967,
+    "image": 1019,
+    "note": "« prix » : petite fanfare (cor, clarinette, caisse claire, cymbale)"
+   },
+   {
+    "nom": "rire",
+    "s": 35.3,
+    "image": 1059,
+    "note": "« rire » : ha-ha-ha de marimba"
+   },
+   {
+    "nom": "refl",
+    "s": 36.033,
+    "image": 1081,
+    "note": "« réfléchir » : clarinette pensive qui descend"
+   },
+   {
+    "nom": "aube",
+    "s": 36.867,
+    "image": 1106,
+    "note": "l'aube : cordes douces, harpe, clarinette tendre"
+   },
+   {
+    "nom": "final",
+    "s": 39.3,
+    "image": 1179,
+    "note": "« blocs. » : accord final de sol, étincelle ; il s'éteint avant la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "titre": "l'accroche (S01-S02)",
+    "debut_s": 0.0,
+    "fin_s": 7.733,
+    "debut_image": 0,
+    "fin_image": 232,
+    "pas_s": [
+     0.52,
+     0.51,
+     0.517
+    ],
+    "note": "pizzicati malicieux, 4e cube (marimba + clarinette), vitrine de glockenspiel, montée vers « 100 », accord plein sur le ding"
+   },
+   {
+    "nom": "B",
+    "titre": "la nuit (S03-S04)",
+    "debut_s": 7.733,
+    "fin_s": 15.033,
+    "debut_image": 232,
+    "fin_image": 451,
+    "pas_s": [
+     0.573,
+     0.587,
+     0.75
+    ],
+    "note": "sur la pointe des pieds : basson staccato, pizzicati, clins d'œil de marimba à chaque pop ; la boulette dégringole, le cube reste"
+   },
+   {
+    "nom": "C",
+    "titre": "l'énigme (S05-S06)",
+    "debut_s": 15.033,
+    "fin_s": 22.033,
+    "debut_image": 451,
+    "fin_image": 661,
+    "pas_s": [
+     0.65,
+     0.683,
+     0.667
+    ],
+    "note": "interrogatif (suspendu, clarinette qui monte et reste en l'air) ; silence avant le tampon, wah-wah du basson sur « ronde »"
+   },
+   {
+    "nom": "D",
+    "titre": "l'horloger (S07-S09)",
+    "debut_s": 22.033,
+    "fin_s": 32.4,
+    "debut_image": 661,
+    "fin_image": 972,
+    "pas_s": [
+     0.42,
+     0.444
+    ],
+    "note": "tic-tac mécanique de bois et de marimba ; deux temps nets (dur / souple) ; un temps fort par pression, de plus en plus haut ; accord plein sur le cube"
+   },
+   {
+    "nom": "E",
+    "titre": "le prix (S10)",
+    "debut_s": 32.4,
+    "fin_s": 36.867,
+    "debut_image": 972,
+    "fin_image": 1106,
+    "pas_s": [
+     0.522,
+     0.444,
+     0.367,
+     0.417
+    ],
+    "note": "petite fanfare (cor, clarinette, caisse claire, cymbale), ha-ha-ha de marimba, clarinette pensive"
+   },
+   {
+    "nom": "F",
+    "titre": "l'aube (S11)",
+    "debut_s": 36.867,
+    "fin_s": 40.667,
+    "debut_image": 1106,
+    "fin_image": 1220,
+    "pas_s": null,
+    "note": "tendre : cordes douces, harpe, clarinette ; accord de sol final sur « blocs. » ; extinction avant la fin de marque"
+   }
+  ],
+  "grilles": {
+   "A": {
+    "ancres": [
+     [
+      0.0,
+      0
+     ],
+     [
+      3.64,
+      7
+     ],
+     [
+      6.7,
+      13
+     ],
+     [
+      7.733,
+      15
+     ]
+    ],
+    "pas_s": [
+     0.52,
+     0.51,
+     0.517
+    ]
+   },
+   "B": {
+    "ancres": [
+     [
+      7.733,
+      0
+     ],
+     [
+      10.6,
+      5
+     ],
+     [
+      13.533,
+      10
+     ],
+     [
+      15.033,
+      12
+     ]
+    ],
+    "pas_s": [
+     0.573,
+     0.587,
+     0.75
+    ]
+   },
+   "C1": {
+    "ancres": [
+     [
+      15.033,
+      0
+     ],
+     [
+      16.333,
+      2
+     ],
+     [
+      17.7,
+      4
+     ],
+     [
+      18.367,
+      5
+     ]
+    ],
+    "pas_s": [
+     0.65,
+     0.683,
+     0.667
+    ]
+   },
+   "C2": {
+    "ancres": [
+     [
+      18.367,
+      0
+     ],
+     [
+      20.333,
+      4
+     ],
+     [
+      22.033,
+      7
+     ]
+    ],
+    "pas_s": [
+     0.492,
+     0.567
+    ]
+   },
+   "D1": {
+    "ancres": [
+     [
+      22.033,
+      0
+     ],
+     [
+      24.133,
+      5
+     ],
+     [
+      25.467,
+      8
+     ]
+    ],
+    "pas_s": [
+     0.42,
+     0.444
+    ]
+   },
+   "D2": {
+    "ancres": [
+     [
+      25.467,
+      0
+     ],
+     [
+      27.233,
+      4
+     ],
+     [
+      27.967,
+      6
+     ],
+     [
+      28.8,
+      8
+     ]
+    ],
+    "pas_s": [
+     0.442,
+     0.367,
+     0.417
+    ]
+   },
+   "E": {
+    "ancres": [
+     [
+      32.4,
+      0
+     ],
+     [
+      33.967,
+      3
+     ],
+     [
+      35.3,
+      6
+     ],
+     [
+      36.033,
+      8
+     ],
+     [
+      36.867,
+      10
+     ]
+    ],
+    "pas_s": [
+     0.522,
+     0.444,
+     0.367,
+     0.417
+    ]
+   }
+  },
+  "sources": {
+   "pop_S01": "repère pop_* de CUES_C1 + décalage du fichier",
+   "ding_S02": "repère ding_compteur de CUES_C1",
+   "tampon_S06": "repère tampon_rate de CUES_C3",
+   "pressions_S09": "repères squish_* de CUES_C4 + décalage du fichier"
+  },
+  "fin_musique_s": 40.667,
+  "fin_musique_image": 1220,
+  "niveau_apres_fin_dbfs": -240.0,
+  "stems": {
+   "percussions": "blocs/wombat/son/musique_percussions.wav",
+   "basse": "blocs/wombat/son/musique_basse.wav",
+   "melodie": "blocs/wombat/son/musique_melodie.wav",
+   "nappe": "blocs/wombat/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -35.6,
+   "basse": -28.3,
+   "melodie": -25.7,
+   "nappe": -33.1
+  },
+  "minutage": {
+   "duration": 1262,
+   "shots": {
+    "S01": [
+     0,
+     138
+    ],
+    "S02": [
+     138,
+     232
+    ],
+    "S03": [
+     232,
+     318
+    ],
+    "S04": [
+     318,
+     451
+    ],
+    "S05": [
+     451,
+     551
+    ],
+    "S06": [
+     551,
+     661
+    ],
+    "S07": [
+     661,
+     764
+    ],
+    "S08": [
+     764,
+     864
+    ],
+    "S09": [
+     864,
+     972
+    ],
+    "S10": [
+     972,
+     1106
+    ],
+    "S11": [
+     1106,
+     1220
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     122
+    ],
+    "L02": [
+     144,
+     224
+    ],
+    "L03": [
+     238,
+     310
+    ],
+    "L04": [
+     324,
+     433
+    ],
+    "L05": [
+     457,
+     539
+    ],
+    "L06": [
+     557,
+     649
+    ],
+    "L07": [
+     667,
+     756
+    ],
+    "L08": [
+     770,
+     858
+    ],
+    "L09": [
+     870,
+     952
+    ],
+    "L10": [
+     978,
+     1098
+    ],
+    "L11": [
+     1112,
+     1190
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). La musique est DÉJÀ éteinte à fin_musique_s (= début de la fin de marque, fondu de 0,9 s) : rien à couper. Si le minutage ou les repères changent : python audio/wombat_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/wombat_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (pop a-d, squish a-c, clic_coin a-b, tic a-b, whoosh a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30)"
+ }
+}

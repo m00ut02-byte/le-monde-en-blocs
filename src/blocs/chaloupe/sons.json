@@ -1,0 +1,1027 @@
+{
+ "houle_nuit": {
+  "fichier": "blocs/chaloupe/son/houle_nuit.wav",
+  "duree_s": 10.0,
+  "description": "Grosse houle de nuit : déferlement grave qui enfle et reflue (≈ 5 s), clapots, écume. Boucle de 10 s.",
+  "plans": "S01 à S03 fond du plan (très bas puis plus présent en S03) ; S05 à S08",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.1,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.3
+ },
+ "houle_tempete": {
+  "fichier": "blocs/chaloupe/son/houle_tempete.wav",
+  "duree_s": 8.0,
+  "description": "Houle de tempête : mêmes vagues, plus denses et plus fortes. Boucle de 8 s.",
+  "plans": "S04 (pluie et vagues) ; renfort de pluie_tempete",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.0,
+  "lufs_i": -15.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.7
+ },
+ "vague_passe": {
+  "fichier": "blocs/chaloupe/son/vague_passe.wav",
+  "duree_s": 2.8,
+  "description": "Une vague passe par-dessus le plat-bord : souffle qui monte (0,0-0,7 s), paquet d'eau qui retombe dans la chaloupe à 0,75 s, clapots (2,8 s).",
+  "plans": "S01 la vague qui passe (caler 0,75 s sur la retombée) ; S04",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -15.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "retombee": 0.75
+  },
+  "gain_db_conseille": -9.2
+ },
+ "vent_nuit": {
+  "fichier": "blocs/chaloupe/son/vent_nuit.wav",
+  "duree_s": 10.0,
+  "description": "Vent froid de nuit en rafales, sans sable. Boucle de 10 s.",
+  "plans": "S01 à S08 (fond, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.8,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.4
+ },
+ "vent_aube": {
+  "fichier": "blocs/chaloupe/son/vent_aube.wav",
+  "duree_s": 10.0,
+  "description": "Vent léger du matin, presque rien. Boucle de 10 s.",
+  "plans": "S09, S13 (fond, très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.1,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.6
+ },
+ "pluie_tempete": {
+  "fichier": "blocs/chaloupe/son/pluie_tempete.wav",
+  "duree_s": 8.0,
+  "description": "Pluie battante sur la mer et sur le bois : voile aigu, ruissellement, gouttes. Boucle de 8 s.",
+  "plans": "S04 tout le plan ; fond bas de S05",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.9,
+  "lufs_i": -9.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -22.6
+ },
+ "clapotis_calme": {
+  "fichier": "blocs/chaloupe/son/clapotis_calme.wav",
+  "duree_s": 8.0,
+  "description": "Mer calmée de l'aube : léchage doux et lent. Boucle de 8 s.",
+  "plans": "S10 (fond du plan), S13",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.3,
+  "lufs_i": -14.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.9
+ },
+ "coque_craque_a": {
+  "fichier": "blocs/chaloupe/son/coque_craque_a.wav",
+  "duree_s": 1.3,
+  "description": "Craquement long de coque clinquée sous la houle : plainte du bois, petits claquements des clins (1,3 s). Prise a.",
+  "plans": "S01 la chaloupe surchargée ; S05 le second se lève ; S06 (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.4,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -5.6
+ },
+ "coque_craque_b": {
+  "fichier": "blocs/chaloupe/son/coque_craque_b.wav",
+  "duree_s": 1.3,
+  "description": "Craquement de coque, prise b (plus grave qui descend).",
+  "plans": "S01, S04, S05 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.4,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -3.1,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -5.6
+ },
+ "coque_craque_c": {
+  "fichier": "blocs/chaloupe/son/coque_craque_c.wav",
+  "duree_s": 1.3,
+  "description": "Craquement de coque, prise c (plus long, qui monte).",
+  "plans": "S01, S04, S07 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.4,
+  "lufs_i": -15.9,
+  "crete_vraie_dbfs": -2.3,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -5.6
+ },
+ "coque_grince_boucle": {
+  "fichier": "blocs/chaloupe/son/coque_grince_boucle.wav",
+  "duree_s": 6.0,
+  "description": "La coque qui travaille dans la houle : quatre plaintes irrégulières, clapots sourds contre les planches. Boucle de 6 s.",
+  "plans": "S01 à S08 (fond de la chaloupe, bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.4,
+  "lufs_i": -18.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.5
+ },
+ "choc_glace": {
+  "fichier": "blocs/chaloupe/son/choc_glace.wav",
+  "duree_s": 4.4,
+  "description": "Le trois-mâts percute l'iceberg : coup sourd énorme à 0,0 s, claquement du bois, glace qui s'écrase, plainte de la coque (0,25-2,6 s), éclats (4,4 s).",
+  "plans": "S02 sur « percute » (caler 0,0 s sur le choc)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.5,
+  "lufs_i": -19.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "choc": 0.0,
+   "plainte": 0.25
+  },
+  "gain_db_conseille": -10.5
+ },
+ "navire_gite": {
+  "fichier": "blocs/chaloupe/son/navire_gite.wav",
+  "duree_s": 3.6,
+  "description": "Le trois-mâts gîte : plaintes graves qui descendent, câbles qui chantent, objets qui roulent, eau sur le pont (3,6 s).",
+  "plans": "S02 juste après le choc ; S03 le navire qui s'enfonce (poupe levée)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -7.5
+ },
+ "eclats_bois": {
+  "fichier": "blocs/chaloupe/son/eclats_bois.wav",
+  "duree_s": 1.6,
+  "description": "Éclats de bois qui sautent et retombent sur la glace et dans l'eau (0,0-1,2 s).",
+  "plans": "S02 après le choc (en renfort de choc_glace)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.2,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -2.8
+ },
+ "rames_canot": {
+  "fichier": "blocs/chaloupe/son/rames_canot.wav",
+  "duree_s": 4.4,
+  "description": "Deux avirons en cadence (un coup toutes les 2,2 s) : tolet qui claque, pale qui entre, traction, gouttes. Boucle de 4,4 s.",
+  "plans": "S03 le canot du capitaine qui s'éloigne (début fort, fondu de plus en plus loin)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.3,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.0
+ },
+ "rames_loin": {
+  "fichier": "blocs/chaloupe/son/rames_loin.wav",
+  "duree_s": 6.6,
+  "description": "Les mêmes avirons au loin, étouffés et réverbérés. Boucle de 6,6 s.",
+  "plans": "S03 à la fin du plan du canot (par-dessus ou à la place de rames_canot)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.2,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.4
+ },
+ "fuite_eau": {
+  "fichier": "blocs/chaloupe/son/fuite_eau.wav",
+  "duree_s": 4.0,
+  "description": "Filet d'eau entre deux planches : écoulement fin, gouttes, gargouillis. Boucle de 4 s.",
+  "plans": "S04 le filet d'eau dans la chaloupe ; S05 à S07 très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.1,
+  "lufs_i": -8.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -23.1
+ },
+ "ecope_a": {
+  "fichier": "blocs/chaloupe/son/ecope_a.wav",
+  "duree_s": 1.0,
+  "description": "Un coup d'écope : l'eau puisée, balancée, retombant en mer (retombée à 0,35 s) (1,0 s). Prise a.",
+  "plans": "S04 les mains et les chapeaux (un par geste, alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.9,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.7,
+  "repere_s": {
+   "retombee": 0.35
+  },
+  "gain_db_conseille": -6.1
+ },
+ "ecope_b": {
+  "fichier": "blocs/chaloupe/son/ecope_b.wav",
+  "duree_s": 1.0,
+  "description": "Un coup d'écope plus petit, prise b.",
+  "plans": "S04 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.9,
+  "lufs_i": -15.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "retombee": 0.35
+  },
+  "gain_db_conseille": -6.1
+ },
+ "ecope_rafale": {
+  "fichier": "blocs/chaloupe/son/ecope_rafale.wav",
+  "duree_s": 4.2,
+  "description": "On écope sans arrêt : sept coups irréguliers, de plus en plus las (4,2 s).",
+  "plans": "S04 sur « avec les mains, avec les chapeaux » (fond du geste)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.9,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.1
+ },
+ "plouf_a": {
+  "fichier": "blocs/chaloupe/son/plouf_a.wav",
+  "duree_s": 2.4,
+  "description": "Plouf lourd et étouffé d'un passager qui passe par-dessus bord (impact à 0,0 s) : gerbe sourde, bulles, premiers cercles. AUCUN cri (2,4 s). Prise a.",
+  "plans": "S06 le basculement (caler 0,0 s sur la sortie de cadre) ; S07 les sœurs (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.7,
+  "lufs_i": -21.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.3
+ },
+ "plouf_b": {
+  "fichier": "blocs/chaloupe/son/plouf_b.wav",
+  "duree_s": 2.4,
+  "description": "Plouf, prise b (plus grosse, plus grave).",
+  "plans": "S06, S07 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.7,
+  "lufs_i": -22.1,
+  "crete_vraie_dbfs": -2.1,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.3
+ },
+ "remous": {
+  "fichier": "blocs/chaloupe/son/remous.wav",
+  "duree_s": 3.6,
+  "description": "Remous après un plouf : cercles qui s'étalent, clapots de plus en plus doux (3,6 s).",
+  "plans": "S06 et S07 juste après le plouf (caler 0,0 s sur le plouf)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.5,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.5
+ },
+ "lanterne_flamme": {
+  "fichier": "blocs/chaloupe/son/lanterne_flamme.wav",
+  "duree_s": 5.0,
+  "description": "Flamme de lanterne : souffle tiède et vacillant, crépitements rares, chaîne qui tinte tout bas. Boucle de 5 s.",
+  "plans": "S05 à S07 (la lanterne du second, bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.9,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.0
+ },
+ "lanterne_leve": {
+  "fichier": "blocs/chaloupe/son/lanterne_leve.wav",
+  "duree_s": 1.3,
+  "description": "Le second lève sa lanterne : chaîne et anse qui tintent (0,0-0,35 s), grincement du métal, flamme qui s'avive à 0,5 s (1,3 s).",
+  "plans": "S05 le second se lève lanterne en main (caler 0,0 s sur le geste)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -11.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "flamme": 0.5
+  },
+  "gain_db_conseille": -11.5
+ },
+ "aube_mouettes": {
+  "fichier": "blocs/chaloupe/son/aube_mouettes.wav",
+  "duree_s": 10.0,
+  "description": "Aube sur mer calmée : léchage doux et quatre groupes de cris de mouettes lointaines. Boucle de 10 s.",
+  "plans": "S09 (dès le début du plan) ; S10 et S13 plus bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.1,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.1
+ },
+ "cloche_lointaine": {
+  "fichier": "blocs/chaloupe/son/cloche_lointaine.wav",
+  "duree_s": 7.0,
+  "description": "Cloche lointaine du matin : deux coups sombres (0,0 et 3,0 s), très réverbérés (7,0 s).",
+  "plans": "S09 sur « navire apparaît » (coup à 0,0 s sur la voile qui apparaît)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.0,
+   "coup2": 3.0
+  },
+  "gain_db_conseille": -11.4
+ },
+ "tribunal_murmure": {
+  "fichier": "blocs/chaloupe/son/tribunal_murmure.wav",
+  "duree_s": 10.0,
+  "description": "Murmure d'une salle d'audience : une trentaine de personnes qui chuchotent, grande salle de bois. Boucle de 10 s.",
+  "plans": "S11 (fond, plus fort sur « réclament justice »), S12 (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.7,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.1
+ },
+ "tribunal_salle": {
+  "fichier": "blocs/chaloupe/son/tribunal_salle.wav",
+  "duree_s": 8.0,
+  "description": "Silence de la salle d'audience : air sourd, bougies qui crépitent, bois qui travaille. Boucle de 8 s.",
+  "plans": "S11 sur « Le seul jugé », S12 (en alternance avec le murmure), S13 si besoin",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.3,
+  "lufs_i": -11.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.4
+ },
+ "marteau_a": {
+  "fichier": "blocs/chaloupe/son/marteau_a.wav",
+  "duree_s": 1.8,
+  "description": "Coup de marteau de juge sur son socle de bois : « tok » sec, écho de salle (impact à 0,0 s) (1,8 s). Prise a.",
+  "plans": "S12 le marteau tombe (caler 0,0 s sur la frappe)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -19.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.0
+ },
+ "marteau_b": {
+  "fichier": "blocs/chaloupe/son/marteau_b.wav",
+  "duree_s": 1.8,
+  "description": "Coup de marteau, prise b (plus grave).",
+  "plans": "S12 (si deux coups)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -20.2,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.0
+ },
+ "papiers_froisses": {
+  "fichier": "blocs/chaloupe/son/papiers_froisses.wav",
+  "duree_s": 2.0,
+  "description": "Petits papiers pliés qu'on remue dans un chapeau (0,0-1,5 s) (2,0 s).",
+  "plans": "S12 sur « tirer au sort » (insert du chapeau)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.9,
+  "lufs_i": -15.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -6.1
+ },
+ "papier_pioche": {
+  "fichier": "blocs/chaloupe/son/papier_pioche.wav",
+  "duree_s": 1.2,
+  "description": "Une main tire un papier plié du chapeau : froissement (0-0,5 s), glissement du papier qui sort (0,55-0,85 s) (1,2 s).",
+  "plans": "S12 la main en pioche un (caler 0,8 s sur le papier qui sort)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.1,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sort": 0.8
+  },
+  "gain_db_conseille": -8.9
+ },
+ "mondo_triste": {
+  "fichier": "blocs/chaloupe/son/mondo_triste.wav",
+  "duree_s": 1.5,
+  "description": "Mondo retire son bonnet, tête basse : trois notes de marimba qui descendent (0,0 / 0,34 / 0,74 s), souffle apaisé (1,5 s).",
+  "plans": "S10 Mondo retire son bonnet (caler 0,0 s sur le geste)",
+  "categorie": "bruitage",
+  "lufs_m_max": -4.4,
+  "lufs_i": -7.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -15.6
+ },
+ "mondo_hausse": {
+  "fichier": "blocs/chaloupe/son/mondo_hausse.wav",
+  "duree_s": 1.2,
+  "description": "Mondo hausse les épaules : deux notes qui hésitent (0,0 et 0,22 s) puis « bof » grave à 0,58 s (1,2 s).",
+  "plans": "S13 Mondo hausse les épaules (caler 0,58 s sur le haussement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.3,
+  "lufs_i": -8.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "hesite": 0.0,
+   "bof": 0.58
+  },
+  "gain_db_conseille": -12.7
+ },
+ "compteur_sombre": {
+  "fichier": "blocs/chaloupe/son/compteur_sombre.wav",
+  "duree_s": 1.0,
+  "description": "Compteur sobre : « tonk » mat et grave à 0,0 s, sans effet festif (1,0 s).",
+  "plans": "S03 « 41 » arrivé ; S08 « 14 » arrivé (après tics_roulement_court)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.9,
+  "lufs_i": -18.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tonk": 0.0
+  },
+  "gain_db_conseille": -11.1
+ },
+ "tampon_claque": {
+  "fichier": "blocs/chaloupe/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s. (repris des vidéos précédentes)",
+  "plans": "S02 tampon « 1841 » ; S11 tampon « 1842 » (caler 0,0 s sur la pose)",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "question_pop": {
+  "fichier": "blocs/chaloupe/son/question_pop.wav",
+  "duree_s": 1.1,
+  "description": "Le « ? » : pop rond (0,0 s), « boing » interrogatif qui monte, petit pop final resté en l'air (0,64 s) (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S13 si un « ? » apparaît à côté de Mondo ou des étiquettes",
+  "categorie": "habillage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "point": 0.64
+  },
+  "gain_db_conseille": -14.3
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/chaloupe/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S02 (Mondo surgit sur son glaçon), S10 (il apparaît), S13 (il revient) ; pop à 0,26 s",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "mondo_grelotte": {
+  "fichier": "blocs/chaloupe/son/mondo_grelotte.wav",
+  "duree_s": 1.9,
+  "description": "Mondo grelotte : dents qui claquent (0,0-1,5 s), tremblement de vibraphone, souffle « brrr » (1,9 s). (repris des vidéos précédentes)",
+  "plans": "S02 Mondo grelotte sur son glaçon (début à son apparition)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -15.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.3
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/chaloupe/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/chaloupe/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11, S12->S13 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/chaloupe/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S01 zoom lent si besoin ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/chaloupe/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris des vidéos précédentes)",
+  "plans": "S03 compteur « 41 » : un tic par personne (alterner avec b) ; S08 compteur « 14 »",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/chaloupe/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris des vidéos précédentes)",
+  "plans": "S03, S08 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/chaloupe/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris des vidéos précédentes)",
+  "plans": "S03 « 41 » et S08 « 14 » : roulement court (caler la FIN sur compteur_sombre)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/chaloupe/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S12 « 6 MOIS » ; S13 étiquette « HÉROS ? »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/chaloupe/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "S13 étiquette « MEURTRIER ? »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "musique": {
+  "fichier": "blocs/chaloupe/son/musique.wav",
+  "duree_s": 65.4,
+  "description": "Musique de toute la vidéo (cordes graves et retenues ; silence total sur S10 ; reprise grave au tribunal ; note suspendue sur la question finale), composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et le silence.",
+  "plans": "S01 à S13 sauf S10 (muette ; éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -15.4,
+  "lra_lu": 4.2,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -11.2,
+  "gain_db_conseille": -10.6,
+  "sonie_par_section_lufs": {
+   "A": -15.5,
+   "B": -14.7,
+   "C": -17.0,
+   "D": -15.5
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/chaloupe/son/musique_percussions.wav",
+  "duree_s": 65.4,
+  "description": "Piste séparée de la musique : grosse caisse et tambours graves, rares, troncs sourds. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13 sauf S10",
+  "categorie": "musique",
+  "lufs_i": -27.4,
+  "lufs_m_max": -17.5
+ },
+ "musique_basse": {
+  "fichier": "blocs/chaloupe/son/musique_basse.wav",
+  "duree_s": 65.4,
+  "description": "Piste séparée de la musique : basse ronde (ré grave, descente de quarte en quarte quand le navire coule). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13 sauf S10",
+  "categorie": "musique",
+  "lufs_i": -21.0,
+  "lufs_m_max": -14.3
+ },
+ "musique_melodie": {
+  "fichier": "blocs/chaloupe/son/musique_melodie.wav",
+  "duree_s": 65.4,
+  "description": "Piste séparée de la musique : cor seul et lointain (supplication, aube, question). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13 sauf S10",
+  "categorie": "musique",
+  "lufs_i": -26.8,
+  "lufs_m_max": -22.1
+ },
+ "musique_nappe": {
+  "fichier": "blocs/chaloupe/son/musique_nappe.wav",
+  "duree_s": 65.4,
+  "description": "Piste séparée de la musique : cordes graves tenues, quintes, cluster, accord la sus 2 suspendu. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13 sauf S10",
+  "categorie": "musique",
+  "lufs_i": -15.6,
+  "lufs_m_max": -11.8
+ },
+ "_musique": {
+  "fichier": "blocs/chaloupe/son/musique.wav",
+  "duree_s": 65.4,
+  "premier_temps_s": 0.0,
+  "tonalite": "ré mineur (S01-S07, S11-S13), fa majeur (S09), la sus 2 suspendu sur la question finale",
+  "tempos_bpm": {
+   "S04": 62.0
+  },
+  "temps_forts_s": [
+   2.633,
+   9.667,
+   13.0,
+   14.6,
+   15.3,
+   21.3,
+   28.1,
+   31.167,
+   33.567,
+   35.6,
+   39.933,
+   47.233,
+   52.3,
+   54.4,
+   57.333,
+   60.6
+  ],
+  "temps_forts": [
+   {
+    "nom": "quelqu'un",
+    "s": 2.633,
+    "image": 79,
+    "note": "S01 : une quinte aiguë et fragile sur « quelqu'un va devoir… »"
+   },
+   {
+    "nom": "percute",
+    "s": 9.667,
+    "image": 290,
+    "note": "S02 « percute » : grosse caisse, cluster ré / mi bémol dans les cordes graves"
+   },
+   {
+    "nom": "Quarante",
+    "s": 13.0,
+    "image": 390,
+    "note": "S03 « Quarante » : quinte qui gonfle lentement"
+   },
+   {
+    "nom": "coule",
+    "s": 14.6,
+    "image": 438,
+    "note": "S03 : la basse descend de quarte en quarte (le navire coule)"
+   },
+   {
+    "nom": "S04",
+    "s": 15.3,
+    "image": 459,
+    "note": "S04 : Ré mineur / si bémol, battement lent de 62 bpm sous la pluie"
+   },
+   {
+    "nom": "ordre",
+    "s": 21.3,
+    "image": 639,
+    "note": "S05 « ordre » : sol mineur grave tenu, un seul coup de grosse caisse"
+   },
+   {
+    "nom": "pousse",
+    "s": 28.1,
+    "image": 843,
+    "note": "S06 « pousse » : un seul coup sourd, rien d'autre (la gravité du geste, pas son spectacle)"
+   },
+   {
+    "nom": "supplie",
+    "s": 31.167,
+    "image": 935,
+    "note": "S07 « supplie » : cor seul qui tremble sur la, puis si bémol"
+   },
+   {
+    "nom": "sœurs",
+    "s": 33.567,
+    "image": 1007,
+    "note": "S07 « sœurs » : retour à ré mineur grave, le cor descend sur sol"
+   },
+   {
+    "nom": "14",
+    "s": 35.6,
+    "image": 1068,
+    "note": "S08 « 14 » : un seul battement grave"
+   },
+   {
+    "nom": "navire",
+    "s": 39.933,
+    "image": 1198,
+    "note": "S09 « navire » : fa majeur à l'aube, cor lointain sur fa puis la (« sauvés »)"
+   },
+   {
+    "nom": "S11",
+    "s": 47.233,
+    "image": 1417,
+    "note": "S11 : reprise grave au tribunal, ré mineur, une grosse caisse"
+   },
+   {
+    "nom": "seul",
+    "s": 52.3,
+    "image": 1569,
+    "note": "S11 « Le seul jugé » : cor seul sur ré"
+   },
+   {
+    "nom": "6 mois",
+    "s": 54.4,
+    "image": 1632,
+    "note": "S12 « 6 mois » : sol mineur, un battement"
+   },
+   {
+    "nom": "sort",
+    "s": 57.333,
+    "image": 1720,
+    "note": "S12 « tirer au sort » : la sus 2 en suspens"
+   },
+   {
+    "nom": "question",
+    "s": 60.6,
+    "image": 1818,
+    "note": "S13 « ou c'est un meurtrier ? » : la sus 2 tenue, jamais résolue ; cor sur si (la neuvième) sur « meurtrier »"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S03",
+    "titre": "S01-S03 : la nuit et la glace",
+    "debut_s": 0.0,
+    "fin_s": 15.3,
+    "debut_image": 0,
+    "fin_image": 459,
+    "note": "cordes graves en ré mineur, battement sourd, choc sur « percute », la basse descend quand le navire coule"
+   },
+   {
+    "nom": "B",
+    "plan": "S04-S07",
+    "titre": "S04-S07 : la tension",
+    "debut_s": 15.3,
+    "fin_s": 34.933,
+    "debut_image": 459,
+    "fin_image": 1048,
+    "note": "sol mineur et la majeur retenus, un seul coup sur « pousse », cor seul sur « supplie »"
+   },
+   {
+    "nom": "C",
+    "plan": "S08-S09",
+    "titre": "S08-S09 : le décompte et l'aube",
+    "debut_s": 34.933,
+    "fin_s": 43.133,
+    "debut_image": 1048,
+    "fin_image": 1294,
+    "note": "quasi-silence puis fa majeur fragile, coupé avant S10"
+   },
+   {
+    "nom": "D",
+    "plan": "S11-S13",
+    "titre": "S11-S13 : le tribunal et la question",
+    "debut_s": 47.233,
+    "fin_s": 64.0,
+    "debut_image": 1417,
+    "fin_image": 1920,
+    "note": "reprise grave, la sus 2 tenue sur la question finale"
+   }
+  ],
+  "trous_de_silence": [],
+  "gains_section_db": {
+   "A": -8.3,
+   "B": -5.7,
+   "C": -9.0,
+   "D": -7.0
+  },
+  "silence_total_s10": {
+   "debut_s": 43.133,
+   "fin_s": 47.233,
+   "debut_image": 1294,
+   "fin_image": 1417,
+   "max_abs_mesure": 0.0
+  },
+  "fin_musique_s": 64.0,
+  "fin_musique_image": 1920,
+  "coupe_musique_image": 1920,
+  "coupure_s": 64.0,
+  "coupure_image": 1920,
+  "stems": {
+   "percussions": "blocs/chaloupe/son/musique_percussions.wav",
+   "basse": "blocs/chaloupe/son/musique_basse.wav",
+   "melodie": "blocs/chaloupe/son/musique_melodie.wav",
+   "nappe": "blocs/chaloupe/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -35.0,
+   "basse": -28.9,
+   "melodie": -36.0,
+   "nappe": -17.9
+  },
+  "minutage": {
+   "duration": 1962,
+   "shots": {
+    "S01": [
+     0,
+     151
+    ],
+    "S02": [
+     151,
+     322
+    ],
+    "S03": [
+     322,
+     459
+    ],
+    "S04": [
+     459,
+     600
+    ],
+    "S05": [
+     600,
+     729
+    ],
+    "S06": [
+     729,
+     890
+    ],
+    "S07": [
+     890,
+     1048
+    ],
+    "S08": [
+     1048,
+     1146
+    ],
+    "S09": [
+     1146,
+     1294
+    ],
+    "S10": [
+     1294,
+     1417
+    ],
+    "S11": [
+     1417,
+     1594
+    ],
+    "S12": [
+     1594,
+     1739
+    ],
+    "S13": [
+     1739,
+     1920
+    ]
+   },
+   "voix": {
+    "L01": [
+     4,
+     136
+    ],
+    "L02": [
+     157,
+     316
+    ],
+    "L03": [
+     328,
+     453
+    ],
+    "L04": [
+     465,
+     590
+    ],
+    "L05": [
+     606,
+     723
+    ],
+    "L06": [
+     735,
+     882
+    ],
+    "L07": [
+     896,
+     1038
+    ],
+    "L08": [
+     1054,
+     1130
+    ],
+    "L09": [
+     1152,
+     1282
+    ],
+    "L10": [
+     1300,
+     1383
+    ],
+    "L11": [
+     1423,
+     1586
+    ],
+    "L12": [
+     1600,
+     1727
+    ],
+    "L13": [
+     1745,
+     1860
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). Elle est MUETTE (zéro numérique) pendant S10 (fondu de 0,45 s qui finit 0,1 s après la coupe de S10) et revient pile à la coupe de S11. La note suspendue de la question finale tient jusqu'à la fin de marque, où un fondu de 0,6 s l'éteint (rien à couper au mixage). Toujours en sourdine : gain_db_conseille ≈ -24 LUFS sous la voix. Si timing.ts change : python audio/chaloupe_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/chaloupe_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (coque a-b-c, écope a-b, plouf a-b, marteau a-b, tic a-b, whoosh a-b, pop a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30). Les sons « caler la FIN » (tics_roulement_court) : image = image d'arrivée - round(duree_s * 30)",
+  "regles_tiktok": "aucun cri, aucun son de détresse : le plouf est sourd et bref, les remous sont doux ; pas de noyade sonore",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C1: Cue[] = [{ id: 'c1_choc', image: motDe('L02', 'percute') - im(sons.choc_glace.repere_s.choc), son: 'choc_glace' }];",
+  "regeneration": "python audio/chaloupe_sons.py --seulement musique   (après un changement de timing.ts)"
+ }
+}

@@ -1,0 +1,1119 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/termites/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Ces milliers de buttes ne sont pas des collines. Ce sont des tas de déblais… laissés par des termites.",
+      "affiche": "Ces milliers de buttes ne sont pas des collines. Ce sont des tas de déblais… laissés par des termites.",
+      "fichier": "blocs/termites/voix/L01.wav",
+      "debut_s": 0.05,
+      "duree_s": 5.495,
+      "mots": [
+        {
+          "mot": "Ces",
+          "debut_s": 0.11,
+          "fin_s": 0.35
+        },
+        {
+          "mot": "milliers",
+          "debut_s": 0.35,
+          "fin_s": 0.67
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.67,
+          "fin_s": 0.83
+        },
+        {
+          "mot": "buttes",
+          "debut_s": 0.83,
+          "fin_s": 1.07
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.07,
+          "fin_s": 1.19
+        },
+        {
+          "mot": "sont",
+          "debut_s": 1.19,
+          "fin_s": 1.47
+        },
+        {
+          "mot": "pas",
+          "debut_s": 1.47,
+          "fin_s": 1.63
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.63,
+          "fin_s": 1.79
+        },
+        {
+          "mot": "collines.",
+          "debut_s": 1.79,
+          "fin_s": 2.47
+        },
+        {
+          "mot": "Ce",
+          "debut_s": 2.47,
+          "fin_s": 2.63
+        },
+        {
+          "mot": "sont",
+          "debut_s": 2.63,
+          "fin_s": 2.87
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.87,
+          "fin_s": 3.07
+        },
+        {
+          "mot": "tas",
+          "debut_s": 3.07,
+          "fin_s": 3.23
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.23,
+          "fin_s": 3.39
+        },
+        {
+          "mot": "déblais…",
+          "debut_s": 3.39,
+          "fin_s": 4.13
+        },
+        {
+          "mot": "laissés",
+          "debut_s": 4.13,
+          "fin_s": 4.67
+        },
+        {
+          "mot": "par",
+          "debut_s": 4.67,
+          "fin_s": 4.83
+        },
+        {
+          "mot": "des",
+          "debut_s": 4.83,
+          "fin_s": 5.03
+        },
+        {
+          "mot": "termites.",
+          "debut_s": 5.03,
+          "fin_s": 5.415
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Nord-est du Brésil. Cachées sous une forêt sèche et épineuse, il y en a environ deux cents millions.",
+      "affiche": "Nord-est du Brésil. Cachées sous une forêt sèche et épineuse, il y en a environ 200 millions.",
+      "fichier": "blocs/termites/voix/L02.wav",
+      "debut_s": 6.02,
+      "duree_s": 5.03,
+      "mots": [
+        {
+          "mot": "Nord-est",
+          "debut_s": 0.134,
+          "fin_s": 0.501
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.501,
+          "fin_s": 0.621
+        },
+        {
+          "mot": "Brésil.",
+          "debut_s": 0.621,
+          "fin_s": 1.375
+        },
+        {
+          "mot": "Cachées",
+          "debut_s": 1.375,
+          "fin_s": 1.661
+        },
+        {
+          "mot": "sous",
+          "debut_s": 1.661,
+          "fin_s": 1.901
+        },
+        {
+          "mot": "une",
+          "debut_s": 1.901,
+          "fin_s": 2.061
+        },
+        {
+          "mot": "forêt",
+          "debut_s": 2.061,
+          "fin_s": 2.341
+        },
+        {
+          "mot": "sèche",
+          "debut_s": 2.341,
+          "fin_s": 2.581
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.581,
+          "fin_s": 2.701
+        },
+        {
+          "mot": "épineuse,",
+          "debut_s": 2.701,
+          "fin_s": 3.341
+        },
+        {
+          "mot": "il",
+          "debut_s": 3.341,
+          "fin_s": 3.448
+        },
+        {
+          "mot": "y",
+          "debut_s": 3.448,
+          "fin_s": 3.501
+        },
+        {
+          "mot": "en",
+          "debut_s": 3.501,
+          "fin_s": 3.621
+        },
+        {
+          "mot": "a",
+          "debut_s": 3.621,
+          "fin_s": 3.741
+        },
+        {
+          "mot": "environ",
+          "debut_s": 3.741,
+          "fin_s": 4.261
+        },
+        {
+          "mot": "200",
+          "debut_s": 4.261,
+          "fin_s": 4.741
+        },
+        {
+          "mot": "millions.",
+          "debut_s": 4.741,
+          "fin_s": 4.95
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Chacune : deux mètres et demi de haut, neuf mètres de large.",
+      "affiche": "Chacune : 2,5 mètres de haut, 9 mètres de large.",
+      "fichier": "blocs/termites/voix/L03.wav",
+      "debut_s": 11.25,
+      "duree_s": 2.935,
+      "mots": [
+        {
+          "mot": "Chacune :",
+          "debut_s": 0.111,
+          "fin_s": 0.511
+        },
+        {
+          "mot": "2,5",
+          "debut_s": 0.511,
+          "fin_s": 0.911
+        },
+        {
+          "mot": "mètres",
+          "debut_s": 0.911,
+          "fin_s": 1.391
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.391,
+          "fin_s": 1.578
+        },
+        {
+          "mot": "haut,",
+          "debut_s": 1.578,
+          "fin_s": 1.805
+        },
+        {
+          "mot": "9",
+          "debut_s": 1.805,
+          "fin_s": 2.191
+        },
+        {
+          "mot": "mètres",
+          "debut_s": 2.191,
+          "fin_s": 2.471
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.471,
+          "fin_s": 2.755
+        },
+        {
+          "mot": "large.",
+          "debut_s": 2.755,
+          "fin_s": 2.855
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Et pourtant, aucune n'est un nid. Pas de chambre, pas de reine. Juste de la terre.",
+      "affiche": "Et pourtant, aucune n'est un nid. Pas de chambre, pas de reine. Juste de la terre.",
+      "fichier": "blocs/termites/voix/L04.wav",
+      "debut_s": 14.4,
+      "duree_s": 4.745,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.15,
+          "fin_s": 0.241
+        },
+        {
+          "mot": "pourtant,",
+          "debut_s": 0.241,
+          "fin_s": 0.805
+        },
+        {
+          "mot": "aucune",
+          "debut_s": 0.805,
+          "fin_s": 1.254
+        },
+        {
+          "mot": "n'est",
+          "debut_s": 1.254,
+          "fin_s": 1.441
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.441,
+          "fin_s": 1.761
+        },
+        {
+          "mot": "nid.",
+          "debut_s": 1.761,
+          "fin_s": 2.081
+        },
+        {
+          "mot": "Pas",
+          "debut_s": 2.081,
+          "fin_s": 2.241
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.241,
+          "fin_s": 2.401
+        },
+        {
+          "mot": "chambre,",
+          "debut_s": 2.401,
+          "fin_s": 2.92
+        },
+        {
+          "mot": "pas",
+          "debut_s": 2.92,
+          "fin_s": 3.081
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.081,
+          "fin_s": 3.201
+        },
+        {
+          "mot": "reine.",
+          "debut_s": 3.201,
+          "fin_s": 3.715
+        },
+        {
+          "mot": "Juste",
+          "debut_s": 3.715,
+          "fin_s": 4.201
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.201,
+          "fin_s": 4.321
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.321,
+          "fin_s": 4.481
+        },
+        {
+          "mot": "terre.",
+          "debut_s": 4.481,
+          "fin_s": 4.665
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Alors d'où vient toute cette terre ? D'en dessous.",
+      "affiche": "Alors d'où vient toute cette terre ? D'en dessous.",
+      "fichier": "blocs/termites/voix/L05.wav",
+      "debut_s": 19.475,
+      "duree_s": 2.84,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.047,
+          "fin_s": 0.42
+        },
+        {
+          "mot": "d'où",
+          "debut_s": 0.42,
+          "fin_s": 0.607
+        },
+        {
+          "mot": "vient",
+          "debut_s": 0.607,
+          "fin_s": 0.9
+        },
+        {
+          "mot": "toute",
+          "debut_s": 0.9,
+          "fin_s": 1.087
+        },
+        {
+          "mot": "cette",
+          "debut_s": 1.087,
+          "fin_s": 1.327
+        },
+        {
+          "mot": "terre ?",
+          "debut_s": 1.327,
+          "fin_s": 2.125
+        },
+        {
+          "mot": "D'en",
+          "debut_s": 2.125,
+          "fin_s": 2.487
+        },
+        {
+          "mot": "dessous.",
+          "debut_s": 2.487,
+          "fin_s": 2.76
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Sous la forêt, les termites creusent un immense réseau de tunnels, pour aller chercher les feuilles mortes à l'abri.",
+      "affiche": "Sous la forêt, les termites creusent un immense réseau de tunnels, pour aller chercher les feuilles mortes à l'abri.",
+      "fichier": "blocs/termites/voix/L06.wav",
+      "debut_s": 22.52,
+      "duree_s": 4.585,
+      "mots": [
+        {
+          "mot": "Sous",
+          "debut_s": 0.122,
+          "fin_s": 0.282
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.282,
+          "fin_s": 0.482
+        },
+        {
+          "mot": "forêt,",
+          "debut_s": 0.482,
+          "fin_s": 0.842
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.842,
+          "fin_s": 1.002
+        },
+        {
+          "mot": "termites",
+          "debut_s": 1.002,
+          "fin_s": 1.362
+        },
+        {
+          "mot": "creusent",
+          "debut_s": 1.362,
+          "fin_s": 1.642
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.642,
+          "fin_s": 1.802
+        },
+        {
+          "mot": "immense",
+          "debut_s": 1.802,
+          "fin_s": 2.162
+        },
+        {
+          "mot": "réseau",
+          "debut_s": 2.162,
+          "fin_s": 2.402
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.402,
+          "fin_s": 2.522
+        },
+        {
+          "mot": "tunnels,",
+          "debut_s": 2.522,
+          "fin_s": 3.002
+        },
+        {
+          "mot": "pour",
+          "debut_s": 3.002,
+          "fin_s": 3.162
+        },
+        {
+          "mot": "aller",
+          "debut_s": 3.162,
+          "fin_s": 3.362
+        },
+        {
+          "mot": "chercher",
+          "debut_s": 3.362,
+          "fin_s": 3.642
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.642,
+          "fin_s": 3.762
+        },
+        {
+          "mot": "feuilles",
+          "debut_s": 3.762,
+          "fin_s": 3.962
+        },
+        {
+          "mot": "mortes",
+          "debut_s": 3.962,
+          "fin_s": 4.202
+        },
+        {
+          "mot": "à",
+          "debut_s": 4.202,
+          "fin_s": 4.255
+        },
+        {
+          "mot": "l'abri.",
+          "debut_s": 4.255,
+          "fin_s": 4.505
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Chaque grain de terre creusé doit bien aller quelque part. Alors ils le remontent… et l'empilent. Grain par grain.",
+      "affiche": "Chaque grain de terre creusé doit bien aller quelque part. Alors ils le remontent… et l'empilent. Grain par grain.",
+      "fichier": "blocs/termites/voix/L07.wav",
+      "debut_s": 27.28,
+      "duree_s": 5.615,
+      "mots": [
+        {
+          "mot": "Chaque",
+          "debut_s": 0.168,
+          "fin_s": 0.408
+        },
+        {
+          "mot": "grain",
+          "debut_s": 0.408,
+          "fin_s": 0.608
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.608,
+          "fin_s": 0.728
+        },
+        {
+          "mot": "terre",
+          "debut_s": 0.728,
+          "fin_s": 0.928
+        },
+        {
+          "mot": "creusé",
+          "debut_s": 0.928,
+          "fin_s": 1.288
+        },
+        {
+          "mot": "doit",
+          "debut_s": 1.288,
+          "fin_s": 1.608
+        },
+        {
+          "mot": "bien",
+          "debut_s": 1.608,
+          "fin_s": 1.848
+        },
+        {
+          "mot": "aller",
+          "debut_s": 1.848,
+          "fin_s": 2.088
+        },
+        {
+          "mot": "quelque",
+          "debut_s": 2.088,
+          "fin_s": 2.328
+        },
+        {
+          "mot": "part.",
+          "debut_s": 2.328,
+          "fin_s": 2.785
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.785,
+          "fin_s": 3.048
+        },
+        {
+          "mot": "ils",
+          "debut_s": 3.048,
+          "fin_s": 3.168
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.168,
+          "fin_s": 3.288
+        },
+        {
+          "mot": "remontent…",
+          "debut_s": 3.288,
+          "fin_s": 4.01
+        },
+        {
+          "mot": "et",
+          "debut_s": 4.01,
+          "fin_s": 4.115
+        },
+        {
+          "mot": "l'empilent.",
+          "debut_s": 4.115,
+          "fin_s": 4.76
+        },
+        {
+          "mot": "Grain",
+          "debut_s": 4.76,
+          "fin_s": 5.208
+        },
+        {
+          "mot": "par",
+          "debut_s": 5.208,
+          "fin_s": 5.368
+        },
+        {
+          "mot": "grain.",
+          "debut_s": 5.368,
+          "fin_s": 5.535
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Additionnez tous ces tas : dix kilomètres cubes de terre. L'équivalent de quatre mille pyramides de Gizeh.",
+      "affiche": "Additionnez tous ces tas : 10 km³ de terre. L'équivalent de 4 000 pyramides de Gizeh.",
+      "fichier": "blocs/termites/voix/L08.wav",
+      "debut_s": 33.11,
+      "duree_s": 5.365,
+      "mots": [
+        {
+          "mot": "Additionnez",
+          "debut_s": 0.154,
+          "fin_s": 0.661
+        },
+        {
+          "mot": "tous",
+          "debut_s": 0.661,
+          "fin_s": 0.821
+        },
+        {
+          "mot": "ces",
+          "debut_s": 0.821,
+          "fin_s": 1.335
+        },
+        {
+          "mot": "tas :",
+          "debut_s": 1.335,
+          "fin_s": 1.541
+        },
+        {
+          "mot": "10",
+          "debut_s": 1.541,
+          "fin_s": 2.021
+        },
+        {
+          "mot": "km³",
+          "debut_s": 2.021,
+          "fin_s": 2.501
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.501,
+          "fin_s": 2.661
+        },
+        {
+          "mot": "terre.",
+          "debut_s": 2.661,
+          "fin_s": 3.105
+        },
+        {
+          "mot": "L'équivalent",
+          "debut_s": 3.105,
+          "fin_s": 3.741
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.741,
+          "fin_s": 3.901
+        },
+        {
+          "mot": "4",
+          "debut_s": 3.901,
+          "fin_s": 4.201
+        },
+        {
+          "mot": "000",
+          "debut_s": 4.201,
+          "fin_s": 4.501
+        },
+        {
+          "mot": "pyramides",
+          "debut_s": 4.501,
+          "fin_s": 4.901
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.901,
+          "fin_s": 5.021
+        },
+        {
+          "mot": "Gizeh.",
+          "debut_s": 5.021,
+          "fin_s": 5.285
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Le tout, sur une surface grande comme la Grande-Bretagne. Visible depuis l'espace.",
+      "affiche": "Le tout, sur une surface grande comme la Grande-Bretagne. Visible depuis l'espace.",
+      "fichier": "blocs/termites/voix/L09.wav",
+      "debut_s": 38.58,
+      "duree_s": 4.53,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.151,
+          "fin_s": 0.471
+        },
+        {
+          "mot": "tout,",
+          "debut_s": 0.471,
+          "fin_s": 0.738
+        },
+        {
+          "mot": "sur",
+          "debut_s": 0.738,
+          "fin_s": 0.831
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.831,
+          "fin_s": 0.951
+        },
+        {
+          "mot": "surface",
+          "debut_s": 0.951,
+          "fin_s": 1.431
+        },
+        {
+          "mot": "grande",
+          "debut_s": 1.431,
+          "fin_s": 1.711
+        },
+        {
+          "mot": "comme",
+          "debut_s": 1.711,
+          "fin_s": 1.911
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.911,
+          "fin_s": 2.031
+        },
+        {
+          "mot": "Grande-Bretagne.",
+          "debut_s": 2.031,
+          "fin_s": 2.9
+        },
+        {
+          "mot": "Visible",
+          "debut_s": 2.9,
+          "fin_s": 3.591
+        },
+        {
+          "mot": "depuis",
+          "debut_s": 3.591,
+          "fin_s": 3.911
+        },
+        {
+          "mot": "l'espace.",
+          "debut_s": 3.911,
+          "fin_s": 4.45
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Et ce chantier ne date pas d'hier : les plus vieilles buttes ont près de quatre mille ans.",
+      "affiche": "Et ce chantier ne date pas d'hier : les plus vieilles buttes ont près de 4 000 ans.",
+      "fichier": "blocs/termites/voix/L10.wav",
+      "debut_s": 43.275,
+      "duree_s": 3.805,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.163,
+          "fin_s": 0.216
+        },
+        {
+          "mot": "ce",
+          "debut_s": 0.216,
+          "fin_s": 0.336
+        },
+        {
+          "mot": "chantier",
+          "debut_s": 0.336,
+          "fin_s": 0.656
+        },
+        {
+          "mot": "ne",
+          "debut_s": 0.656,
+          "fin_s": 0.816
+        },
+        {
+          "mot": "date",
+          "debut_s": 0.816,
+          "fin_s": 0.936
+        },
+        {
+          "mot": "pas",
+          "debut_s": 0.936,
+          "fin_s": 1.056
+        },
+        {
+          "mot": "d'hier :",
+          "debut_s": 1.056,
+          "fin_s": 1.585
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.585,
+          "fin_s": 1.856
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.856,
+          "fin_s": 2.016
+        },
+        {
+          "mot": "vieilles",
+          "debut_s": 2.016,
+          "fin_s": 2.336
+        },
+        {
+          "mot": "buttes",
+          "debut_s": 2.336,
+          "fin_s": 2.656
+        },
+        {
+          "mot": "ont",
+          "debut_s": 2.656,
+          "fin_s": 2.776
+        },
+        {
+          "mot": "près",
+          "debut_s": 2.776,
+          "fin_s": 3.016
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.016,
+          "fin_s": 3.176
+        },
+        {
+          "mot": "4",
+          "debut_s": 3.176,
+          "fin_s": 3.436
+        },
+        {
+          "mot": "000",
+          "debut_s": 3.436,
+          "fin_s": 3.625
+        },
+        {
+          "mot": "ans.",
+          "debut_s": 3.625,
+          "fin_s": 3.725
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Pourtant, la science ne l'a découvert qu'en deux mille dix-huit… quand la forêt a été défrichée pour faire des pâturages.",
+      "affiche": "Pourtant, la science ne l'a découvert qu'en 2018… quand la forêt a été défrichée pour faire des pâturages.",
+      "fichier": "blocs/termites/voix/L11.wav",
+      "debut_s": 47.275,
+      "duree_s": 5.075,
+      "mots": [
+        {
+          "mot": "Pourtant,",
+          "debut_s": 0.089,
+          "fin_s": 0.576
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.576,
+          "fin_s": 0.736
+        },
+        {
+          "mot": "science",
+          "debut_s": 0.736,
+          "fin_s": 1.016
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.016,
+          "fin_s": 1.083
+        },
+        {
+          "mot": "l'a",
+          "debut_s": 1.083,
+          "fin_s": 1.216
+        },
+        {
+          "mot": "découvert",
+          "debut_s": 1.216,
+          "fin_s": 1.696
+        },
+        {
+          "mot": "qu'en",
+          "debut_s": 1.696,
+          "fin_s": 1.883
+        },
+        {
+          "mot": "2018…",
+          "debut_s": 1.883,
+          "fin_s": 2.725
+        },
+        {
+          "mot": "quand",
+          "debut_s": 2.725,
+          "fin_s": 2.896
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.896,
+          "fin_s": 3.056
+        },
+        {
+          "mot": "forêt",
+          "debut_s": 3.056,
+          "fin_s": 3.256
+        },
+        {
+          "mot": "a",
+          "debut_s": 3.256,
+          "fin_s": 3.416
+        },
+        {
+          "mot": "été",
+          "debut_s": 3.416,
+          "fin_s": 3.616
+        },
+        {
+          "mot": "défrichée",
+          "debut_s": 3.616,
+          "fin_s": 4.096
+        },
+        {
+          "mot": "pour",
+          "debut_s": 4.096,
+          "fin_s": 4.256
+        },
+        {
+          "mot": "faire",
+          "debut_s": 4.256,
+          "fin_s": 4.416
+        },
+        {
+          "mot": "des",
+          "debut_s": 4.416,
+          "fin_s": 4.549
+        },
+        {
+          "mot": "pâturages.",
+          "debut_s": 4.549,
+          "fin_s": 4.995
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Et le chantier n'est pas fini : sous nos pieds, les termites creusent toujours.",
+      "affiche": "Et le chantier n'est pas fini : sous nos pieds, les termites creusent toujours.",
+      "fichier": "blocs/termites/voix/L12.wav",
+      "debut_s": 52.545,
+      "duree_s": 3.59,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.104,
+          "fin_s": 0.188
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.188,
+          "fin_s": 0.388
+        },
+        {
+          "mot": "chantier",
+          "debut_s": 0.388,
+          "fin_s": 0.641
+        },
+        {
+          "mot": "n'est",
+          "debut_s": 0.641,
+          "fin_s": 0.828
+        },
+        {
+          "mot": "pas",
+          "debut_s": 0.828,
+          "fin_s": 0.988
+        },
+        {
+          "mot": "fini :",
+          "debut_s": 0.988,
+          "fin_s": 1.48
+        },
+        {
+          "mot": "sous",
+          "debut_s": 1.48,
+          "fin_s": 1.708
+        },
+        {
+          "mot": "nos",
+          "debut_s": 1.708,
+          "fin_s": 1.908
+        },
+        {
+          "mot": "pieds,",
+          "debut_s": 1.908,
+          "fin_s": 2.225
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.225,
+          "fin_s": 2.508
+        },
+        {
+          "mot": "termites",
+          "debut_s": 2.508,
+          "fin_s": 2.868
+        },
+        {
+          "mot": "creusent",
+          "debut_s": 2.868,
+          "fin_s": 3.148
+        },
+        {
+          "mot": "toujours.",
+          "debut_s": 3.148,
+          "fin_s": 3.51
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "texte": "Le plus grand ouvrage jamais bâti par un insecte… est un tas de gravats.",
+      "affiche": "Le plus grand ouvrage jamais bâti par un insecte… est un tas de gravats.",
+      "fichier": "blocs/termites/voix/L13.wav",
+      "debut_s": 56.32,
+      "duree_s": 3.515,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.095,
+          "fin_s": 0.335
+        },
+        {
+          "mot": "plus",
+          "debut_s": 0.335,
+          "fin_s": 0.495
+        },
+        {
+          "mot": "grand",
+          "debut_s": 0.495,
+          "fin_s": 0.735
+        },
+        {
+          "mot": "ouvrage",
+          "debut_s": 0.735,
+          "fin_s": 1.215
+        },
+        {
+          "mot": "jamais",
+          "debut_s": 1.215,
+          "fin_s": 1.415
+        },
+        {
+          "mot": "bâti",
+          "debut_s": 1.415,
+          "fin_s": 1.695
+        },
+        {
+          "mot": "par",
+          "debut_s": 1.695,
+          "fin_s": 1.815
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.815,
+          "fin_s": 1.935
+        },
+        {
+          "mot": "insecte…",
+          "debut_s": 1.935,
+          "fin_s": 2.635
+        },
+        {
+          "mot": "est",
+          "debut_s": 2.635,
+          "fin_s": 2.895
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.895,
+          "fin_s": 3.015
+        },
+        {
+          "mot": "tas",
+          "debut_s": 3.015,
+          "fin_s": 3.095
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.095,
+          "fin_s": 3.255
+        },
+        {
+          "mot": "gravats.",
+          "debut_s": 3.255,
+          "fin_s": 3.435
+        }
+      ]
+    }
+  ]
+}

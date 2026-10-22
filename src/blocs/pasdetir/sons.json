@@ -1,0 +1,1287 @@
+{
+ "clac_a": {
+  "fichier": "blocs/pasdetir/son/clac_a.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : une pièce se pose sur la maison : « tak » sec, corps de bois-brique, « tonk » sourd, petit rebond (0,5 s). Impact à 0,0 s. Prise a, la plus grave.",
+  "plans": "LEITMOTIV : chaque « Alors tu… » pose sa pièce avec un clac (S01 fusée posée, S03 déflecteur, S05 déluge, S06 bras branchés, S07 paratonnerres, S08 pinces, S09 cierges, S11 galets, S12 « tir ») ; alterner a / b / c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_b": {
+  "fichier": "blocs/pasdetir/son/clac_b.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise b (médium).",
+  "plans": "LEITMOTIV : chaque « Alors tu… » pose sa pièce avec un clac (S01 fusée posée, S03 déflecteur, S05 déluge, S06 bras branchés, S07 paratonnerres, S08 pinces, S09 cierges, S11 galets, S12 « tir ») ; alterner a / b / c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_c": {
+  "fichier": "blocs/pasdetir/son/clac_c.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise c (la plus claire).",
+  "plans": "LEITMOTIV : chaque « Alors tu… » pose sa pièce avec un clac (S01 fusée posée, S03 déflecteur, S05 déluge, S06 bras branchés, S07 paratonnerres, S08 pinces, S09 cierges, S11 galets, S12 « tir ») ; alterner a / b / c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.3,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "fusee_pose": {
+  "fichier": "blocs/pasdetir/son/fusee_pose.wav",
+  "duree_s": 1.5,
+  "description": "La fusée se pose sur la dalle : clac lourd béton-acier, boum grave, résonance de la jupe, petit rebond (1,5 s). Impact à 0,0 s.",
+  "plans": "S01 la fusée touche la dalle (caler 0,0 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -18.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.1
+ },
+ "mise_a_feu": {
+  "fichier": "blocs/pasdetir/son/mise_a_feu.wav",
+  "duree_s": 4.5,
+  "description": "Mise à feu : whump d'allumage à 0,0 s, claquements, grondement qui enfle (0,2-2,0 s), plein régime jusqu'à 4,5 s.",
+  "plans": "S02 les moteurs s'allument (caler 0,0 s sur le premier éclair de flamme ; plein régime vers 1,8 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.0,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "allumage": 0.0,
+   "plein": 1.8
+  },
+  "gain_db_conseille": -9.0
+ },
+ "grondement_moteurs": {
+  "fichier": "blocs/pasdetir/son/grondement_moteurs.wav",
+  "duree_s": 8.0,
+  "description": "Grondement des moteurs à plein régime : rugissement large, sub qui tremble, crépitement. Boucle de 8 s.",
+  "plans": "S02 après `mise_a_feu`, S03 (essai), S12 en fond du décollage ; entrer et sortir en fondu",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.5,
+  "lufs_i": -13.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.5
+ },
+ "beton_explose": {
+  "fichier": "blocs/pasdetir/son/beton_explose.wav",
+  "duree_s": 3.4,
+  "description": "Le béton explose : boum sourd, éclatement à 0,0 s, gravats, pluie d'éclats qui retombent (0,2-3,0 s) (3,4 s).",
+  "plans": "S02 la dalle explose (caler 0,0 s sur l'éclatement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.9,
+  "lufs_i": -22.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.1
+ },
+ "eclat_ricoche_a": {
+  "fichier": "blocs/pasdetir/son/eclat_ricoche_a.wav",
+  "duree_s": 0.9,
+  "description": "Un éclat qui ricoche sur le métal de la fusée : tching aigu, deux rebonds (0,9 s). Impact à 0,0 s. Prise a.",
+  "plans": "S02 un morceau frappe la fusée (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.0,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.0
+ },
+ "eclat_ricoche_b": {
+  "fichier": "blocs/pasdetir/son/eclat_ricoche_b.wav",
+  "duree_s": 0.9,
+  "description": "Un éclat qui ricoche, prise b (plus aiguë).",
+  "plans": "S02 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.0,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.0
+ },
+ "eclats_mitraille": {
+  "fichier": "blocs/pasdetir/son/eclats_mitraille.wav",
+  "duree_s": 2.4,
+  "description": "Les morceaux mitraillent la fusée : rafale de chocs et de ricochets de plus en plus serrés (0,0-1,9 s) (2,4 s).",
+  "plans": "S02 pluie de débris sur la fusée (caler 0,0 s sur le premier choc)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "dernier": 1.9
+  },
+  "gain_db_conseille": -9.2
+ },
+ "pelleteuse_creuse": {
+  "fichier": "blocs/pasdetir/son/pelleteuse_creuse.wav",
+  "duree_s": 5.0,
+  "description": "Pelleteuse qui creuse : diesel, quatre coups de godet à 0,5 / 1,7 / 2,9 / 4,0 s, terre qui retombe (5,0 s).",
+  "plans": "S03 la tranchée se creuse (caler 0,5 s sur le premier coup de godet)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "godets": [
+    0.5,
+    1.7,
+    2.9,
+    4.0
+   ]
+  },
+  "gain_db_conseille": -9.2
+ },
+ "rampe_clang": {
+  "fichier": "blocs/pasdetir/son/rampe_clang.wav",
+  "duree_s": 2.0,
+  "description": "Le déflecteur d'acier se pose : clang grave et long, thud au fond de la tranchée (2,0 s). Impact à 0,0 s.",
+  "plans": "S03 la rampe se pose (clac du leitmotiv en plus si voulu)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -18.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.5
+ },
+ "flamme_souffle": {
+  "fichier": "blocs/pasdetir/son/flamme_souffle.wav",
+  "duree_s": 6.0,
+  "description": "La flamme déviée file dans la tranchée : souffle chaud large, grondement, sifflement de gaz. Boucle de 6 s.",
+  "plans": "S03 l'essai de flamme déviée vers −X (fondu d'entrée / sortie)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.4,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.1
+ },
+ "bruit_enorme": {
+  "fichier": "blocs/pasdetir/son/bruit_enorme.wav",
+  "duree_s": 4.0,
+  "description": "Le bruit énorme et sourd : pulsations graves de plus en plus fortes (0,0-3,0 s), pression qui écrase, coup final à 3,3 s (4,0 s).",
+  "plans": "S04 les anneaux de bruit montent (caler 3,3 s sur le coup final / le tremblement maximal)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "coup": 3.3
+  },
+  "gain_db_conseille": -6.9
+ },
+ "boulon_ping_a": {
+  "fichier": "blocs/pasdetir/son/boulon_ping_a.wav",
+  "duree_s": 0.9,
+  "description": "Un boulon saute de la jupe : ping métallique aigu, petit cliquetis (0,9 s). Impact à 0,0 s. Prise a.",
+  "plans": "S04 les boulons sautent (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.2,
+  "lufs_i": -15.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -12.8
+ },
+ "boulon_ping_b": {
+  "fichier": "blocs/pasdetir/son/boulon_ping_b.wav",
+  "duree_s": 0.9,
+  "description": "Un boulon qui saute, prise b (plus grave).",
+  "plans": "S04 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.2,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.4,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -12.8
+ },
+ "boulon_ping_c": {
+  "fichier": "blocs/pasdetir/son/boulon_ping_c.wav",
+  "duree_s": 0.9,
+  "description": "Un boulon qui saute, prise c (plus aiguë).",
+  "plans": "S04 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.2,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -3.1,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -12.8
+ },
+ "deluge_torrent": {
+  "fichier": "blocs/pasdetir/son/deluge_torrent.wav",
+  "duree_s": 8.0,
+  "description": "Le déluge : torrent d'eau qui tombe, rideau puissant, éclaboussures. Boucle de 8 s.",
+  "plans": "S05 le déluge couvre le pas de tir (fondu d'entrée sur le début des jets)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.8,
+  "lufs_i": -10.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.2
+ },
+ "vapeur_siffle": {
+  "fichier": "blocs/pasdetir/son/vapeur_siffle.wav",
+  "duree_s": 6.0,
+  "description": "Vapeur qui monte et siffle doucement : souffle clair, sifflement tremblant, bulles lointaines. Boucle de 6 s (repris de la vidéo 13).",
+  "plans": "S05 le nuage de vapeur gonfle (entrer après le déluge) ; monter avec la quantité",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.6,
+  "lufs_i": -11.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.8
+ },
+ "reservoirs_gargouillent": {
+  "fichier": "blocs/pasdetir/son/reservoirs_gargouillent.wav",
+  "duree_s": 6.0,
+  "description": "Les réservoirs se remplissent : gargouillis graves, ébullition, vibration de cuve. Boucle de 6 s.",
+  "plans": "S06 la jauge remonte, réservoirs en coupe (fondu d'entrée)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.7,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.3
+ },
+ "tour_clang_a": {
+  "fichier": "blocs/pasdetir/son/tour_clang_a.wav",
+  "duree_s": 1.1,
+  "description": "Un niveau de la tour qui se pose : clang d'acier (1,1 s). Impact à 0,0 s. Prise a.",
+  "plans": "S06 un niveau isolé de la tour (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -10.9
+ },
+ "tour_clang_b": {
+  "fichier": "blocs/pasdetir/son/tour_clang_b.wav",
+  "duree_s": 1.1,
+  "description": "Un niveau de la tour, prise b (plus claire).",
+  "plans": "S06 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.3,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -10.9
+ },
+ "tour_monte": {
+  "fichier": "blocs/pasdetir/son/tour_monte.wav",
+  "duree_s": 5.5,
+  "description": "La tour ombilicale monte : quatorze clangs de plus en plus aigus et serrés (0,0-4,6 s), grue en fond (5,5 s).",
+  "plans": "S06 la tour monte étage par étage (caler 0,0 s sur le premier niveau)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "dernier": 4.6
+  },
+  "gain_db_conseille": -9.1
+ },
+ "bras_hydraulique_a": {
+  "fichier": "blocs/pasdetir/son/bras_hydraulique_a.wav",
+  "duree_s": 1.7,
+  "description": "Un bras pivote et se branche : plainte hydraulique (0,0-1,0 s), clonk de verrouillage à 1,1 s (1,7 s). Prise a.",
+  "plans": "S06 un bras se branche (alterner a / b / c ; caler 1,1 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "verrou": 1.1
+  },
+  "gain_db_conseille": -9.2
+ },
+ "bras_hydraulique_b": {
+  "fichier": "blocs/pasdetir/son/bras_hydraulique_b.wav",
+  "duree_s": 1.7,
+  "description": "Un bras qui se branche, prise b (plus aiguë).",
+  "plans": "S06 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.7,
+  "repere_s": {
+   "debut": 0.0,
+   "verrou": 1.1
+  },
+  "gain_db_conseille": -9.2
+ },
+ "bras_hydraulique_c": {
+  "fichier": "blocs/pasdetir/son/bras_hydraulique_c.wav",
+  "duree_s": 1.7,
+  "description": "Un bras qui se branche, prise c (plus grave).",
+  "plans": "S06 (alterner) ; S12 les bras qui se replient",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -3.2,
+  "repere_s": {
+   "debut": 0.0,
+   "verrou": 1.1
+  },
+  "gain_db_conseille": -9.2
+ },
+ "orage_ambiance": {
+  "fichier": "blocs/pasdetir/son/orage_ambiance.wav",
+  "duree_s": 10.0,
+  "description": "Orage : vent bas, grondements lointains qui roulent, rafales sourdes. Boucle de 10 s.",
+  "plans": "S07 tout le plan (entrée en fondu au début de l'orage)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.3,
+  "lufs_i": -16.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.9
+ },
+ "eclair": {
+  "fichier": "blocs/pasdetir/son/eclair.wav",
+  "duree_s": 1.6,
+  "description": "L'éclair : claquement électrique sec à 0,0 s, crépitement qui s'étire, bourdonnement (1,6 s). Flash à 0,0 s.",
+  "plans": "S07 l'éclair touche (caler 0,0 s sur le flash ; `tonnerre` suit avec 0,4 s de retard)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -18.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "flash": 0.0
+  },
+  "gain_db_conseille": -9.5
+ },
+ "tonnerre": {
+  "fichier": "blocs/pasdetir/son/tonnerre.wav",
+  "duree_s": 5.0,
+  "description": "Coup de tonnerre : claquement sec à 0,0 s, craquement déchirant, grondement qui roule et s'éloigne (5,0 s).",
+  "plans": "S07 le tonnerre qui suit l'éclair (caler 0,0 s sur le flash + ~0,4 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.9,
+  "lufs_i": -16.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.0
+  },
+  "gain_db_conseille": -12.1
+ },
+ "paratonnerres_sortent": {
+  "fichier": "blocs/pasdetir/son/paratonnerres_sortent.wav",
+  "duree_s": 3.4,
+  "description": "Les trois paratonnerres sortent en télescope : raclement d'acier (0,0-2,5 s), verrou clonk à 0,9 / 1,7 / 2,5 s (3,4 s).",
+  "plans": "S07 les mâts sortent du sol (caler 0,0 s sur le premier mât)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -12.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "verrous": [
+    0.9,
+    1.7,
+    2.5
+   ]
+  },
+  "gain_db_conseille": -9.6
+ },
+ "moteur_toussote_a": {
+  "fichier": "blocs/pasdetir/son/moteur_toussote_a.wav",
+  "duree_s": 1.4,
+  "description": "Un moteur qui toussote : trois pétarades irrégulières (1,4 s). Prise a.",
+  "plans": "S08 le moteur 2 crachote (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.05
+  },
+  "gain_db_conseille": -5.9
+ },
+ "moteur_toussote_b": {
+  "fichier": "blocs/pasdetir/son/moteur_toussote_b.wav",
+  "duree_s": 1.4,
+  "description": "Un moteur qui toussote : quatre pétarades, prise b.",
+  "plans": "S08 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -16.1,
+  "crete_vraie_dbfs": -2.6,
+  "repere_s": {
+   "debut": 0.05
+  },
+  "gain_db_conseille": -5.9
+ },
+ "moteur_toussote_serie": {
+  "fichier": "blocs/pasdetir/son/moteur_toussote_serie.wav",
+  "duree_s": 3.4,
+  "description": "Le moteur 2 crachote par à-coups : sept salves irrégulières (0,0-3,0 s) (3,4 s).",
+  "plans": "S08 le moteur toussote avant la bascule (caler 0,0 s sur la première flamme)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -16.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.0
+ },
+ "fusee_bascule": {
+  "fichier": "blocs/pasdetir/son/fusee_bascule.wav",
+  "duree_s": 3.8,
+  "description": "La fusée bascule : gémissement d'acier (0,0-2,2 s), craquements, énorme choc au sol à 2,4 s, éboulis (3,8 s).",
+  "plans": "S08 la fusée penche et tombe (caler 0,0 s sur le début de la bascule, 2,4 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -15.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "impact": 2.4
+  },
+  "gain_db_conseille": -7.5
+ },
+ "rembobinage": {
+  "fichier": "blocs/pasdetir/son/rembobinage.wav",
+  "duree_s": 1.8,
+  "description": "Rembobinage : zip de bande à l'envers qui monte (0,0-1,5 s), coupe sèche à 1,55 s (1,8 s).",
+  "plans": "S08 l'image se rembobine après la bascule (caler 0,0 s sur le début du rembobinage)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.0,
+  "lufs_i": -7.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "fin": 1.55
+  },
+  "gain_db_conseille": -14.0
+ },
+ "pince_clamp_a": {
+  "fichier": "blocs/pasdetir/son/pince_clamp_a.wav",
+  "duree_s": 0.8,
+  "description": "Une pince se referme sur la jupe : cliquets (0,0-0,15 s), clank de serrage à 0,17 s (0,8 s). Prise a.",
+  "plans": "S08 une pince serre (alterner a / b ; caler 0,17 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.2,
+  "lufs_i": -16.5,
+  "crete_vraie_dbfs": -2.4,
+  "repere_s": {
+   "clamp": 0.17
+  },
+  "gain_db_conseille": -5.8
+ },
+ "pince_clamp_b": {
+  "fichier": "blocs/pasdetir/son/pince_clamp_b.wav",
+  "duree_s": 0.8,
+  "description": "Une pince qui serre, prise b (plus grave).",
+  "plans": "S08 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.2,
+  "lufs_i": -16.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clamp": 0.17
+  },
+  "gain_db_conseille": -5.8
+ },
+ "pinces_rafale": {
+  "fichier": "blocs/pasdetir/son/pinces_rafale.wav",
+  "duree_s": 2.0,
+  "description": "Les quatre pinces serrent à la suite (0,17 / 0,5 / 0,8 / 1,1 s) (2,0 s).",
+  "plans": "S08 les quatre pinces se ferment (caler 0,17 s sur la première)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clamps": [
+    0.17,
+    0.5,
+    0.8,
+    1.1
+   ]
+  },
+  "gain_db_conseille": -8.3
+ },
+ "etincelles_crepitent": {
+  "fichier": "blocs/pasdetir/son/etincelles_crepitent.wav",
+  "duree_s": 3.0,
+  "description": "Les cierges magiques : crépitement d'étincelles dense, sifflement de gerbe qui s'étoffe (3,0 s).",
+  "plans": "S09 les gerbes des cierges (caler 0,0 s sur l'allumage)",
+  "categorie": "bruitage",
+  "lufs_m_max": -19.1,
+  "lufs_i": -20.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -0.9
+ },
+ "fwoosh_a": {
+  "fichier": "blocs/pasdetir/son/fwoosh_a.wav",
+  "duree_s": 1.0,
+  "description": "Une petite flamme d'hydrogène s'allume : fwoosh chaud et doux (1,0 s). Allumage à 0,0 s. Prise a.",
+  "plans": "S09 l'hydrogène brûle en petites flammes (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.3,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "allumage": 0.0
+  },
+  "gain_db_conseille": -10.7
+ },
+ "fwoosh_b": {
+  "fichier": "blocs/pasdetir/son/fwoosh_b.wav",
+  "duree_s": 1.0,
+  "description": "Une petite flamme d'hydrogène, prise b (plus claire).",
+  "plans": "S09 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.3,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.5,
+  "repere_s": {
+   "allumage": 0.0
+  },
+  "gain_db_conseille": -10.7
+ },
+ "hangar_porte": {
+  "fichier": "blocs/pasdetir/son/hangar_porte.wav",
+  "duree_s": 6.0,
+  "description": "La porte du hangar monte : moteurs graves, chaînes qui cliquettent (0,0-5,4 s), clonk d'arrêt à 5,5 s (6,0 s).",
+  "plans": "S10 la porte du hangar s'ouvre (caler 0,0 s sur le début du mouvement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.9,
+  "lufs_i": -11.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "arret": 5.5
+  },
+  "gain_db_conseille": -10.1
+ },
+ "chenilles_cliquetis": {
+  "fichier": "blocs/pasdetir/son/chenilles_cliquetis.wav",
+  "duree_s": 6.0,
+  "description": "Les chenilles du crawler : cliquetis grave, lourd et lent, diesel sourd. Boucle de 6 s.",
+  "plans": "S10 le crawler roule (entrée en fondu à la sortie du hangar) ; S12 dernier retour",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.7,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.4
+ },
+ "pas_pieton": {
+  "fichier": "blocs/pasdetir/son/pas_pieton.wav",
+  "duree_s": 4.0,
+  "description": "Le piéton marche : ~1,8 pas par seconde, alterné. Boucle de 4 s.",
+  "plans": "S10 le technicien double le crawler (niveau bas, sous les chenilles)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.7,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -14.5
+ },
+ "pas_a": {
+  "fichier": "blocs/pasdetir/son/pas_a.wav",
+  "duree_s": 0.4,
+  "description": "Un pas isolé sur la route (0,4 s). Prise a.",
+  "plans": "S10/S11 un pas isolé (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -15.7,
+  "crete_vraie_dbfs": -2.2,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.3
+ },
+ "pas_b": {
+  "fichier": "blocs/pasdetir/son/pas_b.wav",
+  "duree_s": 0.4,
+  "description": "Un pas isolé, prise b (plus grave).",
+  "plans": "S10/S11 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -15.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.3
+ },
+ "goudron_craque": {
+  "fichier": "blocs/pasdetir/son/goudron_craque.wav",
+  "duree_s": 2.8,
+  "description": "Le goudron se fend : craquements qui montent (0,0-1,4 s), fente et écrasement à 1,5 s, miettes (2,8 s).",
+  "plans": "S11 le goudron se fend sous la chenille (caler 1,5 s sur la fente)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.3,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "fente": 1.5
+  },
+  "gain_db_conseille": -4.7
+ },
+ "galets_crunch_a": {
+  "fichier": "blocs/pasdetir/son/galets_crunch_a.wav",
+  "duree_s": 1.0,
+  "description": "Des galets de rivière s'entassent : crissement de gravier, chocs ronds (1,0 s). Prise a.",
+  "plans": "S11 une couche de galets se pose (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.8,
+  "lufs_i": -16.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.2
+ },
+ "galets_crunch_b": {
+  "fichier": "blocs/pasdetir/son/galets_crunch_b.wav",
+  "duree_s": 1.0,
+  "description": "Des galets qui s'entassent, prise b (plus grave).",
+  "plans": "S11 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.8,
+  "lufs_i": -15.9,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.2
+ },
+ "galets_versement": {
+  "fichier": "blocs/pasdetir/son/galets_versement.wav",
+  "duree_s": 3.4,
+  "description": "Les lits de galets se versent : cinq cascades de cailloux (0,0 / 0,6 / 1,2 / 1,8 / 2,4 s), tassement final (3,4 s).",
+  "plans": "S11 les couches de galets se posent par lits (caler 0,0 s sur la première)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -12.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "lits": [
+    0.0,
+    0.6,
+    1.2,
+    1.8,
+    2.4
+   ]
+  },
+  "gain_db_conseille": -9.9
+ },
+ "whoosh_globe": {
+  "fichier": "blocs/pasdetir/son/whoosh_globe.wav",
+  "duree_s": 3.0,
+  "description": "Le dézoom vers le globe : grand whoosh qui monte puis redescend, sommet à 1,3 s (3,0 s).",
+  "plans": "S12 le dézoom jusqu'au globe (caler 1,3 s sur l'arrivée du globe)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -11.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -11.8
+ },
+ "decollage_final": {
+  "fichier": "blocs/pasdetir/son/decollage_final.wav",
+  "duree_s": 8.0,
+  "description": "Décollage final : grondement qui monte (0,0-6,0 s), crépitement, rugissement qui s'éloigne (8,0 s).",
+  "plans": "S12 le décollage au coucher du soleil (caler 0,0 s sur l'allumage ; plein vers 5,0 s ; fondu avant la fin de marque)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "plein": 5.0
+  },
+  "gain_db_conseille": -9.2
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/pasdetir/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S01, S05, S09, S12 : Mondo surgit (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "mondo_sourit": {
+  "fichier": "blocs/pasdetir/son/mondo_sourit.wav",
+  "duree_s": 0.9,
+  "description": "Mondo sourit : trois notes chaudes de marimba qui montent (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S12 Mondo content, il salue",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "felicitations_ding": {
+  "fichier": "blocs/pasdetir/son/felicitations_ding.wav",
+  "duree_s": 2.6,
+  "description": "Félicitations : arpège de carillon en do majeur (0,0 / 0,09 / 0,18 / 0,27 s), accord de marimba, scintillement (2,6 s).",
+  "plans": "S12 « Félicitations »",
+  "categorie": "habillage",
+  "lufs_m_max": -8.0,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "accord": 0.27
+  },
+  "gain_db_conseille": -15.0
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/pasdetir/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "Étiquettes : S03 « DÉFLECTEUR », S06 « TOUR OMBILICALE », S08 « BRAS DE MAINTIEN » (alterner a / b / c)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -11.7
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/pasdetir/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "idem (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -2.4,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -11.7
+ },
+ "pop_etiquette_c": {
+  "fichier": "blocs/pasdetir/son/pop_etiquette_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise c (sol5). (repris des vidéos précédentes)",
+  "plans": "idem : S01 hook « PAS DE TIR », S05 « 1 000 000 L », S10 « 1,6 KM/H », S12 « +460 M/S »",
+  "categorie": "habillage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -11.7
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/pasdetir/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/pasdetir/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "musique": {
+  "fichier": "blocs/pasdetir/son/musique.wav",
+  "duree_s": 70.267,
+  "description": "Musique de toute la vidéo, « tuto chill » de chantier (marimba, percussions de bois) à ≈ 112 bpm : relance sur chaque « Alors » (L03, L05, L06, L07, L08, L09, L11), mineure sur les « Mais… », majeure sur les « Alors… », chaleureuse sur « Félicitations » (L12). Composée à partir du minutage (0,0 s = image 0). Voir « _musique ».",
+  "plans": "S01 à S12 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -21.0,
+  "lra_lu": 4.5,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -12.6,
+  "gain_db_conseille": -4.0,
+  "sonie_par_section_lufs": {
+   "A": -21.1,
+   "B": -21.4,
+   "C": -21.6,
+   "D": -21.5,
+   "E": -21.4,
+   "F": -21.9,
+   "G": -21.5,
+   "H": -21.9,
+   "I": -22.0
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/pasdetir/son/musique_percussions.wav",
+  "duree_s": 70.267,
+  "description": "Piste séparée de la musique : tambour de bois, grosse peau douce, claps, hochet, woodblock, cymbale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -25.8,
+  "lufs_m_max": -15.9
+ },
+ "musique_basse": {
+  "fichier": "blocs/pasdetir/son/musique_basse.wav",
+  "duree_s": 70.267,
+  "description": "Piste séparée de la musique : basse ronde. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -35.3,
+  "lufs_m_max": -30.2
+ },
+ "musique_melodie": {
+  "fichier": "blocs/pasdetir/son/musique_melodie.wav",
+  "duree_s": 70.267,
+  "description": "Piste séparée de la musique : marimba, pizzicati, carillon et cors. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -23.6,
+  "lufs_m_max": -15.0
+ },
+ "musique_nappe": {
+  "fichier": "blocs/pasdetir/son/musique_nappe.wav",
+  "duree_s": 70.267,
+  "description": "Piste séparée de la musique : nappe tenue : sombre sur les « Mais… », claire sur les « Alors… », chaleureuse sur « Félicitations ». Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -28.3,
+  "lufs_m_max": -24.6
+ },
+ "_musique": {
+  "fichier": "blocs/pasdetir/son/musique.wav",
+  "duree_s": 70.267,
+  "duree_images": 2108,
+  "premier_temps_s": 0.0,
+  "tonalite": "la mineur - ré mineur - fa sur les « Mais… », do - fa - sol sur les « Alors… » ; fin do majeur 9 sur « Félicitations »",
+  "tempos_bpm": {
+   "nominal": 112,
+   "min": 108.0,
+   "max": 118.2
+  },
+  "pas_s_par_segment": [
+   0.5548,
+   0.5548,
+   0.5352,
+   0.5556,
+   0.5074,
+   0.5389,
+   0.5424,
+   0.5216
+  ],
+  "ancres_grille": [
+   {
+    "s": 0.0,
+    "temps": 0
+   },
+   {
+    "s": 7.767,
+    "temps": 14
+   },
+   {
+    "s": 15.533,
+    "temps": 28
+   },
+   {
+    "s": 25.167,
+    "temps": 46
+   },
+   {
+    "s": 31.833,
+    "temps": 58
+   },
+   {
+    "s": 36.4,
+    "temps": 67
+   },
+   {
+    "s": 42.867,
+    "temps": 79
+   },
+   {
+    "s": 54.8,
+    "temps": 101
+   },
+   {
+    "s": 63.667,
+    "temps": 118
+   }
+  ],
+  "temps_forts_s": [
+   0.0,
+   2.9,
+   7.767,
+   15.533,
+   25.167,
+   31.833,
+   36.4,
+   42.867,
+   54.8,
+   63.667,
+   68.361
+  ],
+  "temps_forts": [
+   {
+    "nom": "depart",
+    "s": 0.0,
+    "image": 0,
+    "note": "image 0 : tambour et carillon, la pulsation démarre (hook « UNE DALLE → UN PAS DE TIR »)"
+   },
+   {
+    "nom": "pas_de_tir",
+    "s": 2.9,
+    "image": 87,
+    "note": "S01 « pas de tir » : arpège de marimba qui monte (le mot-clé s'allume)"
+   },
+   {
+    "nom": "alors_L03",
+    "s": 7.767,
+    "image": 233,
+    "note": "L03 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L05",
+    "s": 15.533,
+    "image": 466,
+    "note": "L05 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L06",
+    "s": 25.167,
+    "image": 755,
+    "note": "L06 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L07",
+    "s": 31.833,
+    "image": 955,
+    "note": "L07 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L08",
+    "s": 36.4,
+    "image": 1092,
+    "note": "L08 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L09",
+    "s": 42.867,
+    "image": 1286,
+    "note": "L09 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L11",
+    "s": 54.8,
+    "image": 1644,
+    "note": "L11 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "felicitations",
+    "s": 63.667,
+    "image": 1910,
+    "note": "S12 « Félicitations » : do majeur 9, carillon, cors, accord chaleureux"
+   },
+   {
+    "nom": "accord_final",
+    "s": 68.361,
+    "image": 2051,
+    "note": "S15 accord final de do majeur 9, qui s'éteint à la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S02",
+    "debut_s": 0.0,
+    "fin_s": 7.767,
+    "debut_image": 0,
+    "fin_image": 233,
+    "gain_db": -9.1
+   },
+   {
+    "nom": "B",
+    "plan": "S03-S04",
+    "debut_s": 7.767,
+    "fin_s": 15.533,
+    "debut_image": 233,
+    "fin_image": 466,
+    "gain_db": -9.9
+   },
+   {
+    "nom": "C",
+    "plan": "S05-S06",
+    "debut_s": 15.533,
+    "fin_s": 25.167,
+    "debut_image": 466,
+    "fin_image": 755,
+    "gain_db": -9.7
+   },
+   {
+    "nom": "D",
+    "plan": "S06-S07",
+    "debut_s": 25.167,
+    "fin_s": 31.833,
+    "debut_image": 755,
+    "fin_image": 955,
+    "gain_db": -10.1
+   },
+   {
+    "nom": "E",
+    "plan": "S07-S08",
+    "debut_s": 31.833,
+    "fin_s": 36.4,
+    "debut_image": 955,
+    "fin_image": 1092,
+    "gain_db": -10.9
+   },
+   {
+    "nom": "F",
+    "plan": "S08-S09",
+    "debut_s": 36.4,
+    "fin_s": 42.867,
+    "debut_image": 1092,
+    "fin_image": 1286,
+    "gain_db": -9.3
+   },
+   {
+    "nom": "G",
+    "plan": "S09-S11",
+    "debut_s": 42.867,
+    "fin_s": 54.8,
+    "debut_image": 1286,
+    "fin_image": 1644,
+    "gain_db": -9.8
+   },
+   {
+    "nom": "H",
+    "plan": "S11-S12",
+    "debut_s": 54.8,
+    "fin_s": 63.667,
+    "debut_image": 1644,
+    "fin_image": 1910,
+    "gain_db": -9.9
+   },
+   {
+    "nom": "I",
+    "plan": "S12",
+    "debut_s": 63.667,
+    "fin_s": 68.867,
+    "debut_image": 1910,
+    "fin_image": 2066,
+    "gain_db": -12.9
+   }
+  ],
+  "gains_section_db": {
+   "A": -9.1,
+   "B": -9.9,
+   "C": -9.7,
+   "D": -10.1,
+   "E": -10.9,
+   "F": -9.3,
+   "G": -9.8,
+   "H": -9.9,
+   "I": -12.9
+  },
+  "fin_musique_s": 68.867,
+  "fin_musique_image": 2066,
+  "coupe_musique_image": 2066,
+  "coupure_s": 68.867,
+  "coupure_image": 2066,
+  "stems": {
+   "percussions": "blocs/pasdetir/son/musique_percussions.wav",
+   "basse": "blocs/pasdetir/son/musique_basse.wav",
+   "melodie": "blocs/pasdetir/son/musique_melodie.wav",
+   "nappe": "blocs/pasdetir/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -29.5,
+   "basse": -36.6,
+   "melodie": -26.2,
+   "nappe": -30.8
+  },
+  "minutage": {
+   "duration": 2108,
+   "shots": {
+    "S01": [
+     0,
+     99
+    ],
+    "S02": [
+     99,
+     225
+    ],
+    "S03": [
+     225,
+     359
+    ],
+    "S04": [
+     359,
+     455
+    ],
+    "S05": [
+     455,
+     667
+    ],
+    "S06": [
+     667,
+     840
+    ],
+    "S07": [
+     840,
+     1003
+    ],
+    "S08": [
+     1003,
+     1197
+    ],
+    "S09": [
+     1197,
+     1382
+    ],
+    "S10": [
+     1382,
+     1568
+    ],
+    "S11": [
+     1568,
+     1730
+    ],
+    "S12": [
+     1730,
+     2066
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     98
+    ],
+    "L02": [
+     104,
+     222
+    ],
+    "L03": [
+     230,
+     358
+    ],
+    "L04": [
+     364,
+     452
+    ],
+    "L05": [
+     460,
+     664
+    ],
+    "L06": [
+     672,
+     837
+    ],
+    "L07": [
+     845,
+     1000
+    ],
+    "L08": [
+     1008,
+     1194
+    ],
+    "L09": [
+     1202,
+     1379
+    ],
+    "L10": [
+     1387,
+     1565
+    ],
+    "L11": [
+     1573,
+     1725
+    ],
+    "L12": [
+     1735,
+     1976
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 et dure EXACTEMENT toute la vidéo (DURATION). Les 4 pistes ont le même gain que musique.wav. Pulsation régulière à ≈ 112 bpm ancrée sur chaque « Alors » (L03, L05, L06, L07, L08, L09, L11 : relances `alors_Lxx` dans temps_forts) et sur « Félicitations » (L12 : accord chaleureux). La note finale tient jusqu'à la fin de marque où un fondu de 0,8 s l'éteint. Gain conseillé ≈ -25 LUFS intégré sous la voix. Si timing.ts change : python audio/pasdetir_sons.py --seulement musique (SANS --cache)."
+ },
+ "_info": {
+  "genere_par": "audio/pasdetir_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS (prises d'un même son ramenées à la même sonie) ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS ; fondu d'entrée de 5 ms sur chaque son non bouclé",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30).",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C1: Cue[] = [{ id: 'c1_pose', image: motDe('L01', 'tir') - im(sons.fusee_pose.repere_s.impact), son: 'fusee_pose' }];",
+  "regeneration": "python audio/pasdetir_sons.py --seulement musique   (après un changement de timing.ts, SANS --cache)"
+ }
+}

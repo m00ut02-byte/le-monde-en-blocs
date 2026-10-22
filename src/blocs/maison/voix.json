@@ -1,0 +1,1324 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/maison/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Si tu poses quatre murs de briques sur ton terrain, tu as une maison.",
+      "affiche": "Si tu poses 4 murs de briques sur ton terrain, tu as une maison.",
+      "fichier": "blocs/maison/voix/L01.wav",
+      "debut_s": 0.01,
+      "duree_s": 2.845,
+      "mots": [
+        {
+          "mot": "Si",
+          "debut_s": 0.08,
+          "fin_s": 0.16
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.16,
+          "fin_s": 0.32
+        },
+        {
+          "mot": "poses",
+          "debut_s": 0.32,
+          "fin_s": 0.6
+        },
+        {
+          "mot": "4",
+          "debut_s": 0.6,
+          "fin_s": 0.88
+        },
+        {
+          "mot": "murs",
+          "debut_s": 0.88,
+          "fin_s": 1.08
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.08,
+          "fin_s": 1.16
+        },
+        {
+          "mot": "briques",
+          "debut_s": 1.16,
+          "fin_s": 1.44
+        },
+        {
+          "mot": "sur",
+          "debut_s": 1.44,
+          "fin_s": 1.6
+        },
+        {
+          "mot": "ton",
+          "debut_s": 1.6,
+          "fin_s": 1.84
+        },
+        {
+          "mot": "terrain,",
+          "debut_s": 1.84,
+          "fin_s": 2.24
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.24,
+          "fin_s": 2.32
+        },
+        {
+          "mot": "as",
+          "debut_s": 2.32,
+          "fin_s": 2.44
+        },
+        {
+          "mot": "une",
+          "debut_s": 2.44,
+          "fin_s": 2.52
+        },
+        {
+          "mot": "maison.",
+          "debut_s": 2.52,
+          "fin_s": 2.765
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Mais l'hiver, l'eau du sol gèle, gonfle, et soulève un coin : le mur se fend.",
+      "affiche": "Mais l'hiver, l'eau du sol gèle, gonfle, et soulève un coin : le mur se fend.",
+      "fichier": "blocs/maison/voix/L02.wav",
+      "debut_s": 3.08,
+      "duree_s": 4.26,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.197,
+          "fin_s": 0.237
+        },
+        {
+          "mot": "l'hiver,",
+          "debut_s": 0.237,
+          "fin_s": 0.85
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 0.85,
+          "fin_s": 1.01
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.01,
+          "fin_s": 1.21
+        },
+        {
+          "mot": "sol",
+          "debut_s": 1.21,
+          "fin_s": 1.41
+        },
+        {
+          "mot": "gèle,",
+          "debut_s": 1.41,
+          "fin_s": 1.97
+        },
+        {
+          "mot": "gonfle,",
+          "debut_s": 1.97,
+          "fin_s": 2.45
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.45,
+          "fin_s": 2.61
+        },
+        {
+          "mot": "soulève",
+          "debut_s": 2.61,
+          "fin_s": 2.93
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.93,
+          "fin_s": 3.09
+        },
+        {
+          "mot": "coin :",
+          "debut_s": 3.09,
+          "fin_s": 3.46
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.46,
+          "fin_s": 3.65
+        },
+        {
+          "mot": "mur",
+          "debut_s": 3.65,
+          "fin_s": 3.89
+        },
+        {
+          "mot": "se",
+          "debut_s": 3.89,
+          "fin_s": 4.08
+        },
+        {
+          "mot": "fend.",
+          "debut_s": 4.08,
+          "fin_s": 4.18
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Alors tu creuses sous les murs, plus bas que le gel, et tu coules du béton : les fondations.",
+      "affiche": "Alors tu creuses sous les murs, plus bas que le gel, et tu coules du béton : les fondations.",
+      "fichier": "blocs/maison/voix/L03.wav",
+      "debut_s": 7.525,
+      "duree_s": 4.06,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.085,
+          "fin_s": 0.325
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.325,
+          "fin_s": 0.485
+        },
+        {
+          "mot": "creuses",
+          "debut_s": 0.485,
+          "fin_s": 0.685
+        },
+        {
+          "mot": "sous",
+          "debut_s": 0.685,
+          "fin_s": 0.845
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.845,
+          "fin_s": 0.965
+        },
+        {
+          "mot": "murs,",
+          "debut_s": 0.965,
+          "fin_s": 1.365
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.365,
+          "fin_s": 1.525
+        },
+        {
+          "mot": "bas",
+          "debut_s": 1.525,
+          "fin_s": 1.645
+        },
+        {
+          "mot": "que",
+          "debut_s": 1.645,
+          "fin_s": 1.765
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.765,
+          "fin_s": 1.845
+        },
+        {
+          "mot": "gel,",
+          "debut_s": 1.845,
+          "fin_s": 2.165
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.165,
+          "fin_s": 2.325
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.325,
+          "fin_s": 2.485
+        },
+        {
+          "mot": "coules",
+          "debut_s": 2.485,
+          "fin_s": 2.685
+        },
+        {
+          "mot": "du",
+          "debut_s": 2.685,
+          "fin_s": 2.805
+        },
+        {
+          "mot": "béton :",
+          "debut_s": 2.805,
+          "fin_s": 3.32
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.32,
+          "fin_s": 3.565
+        },
+        {
+          "mot": "fondations.",
+          "debut_s": 3.565,
+          "fin_s": 3.98
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Mais l'eau du sol grimpe dans les briques comme dans un sucre, et le bas des murs moisit.",
+      "affiche": "Mais l'eau du sol grimpe dans les briques comme dans un sucre, et le bas des murs moisit.",
+      "fichier": "blocs/maison/voix/L04.wav",
+      "debut_s": 11.78,
+      "duree_s": 3.745,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.215,
+          "fin_s": 0.257
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 0.257,
+          "fin_s": 0.39
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.39,
+          "fin_s": 0.59
+        },
+        {
+          "mot": "sol",
+          "debut_s": 0.59,
+          "fin_s": 0.79
+        },
+        {
+          "mot": "grimpe",
+          "debut_s": 0.79,
+          "fin_s": 1.057
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.057,
+          "fin_s": 1.19
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.19,
+          "fin_s": 1.31
+        },
+        {
+          "mot": "briques",
+          "debut_s": 1.31,
+          "fin_s": 1.67
+        },
+        {
+          "mot": "comme",
+          "debut_s": 1.67,
+          "fin_s": 1.883
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.883,
+          "fin_s": 2.07
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.07,
+          "fin_s": 2.23
+        },
+        {
+          "mot": "sucre,",
+          "debut_s": 2.23,
+          "fin_s": 2.603
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.603,
+          "fin_s": 2.71
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.71,
+          "fin_s": 2.87
+        },
+        {
+          "mot": "bas",
+          "debut_s": 2.87,
+          "fin_s": 2.99
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.99,
+          "fin_s": 3.11
+        },
+        {
+          "mot": "murs",
+          "debut_s": 3.11,
+          "fin_s": 3.35
+        },
+        {
+          "mot": "moisit.",
+          "debut_s": 3.35,
+          "fin_s": 3.665
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Alors tu glisses une bande étanche entre le béton et les briques.",
+      "affiche": "Alors tu glisses une bande étanche entre le béton et les briques.",
+      "fichier": "blocs/maison/voix/L05.wav",
+      "debut_s": 15.685,
+      "duree_s": 2.6,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.085,
+          "fin_s": 0.325
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.325,
+          "fin_s": 0.445
+        },
+        {
+          "mot": "glisses",
+          "debut_s": 0.445,
+          "fin_s": 0.725
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.725,
+          "fin_s": 0.845
+        },
+        {
+          "mot": "bande",
+          "debut_s": 0.845,
+          "fin_s": 1.045
+        },
+        {
+          "mot": "étanche",
+          "debut_s": 1.045,
+          "fin_s": 1.445
+        },
+        {
+          "mot": "entre",
+          "debut_s": 1.445,
+          "fin_s": 1.725
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.725,
+          "fin_s": 1.845
+        },
+        {
+          "mot": "béton",
+          "debut_s": 1.845,
+          "fin_s": 2.045
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.045,
+          "fin_s": 2.165
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.165,
+          "fin_s": 2.272
+        },
+        {
+          "mot": "briques.",
+          "debut_s": 2.272,
+          "fin_s": 2.52
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Tu poses un toit plat. Mais l'eau y stagne, s'infiltre, et il pleut dans ton salon.",
+      "affiche": "Tu poses un toit plat. Mais l'eau y stagne, s'infiltre, et il pleut dans ton salon.",
+      "fichier": "blocs/maison/voix/L06.wav",
+      "debut_s": 18.44,
+      "duree_s": 3.94,
+      "mots": [
+        {
+          "mot": "Tu",
+          "debut_s": 0.195,
+          "fin_s": 0.29
+        },
+        {
+          "mot": "poses",
+          "debut_s": 0.29,
+          "fin_s": 0.41
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.41,
+          "fin_s": 0.53
+        },
+        {
+          "mot": "toit",
+          "debut_s": 0.53,
+          "fin_s": 0.93
+        },
+        {
+          "mot": "plat.",
+          "debut_s": 0.93,
+          "fin_s": 1.277
+        },
+        {
+          "mot": "Mais",
+          "debut_s": 1.277,
+          "fin_s": 1.383
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 1.383,
+          "fin_s": 1.53
+        },
+        {
+          "mot": "y",
+          "debut_s": 1.53,
+          "fin_s": 1.65
+        },
+        {
+          "mot": "stagne,",
+          "debut_s": 1.65,
+          "fin_s": 2.21
+        },
+        {
+          "mot": "s'infiltre,",
+          "debut_s": 2.21,
+          "fin_s": 2.903
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.903,
+          "fin_s": 3.05
+        },
+        {
+          "mot": "il",
+          "debut_s": 3.05,
+          "fin_s": 3.21
+        },
+        {
+          "mot": "pleut",
+          "debut_s": 3.21,
+          "fin_s": 3.37
+        },
+        {
+          "mot": "dans",
+          "debut_s": 3.37,
+          "fin_s": 3.57
+        },
+        {
+          "mot": "ton",
+          "debut_s": 3.57,
+          "fin_s": 3.73
+        },
+        {
+          "mot": "salon.",
+          "debut_s": 3.73,
+          "fin_s": 3.86
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Alors tu penches le toit et tu le couvres de tuiles qui se chevauchent.",
+      "affiche": "Alors tu penches le toit et tu le couvres de tuiles qui se chevauchent.",
+      "fichier": "blocs/maison/voix/L07.wav",
+      "debut_s": 22.565,
+      "duree_s": 3.025,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.085,
+          "fin_s": 0.325
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.325,
+          "fin_s": 0.525
+        },
+        {
+          "mot": "penches",
+          "debut_s": 0.525,
+          "fin_s": 0.765
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.765,
+          "fin_s": 0.885
+        },
+        {
+          "mot": "toit",
+          "debut_s": 0.885,
+          "fin_s": 1.205
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.205,
+          "fin_s": 1.325
+        },
+        {
+          "mot": "tu",
+          "debut_s": 1.325,
+          "fin_s": 1.445
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.445,
+          "fin_s": 1.565
+        },
+        {
+          "mot": "couvres",
+          "debut_s": 1.565,
+          "fin_s": 1.845
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.845,
+          "fin_s": 2.005
+        },
+        {
+          "mot": "tuiles",
+          "debut_s": 2.005,
+          "fin_s": 2.285
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.285,
+          "fin_s": 2.405
+        },
+        {
+          "mot": "se",
+          "debut_s": 2.405,
+          "fin_s": 2.565
+        },
+        {
+          "mot": "chevauchent.",
+          "debut_s": 2.565,
+          "fin_s": 2.945
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Mais toute l'eau tombe au pied des murs et détrempe tes fondations.",
+      "affiche": "Mais toute l'eau tombe au pied des murs et détrempe tes fondations.",
+      "fichier": "blocs/maison/voix/L08.wav",
+      "debut_s": 25.7,
+      "duree_s": 2.885,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.294,
+          "fin_s": 0.363
+        },
+        {
+          "mot": "toute",
+          "debut_s": 0.363,
+          "fin_s": 0.55
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 0.55,
+          "fin_s": 0.79
+        },
+        {
+          "mot": "tombe",
+          "debut_s": 0.79,
+          "fin_s": 0.99
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.99,
+          "fin_s": 1.11
+        },
+        {
+          "mot": "pied",
+          "debut_s": 1.11,
+          "fin_s": 1.27
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.27,
+          "fin_s": 1.39
+        },
+        {
+          "mot": "murs",
+          "debut_s": 1.39,
+          "fin_s": 1.75
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.75,
+          "fin_s": 1.87
+        },
+        {
+          "mot": "détrempe",
+          "debut_s": 1.87,
+          "fin_s": 2.31
+        },
+        {
+          "mot": "tes",
+          "debut_s": 2.31,
+          "fin_s": 2.443
+        },
+        {
+          "mot": "fondations.",
+          "debut_s": 2.443,
+          "fin_s": 2.805
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Alors tu ajoutes une gouttière, et un tuyau qui l'emmène loin de la maison.",
+      "affiche": "Alors tu ajoutes une gouttière, et un tuyau qui l'emmène loin de la maison.",
+      "fichier": "blocs/maison/voix/L09.wav",
+      "debut_s": 28.755,
+      "duree_s": 3.1,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.125,
+          "fin_s": 0.335
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.335,
+          "fin_s": 0.455
+        },
+        {
+          "mot": "ajoutes",
+          "debut_s": 0.455,
+          "fin_s": 0.735
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.735,
+          "fin_s": 0.855
+        },
+        {
+          "mot": "gouttière,",
+          "debut_s": 0.855,
+          "fin_s": 1.415
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.415,
+          "fin_s": 1.535
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.535,
+          "fin_s": 1.655
+        },
+        {
+          "mot": "tuyau",
+          "debut_s": 1.655,
+          "fin_s": 1.975
+        },
+        {
+          "mot": "qui",
+          "debut_s": 1.975,
+          "fin_s": 2.095
+        },
+        {
+          "mot": "l'emmène",
+          "debut_s": 2.095,
+          "fin_s": 2.455
+        },
+        {
+          "mot": "loin",
+          "debut_s": 2.455,
+          "fin_s": 2.655
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.655,
+          "fin_s": 2.735
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.735,
+          "fin_s": 2.815
+        },
+        {
+          "mot": "maison.",
+          "debut_s": 2.815,
+          "fin_s": 3.02
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "L'hiver, tu allumes un poêle, mais l'air chaud monte et près d'un tiers de la chaleur file par le toit.",
+      "affiche": "L'hiver, tu allumes un poêle, mais l'air chaud monte et près d'un tiers de la chaleur file par le toit.",
+      "fichier": "blocs/maison/voix/L10.wav",
+      "debut_s": 32.03,
+      "duree_s": 4.64,
+      "mots": [
+        {
+          "mot": "L'hiver,",
+          "debut_s": 0.133,
+          "fin_s": 0.7
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.7,
+          "fin_s": 0.78
+        },
+        {
+          "mot": "allumes",
+          "debut_s": 0.78,
+          "fin_s": 1.06
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.06,
+          "fin_s": 1.18
+        },
+        {
+          "mot": "poêle,",
+          "debut_s": 1.18,
+          "fin_s": 1.66
+        },
+        {
+          "mot": "mais",
+          "debut_s": 1.66,
+          "fin_s": 1.767
+        },
+        {
+          "mot": "l'air",
+          "debut_s": 1.767,
+          "fin_s": 1.98
+        },
+        {
+          "mot": "chaud",
+          "debut_s": 1.98,
+          "fin_s": 2.22
+        },
+        {
+          "mot": "monte",
+          "debut_s": 2.22,
+          "fin_s": 2.54
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.54,
+          "fin_s": 2.66
+        },
+        {
+          "mot": "près",
+          "debut_s": 2.66,
+          "fin_s": 2.94
+        },
+        {
+          "mot": "d'un",
+          "debut_s": 2.94,
+          "fin_s": 3.14
+        },
+        {
+          "mot": "tiers",
+          "debut_s": 3.14,
+          "fin_s": 3.34
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.34,
+          "fin_s": 3.42
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.42,
+          "fin_s": 3.54
+        },
+        {
+          "mot": "chaleur",
+          "debut_s": 3.54,
+          "fin_s": 3.98
+        },
+        {
+          "mot": "file",
+          "debut_s": 3.98,
+          "fin_s": 4.18
+        },
+        {
+          "mot": "par",
+          "debut_s": 4.18,
+          "fin_s": 4.3
+        },
+        {
+          "mot": "le",
+          "debut_s": 4.3,
+          "fin_s": 4.46
+        },
+        {
+          "mot": "toit.",
+          "debut_s": 4.46,
+          "fin_s": 4.56
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Alors tu tapisses le grenier de laine. Sur un toit bien isolé, la neige ne fond presque plus.",
+      "affiche": "Alors tu tapisses le grenier de laine. Sur un toit bien isolé, la neige ne fond presque plus.",
+      "fichier": "blocs/maison/voix/L11.wav",
+      "debut_s": 36.83,
+      "duree_s": 4.435,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.141,
+          "fin_s": 0.381
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.381,
+          "fin_s": 0.541
+        },
+        {
+          "mot": "tapisses",
+          "debut_s": 0.541,
+          "fin_s": 0.821
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.821,
+          "fin_s": 0.941
+        },
+        {
+          "mot": "grenier",
+          "debut_s": 0.941,
+          "fin_s": 1.221
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.221,
+          "fin_s": 1.301
+        },
+        {
+          "mot": "laine.",
+          "debut_s": 1.301,
+          "fin_s": 1.775
+        },
+        {
+          "mot": "Sur",
+          "debut_s": 1.775,
+          "fin_s": 2.021
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.021,
+          "fin_s": 2.141
+        },
+        {
+          "mot": "toit",
+          "debut_s": 2.141,
+          "fin_s": 2.381
+        },
+        {
+          "mot": "bien",
+          "debut_s": 2.381,
+          "fin_s": 2.541
+        },
+        {
+          "mot": "isolé,",
+          "debut_s": 2.541,
+          "fin_s": 3.101
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.101,
+          "fin_s": 3.221
+        },
+        {
+          "mot": "neige",
+          "debut_s": 3.221,
+          "fin_s": 3.501
+        },
+        {
+          "mot": "ne",
+          "debut_s": 3.501,
+          "fin_s": 3.634
+        },
+        {
+          "mot": "fond",
+          "debut_s": 3.634,
+          "fin_s": 3.821
+        },
+        {
+          "mot": "presque",
+          "debut_s": 3.821,
+          "fin_s": 4.221
+        },
+        {
+          "mot": "plus.",
+          "debut_s": 4.221,
+          "fin_s": 4.355
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Mais l'humidité reste coincée dedans : rien qu'en respirant et en se douchant, une famille en rejette dix litres par jour.",
+      "affiche": "Mais l'humidité reste coincée dedans : rien qu'en respirant et en se douchant, une famille en rejette 10 litres par jour.",
+      "fichier": "blocs/maison/voix/L12.wav",
+      "debut_s": 41.365,
+      "duree_s": 5.54,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.159,
+          "fin_s": 0.246
+        },
+        {
+          "mot": "l'humidité",
+          "debut_s": 0.246,
+          "fin_s": 0.726
+        },
+        {
+          "mot": "reste",
+          "debut_s": 0.726,
+          "fin_s": 1.046
+        },
+        {
+          "mot": "coincée",
+          "debut_s": 1.046,
+          "fin_s": 1.446
+        },
+        {
+          "mot": "dedans :",
+          "debut_s": 1.446,
+          "fin_s": 1.82
+        },
+        {
+          "mot": "rien",
+          "debut_s": 1.82,
+          "fin_s": 2.166
+        },
+        {
+          "mot": "qu'en",
+          "debut_s": 2.166,
+          "fin_s": 2.406
+        },
+        {
+          "mot": "respirant",
+          "debut_s": 2.406,
+          "fin_s": 2.886
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.886,
+          "fin_s": 2.966
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.966,
+          "fin_s": 3.126
+        },
+        {
+          "mot": "se",
+          "debut_s": 3.126,
+          "fin_s": 3.246
+        },
+        {
+          "mot": "douchant,",
+          "debut_s": 3.246,
+          "fin_s": 3.766
+        },
+        {
+          "mot": "une",
+          "debut_s": 3.766,
+          "fin_s": 3.886
+        },
+        {
+          "mot": "famille",
+          "debut_s": 3.886,
+          "fin_s": 4.166
+        },
+        {
+          "mot": "en",
+          "debut_s": 4.166,
+          "fin_s": 4.286
+        },
+        {
+          "mot": "rejette",
+          "debut_s": 4.286,
+          "fin_s": 4.686
+        },
+        {
+          "mot": "10",
+          "debut_s": 4.686,
+          "fin_s": 4.886
+        },
+        {
+          "mot": "litres",
+          "debut_s": 4.886,
+          "fin_s": 5.206
+        },
+        {
+          "mot": "par",
+          "debut_s": 5.206,
+          "fin_s": 5.36
+        },
+        {
+          "mot": "jour.",
+          "debut_s": 5.36,
+          "fin_s": 5.46
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "texte": "Elle se colle aux vitres froides, et des taches noires envahissent les coins.",
+      "affiche": "Elle se colle aux vitres froides, et des taches noires envahissent les coins.",
+      "fichier": "blocs/maison/voix/L13.wav",
+      "debut_s": 47.095,
+      "duree_s": 3.12,
+      "mots": [
+        {
+          "mot": "Elle",
+          "debut_s": 0.169,
+          "fin_s": 0.276
+        },
+        {
+          "mot": "se",
+          "debut_s": 0.276,
+          "fin_s": 0.476
+        },
+        {
+          "mot": "colle",
+          "debut_s": 0.476,
+          "fin_s": 0.636
+        },
+        {
+          "mot": "aux",
+          "debut_s": 0.636,
+          "fin_s": 0.756
+        },
+        {
+          "mot": "vitres",
+          "debut_s": 0.756,
+          "fin_s": 1.076
+        },
+        {
+          "mot": "froides,",
+          "debut_s": 1.076,
+          "fin_s": 1.476
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.476,
+          "fin_s": 1.556
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.556,
+          "fin_s": 1.716
+        },
+        {
+          "mot": "taches",
+          "debut_s": 1.716,
+          "fin_s": 1.956
+        },
+        {
+          "mot": "noires",
+          "debut_s": 1.956,
+          "fin_s": 2.396
+        },
+        {
+          "mot": "envahissent",
+          "debut_s": 2.396,
+          "fin_s": 2.796
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.796,
+          "fin_s": 2.916
+        },
+        {
+          "mot": "coins.",
+          "debut_s": 2.916,
+          "fin_s": 3.04
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "texte": "Alors tu installes une ventilation qui aspire l'air humide jour et nuit. C'est une V.M.C.",
+      "affiche": "Alors tu installes une ventilation qui aspire l'air humide jour et nuit. C'est une VMC.",
+      "fichier": "blocs/maison/voix/L14.wav",
+      "debut_s": 50.385,
+      "duree_s": 4.33,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.159,
+          "fin_s": 0.386
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.386,
+          "fin_s": 0.546
+        },
+        {
+          "mot": "installes",
+          "debut_s": 0.546,
+          "fin_s": 0.826
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.826,
+          "fin_s": 0.986
+        },
+        {
+          "mot": "ventilation",
+          "debut_s": 0.986,
+          "fin_s": 1.626
+        },
+        {
+          "mot": "qui",
+          "debut_s": 1.626,
+          "fin_s": 1.786
+        },
+        {
+          "mot": "aspire",
+          "debut_s": 1.786,
+          "fin_s": 2.133
+        },
+        {
+          "mot": "l'air",
+          "debut_s": 2.133,
+          "fin_s": 2.346
+        },
+        {
+          "mot": "humide",
+          "debut_s": 2.346,
+          "fin_s": 2.746
+        },
+        {
+          "mot": "jour",
+          "debut_s": 2.746,
+          "fin_s": 2.906
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.906,
+          "fin_s": 3.119
+        },
+        {
+          "mot": "nuit.",
+          "debut_s": 3.119,
+          "fin_s": 3.466
+        },
+        {
+          "mot": "C'est",
+          "debut_s": 3.466,
+          "fin_s": 3.626
+        },
+        {
+          "mot": "une",
+          "debut_s": 3.626,
+          "fin_s": 3.866
+        },
+        {
+          "mot": "VMC.",
+          "debut_s": 3.866,
+          "fin_s": 4.25
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "texte": "Ajoute une porte, des volets et un paillasson. Félicitations, tu as construit une maison.",
+      "affiche": "Ajoute une porte, des volets et un paillasson. Félicitations, tu as construit une maison.",
+      "fichier": "blocs/maison/voix/L15.wav",
+      "debut_s": 54.955,
+      "duree_s": 4.515,
+      "mots": [
+        {
+          "mot": "Ajoute",
+          "debut_s": 0.098,
+          "fin_s": 0.418
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.418,
+          "fin_s": 0.578
+        },
+        {
+          "mot": "porte,",
+          "debut_s": 0.578,
+          "fin_s": 1.085
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.085,
+          "fin_s": 1.218
+        },
+        {
+          "mot": "volets",
+          "debut_s": 1.218,
+          "fin_s": 1.618
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.618,
+          "fin_s": 1.738
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.738,
+          "fin_s": 1.818
+        },
+        {
+          "mot": "paillasson.",
+          "debut_s": 1.818,
+          "fin_s": 2.46
+        },
+        {
+          "mot": "Félicitations,",
+          "debut_s": 2.46,
+          "fin_s": 3.445
+        },
+        {
+          "mot": "tu",
+          "debut_s": 3.445,
+          "fin_s": 3.618
+        },
+        {
+          "mot": "as",
+          "debut_s": 3.618,
+          "fin_s": 3.778
+        },
+        {
+          "mot": "construit",
+          "debut_s": 3.778,
+          "fin_s": 4.098
+        },
+        {
+          "mot": "une",
+          "debut_s": 4.098,
+          "fin_s": 4.218
+        },
+        {
+          "mot": "maison.",
+          "debut_s": 4.218,
+          "fin_s": 4.435
+        }
+      ]
+    }
+  ]
+}

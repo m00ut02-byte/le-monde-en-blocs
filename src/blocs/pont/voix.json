@@ -1,0 +1,699 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/pont/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "En mille neuf cent soixante-huit, un Américain a acheté… le pont de LONDRES.",
+      "affiche": "En 1968, un Américain a acheté le pont de Londres.",
+      "fichier": "blocs/pont/voix/L01.wav",
+      "debut_s": 0.025,
+      "duree_s": 4.14,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.069,
+          "fin_s": 0.189
+        },
+        {
+          "mot": "1968,",
+          "debut_s": 0.189,
+          "fin_s": 1.349
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.349,
+          "fin_s": 1.509
+        },
+        {
+          "mot": "Américain",
+          "debut_s": 1.509,
+          "fin_s": 2.149
+        },
+        {
+          "mot": "a",
+          "debut_s": 2.149,
+          "fin_s": 2.309
+        },
+        {
+          "mot": "acheté",
+          "debut_s": 2.309,
+          "fin_s": 2.885
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.885,
+          "fin_s": 3.269
+        },
+        {
+          "mot": "pont",
+          "debut_s": 3.269,
+          "fin_s": 3.509
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.509,
+          "fin_s": 3.669
+        },
+        {
+          "mot": "Londres.",
+          "debut_s": 3.669,
+          "fin_s": 4.06
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Il s'enfonçait dans la Tamise : la ville l'a mis en vente.",
+      "affiche": "Il s'enfonçait dans la Tamise : la ville l'a mis en vente.",
+      "fichier": "blocs/pont/voix/L02.wav",
+      "debut_s": 4.37,
+      "duree_s": 2.66,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.194,
+          "fin_s": 0.244
+        },
+        {
+          "mot": "s'enfonçait",
+          "debut_s": 0.244,
+          "fin_s": 0.711
+        },
+        {
+          "mot": "dans",
+          "debut_s": 0.711,
+          "fin_s": 0.804
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.804,
+          "fin_s": 0.924
+        },
+        {
+          "mot": "Tamise :",
+          "debut_s": 0.924,
+          "fin_s": 1.671
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.671,
+          "fin_s": 1.804
+        },
+        {
+          "mot": "ville",
+          "debut_s": 1.804,
+          "fin_s": 1.991
+        },
+        {
+          "mot": "l'a",
+          "debut_s": 1.991,
+          "fin_s": 2.124
+        },
+        {
+          "mot": "mis",
+          "debut_s": 2.124,
+          "fin_s": 2.244
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.244,
+          "fin_s": 2.364
+        },
+        {
+          "mot": "vente.",
+          "debut_s": 2.364,
+          "fin_s": 2.58
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Prix : deux millions et demi de dollars !",
+      "affiche": "Prix : deux millions et demi de dollars.",
+      "fichier": "blocs/pont/voix/L03.wav",
+      "debut_s": 7.18,
+      "duree_s": 1.95,
+      "mots": [
+        {
+          "mot": "Prix :",
+          "debut_s": 0.111,
+          "fin_s": 0.455
+        },
+        {
+          "mot": "deux",
+          "debut_s": 0.455,
+          "fin_s": 0.836
+        },
+        {
+          "mot": "millions",
+          "debut_s": 0.836,
+          "fin_s": 1.156
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.156,
+          "fin_s": 1.236
+        },
+        {
+          "mot": "demi",
+          "debut_s": 1.236,
+          "fin_s": 1.396
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.396,
+          "fin_s": 1.556
+        },
+        {
+          "mot": "dollars.",
+          "debut_s": 1.556,
+          "fin_s": 1.87
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Mais comment emporter un pont… de près de TROIS CENTS mètres ?",
+      "affiche": "Mais comment emporter un pont de près de 300 mètres ?",
+      "fichier": "blocs/pont/voix/L04.wav",
+      "debut_s": 9.445,
+      "duree_s": 3.2,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.098,
+          "fin_s": 0.418
+        },
+        {
+          "mot": "comment",
+          "debut_s": 0.418,
+          "fin_s": 0.738
+        },
+        {
+          "mot": "emporter",
+          "debut_s": 0.738,
+          "fin_s": 1.138
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.138,
+          "fin_s": 1.378
+        },
+        {
+          "mot": "pont",
+          "debut_s": 1.378,
+          "fin_s": 1.725
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.725,
+          "fin_s": 1.978
+        },
+        {
+          "mot": "près",
+          "debut_s": 1.978,
+          "fin_s": 2.178
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.178,
+          "fin_s": 2.338
+        },
+        {
+          "mot": "300",
+          "debut_s": 2.338,
+          "fin_s": 2.818
+        },
+        {
+          "mot": "mètres ?",
+          "debut_s": 2.818,
+          "fin_s": 3.12
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "En pièces détachées : DIX MILLE blocs de granit — chacun numéroté.",
+      "affiche": "En pièces détachées : dix mille blocs de granit, chacun numéroté.",
+      "fichier": "blocs/pont/voix/L05.wav",
+      "debut_s": 12.965,
+      "duree_s": 3.465,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.1,
+          "fin_s": 0.22
+        },
+        {
+          "mot": "pièces",
+          "debut_s": 0.22,
+          "fin_s": 0.42
+        },
+        {
+          "mot": "détachées :",
+          "debut_s": 0.42,
+          "fin_s": 0.99
+        },
+        {
+          "mot": "dix",
+          "debut_s": 0.99,
+          "fin_s": 1.38
+        },
+        {
+          "mot": "mille",
+          "debut_s": 1.38,
+          "fin_s": 1.58
+        },
+        {
+          "mot": "blocs",
+          "debut_s": 1.58,
+          "fin_s": 1.82
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.82,
+          "fin_s": 1.94
+        },
+        {
+          "mot": "granit,",
+          "debut_s": 1.94,
+          "fin_s": 2.58
+        },
+        {
+          "mot": "chacun",
+          "debut_s": 2.58,
+          "fin_s": 2.98
+        },
+        {
+          "mot": "numéroté.",
+          "debut_s": 2.98,
+          "fin_s": 3.385
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Un cargo… le canal de Panama… puis des camions.",
+      "affiche": "Un cargo, le canal de Panama, puis des camions.",
+      "fichier": "blocs/pont/voix/L06.wav",
+      "debut_s": 16.68,
+      "duree_s": 2.7,
+      "mots": [
+        {
+          "mot": "Un",
+          "debut_s": 0.217,
+          "fin_s": 0.545
+        },
+        {
+          "mot": "cargo,",
+          "debut_s": 0.545,
+          "fin_s": 0.972
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.972,
+          "fin_s": 1.105
+        },
+        {
+          "mot": "canal",
+          "debut_s": 1.105,
+          "fin_s": 1.345
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.345,
+          "fin_s": 1.505
+        },
+        {
+          "mot": "Panama,",
+          "debut_s": 1.505,
+          "fin_s": 1.995
+        },
+        {
+          "mot": "puis",
+          "debut_s": 1.995,
+          "fin_s": 2.225
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.225,
+          "fin_s": 2.385
+        },
+        {
+          "mot": "camions.",
+          "debut_s": 2.385,
+          "fin_s": 2.62
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "En Arizona, on le remonte bloc par bloc — comme un puzzle géant.",
+      "affiche": "En Arizona, on le remonte bloc par bloc, comme un puzzle géant.",
+      "fichier": "blocs/pont/voix/L07.wav",
+      "debut_s": 19.61,
+      "duree_s": 3.41,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.096,
+          "fin_s": 0.456
+        },
+        {
+          "mot": "Arizona,",
+          "debut_s": 0.456,
+          "fin_s": 0.816
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.816,
+          "fin_s": 0.936
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.936,
+          "fin_s": 1.056
+        },
+        {
+          "mot": "remonte",
+          "debut_s": 1.056,
+          "fin_s": 1.536
+        },
+        {
+          "mot": "bloc",
+          "debut_s": 1.536,
+          "fin_s": 1.856
+        },
+        {
+          "mot": "par",
+          "debut_s": 1.856,
+          "fin_s": 2.016
+        },
+        {
+          "mot": "bloc,",
+          "debut_s": 2.016,
+          "fin_s": 2.496
+        },
+        {
+          "mot": "comme",
+          "debut_s": 2.496,
+          "fin_s": 2.656
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.656,
+          "fin_s": 2.816
+        },
+        {
+          "mot": "puzzle",
+          "debut_s": 2.816,
+          "fin_s": 3.136
+        },
+        {
+          "mot": "géant.",
+          "debut_s": 3.136,
+          "fin_s": 3.33
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Petit problème : il est en plein désert. Pas une goutte d'eau dessous.",
+      "affiche": "Petit problème : il est en plein désert. Pas une goutte d'eau dessous.",
+      "fichier": "blocs/pont/voix/L08.wav",
+      "debut_s": 23.28,
+      "duree_s": 3.815,
+      "mots": [
+        {
+          "mot": "Petit",
+          "debut_s": 0.106,
+          "fin_s": 0.426
+        },
+        {
+          "mot": "problème :",
+          "debut_s": 0.426,
+          "fin_s": 1.06
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.06,
+          "fin_s": 1.306
+        },
+        {
+          "mot": "est",
+          "debut_s": 1.306,
+          "fin_s": 1.466
+        },
+        {
+          "mot": "en",
+          "debut_s": 1.466,
+          "fin_s": 1.706
+        },
+        {
+          "mot": "plein",
+          "debut_s": 1.706,
+          "fin_s": 1.906
+        },
+        {
+          "mot": "désert.",
+          "debut_s": 1.906,
+          "fin_s": 2.51
+        },
+        {
+          "mot": "Pas",
+          "debut_s": 2.51,
+          "fin_s": 2.906
+        },
+        {
+          "mot": "une",
+          "debut_s": 2.906,
+          "fin_s": 3.066
+        },
+        {
+          "mot": "goutte",
+          "debut_s": 3.066,
+          "fin_s": 3.266
+        },
+        {
+          "mot": "d'eau",
+          "debut_s": 3.266,
+          "fin_s": 3.506
+        },
+        {
+          "mot": "dessous.",
+          "debut_s": 3.506,
+          "fin_s": 3.735
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Alors on a creusé un canal… et fait venir l'eau sous le pont.",
+      "affiche": "Alors on a creusé un canal, et fait venir l'eau sous le pont.",
+      "fichier": "blocs/pont/voix/L09.wav",
+      "debut_s": 27.22,
+      "duree_s": 2.755,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.168,
+          "fin_s": 0.368
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.368,
+          "fin_s": 0.488
+        },
+        {
+          "mot": "a",
+          "debut_s": 0.488,
+          "fin_s": 0.608
+        },
+        {
+          "mot": "creusé",
+          "debut_s": 0.608,
+          "fin_s": 0.888
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.888,
+          "fin_s": 1.088
+        },
+        {
+          "mot": "canal,",
+          "debut_s": 1.088,
+          "fin_s": 1.528
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.528,
+          "fin_s": 1.768
+        },
+        {
+          "mot": "fait",
+          "debut_s": 1.768,
+          "fin_s": 1.968
+        },
+        {
+          "mot": "venir",
+          "debut_s": 1.968,
+          "fin_s": 2.168
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 2.168,
+          "fin_s": 2.355
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.355,
+          "fin_s": 2.488
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.488,
+          "fin_s": 2.575
+        },
+        {
+          "mot": "pont.",
+          "debut_s": 2.575,
+          "fin_s": 2.675
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Trois ans plus tard, le pont de Londres enjambe un lac… d'Arizona.",
+      "affiche": "Trois ans plus tard, le pont de Londres enjambe un lac d'Arizona.",
+      "fichier": "blocs/pont/voix/L10.wav",
+      "debut_s": 30.3,
+      "duree_s": 3.64,
+      "mots": [
+        {
+          "mot": "Trois",
+          "debut_s": 0.128,
+          "fin_s": 0.368
+        },
+        {
+          "mot": "ans",
+          "debut_s": 0.368,
+          "fin_s": 0.528
+        },
+        {
+          "mot": "plus",
+          "debut_s": 0.528,
+          "fin_s": 0.688
+        },
+        {
+          "mot": "tard,",
+          "debut_s": 0.688,
+          "fin_s": 1.088
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.088,
+          "fin_s": 1.328
+        },
+        {
+          "mot": "pont",
+          "debut_s": 1.328,
+          "fin_s": 1.528
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.528,
+          "fin_s": 1.648
+        },
+        {
+          "mot": "Londres",
+          "debut_s": 1.648,
+          "fin_s": 2.048
+        },
+        {
+          "mot": "enjambe",
+          "debut_s": 2.048,
+          "fin_s": 2.448
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.448,
+          "fin_s": 2.768
+        },
+        {
+          "mot": "lac",
+          "debut_s": 2.768,
+          "fin_s": 3.048
+        },
+        {
+          "mot": "d'Arizona.",
+          "debut_s": 3.048,
+          "fin_s": 3.56
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Un monument, au fond… c'est juste des blocs bien rangés.",
+      "affiche": "Un monument, au fond, c'est juste des blocs bien rangés.",
+      "fichier": "blocs/pont/voix/L11.wav",
+      "debut_s": 34.185,
+      "duree_s": 3.175,
+      "mots": [
+        {
+          "mot": "Un",
+          "debut_s": 0.163,
+          "fin_s": 0.363
+        },
+        {
+          "mot": "monument,",
+          "debut_s": 0.363,
+          "fin_s": 1.07
+        },
+        {
+          "mot": "au",
+          "debut_s": 1.07,
+          "fin_s": 1.203
+        },
+        {
+          "mot": "fond,",
+          "debut_s": 1.203,
+          "fin_s": 1.615
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 1.615,
+          "fin_s": 2.003
+        },
+        {
+          "mot": "juste",
+          "debut_s": 2.003,
+          "fin_s": 2.323
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.323,
+          "fin_s": 2.483
+        },
+        {
+          "mot": "blocs",
+          "debut_s": 2.483,
+          "fin_s": 2.683
+        },
+        {
+          "mot": "bien",
+          "debut_s": 2.683,
+          "fin_s": 2.923
+        },
+        {
+          "mot": "rangés.",
+          "debut_s": 2.923,
+          "fin_s": 3.095
+        }
+      ]
+    }
+  ]
+}

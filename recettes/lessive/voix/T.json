@@ -1,0 +1,43 @@
+{
+ "fichier": "T_L1.0_g3.wav",
+ "duree": 2.33,
+ "voix": "don-ssa",
+ "texte": "Lessive maison, la recette en trente secondes !",
+ "mots": [
+  {
+   "mot": "Lessive",
+   "debut": 0.0,
+   "fin": 0.4
+  },
+  {
+   "mot": "maison,",
+   "debut": 0.4,
+   "fin": 0.72
+  },
+  {
+   "mot": "la",
+   "debut": 0.72,
+   "fin": 0.88
+  },
+  {
+   "mot": "recette",
+   "debut": 0.88,
+   "fin": 1.12
+  },
+  {
+   "mot": "en",
+   "debut": 1.12,
+   "fin": 1.28
+  },
+  {
+   "mot": "trente",
+   "debut": 1.28,
+   "fin": 1.52
+  },
+  {
+   "mot": "secondes !",
+   "debut": 1.52,
+   "fin": 2.08
+  }
+ ]
+}

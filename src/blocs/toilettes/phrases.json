@@ -1,0 +1,62 @@
+[
+ {
+  "id": "L01",
+  "affiche": "Si tu creuses un trou au fond de ton jardin, tu as des toilettes."
+ },
+ {
+  "id": "L02",
+  "affiche": "Mais ça sent fort, et l'hiver, personne n'a envie de sortir."
+ },
+ {
+  "id": "L03",
+  "affiche": "Alors tu poses une cuvette dans la maison, avec un tuyau qui file sous le jardin."
+ },
+ {
+  "id": "L04",
+  "affiche": "Mais pour tout pousser dans le tuyau, il faut de l'eau. Alors tu ajoutes un réservoir, qui se remplit seul grâce à un flotteur."
+ },
+ {
+  "id": "L05",
+  "affiche": "Mais les odeurs du trou remontent par le tuyau, jusque dans ta salle de bain."
+ },
+ {
+  "id": "L06",
+  "affiche": "Alors tu tords le tuyau en S : l'eau qui reste au fond bouche le passage. C'est un siphon."
+ },
+ {
+  "id": "L07",
+  "affiche": "Mais quand tu tires la chasse, l'eau qui dévale aspire celle des autres siphons. Le glouglou de ton lavabo, c'est ça."
+ },
+ {
+  "id": "L08",
+  "affiche": "Alors tu fais monter un tuyau au-dessus du toit, juste pour laisser entrer l'air."
+ },
+ {
+  "id": "L09",
+  "affiche": "Mais si le tuyau du jardin est trop plat, tout stagne. Et s'il est trop penché, l'eau file seule et abandonne le reste."
+ },
+ {
+  "id": "L10",
+  "affiche": "Alors tu le penches juste un peu : 1 à 3 centimètres par mètre."
+ },
+ {
+  "id": "L11",
+  "affiche": "Mais ton trou finit par déborder. Alors tu enterres une grande cuve : la fosse septique."
+ },
+ {
+  "id": "L12",
+  "affiche": "Dedans, le lourd coule au fond, le gras flotte en croûte, et des bactéries dévorent le tout."
+ },
+ {
+  "id": "L13",
+  "affiche": "Mais l'eau qui en sort est encore sale. Alors tu l'envoies dans des drains percés, couchés dans du gravier."
+ },
+ {
+  "id": "L14",
+  "affiche": "La terre et ses microbes finissent le travail, et l'eau retourne propre à la nappe."
+ },
+ {
+  "id": "L15",
+  "affiche": "Ajoute un rouleau de papier et un verrou. Félicitations, tu as construit des toilettes."
+ }
+]

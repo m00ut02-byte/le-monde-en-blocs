@@ -1,0 +1,53 @@
+{
+ "fichier": "S5b_L0.0_g3.wav",
+ "duree": 3.47,
+ "voix": "don-ssa",
+ "texte": "Une nuit de repos. Ça épaissit, puis tu mixes !",
+ "mots": [
+  {
+   "mot": "Une",
+   "debut": 0.0,
+   "fin": 0.24
+  },
+  {
+   "mot": "nuit",
+   "debut": 0.24,
+   "fin": 0.4
+  },
+  {
+   "mot": "de",
+   "debut": 0.4,
+   "fin": 0.64
+  },
+  {
+   "mot": "repos.",
+   "debut": 0.64,
+   "fin": 1.36
+  },
+  {
+   "mot": "Ça",
+   "debut": 1.36,
+   "fin": 1.52
+  },
+  {
+   "mot": "épaissit,",
+   "debut": 1.52,
+   "fin": 2.24
+  },
+  {
+   "mot": "puis",
+   "debut": 2.24,
+   "fin": 2.4
+  },
+  {
+   "mot": "tu",
+   "debut": 2.4,
+   "fin": 2.64
+  },
+  {
+   "mot": "mixes !",
+   "debut": 2.64,
+   "fin": 3.22
+  }
+ ]
+}

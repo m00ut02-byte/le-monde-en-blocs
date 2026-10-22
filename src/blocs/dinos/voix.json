@@ -1,0 +1,1019 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/dinos/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Tu viens d'être téléporté il y a soixante-huit millions d'années. Et ce n'est pas le T-rex qui risque de te tuer en premier.",
+      "affiche": "Tu viens d'être téléporté il y a 68 millions d'années. Et ce n'est pas le T-rex qui risque de te tuer en premier.",
+      "fichier": "blocs/dinos/voix/L01.wav",
+      "debut_s": 0.055,
+      "duree_s": 5.415,
+      "mots": [
+        {
+          "mot": "Tu",
+          "debut_s": 0.03,
+          "fin_s": 0.149
+        },
+        {
+          "mot": "viens",
+          "debut_s": 0.149,
+          "fin_s": 0.309
+        },
+        {
+          "mot": "d'être",
+          "debut_s": 0.309,
+          "fin_s": 0.629
+        },
+        {
+          "mot": "téléporté",
+          "debut_s": 0.629,
+          "fin_s": 1.149
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.149,
+          "fin_s": 1.256
+        },
+        {
+          "mot": "y",
+          "debut_s": 1.256,
+          "fin_s": 1.309
+        },
+        {
+          "mot": "a",
+          "debut_s": 1.309,
+          "fin_s": 1.509
+        },
+        {
+          "mot": "68",
+          "debut_s": 1.509,
+          "fin_s": 2.029
+        },
+        {
+          "mot": "millions",
+          "debut_s": 2.029,
+          "fin_s": 2.349
+        },
+        {
+          "mot": "d'années.",
+          "debut_s": 2.349,
+          "fin_s": 3.035
+        },
+        {
+          "mot": "Et",
+          "debut_s": 3.035,
+          "fin_s": 3.149
+        },
+        {
+          "mot": "ce",
+          "debut_s": 3.149,
+          "fin_s": 3.229
+        },
+        {
+          "mot": "n'est",
+          "debut_s": 3.229,
+          "fin_s": 3.429
+        },
+        {
+          "mot": "pas",
+          "debut_s": 3.429,
+          "fin_s": 3.549
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.549,
+          "fin_s": 3.629
+        },
+        {
+          "mot": "T-rex",
+          "debut_s": 3.629,
+          "fin_s": 4.069
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.069,
+          "fin_s": 4.189
+        },
+        {
+          "mot": "risque",
+          "debut_s": 4.189,
+          "fin_s": 4.469
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.469,
+          "fin_s": 4.589
+        },
+        {
+          "mot": "te",
+          "debut_s": 4.589,
+          "fin_s": 4.709
+        },
+        {
+          "mot": "tuer",
+          "debut_s": 4.709,
+          "fin_s": 4.909
+        },
+        {
+          "mot": "en",
+          "debut_s": 4.909,
+          "fin_s": 5.069
+        },
+        {
+          "mot": "premier.",
+          "debut_s": 5.069,
+          "fin_s": 5.335
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Priorité numéro un : ne cours pas. Accroupis-toi sous les fougères, et observe.",
+      "affiche": "Priorité numéro 1 : ne cours pas. Accroupis-toi sous les fougères, et observe.",
+      "fichier": "blocs/dinos/voix/L02.wav",
+      "debut_s": 5.935,
+      "duree_s": 4.505,
+      "mots": [
+        {
+          "mot": "Priorité",
+          "debut_s": 0.071,
+          "fin_s": 0.551
+        },
+        {
+          "mot": "numéro",
+          "debut_s": 0.551,
+          "fin_s": 1.031
+        },
+        {
+          "mot": "1 :",
+          "debut_s": 1.031,
+          "fin_s": 1.385
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.385,
+          "fin_s": 1.671
+        },
+        {
+          "mot": "cours",
+          "debut_s": 1.671,
+          "fin_s": 1.911
+        },
+        {
+          "mot": "pas.",
+          "debut_s": 1.911,
+          "fin_s": 2.4
+        },
+        {
+          "mot": "Accroupis-toi",
+          "debut_s": 2.4,
+          "fin_s": 2.978
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.978,
+          "fin_s": 3.071
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.071,
+          "fin_s": 3.191
+        },
+        {
+          "mot": "fougères,",
+          "debut_s": 3.191,
+          "fin_s": 3.815
+        },
+        {
+          "mot": "et",
+          "debut_s": 3.815,
+          "fin_s": 3.991
+        },
+        {
+          "mot": "observe.",
+          "debut_s": 3.991,
+          "fin_s": 4.425
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Ici, tout ce qui s'enfuit ressemble à une proie.",
+      "affiche": "Ici, tout ce qui s'enfuit ressemble à une proie.",
+      "fichier": "blocs/dinos/voix/L03.wav",
+      "debut_s": 10.76,
+      "duree_s": 2.41,
+      "mots": [
+        {
+          "mot": "Ici,",
+          "debut_s": 0.188,
+          "fin_s": 0.72
+        },
+        {
+          "mot": "tout",
+          "debut_s": 0.72,
+          "fin_s": 0.886
+        },
+        {
+          "mot": "ce",
+          "debut_s": 0.886,
+          "fin_s": 1.006
+        },
+        {
+          "mot": "qui",
+          "debut_s": 1.006,
+          "fin_s": 1.166
+        },
+        {
+          "mot": "s'enfuit",
+          "debut_s": 1.166,
+          "fin_s": 1.566
+        },
+        {
+          "mot": "ressemble",
+          "debut_s": 1.566,
+          "fin_s": 1.913
+        },
+        {
+          "mot": "à",
+          "debut_s": 1.913,
+          "fin_s": 1.966
+        },
+        {
+          "mot": "une",
+          "debut_s": 1.966,
+          "fin_s": 2.126
+        },
+        {
+          "mot": "proie.",
+          "debut_s": 2.126,
+          "fin_s": 2.33
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Priorité deux : l'eau. Mais ne te penche jamais au bord d'une rivière.",
+      "affiche": "Priorité 2 : l'eau. Mais ne te penche jamais au bord d'une rivière.",
+      "fichier": "blocs/dinos/voix/L04.wav",
+      "debut_s": 13.55,
+      "duree_s": 3.51,
+      "mots": [
+        {
+          "mot": "Priorité",
+          "debut_s": 0.216,
+          "fin_s": 0.616
+        },
+        {
+          "mot": "2 :",
+          "debut_s": 0.616,
+          "fin_s": 1.055
+        },
+        {
+          "mot": "l'eau.",
+          "debut_s": 1.055,
+          "fin_s": 1.67
+        },
+        {
+          "mot": "Mais",
+          "debut_s": 1.67,
+          "fin_s": 1.776
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.776,
+          "fin_s": 1.896
+        },
+        {
+          "mot": "te",
+          "debut_s": 1.896,
+          "fin_s": 2.056
+        },
+        {
+          "mot": "penche",
+          "debut_s": 2.056,
+          "fin_s": 2.376
+        },
+        {
+          "mot": "jamais",
+          "debut_s": 2.376,
+          "fin_s": 2.696
+        },
+        {
+          "mot": "au",
+          "debut_s": 2.696,
+          "fin_s": 2.829
+        },
+        {
+          "mot": "bord",
+          "debut_s": 2.829,
+          "fin_s": 2.989
+        },
+        {
+          "mot": "d'une",
+          "debut_s": 2.989,
+          "fin_s": 3.176
+        },
+        {
+          "mot": "rivière.",
+          "debut_s": 3.176,
+          "fin_s": 3.43
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Dedans, il y a peut-être Deinosuchus : un crocodile de dix mètres… qui mangeait des dinosaures.",
+      "affiche": "Dedans, il y a peut-être Deinosuchus : un crocodile de 10 mètres… qui mangeait des dinosaures.",
+      "fichier": "blocs/dinos/voix/L05.wav",
+      "debut_s": 17.29,
+      "duree_s": 5.22,
+      "mots": [
+        {
+          "mot": "Dedans,",
+          "debut_s": 0.152,
+          "fin_s": 0.716
+        },
+        {
+          "mot": "il",
+          "debut_s": 0.716,
+          "fin_s": 0.823
+        },
+        {
+          "mot": "y",
+          "debut_s": 0.823,
+          "fin_s": 0.876
+        },
+        {
+          "mot": "a",
+          "debut_s": 0.876,
+          "fin_s": 0.996
+        },
+        {
+          "mot": "peut-être",
+          "debut_s": 0.996,
+          "fin_s": 1.436
+        },
+        {
+          "mot": "Deinosuchus :",
+          "debut_s": 1.436,
+          "fin_s": 2.495
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.495,
+          "fin_s": 2.716
+        },
+        {
+          "mot": "crocodile",
+          "debut_s": 2.716,
+          "fin_s": 3.196
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.196,
+          "fin_s": 3.356
+        },
+        {
+          "mot": "10",
+          "debut_s": 3.356,
+          "fin_s": 3.516
+        },
+        {
+          "mot": "mètres…",
+          "debut_s": 3.516,
+          "fin_s": 4.0
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.0,
+          "fin_s": 4.236
+        },
+        {
+          "mot": "mangeait",
+          "debut_s": 4.236,
+          "fin_s": 4.556
+        },
+        {
+          "mot": "des",
+          "debut_s": 4.556,
+          "fin_s": 4.716
+        },
+        {
+          "mot": "dinosaures.",
+          "debut_s": 4.716,
+          "fin_s": 5.14
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Alors tu fais du feu, et tu fais bouillir ton eau : ton corps n'a jamais croisé ces microbes.",
+      "affiche": "Alors tu fais du feu, et tu fais bouillir ton eau : ton corps n'a jamais croisé ces microbes.",
+      "fichier": "blocs/dinos/voix/L06.wav",
+      "debut_s": 22.795,
+      "duree_s": 4.11,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.091,
+          "fin_s": 0.331
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.331,
+          "fin_s": 0.491
+        },
+        {
+          "mot": "fais",
+          "debut_s": 0.491,
+          "fin_s": 0.651
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.651,
+          "fin_s": 0.771
+        },
+        {
+          "mot": "feu,",
+          "debut_s": 0.771,
+          "fin_s": 1.104
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.104,
+          "fin_s": 1.211
+        },
+        {
+          "mot": "tu",
+          "debut_s": 1.211,
+          "fin_s": 1.331
+        },
+        {
+          "mot": "fais",
+          "debut_s": 1.331,
+          "fin_s": 1.478
+        },
+        {
+          "mot": "bouillir",
+          "debut_s": 1.478,
+          "fin_s": 1.771
+        },
+        {
+          "mot": "ton",
+          "debut_s": 1.771,
+          "fin_s": 1.931
+        },
+        {
+          "mot": "eau :",
+          "debut_s": 1.931,
+          "fin_s": 2.185
+        },
+        {
+          "mot": "ton",
+          "debut_s": 2.185,
+          "fin_s": 2.491
+        },
+        {
+          "mot": "corps",
+          "debut_s": 2.491,
+          "fin_s": 2.691
+        },
+        {
+          "mot": "n'a",
+          "debut_s": 2.691,
+          "fin_s": 2.971
+        },
+        {
+          "mot": "jamais",
+          "debut_s": 2.971,
+          "fin_s": 3.251
+        },
+        {
+          "mot": "croisé",
+          "debut_s": 3.251,
+          "fin_s": 3.571
+        },
+        {
+          "mot": "ces",
+          "debut_s": 3.571,
+          "fin_s": 3.691
+        },
+        {
+          "mot": "microbes.",
+          "debut_s": 3.691,
+          "fin_s": 4.03
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Priorité trois : un abri en hauteur, loin des sentiers où passent les troupeaux.",
+      "affiche": "Priorité 3 : un abri en hauteur, loin des sentiers où passent les troupeaux.",
+      "fichier": "blocs/dinos/voix/L07.wav",
+      "debut_s": 27.29,
+      "duree_s": 3.765,
+      "mots": [
+        {
+          "mot": "Priorité",
+          "debut_s": 0.077,
+          "fin_s": 0.557
+        },
+        {
+          "mot": "3 :",
+          "debut_s": 0.557,
+          "fin_s": 1.07
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.07,
+          "fin_s": 1.277
+        },
+        {
+          "mot": "abri",
+          "debut_s": 1.277,
+          "fin_s": 1.517
+        },
+        {
+          "mot": "en",
+          "debut_s": 1.517,
+          "fin_s": 1.757
+        },
+        {
+          "mot": "hauteur,",
+          "debut_s": 1.757,
+          "fin_s": 2.237
+        },
+        {
+          "mot": "loin",
+          "debut_s": 2.237,
+          "fin_s": 2.477
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.477,
+          "fin_s": 2.677
+        },
+        {
+          "mot": "sentiers",
+          "debut_s": 2.677,
+          "fin_s": 2.957
+        },
+        {
+          "mot": "où",
+          "debut_s": 2.957,
+          "fin_s": 3.144
+        },
+        {
+          "mot": "passent",
+          "debut_s": 3.144,
+          "fin_s": 3.304
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.304,
+          "fin_s": 3.397
+        },
+        {
+          "mot": "troupeaux.",
+          "debut_s": 3.397,
+          "fin_s": 3.685
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Garde ton feu allumé la nuit : il éloigne les petits prédateurs… et les moustiques, qui existent déjà.",
+      "affiche": "Garde ton feu allumé la nuit : il éloigne les petits prédateurs… et les moustiques, qui existent déjà.",
+      "fichier": "blocs/dinos/voix/L08.wav",
+      "debut_s": 31.24,
+      "duree_s": 5.07,
+      "mots": [
+        {
+          "mot": "Garde",
+          "debut_s": 0.127,
+          "fin_s": 0.447
+        },
+        {
+          "mot": "ton",
+          "debut_s": 0.447,
+          "fin_s": 0.607
+        },
+        {
+          "mot": "feu",
+          "debut_s": 0.607,
+          "fin_s": 0.767
+        },
+        {
+          "mot": "allumé",
+          "debut_s": 0.767,
+          "fin_s": 1.087
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.087,
+          "fin_s": 1.167
+        },
+        {
+          "mot": "nuit :",
+          "debut_s": 1.167,
+          "fin_s": 1.69
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.69,
+          "fin_s": 1.847
+        },
+        {
+          "mot": "éloigne",
+          "debut_s": 1.847,
+          "fin_s": 2.207
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.207,
+          "fin_s": 2.367
+        },
+        {
+          "mot": "petits",
+          "debut_s": 2.367,
+          "fin_s": 2.607
+        },
+        {
+          "mot": "prédateurs…",
+          "debut_s": 2.607,
+          "fin_s": 3.4
+        },
+        {
+          "mot": "et",
+          "debut_s": 3.4,
+          "fin_s": 3.527
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.527,
+          "fin_s": 3.647
+        },
+        {
+          "mot": "moustiques,",
+          "debut_s": 3.647,
+          "fin_s": 4.28
+        },
+        {
+          "mot": "qui",
+          "debut_s": 4.28,
+          "fin_s": 4.367
+        },
+        {
+          "mot": "existent",
+          "debut_s": 4.367,
+          "fin_s": 4.767
+        },
+        {
+          "mot": "déjà.",
+          "debut_s": 4.767,
+          "fin_s": 4.99
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Priorité quatre : manger. Mauvaise surprise : pas d'herbe, pas de blé, presque pas de fruits.",
+      "affiche": "Priorité 4 : manger. Mauvaise surprise : pas d'herbe, pas de blé, presque pas de fruits.",
+      "fichier": "blocs/dinos/voix/L09.wav",
+      "debut_s": 36.595,
+      "duree_s": 5.305,
+      "mots": [
+        {
+          "mot": "Priorité",
+          "debut_s": 0.292,
+          "fin_s": 0.612
+        },
+        {
+          "mot": "4 :",
+          "debut_s": 0.612,
+          "fin_s": 1.065
+        },
+        {
+          "mot": "manger.",
+          "debut_s": 1.065,
+          "fin_s": 1.86
+        },
+        {
+          "mot": "Mauvaise",
+          "debut_s": 1.86,
+          "fin_s": 2.292
+        },
+        {
+          "mot": "surprise :",
+          "debut_s": 2.292,
+          "fin_s": 3.03
+        },
+        {
+          "mot": "pas",
+          "debut_s": 3.03,
+          "fin_s": 3.212
+        },
+        {
+          "mot": "d'herbe,",
+          "debut_s": 3.212,
+          "fin_s": 3.685
+        },
+        {
+          "mot": "pas",
+          "debut_s": 3.685,
+          "fin_s": 3.852
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.852,
+          "fin_s": 3.972
+        },
+        {
+          "mot": "blé,",
+          "debut_s": 3.972,
+          "fin_s": 4.325
+        },
+        {
+          "mot": "presque",
+          "debut_s": 4.325,
+          "fin_s": 4.812
+        },
+        {
+          "mot": "pas",
+          "debut_s": 4.812,
+          "fin_s": 4.932
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.932,
+          "fin_s": 5.052
+        },
+        {
+          "mot": "fruits.",
+          "debut_s": 5.052,
+          "fin_s": 5.225
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Ces palmiers trapus sont des cycas, et leurs graines sont toxiques.",
+      "affiche": "Ces palmiers trapus sont des cycas, et leurs graines sont toxiques.",
+      "fichier": "blocs/dinos/voix/L10.wav",
+      "debut_s": 41.995,
+      "duree_s": 2.985,
+      "mots": [
+        {
+          "mot": "Ces",
+          "debut_s": 0.223,
+          "fin_s": 0.305
+        },
+        {
+          "mot": "palmiers",
+          "debut_s": 0.305,
+          "fin_s": 0.572
+        },
+        {
+          "mot": "trapus",
+          "debut_s": 0.572,
+          "fin_s": 0.892
+        },
+        {
+          "mot": "sont",
+          "debut_s": 0.892,
+          "fin_s": 1.052
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.052,
+          "fin_s": 1.212
+        },
+        {
+          "mot": "cycas,",
+          "debut_s": 1.212,
+          "fin_s": 1.772
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.772,
+          "fin_s": 1.852
+        },
+        {
+          "mot": "leurs",
+          "debut_s": 1.852,
+          "fin_s": 2.052
+        },
+        {
+          "mot": "graines",
+          "debut_s": 2.052,
+          "fin_s": 2.292
+        },
+        {
+          "mot": "sont",
+          "debut_s": 2.292,
+          "fin_s": 2.532
+        },
+        {
+          "mot": "toxiques.",
+          "debut_s": 2.532,
+          "fin_s": 2.905
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Tes meilleurs repas : des larves, du poisson et des pignons d'araucaria, bien cuits.",
+      "affiche": "Tes meilleurs repas : des larves, du poisson et des pignons d'araucaria, bien cuits.",
+      "fichier": "blocs/dinos/voix/L11.wav",
+      "debut_s": 45.19,
+      "duree_s": 4.225,
+      "mots": [
+        {
+          "mot": "Tes",
+          "debut_s": 0.099,
+          "fin_s": 0.219
+        },
+        {
+          "mot": "meilleurs",
+          "debut_s": 0.219,
+          "fin_s": 0.499
+        },
+        {
+          "mot": "repas :",
+          "debut_s": 0.499,
+          "fin_s": 1.139
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.139,
+          "fin_s": 1.299
+        },
+        {
+          "mot": "larves,",
+          "debut_s": 1.299,
+          "fin_s": 1.779
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.779,
+          "fin_s": 1.939
+        },
+        {
+          "mot": "poisson",
+          "debut_s": 1.939,
+          "fin_s": 2.419
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.419,
+          "fin_s": 2.579
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.579,
+          "fin_s": 2.712
+        },
+        {
+          "mot": "pignons",
+          "debut_s": 2.712,
+          "fin_s": 2.939
+        },
+        {
+          "mot": "d'araucaria,",
+          "debut_s": 2.939,
+          "fin_s": 3.779
+        },
+        {
+          "mot": "bien",
+          "debut_s": 3.779,
+          "fin_s": 4.019
+        },
+        {
+          "mot": "cuits.",
+          "debut_s": 4.019,
+          "fin_s": 4.145
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Et le T-rex ? Il ne vivait que dans l'ouest de l'Amérique du Nord. Avec un peu de chance… tu es ailleurs.",
+      "affiche": "Et le T-rex ? Il ne vivait que dans l'ouest de l'Amérique du Nord. Avec un peu de chance… tu es ailleurs.",
+      "fichier": "blocs/dinos/voix/L12.wav",
+      "debut_s": 49.69,
+      "duree_s": 5.355,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.079,
+          "fin_s": 0.159
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.159,
+          "fin_s": 0.279
+        },
+        {
+          "mot": "T-rex ?",
+          "debut_s": 0.279,
+          "fin_s": 0.98
+        },
+        {
+          "mot": "Il",
+          "debut_s": 0.98,
+          "fin_s": 1.159
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.159,
+          "fin_s": 1.279
+        },
+        {
+          "mot": "vivait",
+          "debut_s": 1.279,
+          "fin_s": 1.679
+        },
+        {
+          "mot": "que",
+          "debut_s": 1.679,
+          "fin_s": 1.786
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.786,
+          "fin_s": 1.919
+        },
+        {
+          "mot": "l'ouest",
+          "debut_s": 1.919,
+          "fin_s": 2.279
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.279,
+          "fin_s": 2.346
+        },
+        {
+          "mot": "l'Amérique",
+          "debut_s": 2.346,
+          "fin_s": 2.719
+        },
+        {
+          "mot": "du",
+          "debut_s": 2.719,
+          "fin_s": 2.839
+        },
+        {
+          "mot": "Nord.",
+          "debut_s": 2.839,
+          "fin_s": 3.375
+        },
+        {
+          "mot": "Avec",
+          "debut_s": 3.375,
+          "fin_s": 3.679
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.679,
+          "fin_s": 3.799
+        },
+        {
+          "mot": "peu",
+          "debut_s": 3.799,
+          "fin_s": 3.892
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.892,
+          "fin_s": 3.999
+        },
+        {
+          "mot": "chance…",
+          "debut_s": 3.999,
+          "fin_s": 4.65
+        },
+        {
+          "mot": "tu",
+          "debut_s": 4.65,
+          "fin_s": 4.839
+        },
+        {
+          "mot": "es",
+          "debut_s": 4.839,
+          "fin_s": 4.959
+        },
+        {
+          "mot": "ailleurs.",
+          "debut_s": 4.959,
+          "fin_s": 5.275
+        }
+      ]
+    }
+  ]
+}

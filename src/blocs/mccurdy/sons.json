@@ -1,0 +1,981 @@
+{
+ "ambiance_train_fantome": {
+  "fichier": "blocs/mccurdy/son/ambiance_train_fantome.wav",
+  "duree_s": 10.0,
+  "description": "Ambiance du train fantôme : nappe grave, néons qui bourdonnent et vacillent, grincements de rails lointains, clics de décor. Boucle de 10 s.",
+  "plans": "S01 (fond de toute la scène), S02, S03, S09 entrée du train fantôme, S10 atelier si besoin (très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.2,
+  "lufs_i": -14.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.5
+ },
+ "neon_gresille": {
+  "fichier": "blocs/mccurdy/son/neon_gresille.wav",
+  "duree_s": 3.4,
+  "description": "Néon qui s'allume en grésillant (0,0-0,9 s, tremblements) puis bourdonne en continu (3,4 s). Allumage franc à 0,95 s.",
+  "plans": "S01 néons verts et violets de la façade ; S09 entrée de train fantôme",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "allume": 0.95
+  },
+  "gain_db_conseille": -6.9
+ },
+ "grincement_wagonnet": {
+  "fichier": "blocs/mccurdy/son/grincement_wagonnet.wav",
+  "duree_s": 1.9,
+  "description": "Le wagonnet à tête de monstre : roues qui cliquettent sur les rails, plainte du métal (1,9 s).",
+  "plans": "S01 le wagonnet à l'arrêt qui bouge un peu ; S09 l'entrée du train fantôme",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.6,
+  "lufs_i": -20.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -2.4
+ },
+ "rire_carton_loin": {
+  "fichier": "blocs/mccurdy/son/rire_carton_loin.wav",
+  "duree_s": 2.8,
+  "description": "Rire de poupée de carton très loin : « ha-ha-ha-ha » mécaniques dans un haut-parleur fatigué, ronron du moteur (2,8 s).",
+  "plans": "S01 sur « train fantôme » (décors de carton qui rient au loin) ; S03 avant la révélation (très bas)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -11.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "premier_ha": 0.25
+  },
+  "gain_db_conseille": -11.0
+ },
+ "camera_16mm": {
+  "fichier": "blocs/mccurdy/son/camera_16mm.wav",
+  "duree_s": 6.0,
+  "description": "Caméra 16 mm qui tourne : moteur à ressort et déclic de la fenêtre à 24 images/s. Boucle de 6 s.",
+  "plans": "S01-S03 la caméra de l'équipe de télé en marche (bas sous la voix)",
+  "categorie": "ambiance",
+  "lufs_m_max": -16.3,
+  "lufs_i": -18.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.4
+ },
+ "claquement_projecteur": {
+  "fichier": "blocs/mccurdy/son/claquement_projecteur.wav",
+  "duree_s": 1.1,
+  "description": "Gros projecteur de tournage allumé : interrupteur qui claque (0,0 s), tic du filament, bourdonnement qui retombe (1,1 s). Impact à 0,0 s.",
+  "plans": "S01 les deux projecteurs qui s'allument ; S02-S03 un projecteur qui braque le mannequin",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.5,
+  "lufs_i": -23.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -4.5
+ },
+ "bras_craque": {
+  "fichier": "blocs/mccurdy/son/bras_craque.wav",
+  "duree_s": 1.2,
+  "description": "Le bras se détache : craquement sec (0,0 s), petit « tic » de l'os (0,09 s), éclats qui tombent (0,2-0,55 s). Tout est sec, rien de répugnant. Craquement à 0,0 s.",
+  "plans": "S02 sur « détache » (caler 0,0 s sur le décrochage du bras)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.1,
+  "lufs_i": -22.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "craque": 0.0,
+   "os": 0.09
+  },
+  "gain_db_conseille": -4.9
+ },
+ "coup_sourd": {
+  "fichier": "blocs/mccurdy/son/coup_sourd.wav",
+  "duree_s": 2.8,
+  "description": "Coup sourd de la révélation : choc très grave (0,0 s), le sol qui tremble, queue de salle profonde (2,8 s). La musique est coupée autour.",
+  "plans": "S03 sur « homme » (impact à 0,0 s, juste après le silence)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.2,
+  "lufs_i": -18.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.0
+ },
+ "vent_prairie": {
+  "fichier": "blocs/mccurdy/son/vent_prairie.wav",
+  "duree_s": 10.0,
+  "description": "Vent chaud de la prairie de l'Oklahoma, herbes qui frissonnent, sifflement dans les fils du télégraphe. Boucle de 10 s.",
+  "plans": "S04 le train arrêté dans la prairie ; S05 la grange au crépuscule ; S12 cimetière (très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.2,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.6
+ },
+ "train_vapeur_souffle": {
+  "fichier": "blocs/mccurdy/son/train_vapeur_souffle.wav",
+  "duree_s": 6.0,
+  "description": "Locomotive à vapeur à l'arrêt : « chhh-chhh » lent, vapeur qui fuit, bielles, chaudière. Boucle de 6 s.",
+  "plans": "S04 le train arrêté (fond), S05 Elmer ressort du wagon",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.6,
+  "lufs_i": -14.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.7
+ },
+ "sifflet_vapeur": {
+  "fichier": "blocs/mccurdy/son/sifflet_vapeur.wav",
+  "duree_s": 2.6,
+  "description": "Sifflet de locomotive : accord de deux tuyaux avec jet de vapeur, tient 1,5 s puis retombe (2,6 s). Départ à 0,0 s.",
+  "plans": "S04 le train qui siffle à l'arrivée (« braque un train »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.1,
+  "lufs_i": -8.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "depart": 0.0
+  },
+  "gain_db_conseille": -13.9
+ },
+ "freins_train": {
+  "fichier": "blocs/mccurdy/son/freins_train.wav",
+  "duree_s": 3.8,
+  "description": "Le train freine : crissement métallique qui descend (0,0-3,0 s), air comprimé, petit coup de tampon à l'arrêt (3,25 s).",
+  "plans": "S04 le train s'arrête dans la prairie, tout début du plan (caler 3,25 s sur l'arrêt)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.0,
+  "lufs_i": -9.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arret": 3.25
+  },
+  "gain_db_conseille": -13.0
+ },
+ "cruches_tintent": {
+  "fichier": "blocs/mccurdy/son/cruches_tintent.wav",
+  "duree_s": 1.6,
+  "description": "Deux cruches de terre qui s'entrechoquent : « tonk » creux (0,0 s), deuxième plus aigu (0,3 s), clapotis du whisky (1,6 s).",
+  "plans": "S05 sur « cruches » : Elmer ressort avec une cruche sous chaque bras",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -20.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tonk": 0.0,
+   "tonk2": 0.3
+  },
+  "gain_db_conseille": -6.6
+ },
+ "porte_grange": {
+  "fichier": "blocs/mccurdy/son/porte_grange.wav",
+  "duree_s": 3.0,
+  "description": "Porte de grange : bois qui gémit sur ses gonds (0,0-1,9 s), butée de bois (2,0 s).",
+  "plans": "S05 la porte de la grange (juste avant l'éclat de lumière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.6,
+  "lufs_i": -18.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "butee": 2.0
+  },
+  "gain_db_conseille": -7.4
+ },
+ "corbeaux_envol": {
+  "fichier": "blocs/mccurdy/son/corbeaux_envol.wav",
+  "duree_s": 3.4,
+  "description": "Corbeaux qui s'envolent : croassements rauques de plus en plus nombreux (0,0-2,0 s), claquements d'ailes qui s'éloignent (3,4 s).",
+  "plans": "S05 sur « l'abat » (juste après l'éclat de lumière : caler 0,0 s sur l'envol)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.5,
+  "lufs_i": -12.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "envol": 0.0
+  },
+  "gain_db_conseille": -10.5
+ },
+ "eclat_etouffe": {
+  "fichier": "blocs/mccurdy/son/eclat_etouffe.wav",
+  "duree_s": 2.0,
+  "description": "Éclat lumineux ÉTOUFFÉ : gonflement mou sans attaque nette, « fwoomp », scintillement. AUCUN coup de feu net. Pic à 0,14 s.",
+  "plans": "S05 sur « l'abat » : l'éclair à la porte de la grange (caler 0,14 s sur le pic de lumière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.4,
+  "lufs_i": -15.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pic": 0.14
+  },
+  "gain_db_conseille": -12.0
+ },
+ "horloge_tictac": {
+  "fichier": "blocs/mccurdy/son/horloge_tictac.wav",
+  "duree_s": 4.0,
+  "description": "Horloge murale du croque-mort : un « tic… tac… » par seconde, bois et laiton. Boucle de 4 s.",
+  "plans": "S06 la boutique du croque-mort qui attend devant l'horloge (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -15.6,
+  "lufs_i": -20.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -11.8
+ },
+ "soupir": {
+  "fichier": "blocs/mccurdy/son/soupir.wav",
+  "duree_s": 1.7,
+  "description": "Soupir lassé du croque-mort : grande expiration soufflée qui retombe (1,7 s).",
+  "plans": "S06 « personne ne réclame son corps » : il soupire",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.2,
+  "lufs_i": -11.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -10.8
+ },
+ "tintement_piece": {
+  "fichier": "blocs/mccurdy/son/tintement_piece.wav",
+  "duree_s": 1.6,
+  "description": "Pièce glissée dans la bouche d'Elmer : « tic » du métal sur les dents (0,0 s), tintement clair (1,4 s), scintillement. Impact à 0,0 s.",
+  "plans": "S07 sur « pièce » / « bouche » (caler 0,0 s sur le dépôt de la pièce) ; S11 la pièce de 1924 sortie à la pince (plus bas)",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.0,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -15.0
+ },
+ "cloche_boutique": {
+  "fichier": "blocs/mccurdy/son/cloche_boutique.wav",
+  "duree_s": 2.6,
+  "description": "Clochette de la porte de boutique : quatre coups sur ressort qui s'éteignent, jingle (2,6 s). Premier coup à 0,0 s.",
+  "plans": "S06 / S07 un client entre dans la boutique ; S08 les faux frères entrent",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.4,
+  "lufs_i": -9.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "premier_coup": 0.0
+  },
+  "gain_db_conseille": -14.6
+ },
+ "orgue_foire": {
+  "fichier": "blocs/mccurdy/son/orgue_foire.wav",
+  "duree_s": 9.6,
+  "description": "Orgue de foire qui joue une valse mineure de manège : mélodie nasillarde, basse, accords, petite caisse. Boucle de 9,6 s.",
+  "plans": "S09 tente de fête foraine (fond, avec foule_foraine) ; S13 si on veut un souvenir lointain",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.2,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.7
+ },
+ "foule_foraine": {
+  "fichier": "blocs/mccurdy/son/foule_foraine.wav",
+  "duree_s": 10.0,
+  "description": "Foule de fête foraine : voix, rires, enfants, pas sur la sciure, cloche de stand. Boucle de 10 s.",
+  "plans": "S09 la tente rayée et la foule ; S07 la file de curieux (très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.8,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.4
+ },
+ "pinceau_geant": {
+  "fichier": "blocs/mccurdy/son/pinceau_geant.wav",
+  "duree_s": 2.2,
+  "description": "Pinceau géant de peinture fluo : coup large et mouillé (0,1-1,6 s), clapotis, « flop » en levant (2,0 s).",
+  "plans": "S10 le pinceau recouvre Elmer d'orange fluo (alterner avec pinceau_un pour les couches suivantes)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.1,
+   "flop": 1.95
+  },
+  "gain_db_conseille": -9.9
+ },
+ "tampon_mannequin": {
+  "fichier": "blocs/mccurdy/son/tampon_mannequin.wav",
+  "duree_s": 1.1,
+  "description": "Gros tampon de caoutchouc « MANNEQUIN » : coup sourd, encre grasse, rebond du bois (1,1 s). Impact à 0,0 s.",
+  "plans": "S10 l'étiquette « MANNEQUIN » collée sur Elmer (caler 0,0 s sur le collage)",
+  "categorie": "habillage",
+  "lufs_m_max": -15.9,
+  "lufs_i": -21.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.1
+ },
+ "pince_metal": {
+  "fichier": "blocs/mccurdy/son/pince_metal.wav",
+  "duree_s": 1.0,
+  "description": "Pince du légiste : clic du métal sur la pièce (0,0 s), crémaillère (0,12 / 0,19 s), frottement doux, minuscule tintement (0,78 s).",
+  "plans": "S11 le légiste sort la pièce de la bouche (caler 0,0 s sur la prise)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "prise": 0.0,
+   "tintement": 0.78
+  },
+  "gain_db_conseille": -9.1
+ },
+ "betonniere": {
+  "fichier": "blocs/mccurdy/son/betonniere.wav",
+  "duree_s": 8.0,
+  "description": "Bétonnière en marche : tambour, gravier, moteur qui tousse. Boucle de 8 s.",
+  "plans": "S12 la bétonnière arrive et tourne (fond, avant le béton qui coule)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.8,
+  "lufs_i": -12.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.3
+ },
+ "beton_coule": {
+  "fichier": "blocs/mccurdy/son/beton_coule.wav",
+  "duree_s": 4.5,
+  "description": "Béton qui coule de la goulotte : jet épais (0,2-3,8 s), gargouillis, éclaboussures molles (4,5 s).",
+  "plans": "S12 le béton recouvre la tombe (caler le début sur l'ouverture de la goulotte)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.15
+  },
+  "gain_db_conseille": -9.2
+ },
+ "truelle": {
+  "fichier": "blocs/mccurdy/son/truelle.wav",
+  "duree_s": 2.2,
+  "description": "Dernier coup de truelle : trois passages doux de métal sur du béton frais (0,05-1,5 s), tape plate (1,75 s). Tape à 1,75 s.",
+  "plans": "S12 sur « jamais » : le béton lissé (caler 1,75 s sur la tape)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.8,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tape": 1.75
+  },
+  "gain_db_conseille": -8.2
+ },
+ "projecteur_cinema": {
+  "fichier": "blocs/mccurdy/son/projecteur_cinema.wav",
+  "duree_s": 8.0,
+  "description": "Projecteur de cinéma dans la salle noire : lampe, ventilateur, défilement doux, poussières. Boucle de 8 s.",
+  "plans": "S13 la salle de cinéma (fond, sous la voix)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.8,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.8
+ },
+ "frisson_foule": {
+  "fichier": "blocs/mccurdy/son/frisson_foule.wav",
+  "duree_s": 3.0,
+  "description": "Frisson de la salle : inspiration collective, « ouh » grave de plusieurs voix qui monte, cordes aiguës qui tremblent (3,0 s).",
+  "plans": "S13 les spectateurs frissonnent (sur « She Freak » ou à l'apparition de la petite silhouette orange)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -12.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "pic": 1.2
+  },
+  "gain_db_conseille": -10.9
+ },
+ "whoosh_bascule_1911": {
+  "fichier": "blocs/mccurdy/son/whoosh_bascule_1911.wav",
+  "duree_s": 2.6,
+  "description": "Remonter le temps : tourbillon qui s'élève, tic-tac qui rembobine, grand « fwomp » chaud à l'arrivée (1,75 s) (2,6 s).",
+  "plans": "Coupe S03 -> S04 : caler 1,75 s sur la première image du flash-back sépia (donc commencer 1,75 s avant)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.0,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 1.75
+  },
+  "gain_db_conseille": -13.0
+ },
+ "charrette_roule": {
+  "fichier": "blocs/mccurdy/son/charrette_roule.wav",
+  "duree_s": 4.8,
+  "description": "Charrette de foire tirée par la mule : sabots au trot, roues de bois, essieu qui gémit, grelots. Boucle de 4,8 s.",
+  "plans": "S08 la charrette file avec le cercueil (de la porte jusqu'à la sortie du plan)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.0,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.1
+ },
+ "cercueil_pose": {
+  "fichier": "blocs/mccurdy/son/cercueil_pose.wav",
+  "duree_s": 1.4,
+  "description": "Cercueil posé : coup creux de bois (0,0 s), résonance de la caisse, glissement de sable (1,4 s). Impact à 0,0 s.",
+  "plans": "S06 le cercueil dressé dans le coin ; S08 chargé sur la charrette ; S12 posé au fond de la fosse",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.9
+ },
+ "tape_main": {
+  "fichier": "blocs/mccurdy/son/tape_main.wav",
+  "duree_s": 0.5,
+  "description": "Deux forains qui se tapent dans la main : « clac ! » net (0,0 s) et petit rire complice (0,2 s). Impact à 0,0 s.",
+  "plans": "S08 les forains se tapent dans la main dès la porte passée",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.3,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -5.7
+ },
+ "tampon_claque": {
+  "fichier": "blocs/mccurdy/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s. (repris des vidéos précédentes)",
+  "plans": "S01 « 1976 », S04 « 1911 », S09 tampons 1916 / 1933 / 1967 / 1976, S12 « 1977 » : le coup de tampon d'année",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/mccurdy/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S04, S10, S13 : l'entrée de Mondo (les trois moments)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/mccurdy/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04 (en plus de whoosh_bascule_1911 ?), S05->S06, S08->S09, S10->S11, S12->S13",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/mccurdy/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S07->S08, S11->S12",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/mccurdy/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S13 recul sur l'écran du cinéma ; S03 recul du technicien si on veut un souffle",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "pinceau_un": {
+  "fichier": "blocs/mccurdy/son/pinceau_un.wav",
+  "duree_s": 0.5,
+  "description": "Un seul coup de pinceau (0,5 s). (repris des vidéos précédentes)",
+  "plans": "S10 petit coup de pinceau en plus du pinceau géant (retouche)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.2,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.01
+  },
+  "gain_db_conseille": -9.8
+ },
+ "corde_grince": {
+  "fichier": "blocs/mccurdy/son/corde_grince.wav",
+  "duree_s": 1.6,
+  "description": "Corde épaisse qui grince sous la tension : trois grincements (0,0 / 0,5 / 0,95 s) de plus en plus tendus (1,6 s). (repris des vidéos précédentes)",
+  "plans": "S01-S02 la potence de décor et la corde sous les bras d'Elmer qui grincent ; S12 le cercueil descendu dans la fosse",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "grincements": [
+    0.0,
+    0.5,
+    0.95
+   ]
+  },
+  "gain_db_conseille": -6.9
+ },
+ "ding_compteur": {
+  "fichier": "blocs/mccurdy/son/ding_compteur.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » clair de compteur : sol6 + sa quinte, 2,4 s. Frappe à 0,0 s (dans la tonalité de do de la musique). (repris des vidéos précédentes)",
+  "plans": "S05 « 46 $ » : le compteur s'arrête",
+  "categorie": "habillage",
+  "lufs_m_max": -3.4,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.6
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/mccurdy/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris des vidéos précédentes)",
+  "plans": "S05 le compteur « 46 $ » qui monte (un tic par palier)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/mccurdy/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris des vidéos précédentes)",
+  "plans": "S05 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/mccurdy/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris des vidéos précédentes)",
+  "plans": "S05 le compteur « 46 $ » qui roule jusqu'au chiffre",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "musique": {
+  "fichier": "blocs/mccurdy/son/musique.wav",
+  "duree_s": 60.767,
+  "description": "Musique de toute la vidéo, composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts, les trous de silence et la coupure.",
+  "plans": "S01 à S13 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -15.1,
+  "lra_lu": 4.5,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -10.0,
+  "gain_db_conseille": -8.9,
+  "sonie_par_section_lufs": {
+   "A": -15.4,
+   "B": -14.5,
+   "C": -13.9,
+   "D": -16.7
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/mccurdy/son/musique_percussions.wav",
+  "duree_s": 60.767,
+  "description": "Piste séparée de la musique : pouls sourd, galop de bois, caisse claire, grosse caisse, cymbale douce. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -28.8,
+  "lufs_m_max": -18.8
+ },
+ "musique_basse": {
+  "fichier": "blocs/mccurdy/son/musique_basse.wav",
+  "duree_s": 60.767,
+  "description": "Piste séparée de la musique : basse ronde (boîte à musique, orgue de foire). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -24.8,
+  "lufs_m_max": -18.6
+ },
+ "musique_melodie": {
+  "fichier": "blocs/mccurdy/son/musique_melodie.wav",
+  "duree_s": 60.767,
+  "description": "Piste séparée de la musique : boîte à musique, pizzicati, orgue de foire, marimba, glockenspiel, glas. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -18.4,
+  "lufs_m_max": -11.8
+ },
+ "musique_nappe": {
+  "fichier": "blocs/mccurdy/son/musique_nappe.wav",
+  "duree_s": 60.767,
+  "description": "Piste séparée de la musique : cordes tenues graves et aiguës, tension. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -17.1,
+  "lufs_m_max": -13.1
+ },
+ "_musique": {
+  "fichier": "blocs/mccurdy/son/musique.wav",
+  "duree_s": 60.767,
+  "premier_temps_s": 0.0,
+  "tonalite": "la mineur (boîte à musique), ré mineur (western), la mineur (orgue de foire), accord à triton sans résolution (fin)",
+  "temps_forts_s": [
+   9.267,
+   14.633,
+   15.767,
+   21.867,
+   23.333,
+   27.433,
+   30.033,
+   31.267,
+   34.667,
+   39.733,
+   44.9,
+   49.6,
+   51.1,
+   55.9
+  ],
+  "temps_forts": [
+   {
+    "nom": "detache",
+    "s": 9.267,
+    "image": 278,
+    "note": "« détache » : toute la musique s'arrête net (trou de 0,6 s) ; le craquement est un bruitage"
+   },
+   {
+    "nom": "homme",
+    "s": 14.633,
+    "image": 439,
+    "note": "« homme » : trou de 1,5 s (silence, coup sourd par le bruitage) puis nappe seule"
+   },
+   {
+    "nom": "bascule",
+    "s": 15.767,
+    "image": 473,
+    "note": "début de S04 : bascule en 1911, galop de bois et pizzicati de western, « harmonica » d'orgue"
+   },
+   {
+    "nom": "cruches",
+    "s": 21.867,
+    "image": 656,
+    "note": "« cruches » : descente comique de marimba (46 $ seulement)"
+   },
+   {
+    "nom": "abat",
+    "s": 23.333,
+    "image": 700,
+    "note": "« l'abat » : tout s'arrête (rien n'est montré), l'éclat est un bruitage"
+   },
+   {
+    "nom": "expose",
+    "s": 27.433,
+    "image": 823,
+    "note": "« l'expose » : le thème de la boîte à musique revient (1976 = 1911)"
+   },
+   {
+    "nom": "piece7",
+    "s": 30.033,
+    "image": 901,
+    "note": "« pièce » : glockenspiel qui brille (la pièce)"
+   },
+   {
+    "nom": "forains",
+    "s": 31.267,
+    "image": 938,
+    "note": "S08 : l'orgue de foire entre (valse-marche mineure, 128 bpm), basse « oum » et caisse"
+   },
+   {
+    "nom": "montage",
+    "s": 34.667,
+    "image": 1040,
+    "note": "S09 : le montage accélère (158 bpm)"
+   },
+   {
+    "nom": "deraille",
+    "s": 39.733,
+    "image": 1192,
+    "note": "S10 : le manège se détraque, tempo et hauteur qui s'écroulent"
+   },
+   {
+    "nom": "piece11",
+    "s": 44.9,
+    "image": 1347,
+    "note": "« pièce » (1924) : tintement de boîte à musique et glockenspiel"
+   },
+   {
+    "nom": "beton",
+    "s": 49.6,
+    "image": 1488,
+    "note": "« béton » : la nappe s'épaissit et un glas grave sonne"
+   },
+   {
+    "nom": "jamais",
+    "s": 51.1,
+    "image": 1533,
+    "note": "« jamais » : le glas se tait, accord de la mineur qui se pose (c'est lissé)"
+   },
+   {
+    "nom": "she",
+    "s": 55.9,
+    "image": 1677,
+    "note": "« She Freak » : accord suspendu à triton, boîte à musique aiguë ; la musique se tient jusqu'à la fin de marque sans résoudre"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "titre": "1976 tendu (S01-S03)",
+    "debut_s": 0.0,
+    "fin_s": 15.767,
+    "debut_image": 0,
+    "fin_image": 473,
+    "note": "boîte à musique en la mineur (valse lente), nappe et pouls sourds ; tout s'arrête sur « détache » puis un grand trou sur « homme »"
+   },
+   {
+    "nom": "B",
+    "titre": "flash-back western 1911 (S04-S07)",
+    "debut_s": 15.767,
+    "fin_s": 31.267,
+    "debut_image": 473,
+    "fin_image": 938,
+    "note": "galop de bois, pizzicati, « harmonica » d'orgue ; descente comique sur « cruches » ; trou sur « l'abat » ; S06 sournois avec la boîte à musique qui revient ; pièce brillante sur S07"
+   },
+   {
+    "nom": "C",
+    "titre": "montage de foire (S08-S10)",
+    "debut_s": 31.267,
+    "fin_s": 42.833,
+    "debut_image": 938,
+    "fin_image": 1285,
+    "note": "orgue de foire (valse-marche mineure) à 128 puis 158 bpm, qui s'écroule en tempo et en hauteur dans S10"
+   },
+   {
+    "nom": "D",
+    "titre": "légiste, béton, cinéma (S11-S13)",
+    "debut_s": 42.833,
+    "fin_s": 59.367,
+    "debut_image": 1285,
+    "fin_image": 1781,
+    "note": "notes de boîte isolées (légiste), glas et nappe grave (béton), thème de la boîte à musique et accord sans résolution (cinéma), éteinte avant la fin de marque"
+   }
+  ],
+  "trous_de_silence": [
+   {
+    "nom": "détache",
+    "debut_s": 9.227,
+    "fin_s": 9.867
+   },
+   {
+    "nom": "homme",
+    "debut_s": 14.573,
+    "fin_s": 16.133
+   },
+   {
+    "nom": "abat",
+    "debut_s": 23.293,
+    "fin_s": 24.333
+   }
+  ],
+  "gains_section_db": {
+   "A": -8.1,
+   "B": -4.3,
+   "C": -0.7,
+   "D": -7.8
+  },
+  "fin_musique_s": 59.367,
+  "fin_musique_image": 1781,
+  "coupe_musique_image": 1781,
+  "coupure_s": 59.367,
+  "coupure_image": 1781,
+  "stems": {
+   "percussions": "blocs/mccurdy/son/musique_percussions.wav",
+   "basse": "blocs/mccurdy/son/musique_basse.wav",
+   "melodie": "blocs/mccurdy/son/musique_melodie.wav",
+   "nappe": "blocs/mccurdy/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -35.5,
+   "basse": -30.0,
+   "melodie": -21.7,
+   "nappe": -20.2
+  },
+  "minutage": {
+   "duration": 1823,
+   "shots": {
+    "S01": [
+     0,
+     173
+    ],
+    "S02": [
+     173,
+     312
+    ],
+    "S03": [
+     312,
+     473
+    ],
+    "S04": [
+     473,
+     592
+    ],
+    "S05": [
+     592,
+     718
+    ],
+    "S06": [
+     718,
+     846
+    ],
+    "S07": [
+     846,
+     938
+    ],
+    "S08": [
+     938,
+     1040
+    ],
+    "S09": [
+     1040,
+     1192
+    ],
+    "S10": [
+     1192,
+     1285
+    ],
+    "S11": [
+     1285,
+     1398
+    ],
+    "S12": [
+     1398,
+     1577
+    ],
+    "S13": [
+     1577,
+     1781
+    ]
+   },
+   "voix": {
+    "L01": [
+     8,
+     160
+    ],
+    "L02": [
+     179,
+     298
+    ],
+    "L03": [
+     318,
+     449
+    ],
+    "L04": [
+     479,
+     586
+    ],
+    "L05": [
+     598,
+     710
+    ],
+    "L06": [
+     724,
+     842
+    ],
+    "L07": [
+     852,
+     930
+    ],
+    "L08": [
+     944,
+     1036
+    ],
+    "L09": [
+     1046,
+     1184
+    ],
+    "L10": [
+     1198,
+     1275
+    ],
+    "L11": [
+     1291,
+     1390
+    ],
+    "L12": [
+     1404,
+     1563
+    ],
+    "L13": [
+     1583,
+     1751
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). Le repère `_coupe_musique` recommandé est à l'image coupe_musique_image (= début de la fin de marque) : la musique s'y éteint déjà en fondu de 0,9 s, le repère (chapitre C4 : { id: 'c4_coupe', image: FIN_MARQUE.from, son: '_coupe_musique' }) la coupe net par sécurité. Trois trous de silence (détache, homme, abat) sont déjà faits dans la musique. Si timing.ts change : python audio/mccurdy_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/mccurdy_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (tic a-b, whoosh a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30)",
+  "coupe_musique": "repère spécial `_coupe_musique` (pas un fichier) : la musique se coupe net à son image ; recommandé = _musique.coupe_musique_image",
+  "regeneration": "python audio/mccurdy_sons.py --seulement musique   (après un changement de timing.ts ou des CUES)"
+ }
+}

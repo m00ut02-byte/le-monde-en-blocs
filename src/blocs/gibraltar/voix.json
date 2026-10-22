@@ -1,0 +1,1039 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/gibraltar/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Et si on bouchait le détroit de Gibraltar ? Avec un seul mur, on pourrait vider toute la Méditerranée.",
+      "affiche": "Et si on bouchait le détroit de Gibraltar ? Avec un seul mur, on pourrait vider toute la Méditerranée.",
+      "fichier": "blocs/gibraltar/voix/L01.wav",
+      "debut_s": 0.005,
+      "duree_s": 5.415,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.079,
+          "fin_s": 0.319
+        },
+        {
+          "mot": "si",
+          "debut_s": 0.319,
+          "fin_s": 0.479
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.479,
+          "fin_s": 0.599
+        },
+        {
+          "mot": "bouchait",
+          "debut_s": 0.599,
+          "fin_s": 0.919
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.919,
+          "fin_s": 1.039
+        },
+        {
+          "mot": "détroit",
+          "debut_s": 1.039,
+          "fin_s": 1.379
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.379,
+          "fin_s": 1.419
+        },
+        {
+          "mot": "Gibraltar ?",
+          "debut_s": 1.419,
+          "fin_s": 2.455
+        },
+        {
+          "mot": "Avec",
+          "debut_s": 2.455,
+          "fin_s": 2.799
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.799,
+          "fin_s": 2.959
+        },
+        {
+          "mot": "seul",
+          "debut_s": 2.959,
+          "fin_s": 3.199
+        },
+        {
+          "mot": "mur,",
+          "debut_s": 3.199,
+          "fin_s": 3.645
+        },
+        {
+          "mot": "on",
+          "debut_s": 3.645,
+          "fin_s": 3.799
+        },
+        {
+          "mot": "pourrait",
+          "debut_s": 3.799,
+          "fin_s": 4.199
+        },
+        {
+          "mot": "vider",
+          "debut_s": 4.199,
+          "fin_s": 4.439
+        },
+        {
+          "mot": "toute",
+          "debut_s": 4.439,
+          "fin_s": 4.679
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.679,
+          "fin_s": 4.759
+        },
+        {
+          "mot": "Méditerranée.",
+          "debut_s": 4.759,
+          "fin_s": 5.335
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Ce passage de quatorze kilomètres est le seul robinet qui la relie à l'océan.",
+      "affiche": "Ce passage de 14 kilomètres est le seul robinet qui la relie à l'océan.",
+      "fichier": "blocs/gibraltar/voix/L02.wav",
+      "debut_s": 5.98,
+      "duree_s": 3.57,
+      "mots": [
+        {
+          "mot": "Ce",
+          "debut_s": 0.166,
+          "fin_s": 0.304
+        },
+        {
+          "mot": "passage",
+          "debut_s": 0.304,
+          "fin_s": 0.584
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.584,
+          "fin_s": 0.744
+        },
+        {
+          "mot": "14",
+          "debut_s": 0.744,
+          "fin_s": 1.064
+        },
+        {
+          "mot": "kilomètres",
+          "debut_s": 1.064,
+          "fin_s": 1.584
+        },
+        {
+          "mot": "est",
+          "debut_s": 1.584,
+          "fin_s": 1.704
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.704,
+          "fin_s": 1.944
+        },
+        {
+          "mot": "seul",
+          "debut_s": 1.944,
+          "fin_s": 2.184
+        },
+        {
+          "mot": "robinet",
+          "debut_s": 2.184,
+          "fin_s": 2.584
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.584,
+          "fin_s": 2.704
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.704,
+          "fin_s": 2.824
+        },
+        {
+          "mot": "relie",
+          "debut_s": 2.824,
+          "fin_s": 3.064
+        },
+        {
+          "mot": "à",
+          "debut_s": 3.064,
+          "fin_s": 3.117
+        },
+        {
+          "mot": "l'océan.",
+          "debut_s": 3.117,
+          "fin_s": 3.49
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Car sous le soleil, la Méditerranée s'évapore plus vite que ses fleuves ne la remplissent.",
+      "affiche": "Car sous le soleil, la Méditerranée s'évapore plus vite que ses fleuves ne la remplissent.",
+      "fichier": "blocs/gibraltar/voix/L03.wav",
+      "debut_s": 9.775,
+      "duree_s": 4.12,
+      "mots": [
+        {
+          "mot": "Car",
+          "debut_s": 0.212,
+          "fin_s": 0.256
+        },
+        {
+          "mot": "sous",
+          "debut_s": 0.256,
+          "fin_s": 0.389
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.389,
+          "fin_s": 0.589
+        },
+        {
+          "mot": "soleil,",
+          "debut_s": 0.589,
+          "fin_s": 1.029
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.029,
+          "fin_s": 1.189
+        },
+        {
+          "mot": "Méditerranée",
+          "debut_s": 1.189,
+          "fin_s": 1.829
+        },
+        {
+          "mot": "s'évapore",
+          "debut_s": 1.829,
+          "fin_s": 2.389
+        },
+        {
+          "mot": "plus",
+          "debut_s": 2.389,
+          "fin_s": 2.629
+        },
+        {
+          "mot": "vite",
+          "debut_s": 2.629,
+          "fin_s": 2.869
+        },
+        {
+          "mot": "que",
+          "debut_s": 2.869,
+          "fin_s": 3.029
+        },
+        {
+          "mot": "ses",
+          "debut_s": 3.029,
+          "fin_s": 3.149
+        },
+        {
+          "mot": "fleuves",
+          "debut_s": 3.149,
+          "fin_s": 3.389
+        },
+        {
+          "mot": "ne",
+          "debut_s": 3.389,
+          "fin_s": 3.469
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.469,
+          "fin_s": 3.589
+        },
+        {
+          "mot": "remplissent.",
+          "debut_s": 3.589,
+          "fin_s": 4.04
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Sans l'Atlantique, elle baisse de près d'un mètre par an.",
+      "affiche": "Sans l'Atlantique, elle baisse de près d'un mètre par an.",
+      "fichier": "blocs/gibraltar/voix/L04.wav",
+      "debut_s": 14.1,
+      "duree_s": 2.775,
+      "mots": [
+        {
+          "mot": "Sans",
+          "debut_s": 0.144,
+          "fin_s": 0.251
+        },
+        {
+          "mot": "l'Atlantique,",
+          "debut_s": 0.251,
+          "fin_s": 1.045
+        },
+        {
+          "mot": "elle",
+          "debut_s": 1.045,
+          "fin_s": 1.264
+        },
+        {
+          "mot": "baisse",
+          "debut_s": 1.264,
+          "fin_s": 1.504
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.504,
+          "fin_s": 1.624
+        },
+        {
+          "mot": "près",
+          "debut_s": 1.624,
+          "fin_s": 1.957
+        },
+        {
+          "mot": "d'un",
+          "debut_s": 1.957,
+          "fin_s": 2.144
+        },
+        {
+          "mot": "mètre",
+          "debut_s": 2.144,
+          "fin_s": 2.464
+        },
+        {
+          "mot": "par",
+          "debut_s": 2.464,
+          "fin_s": 2.595
+        },
+        {
+          "mot": "an.",
+          "debut_s": 2.595,
+          "fin_s": 2.695
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Les plages reculent, les îles deviennent des montagnes, et Marseille se retrouve au milieu d'un désert.",
+      "affiche": "Les plages reculent, les îles deviennent des montagnes, et Marseille se retrouve au milieu d'un désert.",
+      "fichier": "blocs/gibraltar/voix/L05.wav",
+      "debut_s": 17.1,
+      "duree_s": 4.96,
+      "mots": [
+        {
+          "mot": "Les",
+          "debut_s": 0.172,
+          "fin_s": 0.224
+        },
+        {
+          "mot": "plages",
+          "debut_s": 0.224,
+          "fin_s": 0.544
+        },
+        {
+          "mot": "reculent,",
+          "debut_s": 0.544,
+          "fin_s": 1.085
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.085,
+          "fin_s": 1.384
+        },
+        {
+          "mot": "îles",
+          "debut_s": 1.384,
+          "fin_s": 1.544
+        },
+        {
+          "mot": "deviennent",
+          "debut_s": 1.544,
+          "fin_s": 1.864
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.864,
+          "fin_s": 2.064
+        },
+        {
+          "mot": "montagnes,",
+          "debut_s": 2.064,
+          "fin_s": 2.69
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.69,
+          "fin_s": 2.864
+        },
+        {
+          "mot": "Marseille",
+          "debut_s": 2.864,
+          "fin_s": 3.344
+        },
+        {
+          "mot": "se",
+          "debut_s": 3.344,
+          "fin_s": 3.464
+        },
+        {
+          "mot": "retrouve",
+          "debut_s": 3.464,
+          "fin_s": 3.864
+        },
+        {
+          "mot": "au",
+          "debut_s": 3.864,
+          "fin_s": 4.024
+        },
+        {
+          "mot": "milieu",
+          "debut_s": 4.024,
+          "fin_s": 4.264
+        },
+        {
+          "mot": "d'un",
+          "debut_s": 4.264,
+          "fin_s": 4.464
+        },
+        {
+          "mot": "désert.",
+          "debut_s": 4.464,
+          "fin_s": 4.88
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "En un millier d'années, il ne reste presque rien : un gouffre de plusieurs kilomètres, tapissé de sel.",
+      "affiche": "En un millier d'années, il ne reste presque rien : un gouffre de plusieurs kilomètres, tapissé de sel.",
+      "fichier": "blocs/gibraltar/voix/L06.wav",
+      "debut_s": 22.285,
+      "duree_s": 6.14,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.119,
+          "fin_s": 0.359
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.359,
+          "fin_s": 0.599
+        },
+        {
+          "mot": "millier",
+          "debut_s": 0.599,
+          "fin_s": 0.866
+        },
+        {
+          "mot": "d'années,",
+          "debut_s": 0.866,
+          "fin_s": 1.445
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.445,
+          "fin_s": 1.639
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.639,
+          "fin_s": 1.919
+        },
+        {
+          "mot": "reste",
+          "debut_s": 1.919,
+          "fin_s": 2.199
+        },
+        {
+          "mot": "presque",
+          "debut_s": 2.199,
+          "fin_s": 2.879
+        },
+        {
+          "mot": "rien :",
+          "debut_s": 2.879,
+          "fin_s": 3.239
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.239,
+          "fin_s": 3.439
+        },
+        {
+          "mot": "gouffre",
+          "debut_s": 3.439,
+          "fin_s": 3.799
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.799,
+          "fin_s": 4.079
+        },
+        {
+          "mot": "plusieurs",
+          "debut_s": 4.079,
+          "fin_s": 4.439
+        },
+        {
+          "mot": "kilomètres,",
+          "debut_s": 4.439,
+          "fin_s": 5.175
+        },
+        {
+          "mot": "tapissé",
+          "debut_s": 5.175,
+          "fin_s": 5.719
+        },
+        {
+          "mot": "de",
+          "debut_s": 5.719,
+          "fin_s": 5.959
+        },
+        {
+          "mot": "sel.",
+          "debut_s": 5.959,
+          "fin_s": 6.06
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Et le plus fou… c'est déjà arrivé. Il y a près de six millions d'années.",
+      "affiche": "Et le plus fou… c'est déjà arrivé. Il y a près de 6 millions d'années.",
+      "fichier": "blocs/gibraltar/voix/L07.wav",
+      "debut_s": 28.79,
+      "duree_s": 3.975,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.098,
+          "fin_s": 0.181
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.181,
+          "fin_s": 0.381
+        },
+        {
+          "mot": "plus",
+          "debut_s": 0.381,
+          "fin_s": 0.541
+        },
+        {
+          "mot": "fou…",
+          "debut_s": 0.541,
+          "fin_s": 1.065
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 1.065,
+          "fin_s": 1.461
+        },
+        {
+          "mot": "déjà",
+          "debut_s": 1.461,
+          "fin_s": 1.861
+        },
+        {
+          "mot": "arrivé.",
+          "debut_s": 1.861,
+          "fin_s": 2.44
+        },
+        {
+          "mot": "Il",
+          "debut_s": 2.44,
+          "fin_s": 2.581
+        },
+        {
+          "mot": "y",
+          "debut_s": 2.581,
+          "fin_s": 2.688
+        },
+        {
+          "mot": "a",
+          "debut_s": 2.688,
+          "fin_s": 2.781
+        },
+        {
+          "mot": "près",
+          "debut_s": 2.781,
+          "fin_s": 3.021
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.021,
+          "fin_s": 3.221
+        },
+        {
+          "mot": "6",
+          "debut_s": 3.221,
+          "fin_s": 3.381
+        },
+        {
+          "mot": "millions",
+          "debut_s": 3.381,
+          "fin_s": 3.661
+        },
+        {
+          "mot": "d'années.",
+          "debut_s": 3.661,
+          "fin_s": 3.895
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Les géologues ont retrouvé ce sel : une couche de plus d'un kilomètre, enfouie sous le fond de la mer.",
+      "affiche": "Les géologues ont retrouvé ce sel : une couche de plus d'un kilomètre, enfouie sous le fond de la mer.",
+      "fichier": "blocs/gibraltar/voix/L08.wav",
+      "debut_s": 33.055,
+      "duree_s": 5.085,
+      "mots": [
+        {
+          "mot": "Les",
+          "debut_s": 0.077,
+          "fin_s": 0.237
+        },
+        {
+          "mot": "géologues",
+          "debut_s": 0.237,
+          "fin_s": 0.717
+        },
+        {
+          "mot": "ont",
+          "debut_s": 0.717,
+          "fin_s": 0.877
+        },
+        {
+          "mot": "retrouvé",
+          "debut_s": 0.877,
+          "fin_s": 1.277
+        },
+        {
+          "mot": "ce",
+          "debut_s": 1.277,
+          "fin_s": 1.437
+        },
+        {
+          "mot": "sel :",
+          "debut_s": 1.437,
+          "fin_s": 1.94
+        },
+        {
+          "mot": "une",
+          "debut_s": 1.94,
+          "fin_s": 2.197
+        },
+        {
+          "mot": "couche",
+          "debut_s": 2.197,
+          "fin_s": 2.397
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.397,
+          "fin_s": 2.557
+        },
+        {
+          "mot": "plus",
+          "debut_s": 2.557,
+          "fin_s": 2.757
+        },
+        {
+          "mot": "d'un",
+          "debut_s": 2.757,
+          "fin_s": 2.957
+        },
+        {
+          "mot": "kilomètre,",
+          "debut_s": 2.957,
+          "fin_s": 3.63
+        },
+        {
+          "mot": "enfouie",
+          "debut_s": 3.63,
+          "fin_s": 4.117
+        },
+        {
+          "mot": "sous",
+          "debut_s": 4.117,
+          "fin_s": 4.237
+        },
+        {
+          "mot": "le",
+          "debut_s": 4.237,
+          "fin_s": 4.437
+        },
+        {
+          "mot": "fond",
+          "debut_s": 4.437,
+          "fin_s": 4.597
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.597,
+          "fin_s": 4.677
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.677,
+          "fin_s": 4.797
+        },
+        {
+          "mot": "mer.",
+          "debut_s": 4.797,
+          "fin_s": 5.005
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Puis un jour, la barrière de Gibraltar a cédé.",
+      "affiche": "Puis un jour, la barrière de Gibraltar a cédé.",
+      "fichier": "blocs/gibraltar/voix/L09.wav",
+      "debut_s": 38.39,
+      "duree_s": 2.63,
+      "mots": [
+        {
+          "mot": "Puis",
+          "debut_s": 0.097,
+          "fin_s": 0.262
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.262,
+          "fin_s": 0.422
+        },
+        {
+          "mot": "jour,",
+          "debut_s": 0.422,
+          "fin_s": 0.935
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.935,
+          "fin_s": 1.222
+        },
+        {
+          "mot": "barrière",
+          "debut_s": 1.222,
+          "fin_s": 1.542
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.542,
+          "fin_s": 1.622
+        },
+        {
+          "mot": "Gibraltar",
+          "debut_s": 1.622,
+          "fin_s": 2.182
+        },
+        {
+          "mot": "a",
+          "debut_s": 2.182,
+          "fin_s": 2.342
+        },
+        {
+          "mot": "cédé.",
+          "debut_s": 2.342,
+          "fin_s": 2.55
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "L'Atlantique s'est jeté dans le trou : mille fois le débit de l'Amazone.",
+      "affiche": "L'Atlantique s'est jeté dans le trou : 1 000 fois le débit de l'Amazone.",
+      "fichier": "blocs/gibraltar/voix/L10.wav",
+      "debut_s": 41.245,
+      "duree_s": 3.655,
+      "mots": [
+        {
+          "mot": "L'Atlantique",
+          "debut_s": 0.127,
+          "fin_s": 0.727
+        },
+        {
+          "mot": "s'est",
+          "debut_s": 0.727,
+          "fin_s": 1.047
+        },
+        {
+          "mot": "jeté",
+          "debut_s": 1.047,
+          "fin_s": 1.247
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.247,
+          "fin_s": 1.367
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.367,
+          "fin_s": 1.487
+        },
+        {
+          "mot": "trou :",
+          "debut_s": 1.487,
+          "fin_s": 1.927
+        },
+        {
+          "mot": "1",
+          "debut_s": 1.927,
+          "fin_s": 2.147
+        },
+        {
+          "mot": "000",
+          "debut_s": 2.147,
+          "fin_s": 2.367
+        },
+        {
+          "mot": "fois",
+          "debut_s": 2.367,
+          "fin_s": 2.527
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.527,
+          "fin_s": 2.767
+        },
+        {
+          "mot": "débit",
+          "debut_s": 2.767,
+          "fin_s": 3.007
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.007,
+          "fin_s": 3.06
+        },
+        {
+          "mot": "l'Amazone.",
+          "debut_s": 3.06,
+          "fin_s": 3.575
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "La mer remontait de dix mètres par jour.",
+      "affiche": "La mer remontait de 10 mètres par jour.",
+      "fichier": "blocs/gibraltar/voix/L11.wav",
+      "debut_s": 45.045,
+      "duree_s": 2.325,
+      "mots": [
+        {
+          "mot": "La",
+          "debut_s": 0.087,
+          "fin_s": 0.367
+        },
+        {
+          "mot": "mer",
+          "debut_s": 0.367,
+          "fin_s": 0.567
+        },
+        {
+          "mot": "remontait",
+          "debut_s": 0.567,
+          "fin_s": 1.087
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.087,
+          "fin_s": 1.287
+        },
+        {
+          "mot": "10",
+          "debut_s": 1.287,
+          "fin_s": 1.487
+        },
+        {
+          "mot": "mètres",
+          "debut_s": 1.487,
+          "fin_s": 1.847
+        },
+        {
+          "mot": "par",
+          "debut_s": 1.847,
+          "fin_s": 2.007
+        },
+        {
+          "mot": "jour.",
+          "debut_s": 2.007,
+          "fin_s": 2.245
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "En moins de deux ans, la Méditerranée était de nouveau pleine.",
+      "affiche": "En moins de 2 ans, la Méditerranée était de nouveau pleine.",
+      "fichier": "blocs/gibraltar/voix/L12.wav",
+      "debut_s": 47.535,
+      "duree_s": 2.915,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.077,
+          "fin_s": 0.197
+        },
+        {
+          "mot": "moins",
+          "debut_s": 0.197,
+          "fin_s": 0.397
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.397,
+          "fin_s": 0.53
+        },
+        {
+          "mot": "2",
+          "debut_s": 0.53,
+          "fin_s": 0.717
+        },
+        {
+          "mot": "ans,",
+          "debut_s": 0.717,
+          "fin_s": 0.985
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.985,
+          "fin_s": 1.237
+        },
+        {
+          "mot": "Méditerranée",
+          "debut_s": 1.237,
+          "fin_s": 1.917
+        },
+        {
+          "mot": "était",
+          "debut_s": 1.917,
+          "fin_s": 2.157
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.157,
+          "fin_s": 2.277
+        },
+        {
+          "mot": "nouveau",
+          "debut_s": 2.277,
+          "fin_s": 2.557
+        },
+        {
+          "mot": "pleine.",
+          "debut_s": 2.557,
+          "fin_s": 2.835
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "texte": "Ce petit détroit de quatorze kilomètres, c'est tout ce qui empêche la Méditerranée de disparaître.",
+      "affiche": "Ce petit détroit de 14 kilomètres, c'est tout ce qui empêche la Méditerranée de disparaître.",
+      "fichier": "blocs/gibraltar/voix/L13.wav",
+      "debut_s": 50.635,
+      "duree_s": 4.365,
+      "mots": [
+        {
+          "mot": "Ce",
+          "debut_s": 0.208,
+          "fin_s": 0.341
+        },
+        {
+          "mot": "petit",
+          "debut_s": 0.341,
+          "fin_s": 0.541
+        },
+        {
+          "mot": "détroit",
+          "debut_s": 0.541,
+          "fin_s": 0.901
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.901,
+          "fin_s": 1.061
+        },
+        {
+          "mot": "14",
+          "debut_s": 1.061,
+          "fin_s": 1.381
+        },
+        {
+          "mot": "kilomètres,",
+          "debut_s": 1.381,
+          "fin_s": 1.945
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 1.945,
+          "fin_s": 2.341
+        },
+        {
+          "mot": "tout",
+          "debut_s": 2.341,
+          "fin_s": 2.461
+        },
+        {
+          "mot": "ce",
+          "debut_s": 2.461,
+          "fin_s": 2.541
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.541,
+          "fin_s": 2.661
+        },
+        {
+          "mot": "empêche",
+          "debut_s": 2.661,
+          "fin_s": 3.021
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.021,
+          "fin_s": 3.101
+        },
+        {
+          "mot": "Méditerranée",
+          "debut_s": 3.101,
+          "fin_s": 3.661
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.661,
+          "fin_s": 3.821
+        },
+        {
+          "mot": "disparaître.",
+          "debut_s": 3.821,
+          "fin_s": 4.285
+        }
+      ]
+    }
+  ]
+}

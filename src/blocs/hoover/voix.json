@@ -1,0 +1,1109 @@
+{
+ "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+ "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+ "provisoire": false,
+ "prise": "public/blocs/hoover/voix_eleven/narration.mp3",
+ "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+ "lignes": [
+  {
+   "id": "L01",
+   "texte": "Ce barrage aurait dû mettre cent vingt-cinq ans… à refroidir.",
+   "affiche": "Ce barrage aurait dû mettre 125 ans… à refroidir.",
+   "fichier": "blocs/hoover/voix/L01.wav",
+   "debut_s": 0.045,
+   "duree_s": 3.62,
+   "mots": [
+    {
+     "mot": "Ce",
+     "debut_s": 0.117,
+     "fin_s": 0.277
+    },
+    {
+     "mot": "barrage",
+     "debut_s": 0.277,
+     "fin_s": 0.757
+    },
+    {
+     "mot": "aurait",
+     "debut_s": 0.757,
+     "fin_s": 0.997
+    },
+    {
+     "mot": "dû",
+     "debut_s": 0.997,
+     "fin_s": 1.157
+    },
+    {
+     "mot": "mettre",
+     "debut_s": 1.157,
+     "fin_s": 1.557
+    },
+    {
+     "mot": "125",
+     "debut_s": 1.557,
+     "fin_s": 2.277
+    },
+    {
+     "mot": "ans…",
+     "debut_s": 2.277,
+     "fin_s": 2.795
+    },
+    {
+     "mot": "à",
+     "debut_s": 2.795,
+     "fin_s": 2.917
+    },
+    {
+     "mot": "refroidir.",
+     "debut_s": 2.917,
+     "fin_s": 3.54
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "texte": "Mille neuf cent trente et un : dans un canyon brûlant, on veut arrêter le fleuve Colorado.",
+   "affiche": "1931 : dans un canyon brûlant, on veut arrêter le fleuve Colorado.",
+   "fichier": "blocs/hoover/voix/L02.wav",
+   "debut_s": 4.245,
+   "duree_s": 4.295,
+   "mots": [
+    {
+     "mot": "1931 :",
+     "debut_s": 0.155,
+     "fin_s": 1.41
+    },
+    {
+     "mot": "dans",
+     "debut_s": 1.41,
+     "fin_s": 1.64
+    },
+    {
+     "mot": "un",
+     "debut_s": 1.64,
+     "fin_s": 1.76
+    },
+    {
+     "mot": "canyon",
+     "debut_s": 1.76,
+     "fin_s": 2.08
+    },
+    {
+     "mot": "brûlant,",
+     "debut_s": 2.08,
+     "fin_s": 2.6
+    },
+    {
+     "mot": "on",
+     "debut_s": 2.6,
+     "fin_s": 2.76
+    },
+    {
+     "mot": "veut",
+     "debut_s": 2.76,
+     "fin_s": 2.96
+    },
+    {
+     "mot": "arrêter",
+     "debut_s": 2.96,
+     "fin_s": 3.36
+    },
+    {
+     "mot": "le",
+     "debut_s": 3.36,
+     "fin_s": 3.52
+    },
+    {
+     "mot": "fleuve",
+     "debut_s": 3.52,
+     "fin_s": 3.76
+    },
+    {
+     "mot": "Colorado.",
+     "debut_s": 3.76,
+     "fin_s": 4.215
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "texte": "D'abord, on perce quatre tunnels géants dans les falaises : le fleuve passe dans la montagne, contourne le chantier, et ressort plus d'un kilomètre plus loin.",
+   "affiche": "D'abord, on perce 4 tunnels géants dans les falaises : le fleuve passe dans la montagne, contourne le chantier, et ressort plus d'un kilomètre plus loin.",
+   "fichier": "blocs/hoover/voix/L03.wav",
+   "debut_s": 8.82,
+   "duree_s": 7.6,
+   "mots": [
+    {
+     "mot": "D'abord,",
+     "debut_s": 0.142,
+     "fin_s": 0.702
+    },
+    {
+     "mot": "on",
+     "debut_s": 0.702,
+     "fin_s": 0.902
+    },
+    {
+     "mot": "perce",
+     "debut_s": 0.902,
+     "fin_s": 1.222
+    },
+    {
+     "mot": "4",
+     "debut_s": 1.222,
+     "fin_s": 1.555
+    },
+    {
+     "mot": "tunnels",
+     "debut_s": 1.555,
+     "fin_s": 1.902
+    },
+    {
+     "mot": "géants",
+     "debut_s": 1.902,
+     "fin_s": 2.169
+    },
+    {
+     "mot": "dans",
+     "debut_s": 2.169,
+     "fin_s": 2.302
+    },
+    {
+     "mot": "les",
+     "debut_s": 2.302,
+     "fin_s": 2.422
+    },
+    {
+     "mot": "falaises :",
+     "debut_s": 2.422,
+     "fin_s": 3.025
+    },
+    {
+     "mot": "le",
+     "debut_s": 3.025,
+     "fin_s": 3.222
+    },
+    {
+     "mot": "fleuve",
+     "debut_s": 3.222,
+     "fin_s": 3.582
+    },
+    {
+     "mot": "passe",
+     "debut_s": 3.582,
+     "fin_s": 3.769
+    },
+    {
+     "mot": "dans",
+     "debut_s": 3.769,
+     "fin_s": 3.862
+    },
+    {
+     "mot": "la",
+     "debut_s": 3.862,
+     "fin_s": 4.062
+    },
+    {
+     "mot": "montagne,",
+     "debut_s": 4.062,
+     "fin_s": 4.542
+    },
+    {
+     "mot": "contourne",
+     "debut_s": 4.542,
+     "fin_s": 4.982
+    },
+    {
+     "mot": "le",
+     "debut_s": 4.982,
+     "fin_s": 5.102
+    },
+    {
+     "mot": "chantier,",
+     "debut_s": 5.102,
+     "fin_s": 5.7
+    },
+    {
+     "mot": "et",
+     "debut_s": 5.7,
+     "fin_s": 5.822
+    },
+    {
+     "mot": "ressort",
+     "debut_s": 5.822,
+     "fin_s": 6.342
+    },
+    {
+     "mot": "plus",
+     "debut_s": 6.342,
+     "fin_s": 6.515
+    },
+    {
+     "mot": "d'un",
+     "debut_s": 6.515,
+     "fin_s": 6.702
+    },
+    {
+     "mot": "kilomètre",
+     "debut_s": 6.702,
+     "fin_s": 7.222
+    },
+    {
+     "mot": "plus",
+     "debut_s": 7.222,
+     "fin_s": 7.342
+    },
+    {
+     "mot": "loin.",
+     "debut_s": 7.342,
+     "fin_s": 7.52
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "texte": "Des ouvriers suspendus dans le vide nettoient les falaises à la dynamite.",
+   "affiche": "Des ouvriers suspendus dans le vide nettoient les falaises à la dynamite.",
+   "fichier": "blocs/hoover/voix/L04.wav",
+   "debut_s": 12.34,
+   "duree_s": 3.27,
+   "mots": [
+    {
+     "mot": "Des",
+     "debut_s": 0.215,
+     "fin_s": 0.305
+    },
+    {
+     "mot": "ouvriers",
+     "debut_s": 0.305,
+     "fin_s": 0.705
+    },
+    {
+     "mot": "suspendus",
+     "debut_s": 0.705,
+     "fin_s": 1.185
+    },
+    {
+     "mot": "dans",
+     "debut_s": 1.185,
+     "fin_s": 1.305
+    },
+    {
+     "mot": "le",
+     "debut_s": 1.305,
+     "fin_s": 1.425
+    },
+    {
+     "mot": "vide",
+     "debut_s": 1.425,
+     "fin_s": 1.745
+    },
+    {
+     "mot": "nettoient",
+     "debut_s": 1.745,
+     "fin_s": 2.105
+    },
+    {
+     "mot": "les",
+     "debut_s": 2.105,
+     "fin_s": 2.225
+    },
+    {
+     "mot": "falaises",
+     "debut_s": 2.225,
+     "fin_s": 2.545
+    },
+    {
+     "mot": "à",
+     "debut_s": 2.545,
+     "fin_s": 2.652
+    },
+    {
+     "mot": "la",
+     "debut_s": 2.652,
+     "fin_s": 2.745
+    },
+    {
+     "mot": "dynamite.",
+     "debut_s": 2.745,
+     "fin_s": 3.19
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "texte": "Puis vient le béton. Et là… gros problème.",
+   "affiche": "Puis vient le béton. Et là… gros problème.",
+   "fichier": "blocs/hoover/voix/L05.wav",
+   "debut_s": 15.815,
+   "duree_s": 3.265,
+   "mots": [
+    {
+     "mot": "Puis",
+     "debut_s": 0.71,
+     "fin_s": 0.777
+    },
+    {
+     "mot": "vient",
+     "debut_s": 0.777,
+     "fin_s": 0.91
+    },
+    {
+     "mot": "le",
+     "debut_s": 0.91,
+     "fin_s": 1.07
+    },
+    {
+     "mot": "béton.",
+     "debut_s": 1.07,
+     "fin_s": 1.7
+    },
+    {
+     "mot": "Et",
+     "debut_s": 1.7,
+     "fin_s": 1.87
+    },
+    {
+     "mot": "là…",
+     "debut_s": 1.87,
+     "fin_s": 2.355
+    },
+    {
+     "mot": "gros",
+     "debut_s": 2.355,
+     "fin_s": 2.83
+    },
+    {
+     "mot": "problème.",
+     "debut_s": 2.83,
+     "fin_s": 3.185
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "texte": "En durcissant, le béton chauffe. ÉNORMÉMENT.",
+   "affiche": "En durcissant, le béton chauffe. Énormément.",
+   "fichier": "blocs/hoover/voix/L06.wav",
+   "debut_s": 19.28,
+   "duree_s": 3.02,
+   "mots": [
+    {
+     "mot": "En",
+     "debut_s": 0.087,
+     "fin_s": 0.247
+    },
+    {
+     "mot": "durcissant,",
+     "debut_s": 0.247,
+     "fin_s": 1.02
+    },
+    {
+     "mot": "le",
+     "debut_s": 1.02,
+     "fin_s": 1.127
+    },
+    {
+     "mot": "béton",
+     "debut_s": 1.127,
+     "fin_s": 1.527
+    },
+    {
+     "mot": "chauffe.",
+     "debut_s": 1.527,
+     "fin_s": 2.17
+    },
+    {
+     "mot": "Énormément.",
+     "debut_s": 2.17,
+     "fin_s": 2.94
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "texte": "Coulé d'un seul bloc, ce mur aurait mis cent vingt-cinq ans à refroidir, en se fissurant de partout.",
+   "affiche": "Coulé d'un seul bloc, ce mur aurait mis 125 ans à refroidir, en se fissurant de partout.",
+   "fichier": "blocs/hoover/voix/L07.wav",
+   "debut_s": 22.5,
+   "duree_s": 4.985,
+   "mots": [
+    {
+     "mot": "Coulé",
+     "debut_s": 0.2,
+     "fin_s": 0.36
+    },
+    {
+     "mot": "d'un",
+     "debut_s": 0.36,
+     "fin_s": 0.507
+    },
+    {
+     "mot": "seul",
+     "debut_s": 0.507,
+     "fin_s": 0.707
+    },
+    {
+     "mot": "bloc,",
+     "debut_s": 0.707,
+     "fin_s": 1.187
+    },
+    {
+     "mot": "ce",
+     "debut_s": 1.187,
+     "fin_s": 1.387
+    },
+    {
+     "mot": "mur",
+     "debut_s": 1.387,
+     "fin_s": 1.587
+    },
+    {
+     "mot": "aurait",
+     "debut_s": 1.587,
+     "fin_s": 1.867
+    },
+    {
+     "mot": "mis",
+     "debut_s": 1.867,
+     "fin_s": 2.067
+    },
+    {
+     "mot": "125",
+     "debut_s": 2.067,
+     "fin_s": 2.707
+    },
+    {
+     "mot": "ans",
+     "debut_s": 2.707,
+     "fin_s": 2.814
+    },
+    {
+     "mot": "à",
+     "debut_s": 2.814,
+     "fin_s": 2.867
+    },
+    {
+     "mot": "refroidir,",
+     "debut_s": 2.867,
+     "fin_s": 3.59
+    },
+    {
+     "mot": "en",
+     "debut_s": 3.59,
+     "fin_s": 3.827
+    },
+    {
+     "mot": "se",
+     "debut_s": 3.827,
+     "fin_s": 3.947
+    },
+    {
+     "mot": "fissurant",
+     "debut_s": 3.947,
+     "fin_s": 4.467
+    },
+    {
+     "mot": "de",
+     "debut_s": 4.467,
+     "fin_s": 4.627
+    },
+    {
+     "mot": "partout.",
+     "debut_s": 4.627,
+     "fin_s": 4.905
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "texte": "Alors les ingénieurs ont une idée : le construire… en blocs.",
+   "affiche": "Alors les ingénieurs ont une idée : le construire… en blocs.",
+   "fichier": "blocs/hoover/voix/L08.wav",
+   "debut_s": 27.685,
+   "duree_s": 3.355,
+   "mots": [
+    {
+     "mot": "Alors",
+     "debut_s": 0.295,
+     "fin_s": 0.442
+    },
+    {
+     "mot": "les",
+     "debut_s": 0.442,
+     "fin_s": 0.562
+    },
+    {
+     "mot": "ingénieurs",
+     "debut_s": 0.562,
+     "fin_s": 1.042
+    },
+    {
+     "mot": "ont",
+     "debut_s": 1.042,
+     "fin_s": 1.162
+    },
+    {
+     "mot": "une",
+     "debut_s": 1.162,
+     "fin_s": 1.282
+    },
+    {
+     "mot": "idée :",
+     "debut_s": 1.282,
+     "fin_s": 1.78
+    },
+    {
+     "mot": "le",
+     "debut_s": 1.78,
+     "fin_s": 2.002
+    },
+    {
+     "mot": "construire…",
+     "debut_s": 2.002,
+     "fin_s": 2.775
+    },
+    {
+     "mot": "en",
+     "debut_s": 2.775,
+     "fin_s": 2.962
+    },
+    {
+     "mot": "blocs.",
+     "debut_s": 2.962,
+     "fin_s": 3.275
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "texte": "Plus de deux cents colonnes, coulées par couches",
+   "affiche": "Plus de 200 colonnes, coulées par couches d'1,50 m.",
+   "fichier": "blocs/hoover/voix/L09.wav",
+   "debut_s": 31.215,
+   "duree_s": 3.22,
+   "mots": [
+    {
+     "mot": "Plus",
+     "debut_s": 0.294,
+     "fin_s": 0.432
+    },
+    {
+     "mot": "de",
+     "debut_s": 0.432,
+     "fin_s": 0.592
+    },
+    {
+     "mot": "200",
+     "debut_s": 0.592,
+     "fin_s": 1.072
+    },
+    {
+     "mot": "colonnes,",
+     "debut_s": 1.072,
+     "fin_s": 1.512
+    },
+    {
+     "mot": "coulées",
+     "debut_s": 1.512,
+     "fin_s": 1.832
+    },
+    {
+     "mot": "par",
+     "debut_s": 1.832,
+     "fin_s": 1.992
+    },
+    {
+     "mot": "couches",
+     "debut_s": 1.992,
+     "fin_s": 2.112
+    },
+    {
+     "mot": "d'1,50",
+     "debut_s": 2.112,
+     "fin_s": 2.172
+    },
+    {
+     "mot": "m.",
+     "debut_s": 2.67,
+     "fin_s": 3.14
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "texte": "Et dans chaque couche, des tuyaux où circule de l'eau glacée.",
+   "affiche": "Et dans chaque couche, des tuyaux où circule de l'eau glacée.",
+   "fichier": "blocs/hoover/voix/L10.wav",
+   "debut_s": 34.56,
+   "duree_s": 2.755,
+   "mots": [
+    {
+     "mot": "Et",
+     "debut_s": 0.14,
+     "fin_s": 0.22
+    },
+    {
+     "mot": "dans",
+     "debut_s": 0.22,
+     "fin_s": 0.367
+    },
+    {
+     "mot": "chaque",
+     "debut_s": 0.367,
+     "fin_s": 0.647
+    },
+    {
+     "mot": "couche,",
+     "debut_s": 0.647,
+     "fin_s": 1.047
+    },
+    {
+     "mot": "des",
+     "debut_s": 1.047,
+     "fin_s": 1.207
+    },
+    {
+     "mot": "tuyaux",
+     "debut_s": 1.207,
+     "fin_s": 1.607
+    },
+    {
+     "mot": "où",
+     "debut_s": 1.607,
+     "fin_s": 1.767
+    },
+    {
+     "mot": "circule",
+     "debut_s": 1.767,
+     "fin_s": 2.127
+    },
+    {
+     "mot": "de",
+     "debut_s": 2.127,
+     "fin_s": 2.22
+    },
+    {
+     "mot": "l'eau",
+     "debut_s": 2.22,
+     "fin_s": 2.367
+    },
+    {
+     "mot": "glacée.",
+     "debut_s": 2.367,
+     "fin_s": 2.675
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "texte": "En plein désert, une usine fabrique mille tonnes de glace par jour.",
+   "affiche": "En plein désert, une usine fabrique 1 000 tonnes de glace par jour.",
+   "fichier": "blocs/hoover/voix/L11.wav",
+   "debut_s": 37.445,
+   "duree_s": 3.415,
+   "mots": [
+    {
+     "mot": "En",
+     "debut_s": 0.189,
+     "fin_s": 0.282
+    },
+    {
+     "mot": "plein",
+     "debut_s": 0.282,
+     "fin_s": 0.482
+    },
+    {
+     "mot": "désert,",
+     "debut_s": 0.482,
+     "fin_s": 1.042
+    },
+    {
+     "mot": "une",
+     "debut_s": 1.042,
+     "fin_s": 1.202
+    },
+    {
+     "mot": "usine",
+     "debut_s": 1.202,
+     "fin_s": 1.522
+    },
+    {
+     "mot": "fabrique",
+     "debut_s": 1.522,
+     "fin_s": 1.902
+    },
+    {
+     "mot": "1",
+     "debut_s": 1.902,
+     "fin_s": 2.092
+    },
+    {
+     "mot": "000",
+     "debut_s": 2.092,
+     "fin_s": 2.282
+    },
+    {
+     "mot": "tonnes",
+     "debut_s": 2.282,
+     "fin_s": 2.522
+    },
+    {
+     "mot": "de",
+     "debut_s": 2.522,
+     "fin_s": 2.642
+    },
+    {
+     "mot": "glace",
+     "debut_s": 2.642,
+     "fin_s": 2.962
+    },
+    {
+     "mot": "par",
+     "debut_s": 2.962,
+     "fin_s": 3.122
+    },
+    {
+     "mot": "jour.",
+     "debut_s": 3.122,
+     "fin_s": 3.335
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "texte": "Plus de neuf cents kilomètres de tuyaux, noyés dans le béton.",
+   "affiche": "Plus de 900 kilomètres de tuyaux, noyés dans le béton.",
+   "fichier": "blocs/hoover/voix/L12.wav",
+   "debut_s": 40.99,
+   "duree_s": 3.03,
+   "mots": [
+    {
+     "mot": "Plus",
+     "debut_s": 0.202,
+     "fin_s": 0.297
+    },
+    {
+     "mot": "de",
+     "debut_s": 0.297,
+     "fin_s": 0.537
+    },
+    {
+     "mot": "900",
+     "debut_s": 0.537,
+     "fin_s": 1.017
+    },
+    {
+     "mot": "kilomètres",
+     "debut_s": 1.017,
+     "fin_s": 1.497
+    },
+    {
+     "mot": "de",
+     "debut_s": 1.497,
+     "fin_s": 1.617
+    },
+    {
+     "mot": "tuyaux,",
+     "debut_s": 1.617,
+     "fin_s": 2.297
+    },
+    {
+     "mot": "noyés",
+     "debut_s": 2.297,
+     "fin_s": 2.537
+    },
+    {
+     "mot": "dans",
+     "debut_s": 2.537,
+     "fin_s": 2.657
+    },
+    {
+     "mot": "le",
+     "debut_s": 2.657,
+     "fin_s": 2.777
+    },
+    {
+     "mot": "béton.",
+     "debut_s": 2.777,
+     "fin_s": 2.95
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "texte": "Une fois le béton froid, on remplit les tuyaux… de béton.",
+   "affiche": "Une fois le béton froid, on remplit les tuyaux… de béton.",
+   "fichier": "blocs/hoover/voix/L13.wav",
+   "debut_s": 44.19,
+   "duree_s": 2.865,
+   "mots": [
+    {
+     "mot": "Une",
+     "debut_s": 0.137,
+     "fin_s": 0.257
+    },
+    {
+     "mot": "fois",
+     "debut_s": 0.257,
+     "fin_s": 0.377
+    },
+    {
+     "mot": "le",
+     "debut_s": 0.377,
+     "fin_s": 0.457
+    },
+    {
+     "mot": "béton",
+     "debut_s": 0.457,
+     "fin_s": 0.777
+    },
+    {
+     "mot": "froid,",
+     "debut_s": 0.777,
+     "fin_s": 1.13
+    },
+    {
+     "mot": "on",
+     "debut_s": 1.13,
+     "fin_s": 1.337
+    },
+    {
+     "mot": "remplit",
+     "debut_s": 1.337,
+     "fin_s": 1.657
+    },
+    {
+     "mot": "les",
+     "debut_s": 1.657,
+     "fin_s": 1.777
+    },
+    {
+     "mot": "tuyaux…",
+     "debut_s": 1.777,
+     "fin_s": 2.275
+    },
+    {
+     "mot": "de",
+     "debut_s": 2.275,
+     "fin_s": 2.537
+    },
+    {
+     "mot": "béton.",
+     "debut_s": 2.537,
+     "fin_s": 2.785
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "texte": "Résultat : fini en mille neuf cent trente-cinq, avec deux ans d'avance.",
+   "affiche": "Résultat : fini en 1935, avec 2 ans d'avance.",
+   "fichier": "blocs/hoover/voix/L14.wav",
+   "debut_s": 47.205,
+   "duree_s": 3.51,
+   "mots": [
+    {
+     "mot": "Résultat :",
+     "debut_s": 0.162,
+     "fin_s": 0.685
+    },
+    {
+     "mot": "fini",
+     "debut_s": 0.685,
+     "fin_s": 1.122
+    },
+    {
+     "mot": "en",
+     "debut_s": 1.122,
+     "fin_s": 1.242
+    },
+    {
+     "mot": "1935,",
+     "debut_s": 1.242,
+     "fin_s": 2.322
+    },
+    {
+     "mot": "avec",
+     "debut_s": 2.322,
+     "fin_s": 2.722
+    },
+    {
+     "mot": "2",
+     "debut_s": 2.722,
+     "fin_s": 2.922
+    },
+    {
+     "mot": "ans",
+     "debut_s": 2.922,
+     "fin_s": 3.042
+    },
+    {
+     "mot": "d'avance.",
+     "debut_s": 3.042,
+     "fin_s": 3.43
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "texte": "Et la légende des ouvriers coulés dans le béton ? Impossible : une couche ne faisait",
+   "affiche": "Et la légende des ouvriers coulés dans le béton ? Impossible : une couche ne faisait qu'1,50 m.",
+   "fichier": "blocs/hoover/voix/L15.wav",
+   "debut_s": 50.855,
+   "duree_s": 4.8,
+   "mots": [
+    {
+     "mot": "Et",
+     "debut_s": 0.119,
+     "fin_s": 0.162
+    },
+    {
+     "mot": "la",
+     "debut_s": 0.162,
+     "fin_s": 0.282
+    },
+    {
+     "mot": "légende",
+     "debut_s": 0.282,
+     "fin_s": 0.602
+    },
+    {
+     "mot": "des",
+     "debut_s": 0.602,
+     "fin_s": 0.762
+    },
+    {
+     "mot": "ouvriers",
+     "debut_s": 0.762,
+     "fin_s": 1.135
+    },
+    {
+     "mot": "coulés",
+     "debut_s": 1.135,
+     "fin_s": 1.322
+    },
+    {
+     "mot": "dans",
+     "debut_s": 1.322,
+     "fin_s": 1.429
+    },
+    {
+     "mot": "le",
+     "debut_s": 1.429,
+     "fin_s": 1.482
+    },
+    {
+     "mot": "béton ?",
+     "debut_s": 1.482,
+     "fin_s": 2.709
+    },
+    {
+     "mot": "Impossible :",
+     "debut_s": 2.709,
+     "fin_s": 3.082
+    },
+    {
+     "mot": "une",
+     "debut_s": 3.082,
+     "fin_s": 3.282
+    },
+    {
+     "mot": "couche",
+     "debut_s": 3.282,
+     "fin_s": 3.482
+    },
+    {
+     "mot": "ne",
+     "debut_s": 3.482,
+     "fin_s": 3.602
+    },
+    {
+     "mot": "faisait",
+     "debut_s": 3.602,
+     "fin_s": 3.742
+    },
+    {
+     "mot": "qu'1,50",
+     "debut_s": 3.742,
+     "fin_s": 3.812
+    },
+    {
+     "mot": "m.",
+     "debut_s": 4.25,
+     "fin_s": 4.72
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "texte": "Et aujourd'hui encore, quatre-vingt-dix ans plus tard… son béton continue de durcir.",
+   "affiche": "Et aujourd'hui encore, 90 ans plus tard… son béton continue de durcir.",
+   "fichier": "blocs/hoover/voix/L16.wav",
+   "debut_s": 55.845,
+   "duree_s": 4.525,
+   "mots": [
+    {
+     "mot": "Et",
+     "debut_s": 0.335,
+     "fin_s": 0.388
+    },
+    {
+     "mot": "aujourd'hui",
+     "debut_s": 0.388,
+     "fin_s": 0.735
+    },
+    {
+     "mot": "encore,",
+     "debut_s": 0.735,
+     "fin_s": 1.215
+    },
+    {
+     "mot": "90",
+     "debut_s": 1.215,
+     "fin_s": 1.855
+    },
+    {
+     "mot": "ans",
+     "debut_s": 1.855,
+     "fin_s": 2.015
+    },
+    {
+     "mot": "plus",
+     "debut_s": 2.015,
+     "fin_s": 2.135
+    },
+    {
+     "mot": "tard…",
+     "debut_s": 2.135,
+     "fin_s": 2.635
+    },
+    {
+     "mot": "son",
+     "debut_s": 2.635,
+     "fin_s": 2.975
+    },
+    {
+     "mot": "béton",
+     "debut_s": 2.975,
+     "fin_s": 3.455
+    },
+    {
+     "mot": "continue",
+     "debut_s": 3.455,
+     "fin_s": 3.895
+    },
+    {
+     "mot": "de",
+     "debut_s": 3.895,
+     "fin_s": 4.015
+    },
+    {
+     "mot": "durcir.",
+     "debut_s": 4.015,
+     "fin_s": 4.445
+    }
+   ]
+  }
+ ]
+}

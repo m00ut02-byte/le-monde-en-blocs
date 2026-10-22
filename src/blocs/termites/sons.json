@@ -1,0 +1,829 @@
+{
+ "vent_chaud": {
+  "fichier": "blocs/termites/son/vent_chaud.wav",
+  "duree_s": 10.0,
+  "description": "Vent chaud et sec de la caatinga, rafales douces, un peu de poussière. Boucle de 10 s.",
+  "plans": "S01 (dès l'image 0, bas), S02, S03, S11, S13 en fond",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.0,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.6
+ },
+ "caatinga_insectes": {
+  "fichier": "blocs/termites/son/caatinga_insectes.wav",
+  "duree_s": 10.0,
+  "description": "Cigales et grillons de la forêt sèche en plein soleil. Boucle de 10 s.",
+  "plans": "S01 à S03 (fond), S11 ; S13 très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.7,
+  "lufs_i": -15.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.1
+ },
+ "oiseaux_caatinga": {
+  "fichier": "blocs/termites/son/oiseaux_caatinga.wav",
+  "duree_s": 10.0,
+  "description": "Quelques oiseaux de forêt sèche, rares et lointains, un souffle d'air. Boucle de 10 s.",
+  "plans": "S02 plongée dans la caatinga ; S03 ; S11 (en fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.2,
+  "lufs_i": -12.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.2
+ },
+ "sous_sol_air": {
+  "fichier": "blocs/termites/son/sous_sol_air.wav",
+  "duree_s": 8.0,
+  "description": "Air sourd et frais des galeries : grave étouffé, petits tic de terre, gouttes très rares. Boucle de 8 s.",
+  "plans": "S05 après la plongée ; S06, S07 ; S12 (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.3,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.1
+ },
+ "souffle_altitude": {
+  "fichier": "blocs/termites/son/souffle_altitude.wav",
+  "duree_s": 8.0,
+  "description": "Air mince et clair d'altitude, sifflement léger, aucun grave. Boucle de 8 s.",
+  "plans": "S09 dès que l'orbite approche (monter pendant le dézoom)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.1,
+  "lufs_i": -10.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.6
+ },
+ "mandibules_boucle": {
+  "fichier": "blocs/termites/son/mandibules_boucle.wav",
+  "duree_s": 4.0,
+  "description": "Colonie qui gratte et creuse en fond : grattements secs irréguliers. Boucle de 4 s.",
+  "plans": "S06 (galeries), S07 (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.4,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.0
+ },
+ "petits_pas": {
+  "fichier": "blocs/termites/son/petits_pas.wav",
+  "duree_s": 4.0,
+  "description": "Pas minuscules d'un ou deux termites : ticks secs rapides, irréguliers. Boucle de 4 s.",
+  "plans": "S01 termite macro, S12 boulette qui arrive, S13",
+  "categorie": "ambiance",
+  "lufs_m_max": -20.9,
+  "lufs_i": -25.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -6.5
+ },
+ "petits_pas_file": {
+  "fichier": "blocs/termites/son/petits_pas_file.wav",
+  "duree_s": 4.0,
+  "description": "File d'ouvriers : beaucoup de petits pas, froissement de terre. Boucle de 4 s.",
+  "plans": "S07 la file dans la galerie montante",
+  "categorie": "ambiance",
+  "lufs_m_max": -16.8,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -12.6
+ },
+ "branches_seches_a": {
+  "fichier": "blocs/termites/son/branches_seches_a.wav",
+  "duree_s": 1.0,
+  "description": "Branches sèches et épineuses qu'on écarte : frottement raide, brindilles qui claquent, une casse à 0,55 s (1,0 s). Prise a.",
+  "plans": "S02 Mondo se faufile entre les épines (caler 0,55 s sur la piqûre)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.5,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -2.1,
+  "repere_s": {
+   "casse": 0.55
+  },
+  "gain_db_conseille": -4.5
+ },
+ "branches_seches_b": {
+  "fichier": "blocs/termites/son/branches_seches_b.wav",
+  "duree_s": 1.3,
+  "description": "Branches sèches, prise b (plus longue, casse à 0,7 s).",
+  "plans": "S02, S11 arbustes qui disparaissent (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.5,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "casse": 0.7
+  },
+  "gain_db_conseille": -4.5
+ },
+ "mandibules_a": {
+  "fichier": "blocs/termites/son/mandibules_a.wav",
+  "duree_s": 0.8,
+  "description": "Mandibules qui grattent la terre : grattements secs et rapides (0,8 s). Prise a.",
+  "plans": "S01 le termite creuse ; S06 ; S07 (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.3,
+  "lufs_i": -18.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -2.7
+ },
+ "mandibules_b": {
+  "fichier": "blocs/termites/son/mandibules_b.wav",
+  "duree_s": 0.55,
+  "description": "Mandibules, prise b (plus courte).",
+  "plans": "S01, S06, S07 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.3,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -3.8,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -2.7
+ },
+ "grains_roulent": {
+  "fichier": "blocs/termites/son/grains_roulent.wav",
+  "duree_s": 1.4,
+  "description": "Poignée de grains de terre qui roulent et dégringolent (1,4 s), de moins en moins denses.",
+  "plans": "S01 le grain qui roule du sommet ; S07 ; S08 la terre qui s'envole",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -21.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -5.5
+ },
+ "boulette_pose_a": {
+  "fichier": "blocs/termites/son/boulette_pose_a.wav",
+  "duree_s": 0.45,
+  "description": "Boulette de terre qui se pose : « pof » mat à 0,0 s et trois grains qui rebondissent (0,45 s). Prise a.",
+  "plans": "S01 « termites » (caler 0,0 s sur la pose) ; S07 chaque dépôt (alterner a / b / c) ; S12",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.3,
+  "lufs_i": -17.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -5.7
+ },
+ "boulette_pose_b": {
+  "fichier": "blocs/termites/son/boulette_pose_b.wav",
+  "duree_s": 0.45,
+  "description": "Boulette, prise b (plus grave).",
+  "plans": "S07, S12 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.3,
+  "lufs_i": -17.3,
+  "crete_vraie_dbfs": -2.2,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -5.7
+ },
+ "boulette_pose_c": {
+  "fichier": "blocs/termites/son/boulette_pose_c.wav",
+  "duree_s": 0.45,
+  "description": "Boulette, prise c (plus claire et plus petite).",
+  "plans": "S07, S12, S13 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.3,
+  "lufs_i": -17.4,
+  "crete_vraie_dbfs": -1.7,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -5.7
+ },
+ "feuille_trainee": {
+  "fichier": "blocs/termites/son/feuille_trainee.wav",
+  "duree_s": 1.7,
+  "description": "Feuille morte et sèche traînée dans la galerie : froissement croustillant qui va et vient, plis qui craquent (1,7 s).",
+  "plans": "S06 le termite tire sa feuille (caler le début sur le premier geste)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.2,
+  "lufs_i": -10.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -10.8
+ },
+ "terre_eboule": {
+  "fichier": "blocs/termites/son/terre_eboule.wav",
+  "duree_s": 2.4,
+  "description": "Éboulement de terre : tassement grave à 0,0 s puis motte qui glisse et grains qui dégringolent (2,4 s).",
+  "plans": "S04 la butte s'ouvre en coupe ; S10 coupe aux couches ; S11 terre qui glisse",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -21.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.8
+ },
+ "plongee_sol": {
+  "fichier": "blocs/termites/son/plongee_sol.wav",
+  "duree_s": 2.2,
+  "description": "La caméra plonge dans le sol : souffle qui descend (0,0-1,2 s), choc de terre étouffé à 1,2 s, air sourd du sous-sol (2,2 s).",
+  "plans": "S05 sur « dessous » (caler 1,2 s sur le passage sous la surface)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sous_la_terre": 1.2
+  },
+  "gain_db_conseille": -8.8
+ },
+ "whoosh_dezoom": {
+  "fichier": "blocs/termites/son/whoosh_dezoom.wav",
+  "duree_s": 3.4,
+  "description": "Dézoom jusqu'à l'orbite : souffle qui monte et s'élargit (0,0-3,0 s, sommet à 3,0 s) puis s'évapore en air fin (3,4 s).",
+  "plans": "S09 sur « Le tout » (caler le sommet, 3,0 s, sur l'arrivée à l'orbite)",
+  "categorie": "habillage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 3.0
+  },
+  "gain_db_conseille": -14.0
+ },
+ "pyramide_pose_a": {
+  "fichier": "blocs/termites/son/pyramide_pose_a.wav",
+  "duree_s": 0.9,
+  "description": "Une pyramide se pose : coup de pierre grave et sec à 0,0 s, grondement qui s'éteint (0,9 s). Prise a.",
+  "plans": "S08 la première pyramide (caler 0,0 s sur la pose) ; alterner a / b",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.5,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.5
+ },
+ "pyramide_pose_b": {
+  "fichier": "blocs/termites/son/pyramide_pose_b.wav",
+  "duree_s": 0.9,
+  "description": "Pyramide qui se pose, prise b (plus grave).",
+  "plans": "S08 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.5,
+  "lufs_i": -18.0,
+  "crete_vraie_dbfs": -2.1,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.5
+ },
+ "pyramides_rafale": {
+  "fichier": "blocs/termites/son/pyramides_rafale.wav",
+  "duree_s": 3.4,
+  "description": "Les pyramides se posent en rangées : coups de pierre de plus en plus serrés (0,42 s -> 0,1 s) qui finissent en grondement (3,4 s).",
+  "plans": "S08 sur « 4 000 pyramides » (rangées qui se multiplient jusqu'à l'horizon)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.6,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -9.4
+ },
+ "trait_barre_a": {
+  "fichier": "blocs/termites/son/trait_barre_a.wav",
+  "duree_s": 0.5,
+  "description": "Trait de feutre qui barre une étiquette : balayage rapide (0,02-0,28 s) et tap de fin à 0,3 s (0,5 s). Prise a.",
+  "plans": "S04 étiquette « NID » barrée (caler 0,3 s sur la fin du trait)",
+  "categorie": "habillage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "balayage": 0.02,
+   "tap": 0.3
+  },
+  "gain_db_conseille": -13.9
+ },
+ "trait_barre_b": {
+  "fichier": "blocs/termites/son/trait_barre_b.wav",
+  "duree_s": 0.5,
+  "description": "Trait qui barre, prise b.",
+  "plans": "S04 étiquette « REINE » barrée (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -9.1,
+  "lufs_i": -11.3,
+  "crete_vraie_dbfs": -2.9,
+  "repere_s": {
+   "balayage": 0.02,
+   "tap": 0.3
+  },
+  "gain_db_conseille": -13.9
+ },
+ "tampon_claque": {
+  "fichier": "blocs/termites/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s. (repris des vidéos précédentes)",
+  "plans": "S10 tampon « ≈ 4 000 ANS » ; S11 tampon « 2018 » (caler 0,0 s sur la pose)",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/termites/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes entre plans (arrivée à 0,34 s) : S01->S02, S03->S04, S06->S07, S09->S10, S11->S12",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/termites/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes entre plans (arrivée à 0,42 s) : S02->S03, S04->S05, S07->S08, S10->S11, S12->S13",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/termites/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S02 globe qui part vers le Brésil ; S08 panoramique sur les rangées ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/termites/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris des vidéos précédentes)",
+  "plans": "S02 compteur « 200 000 000 » ; S08 « 4 000 PYRAMIDES » (alterner avec b)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/termites/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris des vidéos précédentes)",
+  "plans": "S02, S08 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/termites/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris des vidéos précédentes)",
+  "plans": "S02 et S08 : roulement court avant l'arrivée du chiffre (caler la FIN sur le chiffre)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/termites/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S03 étiquettes « 2,5 M » et « 9 M » ; S04 « NID »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/termites/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "S04 « REINE » ; S10 couches datées",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/termites/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S02, S05, S08, S13 : Mondo surgit à l'écran (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "musique": {
+  "fichier": "blocs/termites/son/musique.wav",
+  "duree_s": 67.833,
+  "description": "Musique de toute la vidéo (marimba et percussions boisées de chantier ludique ; montée d'émerveillement sur S08-S09 ; retour intime sur S12 ; note chaude finale), composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections et les temps forts.",
+  "plans": "S01 à S13 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -17.6,
+  "lra_lu": 6.4,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -11.0,
+  "gain_db_conseille": -8.4,
+  "sonie_par_section_lufs": {
+   "A": -17.5,
+   "B": -18.2,
+   "C": -16.3,
+   "D": -18.4
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/termites/son/musique_percussions.wav",
+  "duree_s": 67.833,
+  "description": "Piste séparée de la musique : woodblocks, troncs et shaker discrets, grosse caisse rare. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -24.7,
+  "lufs_m_max": -11.4
+ },
+ "musique_basse": {
+  "fichier": "blocs/termites/son/musique_basse.wav",
+  "duree_s": 67.833,
+  "description": "Piste séparée de la musique : basse ronde (do, la, fa, sol). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -29.6,
+  "lufs_m_max": -22.9
+ },
+ "musique_melodie": {
+  "fichier": "blocs/termites/son/musique_melodie.wav",
+  "duree_s": 67.833,
+  "description": "Piste séparée de la musique : marimba et glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -19.0,
+  "lufs_m_max": -12.3
+ },
+ "musique_nappe": {
+  "fichier": "blocs/termites/son/musique_nappe.wav",
+  "duree_s": 67.833,
+  "description": "Piste séparée de la musique : nappe chaude tenue, qui s'ouvre sur S08-S09 et se pose sur la note finale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -23.7,
+  "lufs_m_max": -17.9
+ },
+ "_musique": {
+  "fichier": "blocs/termites/son/musique.wav",
+  "duree_s": 67.833,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur / la mineur (S01-S07, S10-S11), do majeur 9 (S08-S09, S13), fa majeur 7 (S12)",
+  "tempos_bpm": {
+   "A": 104,
+   "B_S06_S07": 112,
+   "S09": 96,
+   "S10_S11": 100
+  },
+  "temps_forts_s": [
+   5.2,
+   10.6,
+   11.933,
+   16.067,
+   23.133,
+   26.5,
+   34.4,
+   39.9,
+   45.2,
+   49.6,
+   52.667,
+   56.433,
+   64.167
+  ],
+  "temps_forts": [
+   {
+    "nom": "termites",
+    "s": 5.2,
+    "image": 156,
+    "note": "S01 « termites » : petit arpège de marimba qui monte (do mi sol do)"
+   },
+   {
+    "nom": "200 millions",
+    "s": 10.6,
+    "image": 318,
+    "note": "S02 « 200 millions » : deux notes de glockenspiel"
+   },
+   {
+    "nom": "Chacune",
+    "s": 11.933,
+    "image": 358,
+    "note": "S03 : deux woodblocks, la mesure"
+   },
+   {
+    "nom": "aucune",
+    "s": 16.067,
+    "image": 482,
+    "note": "S04 « aucune » : un coup sourd, le groove respire"
+   },
+   {
+    "nom": "dessous",
+    "s": 23.133,
+    "image": 694,
+    "note": "S05 « dessous » : marimba qui descend en gouttes (plongée)"
+   },
+   {
+    "nom": "tunnels",
+    "s": 26.5,
+    "image": 795,
+    "note": "S06 « tunnels » : deux notes de marimba en question"
+   },
+   {
+    "nom": "grain par grain",
+    "s": 34.4,
+    "image": 1032,
+    "note": "S07 « Grain par grain » : arpège qui s'empile, la butte grandit"
+   },
+   {
+    "nom": "pyramides",
+    "s": 39.9,
+    "image": 1197,
+    "note": "S08 « pyramides » : grand accord de do majeur 9, glockenspiel en cascade, grosse caisse"
+   },
+   {
+    "nom": "espace",
+    "s": 45.2,
+    "image": 1356,
+    "note": "S09 « espace » : sommet de l'émerveillement, glockenspiel haut sur do majeur 9"
+   },
+   {
+    "nom": "4 000 ans",
+    "s": 49.6,
+    "image": 1488,
+    "note": "S10 « 4 000 ans » : un sol grave de marimba, le temps long"
+   },
+   {
+    "nom": "2018",
+    "s": 52.667,
+    "image": 1580,
+    "note": "S11 « 2018 » : deux notes claires, la découverte"
+   },
+   {
+    "nom": "S12",
+    "s": 56.433,
+    "image": 1693,
+    "note": "S12 : retour intime, marimba doux sur fa majeur 7, la nappe tiède"
+   },
+   {
+    "nom": "gravats",
+    "s": 64.167,
+    "image": 1925,
+    "note": "S13 « gravats » : note chaude finale, do majeur 9 qui se pose et reste"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S04",
+    "titre": "S01-S04 : le chantier ludique",
+    "debut_s": 0.0,
+    "fin_s": 20.433,
+    "debut_image": 0,
+    "fin_image": 613,
+    "note": "marimba et woodblocks (do / la mineur / fa / sol), 104 bpm, accent sur « termites »"
+   },
+   {
+    "nom": "B",
+    "plan": "S05-S07",
+    "titre": "S05-S07 : la plongée et les ouvriers",
+    "debut_s": 20.433,
+    "fin_s": 35.2,
+    "debut_image": 613,
+    "fin_image": 1056,
+    "note": "plongée de marimba, puis ostinato d'ouvriers qui s'épaissit (112 bpm)"
+   },
+   {
+    "nom": "C",
+    "plan": "S08-S09",
+    "titre": "S08-S09 : l'émerveillement",
+    "debut_s": 35.2,
+    "fin_s": 46.233,
+    "debut_image": 1056,
+    "fin_image": 1387,
+    "note": "nappe qui s'ouvre, cascade de glockenspiel, do majeur 9 sur « pyramides » et sur l'orbite"
+   },
+   {
+    "nom": "D",
+    "plan": "S10-S13",
+    "titre": "S10-S13 : retombée, intime, note finale",
+    "debut_s": 46.233,
+    "fin_s": 66.433,
+    "debut_image": 1387,
+    "fin_image": 1993,
+    "note": "ludique doux, marimba seul sur S12, note chaude finale tenue"
+   }
+  ],
+  "trous_de_silence": [],
+  "gains_section_db": {
+   "A": -9.7,
+   "B": -11.2,
+   "C": -10.1,
+   "D": -8.6
+  },
+  "fin_musique_s": 66.433,
+  "fin_musique_image": 1993,
+  "coupe_musique_image": 1993,
+  "coupure_s": 66.433,
+  "coupure_image": 1993,
+  "stems": {
+   "percussions": "blocs/termites/son/musique_percussions.wav",
+   "basse": "blocs/termites/son/musique_basse.wav",
+   "melodie": "blocs/termites/son/musique_melodie.wav",
+   "nappe": "blocs/termites/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -32.1,
+   "basse": -33.0,
+   "melodie": -22.2,
+   "nappe": -26.2
+  },
+  "minutage": {
+   "duration": 2035,
+   "shots": {
+    "S01": [
+     0,
+     184
+    ],
+    "S02": [
+     184,
+     349
+    ],
+    "S03": [
+     349,
+     452
+    ],
+    "S04": [
+     452,
+     613
+    ],
+    "S05": [
+     613,
+     713
+    ],
+    "S06": [
+     713,
+     865
+    ],
+    "S07": [
+     865,
+     1056
+    ],
+    "S08": [
+     1056,
+     1233
+    ],
+    "S09": [
+     1233,
+     1387
+    ],
+    "S10": [
+     1387,
+     1518
+    ],
+    "S11": [
+     1518,
+     1693
+    ],
+    "S12": [
+     1693,
+     1821
+    ],
+    "S13": [
+     1821,
+     1993
+    ]
+   },
+   "voix": {
+    "L01": [
+     5,
+     170
+    ],
+    "L02": [
+     190,
+     341
+    ],
+    "L03": [
+     355,
+     444
+    ],
+    "L04": [
+     458,
+     601
+    ],
+    "L05": [
+     619,
+     705
+    ],
+    "L06": [
+     719,
+     857
+    ],
+    "L07": [
+     871,
+     1040
+    ],
+    "L08": [
+     1062,
+     1223
+    ],
+    "L09": [
+     1239,
+     1375
+    ],
+    "L10": [
+     1393,
+     1508
+    ],
+    "L11": [
+     1524,
+     1677
+    ],
+    "L12": [
+     1699,
+     1807
+    ],
+    "L13": [
+     1827,
+     1933
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). La note finale tient jusqu'à la fin de marque, où un fondu de 0,7 s l'éteint (rien à couper au mixage ; repère _coupe_musique = FIN_MARQUE.from). Toujours en sourdine : gain_db_conseille ≈ -26 LUFS sous la voix. Si timing.ts change : python audio/termites_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/termites_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (boulette a-b-c, pyramide a-b, mandibules a-b, branches a-b, trait a-b, tic a-b, whoosh a-b, pop a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30). Les sons « caler la FIN » (tics_roulement_court) : image = image d'arrivée - round(duree_s * 30)",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C2: Cue[] = [{ id: 'c2_plongee', image: motDe('L05', 'dessous') - im(sons.plongee_sol.repere_s.sous_la_terre), son: 'plongee_sol' }];",
+  "regeneration": "python audio/termites_sons.py --seulement musique   (après un changement de timing.ts)"
+ }
+}

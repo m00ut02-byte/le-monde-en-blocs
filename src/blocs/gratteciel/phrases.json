@@ -1,0 +1,14 @@
+[
+ {"id": "L01", "affiche": "Si tu empiles 100 étages de béton sur ton terrain, tu as un gratte-ciel."},
+ {"id": "L02", "affiche": "Mais le sol est mou : la tour s'enfonce, et elle penche."},
+ {"id": "L03", "affiche": "Alors tu enfonces des pieux de béton jusqu'au rocher, sous une dalle épaisse."},
+ {"id": "L04", "affiche": "Mais tout ce béton est si lourd que les étages du bas s'écrasent. Alors tu montes une ossature d'acier, plus légère et plus solide."},
+ {"id": "L05", "affiche": "Mais le vent pousse la tour, qui plie comme un roseau. Alors tu coules un noyau de béton au centre, comme une colonne vertébrale."},
+ {"id": "L06", "affiche": "Mais le vent tourbillonne autour des angles, et secoue la tour de gauche à droite."},
+ {"id": "L07", "affiche": "Alors tu arrondis les angles, et tu affines le sommet."},
+ {"id": "L08", "affiche": "Mais tout là-haut, ça balance encore, et les gens ont le mal de mer."},
+ {"id": "L09", "affiche": "Alors tu suspends une boule d'acier de 660 tonnes au sommet. Quand la tour penche d'un côté, la boule part de l'autre. C'est un amortisseur."},
+ {"id": "L10", "affiche": "Mais l'eau du robinet n'arrive pas jusqu'en haut. Alors tu ajoutes des pompes et des réservoirs tous les 20 étages."},
+ {"id": "L11", "affiche": "Mais un câble d'ascenseur assez long pour le dernier étage serait si lourd qu'il ne tiendrait plus. Alors tu changes d'ascenseur à mi-hauteur."},
+ {"id": "L12", "affiche": "Ajoute des vitres et un paratonnerre. Félicitations, tu as construit un gratte-ciel."}
+]

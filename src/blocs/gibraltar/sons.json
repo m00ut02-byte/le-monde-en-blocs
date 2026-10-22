@@ -1,0 +1,840 @@
+{
+ "vagues_ressac": {
+  "fichier": "blocs/gibraltar/son/vagues_ressac.wav",
+  "duree_s": 10.0,
+  "description": "Vagues et ressac sur la côte : déferlement qui enfle et reflue (≈ 5 s), écume, clapots. Boucle de 10 s.",
+  "plans": "S01 (dès l'image 0, bas) ; S04 jetée ; S13 en fond",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.5,
+  "lufs_i": -16.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.7
+ },
+ "courant_detroit": {
+  "fichier": "blocs/gibraltar/son/courant_detroit.wav",
+  "duree_s": 10.0,
+  "description": "Courant puissant du détroit : écoulement grave large, remous et gloups. Boucle de 10 s.",
+  "plans": "S01 sous les vagues, S02 (bas) ; S09 avant la rupture ; S13",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.4,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.0
+ },
+ "mouettes": {
+  "fichier": "blocs/gibraltar/son/mouettes.wav",
+  "duree_s": 10.0,
+  "description": "Mer légère et groupes de cris de mouettes claires. Boucle de 10 s.",
+  "plans": "S01 (début), S04 jetée de port, S05 quai de Marseille, S13 fin",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.2,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.0
+ },
+ "vent_chaud": {
+  "fichier": "blocs/gibraltar/son/vent_chaud.wav",
+  "duree_s": 10.0,
+  "description": "Vent chaud et sec de la Méditerranée en plein soleil, rafales douces. Boucle de 10 s.",
+  "plans": "S03 soleil ; S05 désert de Marseille ; S06 gouffre ; S07 (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.1,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.2
+ },
+ "vapeur_siffle": {
+  "fichier": "blocs/gibraltar/son/vapeur_siffle.wav",
+  "duree_s": 6.0,
+  "description": "Vapeur qui monte et siffle doucement : souffle clair, sifflement tremblant, bulles lointaines. Boucle de 6 s.",
+  "plans": "S03 sur « s'évapore » (monter quand la vapeur monte)",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.6,
+  "lufs_i": -11.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.8
+ },
+ "eau_se_retire": {
+  "fichier": "blocs/gibraltar/son/eau_se_retire.wav",
+  "duree_s": 8.0,
+  "description": "L'eau se retire : reflux qui s'assombrit en s'éloignant (période 4 s), gargouillis qui s'espacent. Boucle de 8 s.",
+  "plans": "S04 niveau qui baisse ; S05 « les plages reculent » (fond du plan)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.1,
+  "lufs_i": -11.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.1
+ },
+ "sel_craque": {
+  "fichier": "blocs/gibraltar/son/sel_craque.wav",
+  "duree_s": 6.0,
+  "description": "Croûte de sel au soleil : craquements secs et cristallins, tintements de cristaux, souffle chaud très bas. Boucle de 6 s.",
+  "plans": "S06 sur « sel » ; S07 (bas) ; S08 la couche de sel",
+  "categorie": "ambiance",
+  "lufs_m_max": -22.8,
+  "lufs_i": -27.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -4.7
+ },
+ "port": {
+  "fichier": "blocs/gibraltar/son/port.wav",
+  "duree_s": 8.0,
+  "description": "Port : clapotis calme contre le quai, barque qui cogne le bois, cordages qui grincent. Boucle de 8 s.",
+  "plans": "S04 la jetée de port ; S05 quai de Marseille",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.3,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.0
+ },
+ "forage": {
+  "fichier": "blocs/gibraltar/son/forage.wav",
+  "duree_s": 6.0,
+  "description": "Bateau-foreuse : moteur diesel sourd qui halète, tiges qui s'enfoncent (clang toutes les 1,5 s), grincement. Boucle de 6 s.",
+  "plans": "S08 le bateau-foreuse et la carotte",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.2,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.4
+ },
+ "cascade_gronde": {
+  "fichier": "blocs/gibraltar/son/cascade_gronde.wav",
+  "duree_s": 12.0,
+  "description": "GRONDEMENT de cascade énorme, continu : sub qui vibre, rugissement d'eau, écume. Boucle de 12 s.",
+  "plans": "S10 (enchaîner après cascade_grondement) et S11 (bas, qui décroît avec le gain)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.2,
+  "lufs_i": -15.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.9
+ },
+ "cascade_grondement": {
+  "fichier": "blocs/gibraltar/son/cascade_grondement.wav",
+  "duree_s": 11.0,
+  "description": "GRONDEMENT de cascade énorme et long : sort du silence, enfle 4,5 s, plein, boom grave à 3,6 s, retombe jusqu'à 11 s.",
+  "plans": "S10 dès « L'Atlantique » (caler le début 0,0 s sur la coupe vers S10 ; le boom à 3,6 s sur la cascade qui se déchaîne)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "boom": 3.6,
+   "plein": 4.5
+  },
+  "gain_db_conseille": -7.5
+ },
+ "eau_monte": {
+  "fichier": "blocs/gibraltar/son/eau_monte.wav",
+  "duree_s": 8.0,
+  "description": "L'eau monte et remplit le bassin : écoulement qui s'épaissit, gloups plus aigus et serrés (8 s).",
+  "plans": "S11 « remontait » ; S12 la maquette qui se remplit (début sur « moins de deux ans »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.1
+ },
+ "roche_effondre": {
+  "fichier": "blocs/gibraltar/son/roche_effondre.wav",
+  "duree_s": 6.0,
+  "description": "La digue de roche s'effondre : craquement à 0,0 s, blocs énormes qui s'écrasent (0,3-3,5 s), grondement, poussière (6,0 s).",
+  "plans": "S09 sur « cédé » (caler 0,0 s sur la rupture)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.5,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "rupture": 0.0
+  },
+  "gain_db_conseille": -8.5
+ },
+ "roche_craque_a": {
+  "fichier": "blocs/gibraltar/son/roche_craque_a.wav",
+  "duree_s": 1.3,
+  "description": "Craquement de roche : claquement sec à 0,0 s, toc creux, résonance, fissures qui filent (1,3 s). Prise a.",
+  "plans": "S09 la digue se fissure (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -23.2,
+  "crete_vraie_dbfs": -1.4,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -5.5
+ },
+ "roche_craque_b": {
+  "fichier": "blocs/gibraltar/son/roche_craque_b.wav",
+  "duree_s": 1.3,
+  "description": "Craquement de roche, prise b (plus grave).",
+  "plans": "S09, S10 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -5.5
+ },
+ "fissures_courent": {
+  "fichier": "blocs/gibraltar/son/fissures_courent.wav",
+  "duree_s": 3.2,
+  "description": "Les fissures courent le long de la roche (3,2 s).",
+  "plans": "S09 « barrière » : le filet d'eau passe, la roche se lézarde",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.4,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -7.6
+ },
+ "bloc_pierre_pose_a": {
+  "fichier": "blocs/gibraltar/son/bloc_pierre_pose_a.wav",
+  "duree_s": 0.7,
+  "description": "Un bloc de pierre se pose : « tak » sec et masse grave à 0,0 s, grains qui retombent (0,7 s). Prise a.",
+  "plans": "S01 le mur se pose bloc par bloc (alterner a / b / c) ; S13 Mondo retire le dernier bloc",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.2,
+  "lufs_i": -20.0,
+  "crete_vraie_dbfs": -2.7,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.8
+ },
+ "bloc_pierre_pose_b": {
+  "fichier": "blocs/gibraltar/son/bloc_pierre_pose_b.wav",
+  "duree_s": 0.7,
+  "description": "Bloc de pierre, prise b (plus grave).",
+  "plans": "S01, S02 (le mur), S13 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -20.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.9
+ },
+ "bloc_pierre_pose_c": {
+  "fichier": "blocs/gibraltar/son/bloc_pierre_pose_c.wav",
+  "duree_s": 0.7,
+  "description": "Bloc de pierre, prise c (plus claire et plus petite).",
+  "plans": "S01, S13 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.2,
+  "lufs_i": -18.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.8
+ },
+ "mondo_siffle": {
+  "fichier": "blocs/gibraltar/son/mondo_siffle.wav",
+  "duree_s": 3.6,
+  "description": "Mondo sifflote en douce un petit air joyeux de huit notes (0,0-3,0 s).",
+  "plans": "S13 quand il retire le dernier bloc (début à son premier geste)",
+  "categorie": "bruitage",
+  "lufs_m_max": -2.1,
+  "lufs_i": -3.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -17.9
+ },
+ "tampon_claque": {
+  "fichier": "blocs/gibraltar/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon d'année claque : coup de tampon de bois sur la pierre, rebond du manche (0,55 s). Impact à 0,0 s. (repris des vidéos précédentes)",
+  "plans": "S07 tampon « −6 MILLIONS D'ANNÉES » ; S12 tampon « < 2 ANS » (caler 0,0 s sur la pose)",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/gibraltar/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/gibraltar/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11, S12->S13 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/gibraltar/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S05 panoramique, S06 recul sur le bassin ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "whoosh_dezoom": {
+  "fichier": "blocs/gibraltar/son/whoosh_dezoom.wav",
+  "duree_s": 3.4,
+  "description": "Dézoom jusqu'à l'orbite : souffle qui monte et s'élargit (0,0-3,0 s, sommet à 3,0 s) puis s'évapore en air fin (3,4 s). (repris des vidéos précédentes)",
+  "plans": "S02 sur « quatorze kilomètres » : le dézoom sur la maquette (caler le sommet, 3,0 s, sur la fin du dézoom)",
+  "categorie": "habillage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 3.0
+  },
+  "gain_db_conseille": -14.0
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/gibraltar/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris des vidéos précédentes)",
+  "plans": "S02 « 14 KM » ; S04 « −1 M / AN » ; S11 « +10 M / JOUR » (alterner avec b)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/gibraltar/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris des vidéos précédentes)",
+  "plans": "S02, S04, S06 « ≈ 1 000 ANS », S11 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/gibraltar/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris des vidéos précédentes)",
+  "plans": "S04, S06, S08, S11 : roulement court avant l'arrivée du chiffre (caler la FIN sur le chiffre)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/gibraltar/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S03 étiquettes « vapeur » / « fleuves » ; S10 « × 1 000 AMAZONE »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/gibraltar/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "S08 « + DE 1 KM » ; S03 petites flèches",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/gibraltar/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S01, S05, S10, S13 : Mondo surgit à l'écran (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "blocs_mur_rafale": {
+  "fichier": "blocs/gibraltar/son/blocs_mur_rafale.wav",
+  "duree_s": 2.3,
+  "description": "Les blocs du mur se mettent en place en cascade de gauche à droite (0,0-1,1 s), gros « tonk » final (2,3 s) (repris de la vidéo 7).",
+  "plans": "S01 sur « mur » : les blocs du mur se posent en rafale de gauche à droite",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.6,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -5.4
+ },
+ "musique": {
+  "fichier": "blocs/gibraltar/son/musique.wav",
+  "duree_s": 64.2,
+  "description": "Musique de toute la vidéo (légère et curieuse ; suspense qui monte sur le vide S05-S06 ; SILENCE avant « c'est déjà arrivé » ; mystère et tension S07-S09 ; épique sur la cascade S10 ; l'eau remonte S11-S12 ; apaisée S13), composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, le silence et les temps forts.",
+  "plans": "S01 à S13 (muette de _musique.silence.debut_image à .fin_image ; éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -22.2,
+  "lra_lu": 9.4,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -13.3,
+  "gain_db_conseille": -3.8,
+  "sonie_par_section_lufs": {
+   "A": -22.0,
+   "B": -22.8,
+   "C": -24.0,
+   "D": -19.4,
+   "E": -22.1,
+   "F": -23.7
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/gibraltar/son/musique_percussions.wav",
+  "duree_s": 64.2,
+  "description": "Piste séparée de la musique : woodblocks, troncs, shaker, battement grave, timbales, cymbale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -23.1,
+  "lufs_m_max": -13.7
+ },
+ "musique_basse": {
+  "fichier": "blocs/gibraltar/son/musique_basse.wav",
+  "duree_s": 64.2,
+  "description": "Piste séparée de la musique : basse ronde (do, la, ré, fa, sol) et bourdon grave. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -36.0,
+  "lufs_m_max": -29.3
+ },
+ "musique_melodie": {
+  "fichier": "blocs/gibraltar/son/musique_melodie.wav",
+  "duree_s": 64.2,
+  "description": "Piste séparée de la musique : marimba, pizzicati, glockenspiel et cors. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -24.8,
+  "lufs_m_max": -18.0
+ },
+ "musique_nappe": {
+  "fichier": "blocs/gibraltar/son/musique_nappe.wav",
+  "duree_s": 64.2,
+  "description": "Piste séparée de la musique : nappe tenue : sombre sur le vide, large sur la cascade, chaude sur la fin. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S13",
+  "categorie": "musique",
+  "lufs_i": -28.9,
+  "lufs_m_max": -23.9
+ },
+ "_musique": {
+  "fichier": "blocs/gibraltar/son/musique.wav",
+  "duree_s": 64.2,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur / la mineur (S01-S04), la mineur sombre (S05-S06), ré mineur (S07-S08), do mineur (S10-S11), do majeur 9 (S12-S13)",
+  "tempos_bpm": {
+   "A": 108,
+   "B_coeur": "56 -> 120",
+   "S08": 88,
+   "S10": 92,
+   "S11": 80
+  },
+  "temps_forts_s": [
+   3.3,
+   8.467,
+   12.167,
+   16.2,
+   20.333,
+   27.267,
+   30.033,
+   33.367,
+   36.967,
+   38.5,
+   43.833,
+   44.733,
+   48.0,
+   50.367,
+   54.7,
+   59.767
+  ],
+  "temps_forts": [
+   {
+    "nom": "mur",
+    "s": 3.3,
+    "image": 99,
+    "note": "S01 « mur » : petit arpège de marimba qui monte"
+   },
+   {
+    "nom": "robinet",
+    "s": 8.467,
+    "image": 254,
+    "note": "S02 « robinet » : deux notes de glockenspiel"
+   },
+   {
+    "nom": "évapore",
+    "s": 12.167,
+    "image": 365,
+    "note": "S03 « s'évapore » : glockenspiel qui monte comme la vapeur"
+   },
+   {
+    "nom": "baisse",
+    "s": 16.2,
+    "image": 486,
+    "note": "S04 « baisse » : trois pizzicati qui descendent"
+   },
+   {
+    "nom": "montagnes",
+    "s": 20.333,
+    "image": 610,
+    "note": "S05 « montagnes » : trois notes de marimba qui plongent"
+   },
+   {
+    "nom": "gouffre",
+    "s": 27.267,
+    "image": 818,
+    "note": "S06 « gouffre » : trois notes de glockenspiel lointain qui tombent"
+   },
+   {
+    "nom": "silence",
+    "s": 30.033,
+    "image": 901,
+    "note": "S06 fin : la musique se coupe net, silence jusqu'à la fin de « arrivé »"
+   },
+   {
+    "nom": "arrivé",
+    "s": 33.367,
+    "image": 1001,
+    "note": "S07 fin de « arrivé » : coup grave, la musique revient dans l'ancien"
+   },
+   {
+    "nom": "sel",
+    "s": 36.967,
+    "image": 1109,
+    "note": "S08 « sel » : trois notes de glockenspiel (la couche blanche)"
+   },
+   {
+    "nom": "kilomètre",
+    "s": 38.5,
+    "image": 1155,
+    "note": "S08 « kilomètre » : sol grave de marimba, le poids de la couche"
+   },
+   {
+    "nom": "cédé",
+    "s": 43.833,
+    "image": 1315,
+    "note": "S09 « cédé » : grosse caisse, la montée de tension s'arrête net"
+   },
+   {
+    "nom": "cascade",
+    "s": 44.733,
+    "image": 1342,
+    "note": "S10 : cymbale et grosse caisse, cors en do mineur, timbales — l'épique"
+   },
+   {
+    "nom": "Amazone",
+    "s": 48.0,
+    "image": 1440,
+    "note": "S10 « Amazone » : grosse caisse et cors en fanfare montante"
+   },
+   {
+    "nom": "dix mètres",
+    "s": 50.367,
+    "image": 1511,
+    "note": "S11 « dix mètres » : l'épique retombe en marimba grave et timbale"
+   },
+   {
+    "nom": "pleine",
+    "s": 54.7,
+    "image": 1641,
+    "note": "S12 « pleine » : le glockenspiel arrive au sommet, do majeur 9"
+   },
+   {
+    "nom": "disparaître",
+    "s": 59.767,
+    "image": 1793,
+    "note": "S13 « disparaître » : note chaude finale, do majeur 9 qui se pose et reste"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S04",
+    "titre": "S01-S04 : léger et curieux",
+    "debut_s": 0.0,
+    "fin_s": 18.067,
+    "debut_image": 0,
+    "fin_image": 542,
+    "note": "marimba et pizzicati (do / la mineur / fa / sol), 108 bpm"
+   },
+   {
+    "nom": "B",
+    "plan": "S05-S06",
+    "titre": "S05-S06 : suspense sur le vide",
+    "debut_s": 18.067,
+    "fin_s": 30.033,
+    "debut_image": 542,
+    "fin_image": 901,
+    "note": "bourdon grave, cœur qui bat de plus en plus vite, montée, coupe nette avant L07"
+   },
+   {
+    "nom": "C",
+    "plan": "S07-S09",
+    "titre": "S07-S09 : mystère, géologues, tension",
+    "debut_s": 33.367,
+    "fin_s": 44.733,
+    "debut_image": 1001,
+    "fin_image": 1342,
+    "note": "après « arrivé » : coup grave, pizzicati curieux, tension jusqu'à « cédé »"
+   },
+   {
+    "nom": "D",
+    "plan": "S10",
+    "titre": "S10 : épique sur la cascade",
+    "debut_s": 44.733,
+    "fin_s": 48.867,
+    "debut_image": 1342,
+    "fin_image": 1466,
+    "note": "cors en do mineur, grosse caisse, cymbale, nappe large"
+   },
+   {
+    "nom": "E",
+    "plan": "S11-S12",
+    "titre": "S11-S12 : retombée puis l'eau remonte",
+    "debut_s": 48.867,
+    "fin_s": 55.733,
+    "debut_image": 1466,
+    "fin_image": 1672,
+    "note": "marimba grave, nappe qui passe en majeur, glockenspiel qui monte"
+   },
+   {
+    "nom": "F",
+    "plan": "S13",
+    "titre": "S13 : apaisé",
+    "debut_s": 55.733,
+    "fin_s": 62.8,
+    "debut_image": 1672,
+    "fin_image": 1884,
+    "note": "marimba doux, note finale tenue jusqu'à la fin de marque"
+   }
+  ],
+  "trous_de_silence": [
+   {
+    "debut_s": 30.033,
+    "fin_s": 33.367,
+    "note": "silence avant « c'est déjà arrivé » (L07), jusqu'à la fin du mot « arrivé »"
+   }
+  ],
+  "silence": {
+   "debut_s": 30.033,
+   "fin_s": 33.367,
+   "debut_image": 901,
+   "fin_image": 1001
+  },
+  "gains_section_db": {
+   "A": -8.5,
+   "B": -10.5,
+   "C": -14.1,
+   "D": -15.1,
+   "E": -10.3,
+   "F": -10.2
+  },
+  "fin_musique_s": 62.8,
+  "fin_musique_image": 1884,
+  "coupe_musique_image": 1884,
+  "coupure_s": 62.8,
+  "coupure_image": 1884,
+  "stems": {
+   "percussions": "blocs/gibraltar/son/musique_percussions.wav",
+   "basse": "blocs/gibraltar/son/musique_basse.wav",
+   "melodie": "blocs/gibraltar/son/musique_melodie.wav",
+   "nappe": "blocs/gibraltar/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -28.9,
+   "basse": -39.1,
+   "melodie": -28.8,
+   "nappe": -31.6
+  },
+  "minutage": {
+   "duration": 1926,
+   "shots": {
+    "S01": [
+     0,
+     182
+    ],
+    "S02": [
+     182,
+     304
+    ],
+    "S03": [
+     304,
+     442
+    ],
+    "S04": [
+     442,
+     542
+    ],
+    "S05": [
+     542,
+     709
+    ],
+    "S06": [
+     709,
+     922
+    ],
+    "S07": [
+     922,
+     1060
+    ],
+    "S08": [
+     1060,
+     1239
+    ],
+    "S09": [
+     1239,
+     1342
+    ],
+    "S10": [
+     1342,
+     1466
+    ],
+    "S11": [
+     1466,
+     1558
+    ],
+    "S12": [
+     1558,
+     1672
+    ],
+    "S13": [
+     1672,
+     1884
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     166
+    ],
+    "L02": [
+     188,
+     296
+    ],
+    "L03": [
+     310,
+     434
+    ],
+    "L04": [
+     448,
+     532
+    ],
+    "L05": [
+     548,
+     697
+    ],
+    "L06": [
+     715,
+     900
+    ],
+    "L07": [
+     928,
+     1048
+    ],
+    "L08": [
+     1066,
+     1219
+    ],
+    "L09": [
+     1245,
+     1324
+    ],
+    "L10": [
+     1348,
+     1458
+    ],
+    "L11": [
+     1472,
+     1542
+    ],
+    "L12": [
+     1564,
+     1652
+    ],
+    "L13": [
+     1678,
+     1809
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). SILENCE : la musique est coupée (fondu 0,25 s) de silence.debut_image à silence.fin_image (fin du mot « arrivé » de L07) ; elle reprend alors par un coup grave. La note finale tient jusqu'à la fin de marque, où un fondu de 0,7 s l'éteint (rien à couper au mixage ; repère _coupe_musique = FIN_MARQUE.from). Toujours en sourdine sous la voix, sauf S10 (épique, un peu plus présente) : gain_db_conseille ≈ -26 LUFS. Si timing.ts change : python audio/gibraltar_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/gibraltar_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (bloc a-b-c, roche a-b, tic a-b, whoosh a-b, pop a-b) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30). Les sons « caler la FIN » (tics_roulement_court) : image = image d'arrivée - round(duree_s * 30)",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C3: Cue[] = [{ id: 'c3_rupture', image: motDe('L09', 'cédé') - im(sons.roche_effondre.repere_s.rupture), son: 'roche_effondre' }];",
+  "regeneration": "python audio/gibraltar_sons.py --seulement musique   (après un changement de timing.ts)"
+ }
+}

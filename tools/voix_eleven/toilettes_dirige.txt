@@ -1,0 +1,29 @@
+[Brisk, matter-of-fact, storytelling to a friend, fast-paced] Si tu creuses un trou au fond de ton jardin, tu as des toilettes.
+
+[Quick, amused] Mais ça sent fort, et l'hiver, personne n'a envie de sortir.
+
+[Confident, brisk] Alors tu poses une cuvette dans la maison, avec un tuyau qui file sous le jardin.
+
+[Quick, explaining] Mais pour tout pousser dans le tuyau, il faut de l'eau. Alors tu ajoutes un réservoir, qui se remplit seul grâce à un flotteur.
+
+[Quick, slightly disgusted] Mais les odeurs du trou remontent par le tuyau, jusque dans ta salle de bain.
+
+[Confident, a little proud] Alors tu tords le tuyau en S : l'eau qui reste au fond bouche le passage. C'est un siphon.
+
+[Quick, playful, surprised] Mais quand tu tires la chasse, l'eau qui dévale aspire celle des autres siphons. Le glouglou de ton lavabo, c'est ça.
+
+[Brisk] Alors tu fais monter un tuyau au-dessus du toit, juste pour laisser entrer l'air.
+
+[Quick, explaining] Mais si le tuyau du jardin est trop plat, tout stagne. Et s'il est trop penché, l'eau file seule et abandonne le reste.
+
+[Confident, brisk] Alors tu le penches juste un peu : un à trois centimètres par mètre.
+
+[Quick, slightly worried, then brisk] Mais ton trou finit par déborder. Alors tu enterres une grande cuve : la fosse septique.
+
+[Quick, fascinated] Dedans, le lourd coule au fond, le gras flotte en croûte, et des bactéries dévorent le tout.
+
+[Quick, then brisk] Mais l'eau qui en sort est encore sale. Alors tu l'envoies dans des drains percés, couchés dans du gravier.
+
+[Brisk, satisfied] La terre et ses microbes finissent le travail, et l'eau retourne propre à la nappe.
+
+[Warm, satisfied, smiling] Ajoute un rouleau de papier et un verrou. Félicitations, tu as construit des toilettes.

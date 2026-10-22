@@ -1,0 +1,48 @@
+{
+ "fichier": "S1_c0_L0.0.wav",
+ "duree": 3.33,
+ "voix": "don-ssa",
+ "texte": "Un litre d'eau chaude. Bien chaude, pas bouillante.",
+ "mots": [
+  {
+   "mot": "Un",
+   "debut": 0.0,
+   "fin": 0.24
+  },
+  {
+   "mot": "litre",
+   "debut": 0.24,
+   "fin": 0.56
+  },
+  {
+   "mot": "d'eau",
+   "debut": 0.56,
+   "fin": 0.88
+  },
+  {
+   "mot": "chaude.",
+   "debut": 0.88,
+   "fin": 1.6
+  },
+  {
+   "mot": "Bien",
+   "debut": 1.6,
+   "fin": 1.84
+  },
+  {
+   "mot": "chaude,",
+   "debut": 1.84,
+   "fin": 2.32
+  },
+  {
+   "mot": "pas",
+   "debut": 2.32,
+   "fin": 2.48
+  },
+  {
+   "mot": "bouillante.",
+   "debut": 2.48,
+   "fin": 3.08
+  }
+ ]
+}

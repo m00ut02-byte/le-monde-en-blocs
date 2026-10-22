@@ -1,0 +1,634 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/tunnel/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Et si on creusait un trou… tout droit… à travers la TERRE ?",
+      "affiche": "Et si on creusait un trou tout droit à travers la Terre ?",
+      "fichier": "blocs/tunnel/voix/L01.wav",
+      "debut_s": 0.015,
+      "duree_s": 3.775,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.219,
+          "fin_s": 0.272
+        },
+        {
+          "mot": "si",
+          "debut_s": 0.272,
+          "fin_s": 0.392
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.392,
+          "fin_s": 0.552
+        },
+        {
+          "mot": "creusait",
+          "debut_s": 0.552,
+          "fin_s": 0.952
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.952,
+          "fin_s": 1.112
+        },
+        {
+          "mot": "trou",
+          "debut_s": 1.112,
+          "fin_s": 1.76
+        },
+        {
+          "mot": "tout",
+          "debut_s": 1.76,
+          "fin_s": 1.912
+        },
+        {
+          "mot": "droit",
+          "debut_s": 1.912,
+          "fin_s": 2.535
+        },
+        {
+          "mot": "à",
+          "debut_s": 2.535,
+          "fin_s": 2.712
+        },
+        {
+          "mot": "travers",
+          "debut_s": 2.712,
+          "fin_s": 3.192
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.192,
+          "fin_s": 3.352
+        },
+        {
+          "mot": "Terre ?",
+          "debut_s": 3.352,
+          "fin_s": 3.695
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Il faudrait creuser près de TREIZE MILLE kilomètres.",
+      "affiche": "Il faudrait creuser près de treize mille kilomètres.",
+      "fichier": "blocs/tunnel/voix/L02.wav",
+      "debut_s": 4.095,
+      "duree_s": 2.455,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.143,
+          "fin_s": 0.192
+        },
+        {
+          "mot": "faudrait",
+          "debut_s": 0.192,
+          "fin_s": 0.472
+        },
+        {
+          "mot": "creuser",
+          "debut_s": 0.472,
+          "fin_s": 0.832
+        },
+        {
+          "mot": "près",
+          "debut_s": 0.832,
+          "fin_s": 1.032
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.032,
+          "fin_s": 1.272
+        },
+        {
+          "mot": "treize",
+          "debut_s": 1.272,
+          "fin_s": 1.672
+        },
+        {
+          "mot": "mille",
+          "debut_s": 1.672,
+          "fin_s": 1.912
+        },
+        {
+          "mot": "kilomètres.",
+          "debut_s": 1.912,
+          "fin_s": 2.375
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Notre record : douze kilomètres. À peine une égratignure.",
+      "affiche": "Notre record : 12 kilomètres. À peine une égratignure.",
+      "fichier": "blocs/tunnel/voix/L03.wav",
+      "debut_s": 6.75,
+      "duree_s": 3.26,
+      "mots": [
+        {
+          "mot": "Notre",
+          "debut_s": 0.204,
+          "fin_s": 0.377
+        },
+        {
+          "mot": "record :",
+          "debut_s": 0.377,
+          "fin_s": 1.07
+        },
+        {
+          "mot": "12",
+          "debut_s": 1.07,
+          "fin_s": 1.257
+        },
+        {
+          "mot": "kilomètres.",
+          "debut_s": 1.257,
+          "fin_s": 1.95
+        },
+        {
+          "mot": "À",
+          "debut_s": 1.95,
+          "fin_s": 2.257
+        },
+        {
+          "mot": "peine",
+          "debut_s": 2.257,
+          "fin_s": 2.457
+        },
+        {
+          "mot": "une",
+          "debut_s": 2.457,
+          "fin_s": 2.577
+        },
+        {
+          "mot": "égratignure.",
+          "debut_s": 2.577,
+          "fin_s": 3.18
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Et au centre, il fait aussi chaud… qu'à la surface du SOLEIL.",
+      "affiche": "Et au centre, il fait aussi chaud qu'à la surface du Soleil.",
+      "fichier": "blocs/tunnel/voix/L04.wav",
+      "debut_s": 10.245,
+      "duree_s": 3.505,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.076,
+          "fin_s": 0.162
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.162,
+          "fin_s": 0.322
+        },
+        {
+          "mot": "centre,",
+          "debut_s": 0.322,
+          "fin_s": 0.909
+        },
+        {
+          "mot": "il",
+          "debut_s": 0.909,
+          "fin_s": 1.042
+        },
+        {
+          "mot": "fait",
+          "debut_s": 1.042,
+          "fin_s": 1.402
+        },
+        {
+          "mot": "aussi",
+          "debut_s": 1.402,
+          "fin_s": 1.682
+        },
+        {
+          "mot": "chaud",
+          "debut_s": 1.682,
+          "fin_s": 2.11
+        },
+        {
+          "mot": "qu'à",
+          "debut_s": 2.11,
+          "fin_s": 2.242
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.242,
+          "fin_s": 2.482
+        },
+        {
+          "mot": "surface",
+          "debut_s": 2.482,
+          "fin_s": 2.962
+        },
+        {
+          "mot": "du",
+          "debut_s": 2.962,
+          "fin_s": 3.162
+        },
+        {
+          "mot": "Soleil.",
+          "debut_s": 3.162,
+          "fin_s": 3.425
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Mais imaginons que le tunnel tienne. Tu sautes !",
+      "affiche": "Mais imaginons que le tunnel tienne. Tu sautes !",
+      "fichier": "blocs/tunnel/voix/L05.wav",
+      "debut_s": 14.095,
+      "duree_s": 2.76,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.081,
+          "fin_s": 0.321
+        },
+        {
+          "mot": "imaginons",
+          "debut_s": 0.321,
+          "fin_s": 0.841
+        },
+        {
+          "mot": "que",
+          "debut_s": 0.841,
+          "fin_s": 0.961
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.961,
+          "fin_s": 1.081
+        },
+        {
+          "mot": "tunnel",
+          "debut_s": 1.081,
+          "fin_s": 1.441
+        },
+        {
+          "mot": "tienne.",
+          "debut_s": 1.441,
+          "fin_s": 2.105
+        },
+        {
+          "mot": "Tu",
+          "debut_s": 2.105,
+          "fin_s": 2.361
+        },
+        {
+          "mot": "sautes !",
+          "debut_s": 2.361,
+          "fin_s": 2.68
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Tu accélères jusqu'à VINGT-HUIT MILLE kilomètres à l'heure !",
+      "affiche": "Tu accélères jusqu'à vingt-huit mille kilomètres à l'heure !",
+      "fichier": "blocs/tunnel/voix/L06.wav",
+      "debut_s": 16.935,
+      "duree_s": 2.545,
+      "mots": [
+        {
+          "mot": "Tu",
+          "debut_s": 0.121,
+          "fin_s": 0.321
+        },
+        {
+          "mot": "accélères",
+          "debut_s": 0.321,
+          "fin_s": 0.681
+        },
+        {
+          "mot": "jusqu'à",
+          "debut_s": 0.681,
+          "fin_s": 1.121
+        },
+        {
+          "mot": "vingt-huit",
+          "debut_s": 1.121,
+          "fin_s": 1.561
+        },
+        {
+          "mot": "mille",
+          "debut_s": 1.561,
+          "fin_s": 1.801
+        },
+        {
+          "mot": "kilomètres",
+          "debut_s": 1.801,
+          "fin_s": 2.148
+        },
+        {
+          "mot": "à",
+          "debut_s": 2.148,
+          "fin_s": 2.201
+        },
+        {
+          "mot": "l'heure !",
+          "debut_s": 2.201,
+          "fin_s": 2.465
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Au centre, tu ne pèses plus rien… Mais tu fonces.",
+      "affiche": "Au centre, tu ne pèses plus rien. Mais tu fonces.",
+      "fichier": "blocs/tunnel/voix/L07.wav",
+      "debut_s": 19.555,
+      "duree_s": 2.84,
+      "mots": [
+        {
+          "mot": "Au",
+          "debut_s": 0.212,
+          "fin_s": 0.461
+        },
+        {
+          "mot": "centre,",
+          "debut_s": 0.461,
+          "fin_s": 0.754
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.754,
+          "fin_s": 0.861
+        },
+        {
+          "mot": "ne",
+          "debut_s": 0.861,
+          "fin_s": 0.968
+        },
+        {
+          "mot": "pèses",
+          "debut_s": 0.968,
+          "fin_s": 1.261
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.261,
+          "fin_s": 1.621
+        },
+        {
+          "mot": "rien.",
+          "debut_s": 1.621,
+          "fin_s": 2.008
+        },
+        {
+          "mot": "Mais",
+          "debut_s": 2.008,
+          "fin_s": 2.141
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.141,
+          "fin_s": 2.381
+        },
+        {
+          "mot": "fonces.",
+          "debut_s": 2.381,
+          "fin_s": 2.76
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Puis la Terre te freine… de plus en plus.",
+      "affiche": "Puis la Terre te freine, de plus en plus.",
+      "fichier": "blocs/tunnel/voix/L08.wav",
+      "debut_s": 22.58,
+      "duree_s": 2.505,
+      "mots": [
+        {
+          "mot": "Puis",
+          "debut_s": 0.076,
+          "fin_s": 0.236
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.236,
+          "fin_s": 0.356
+        },
+        {
+          "mot": "Terre",
+          "debut_s": 0.356,
+          "fin_s": 0.556
+        },
+        {
+          "mot": "te",
+          "debut_s": 0.556,
+          "fin_s": 0.716
+        },
+        {
+          "mot": "freine,",
+          "debut_s": 0.716,
+          "fin_s": 1.585
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.585,
+          "fin_s": 1.716
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.716,
+          "fin_s": 1.916
+        },
+        {
+          "mot": "en",
+          "debut_s": 1.916,
+          "fin_s": 2.076
+        },
+        {
+          "mot": "plus.",
+          "debut_s": 2.076,
+          "fin_s": 2.425
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Tu arrives de l'autre côté, pile à l'arrêt : il suffit d'attraper le bord.",
+      "affiche": "Tu arrives de l'autre côté, pile à l'arrêt : il suffit d'attraper le bord.",
+      "fichier": "blocs/tunnel/voix/L09.wav",
+      "debut_s": 25.275,
+      "duree_s": 3.51,
+      "mots": [
+        {
+          "mot": "Tu",
+          "debut_s": 0.102,
+          "fin_s": 0.262
+        },
+        {
+          "mot": "arrives",
+          "debut_s": 0.262,
+          "fin_s": 0.542
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.542,
+          "fin_s": 0.635
+        },
+        {
+          "mot": "l'autre",
+          "debut_s": 0.635,
+          "fin_s": 0.942
+        },
+        {
+          "mot": "côté,",
+          "debut_s": 0.942,
+          "fin_s": 1.445
+        },
+        {
+          "mot": "pile",
+          "debut_s": 1.445,
+          "fin_s": 1.702
+        },
+        {
+          "mot": "à",
+          "debut_s": 1.702,
+          "fin_s": 1.742
+        },
+        {
+          "mot": "l'arrêt :",
+          "debut_s": 1.742,
+          "fin_s": 2.275
+        },
+        {
+          "mot": "il",
+          "debut_s": 2.275,
+          "fin_s": 2.542
+        },
+        {
+          "mot": "suffit",
+          "debut_s": 2.542,
+          "fin_s": 2.822
+        },
+        {
+          "mot": "d'attraper",
+          "debut_s": 2.822,
+          "fin_s": 3.182
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.182,
+          "fin_s": 3.262
+        },
+        {
+          "mot": "bord.",
+          "debut_s": 3.262,
+          "fin_s": 3.43
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Durée du voyage : QUARANTE-DEUX minutes.",
+      "affiche": "Durée du voyage : 42 minutes.",
+      "fichier": "blocs/tunnel/voix/L10.wav",
+      "debut_s": 28.995,
+      "duree_s": 2.135,
+      "mots": [
+        {
+          "mot": "Durée",
+          "debut_s": 0.252,
+          "fin_s": 0.425
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.425,
+          "fin_s": 0.585
+        },
+        {
+          "mot": "voyage :",
+          "debut_s": 0.585,
+          "fin_s": 1.13
+        },
+        {
+          "mot": "42",
+          "debut_s": 1.13,
+          "fin_s": 1.745
+        },
+        {
+          "mot": "minutes.",
+          "debut_s": 1.745,
+          "fin_s": 2.055
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Et pour n'importe quel tunnel, même Paris-Tokyo : quarante-deux minutes… aussi.",
+      "affiche": "Et pour n'importe quel tunnel, même Paris-Tokyo : 42 minutes aussi.",
+      "fichier": "blocs/tunnel/voix/L11.wav",
+      "debut_s": 31.365,
+      "duree_s": 4.045,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.097,
+          "fin_s": 0.297
+        },
+        {
+          "mot": "pour",
+          "debut_s": 0.297,
+          "fin_s": 0.444
+        },
+        {
+          "mot": "n'importe",
+          "debut_s": 0.444,
+          "fin_s": 0.897
+        },
+        {
+          "mot": "quel",
+          "debut_s": 0.897,
+          "fin_s": 1.057
+        },
+        {
+          "mot": "tunnel,",
+          "debut_s": 1.057,
+          "fin_s": 1.617
+        },
+        {
+          "mot": "même",
+          "debut_s": 1.617,
+          "fin_s": 1.857
+        },
+        {
+          "mot": "Paris-Tokyo :",
+          "debut_s": 1.857,
+          "fin_s": 2.655
+        },
+        {
+          "mot": "42",
+          "debut_s": 2.655,
+          "fin_s": 3.417
+        },
+        {
+          "mot": "minutes",
+          "debut_s": 3.417,
+          "fin_s": 3.857
+        },
+        {
+          "mot": "aussi.",
+          "debut_s": 3.857,
+          "fin_s": 3.965
+        }
+      ]
+    }
+  ]
+}

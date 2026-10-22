@@ -1,0 +1,68 @@
+{
+ "fichier": "S4_L1.0_g1.wav",
+ "duree": 3.91,
+ "voix": "don-ssa",
+ "texte": "Gants, lunettes ! Une cuillère à soupe de cristaux de soude, à tiède.",
+ "mots": [
+  {
+   "mot": "Gants,",
+   "debut": 0.0,
+   "fin": 0.4
+  },
+  {
+   "mot": "lunettes !",
+   "debut": 0.4,
+   "fin": 1.2
+  },
+  {
+   "mot": "Une",
+   "debut": 1.2,
+   "fin": 1.36
+  },
+  {
+   "mot": "cuillère",
+   "debut": 1.36,
+   "fin": 1.76
+  },
+  {
+   "mot": "à",
+   "debut": 1.76,
+   "fin": 1.92
+  },
+  {
+   "mot": "soupe",
+   "debut": 1.92,
+   "fin": 2.08
+  },
+  {
+   "mot": "de",
+   "debut": 2.08,
+   "fin": 2.24
+  },
+  {
+   "mot": "cristaux",
+   "debut": 2.24,
+   "fin": 2.64
+  },
+  {
+   "mot": "de",
+   "debut": 2.64,
+   "fin": 2.8
+  },
+  {
+   "mot": "soude,",
+   "debut": 2.8,
+   "fin": 3.12
+  },
+  {
+   "mot": "à",
+   "debut": 3.12,
+   "fin": 3.28
+  },
+  {
+   "mot": "tiède.",
+   "debut": 3.28,
+   "fin": 3.66
+  }
+ ]
+}

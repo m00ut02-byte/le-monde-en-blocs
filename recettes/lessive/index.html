@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lessive maison</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Patrick+Hand&display=block" rel="stylesheet">
+<style>
+:root{ --bg:#E8E3D8; --ui:#2B2A30; --ui-soft:rgba(43,42,48,.18); }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#1C1B20; --ui:#F4F1EA; --ui-soft:rgba(244,241,234,.2); } }
+:root[data-theme="dark"]{ --bg:#1C1B20; --ui:#F4F1EA; --ui-soft:rgba(244,241,234,.2); }
+html,body{margin:0;height:100%;background:var(--bg);overflow:hidden;font-family:'Patrick Hand',system-ui,sans-serif}
+#wrap{position:fixed;inset:0 0 34px 0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:1080px;height:1920px;flex:none;transform-origin:center center;box-shadow:0 10px 40px rgba(0,0,0,.25);cursor:pointer}
+#stage svg{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+#hud{position:fixed;left:16px;right:16px;bottom:8px;height:20px;display:flex;align-items:center;gap:10px;color:var(--ui)}
+#hud button{background:none;border:0;color:var(--ui);font:18px/1 'Patrick Hand',sans-serif;cursor:pointer;padding:0 4px}
+#bar{flex:1;height:6px;border-radius:3px;background:var(--ui-soft);position:relative;cursor:pointer}
+#fill{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:#74B266;width:0}
+body.export{background:#FAF7F0}
+body.export #hud{display:none}
+body.export #wrap{inset:0;display:block}
+body.export #stage{transform:none!important;box-shadow:none}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+<svg id="bg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .55  0 0 0 0 .5  0 0 0 0 .42  0 0 0 -1.6 .95" in="n"/>
+    </filter>
+    <filter id="blot" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .86  0 0 0 0 .82  0 0 0 0 .72  0 0 0 .9 -.35" in="n"/>
+    </filter>
+  </defs>
+  <rect width="1080" height="1920" fill="#FAF7F0"/>
+  <rect width="1080" height="1920" filter="url(#blot)" opacity=".5"/>
+  <rect width="1080" height="1920" filter="url(#paper)" opacity=".16"/>
+</svg>
+<svg id="scene" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+</div></div>
+<audio id="snd" src="lessive.mp3" preload="auto"></audio>
+<div id="hud"><button id="snd-b" aria-label="son">🔇 son</button><button id="pp" aria-label="pause">❚❚</button><div id="bar"><div id="fill"></div></div><button id="rs" aria-label="recommencer">↺</button></div>
+<script>
+/* =====================================================================
+   RECETTE — tout le texte et les quantités sont ici
+   ===================================================================== */
+const R = {
+  title: 'LESSIVE MAISON',
+  intro: 'la recette en 30 secondes',
+  sub: 'savon de Marseille · 1 litre · 3 ingrédients',
+  steps: [
+    { label:'EAU',     qty:'1 L',        name:'EAU CHAUDE',         detail:'bien chaude, pas bouillante' },
+    { label:'SAVON',   qty:'40 g',       name:'SAVON DE MARSEILLE', detail:'râpé en copeaux' },
+    { label:'REMUER',  qty:'1-2 min',    name:'REMUER',             detail:"jusqu'à ce que tout fonde" },
+    { label:'SOUDE',   qty:'1 c. à s.',  name:'CRISTAUX DE SOUDE',  detail:'à tiède · gants + lunettes', glove:true },
+    { label:'REPOS',   qty:'1 nuit',     name:'REPOS',              detail:'ça épaissit, puis on mixe' },
+    { label:'LAVANDE', qty:'10 gouttes', name:'HUILE ESSENTIELLE',  detail:'à froid · facultatif' },
+  ],
+  end: { kicker:'TA LESSIVE MAISON', big:"C'EST PRÊT !", line:'80 mL PAR MACHINE', detail:'≈ 9 centimes la machine · secouer avant' },
+  hook: { kicker:'Un foyer français dépense environ', amount:100, unit:'€', line:'PAR AN POUR SON LINGE', stamp:'TROP CHER !',
+          q:'Et en version maison ?', punch:'9 CENTIMES', punchSub:'la machine',
+          source:'sondage Que Choisir 2025 · coût maison calculé pour 80 mL' },
+  soapG: 40, drops: 10,
+};
+const HOOK = 4.4, MAIN = 30, DUR = HOOK + MAIN;   // accroche puis recette
+// début de chaque étape (s) ; l'étape i est « faite » à DONE[i]
+const ST = [3.2, 7.0, 11.0, 15.0, 19.0, 23.0], FIN = 26.5;
+const DONE = [6.75, 10.7, 14.75, 18.6, 22.85, 26.35];
+const RS = ST[4], LS = ST[5];   // repos (nuit + mixeur), lavande
+
+/* ===================== palette ===================== */
+const INK='#2B2A30', PAPER='#FAF7F0', CARD='#FFFDF8';
+const AC='#74B266', ACD='#3F6E38', ACS='#D7EBCD', YEL='#F2B84B';
+const TXT='#6A6670', GRAY='#B5B1B8';
+const MINT='#A3D4C8', MINT_D='#7DBDAF';
+const GLASS='#D6EBF3', GLASS_D='#BBD8E5';
+const WATER='#C4E3F0', MILK='#EEEADA', LAV='#E3D6F0', GEL='#F2E6C4';
+
+/* ===================== outils ===================== */
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const eo=t=>1-Math.pow(1-t,3);
+const ei=t=>t*t*t;
+const back=t=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2);};
+const spring=(t,f=2.4,d=6.5)=>t<=0?0:1-Math.exp(-d*t)*Math.cos(2*Math.PI*f*t);
+const ring=(t,f=3,d=7)=>t<=0?0:Math.exp(-d*t)*Math.sin(2*Math.PI*f*t);
+const f1=n=>Math.round(n*10)/10;
+const dec=x=>x.toFixed(1).replace('.',',');
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function hex(h){const n=parseInt(h.slice(1),16);return[n>>16&255,n>>8&255,n&255];}
+function mix(a,b,t){const A=hex(a),B=hex(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*clamp(t)).toString(16).padStart(2,'0')).join('');}
+
+/* trait « dessiné à la main » : points densifiés, tremblés (change toutes les 3 images), lissés */
+let BOIL=0;
+function hj(i,k){const x=Math.sin(i*127.1+k*311.7+BOIL*74.7)*43758.5453;return(x-Math.floor(x))*2-1;}
+function densify(p,closed,step){const o=[],n=p.length,segs=closed?n:n-1;for(let i=0;i<segs;i++){const a=p[i],b=p[(i+1)%n];const L=Math.hypot(b[0]-a[0],b[1]-a[1]);const k=Math.max(1,Math.round(L/step));for(let j=0;j<k;j++)o.push([a[0]+(b[0]-a[0])*j/k,a[1]+(b[1]-a[1])*j/k]);}if(!closed)o.push(p[n-1]);return o;}
+function smooth(p,closed){const n=p.length;if(n<2)return'';const g=i=>closed?p[(i+n)%n]:p[Math.max(0,Math.min(n-1,i))];let d=`M${f1(p[0][0])},${f1(p[0][1])}`;const segs=closed?n:n-1;for(let i=0;i<segs;i++){const p0=g(i-1),p1=g(i),p2=g(i+1),p3=g(i+2);d+=`C${f1(p1[0]+(p2[0]-p0[0])/6)},${f1(p1[1]+(p2[1]-p0[1])/6)} ${f1(p2[0]-(p3[0]-p1[0])/6)},${f1(p2[1]-(p3[1]-p1[1])/6)} ${f1(p2[0])},${f1(p2[1])}`;}return closed?d+'Z':d;}
+function P(pts,o={}){const{closed=true,key=0,amp=1.3,step=26,fill='none',stroke=INK,sw=4,op=1,extra=''}=o;let q=step?densify(pts,closed,step):pts;if(amp)q=q.map((p,i)=>[p[0]+hj(i,key)*amp,p[1]+hj(i+.37,key+1.3)*amp]);return`<path d="${smooth(q,closed)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round" stroke-linecap="round"${op<1?` opacity="${f1(op*100)/100}"`:''} ${extra}/>`;}
+function rrPts(x,y,w,h,r){r=Math.min(r,w/2,h/2);const p=[];const arc=(cx,cy,a0)=>{for(let i=0;i<=4;i++){const a=a0+i*Math.PI/8;p.push([cx+Math.cos(a)*r,cy+Math.sin(a)*r]);}};arc(x+w-r,y+r,-Math.PI/2);arc(x+w-r,y+h-r,0);arc(x+r,y+h-r,Math.PI/2);arc(x+r,y+r,Math.PI);return p;}
+function ellPts(cx,cy,rx,ry,n=22){const p=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2;p.push([cx+Math.cos(a)*rx,cy+Math.sin(a)*ry]);}return p;}
+const ln=(x1,y1,x2,y2,c=INK,w=4,op=1)=>`<path d="M${f1(x1)},${f1(y1)}L${f1(x2)},${f1(y2)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" fill="none"${op<1?` opacity="${op}"`:''}/>`;
+const tf=(x,y,a=0,sx=1,sy=sx)=>`translate(${f1(x)},${f1(y)}) rotate(${f1(a)}) scale(${Math.round(sx*1000)/1000},${Math.round(sy*1000)/1000})`;
+function rot(x,y,a){const r=a*Math.PI/180,c=Math.cos(r),s=Math.sin(r);return[x*c-y*s,x*s+y*c];}
+
+/* texte */
+const FAM={disp:"'Luckiest Guy'",hand:"'Patrick Hand'"};
+const cv=document.createElement('canvas').getContext('2d');
+function mw(s,size,font='disp'){cv.font=`${size}px ${FAM[font].replace(/'/g,'"')}`;return cv.measureText(s).width;}
+function tx(s,x,y,o={}){const{size=40,font='hand',fill=INK,anchor='start',stroke=null,sw=0,op=1,ls=0}=o;return`<text x="${f1(x)}" y="${f1(y)}" font-family="${FAM[font]}" font-size="${size}" fill="${fill}" text-anchor="${anchor}"${stroke?` stroke="${stroke}" stroke-width="${sw}" paint-order="stroke" stroke-linejoin="round"`:''}${op<1?` opacity="${f1(op*100)/100}"`:''}${ls?` letter-spacing="${ls}"`:''}>${esc(s)}</text>`;}
+/* gros lettrage cartoon avec ombre décalée (comme le titre de la référence) */
+function bigTx(s,x,y,size,o={}){const{fill=AC,shadow=ACD,anchor='start',op=1}=o;const sw=Math.max(5,size*.075);return tx(s,x+size*.05,y+size*.055,{size,font:'disp',fill:shadow,stroke:INK,sw,anchor,op})+tx(s,x,y,{size,font:'disp',fill,stroke:INK,sw,anchor,op});}
+function fit(s,size,maxW,font='disp'){const w=mw(s,size,font);return w>maxW?size*maxW/w:size;}
+
+/* ===================== géométrie du bocal ===================== */
+const JX=440, JT=612, JS=.92;           // centre x, haut du col, échelle
+const JBL=482, JBW=JT+JBL*JS;           // bas local / monde
+const IN_BOT=472, L1=120;               // fond intérieur, niveau d'1 L (local)
+let SQ={sx:1,sy:1,s:1};
+function J(x,y){return[JX+x*JS*SQ.sx*SQ.s, JBW-(JBL-y)*JS*SQ.sy*SQ.s];}
+const Jp=pts=>pts.map(p=>J(p[0],p[1]));
+const BODY=[[-165,22],[-195,78],[-195,430],[-182,468],[-142,482],[142,482],[182,468],[195,430],[195,78],[165,22]];
+const INNER=[[-156,30],[-186,84],[-186,428],[-174,460],[-136,472],[136,472],[174,460],[186,428],[186,84],[156,30]];
+const levelY=v=>IN_BOT-v*(IN_BOT-L1);
+
+/* ===================== particules (déterministes) ===================== */
+const GR_BASE=[468,600];
+const SHAV=(()=>{const r=rng(7),a=[];const landY=J(0,levelY(1))[1];for(let k=0;k<32;k++){const s={t0:ST[1]+.62+k*.075,vx:(r()-.5)*120,vy:r()*60-10,dx:(r()-.5)*16,rot0:r()*360,spin:(r()-.5)*900,depth:3+r()*24,drift:(r()-.5)*70,th0:r()*Math.PI*2,rad:30+r()*110,sz:.8+r()*.5,d0:r(),col:r()<.5?'#B3B963':'#C3C878'};const y0=GR_BASE[1]+6;const A=750,B=s.vy,C=y0-(landY+s.depth);s.tl=(-B+Math.sqrt(B*B-4*A*C))/(2*A);a.push(s);}return a;})();
+const CRY=(()=>{const r=rng(21),a=[];for(let k=0;k<16;k++){a.push({lx:-26+k*3.6+(r()-.5)*6,ly:-6-r()*20,t0:ST[3]+.86+k*.045,vx:-60+(r()-.5)*70,vy:-20+r()*30,rot0:r()*90,spin:(r()-.5)*600,sz:8+r()*6,depth:8+r()*40,sink:40+r()*60,d0:r()});}return a;})();
+const DROP_T=Array.from({length:10},(_,k)=>LS+1.05+k*.19);
+const DROP_FALL=.42;
+
+/* ===================== accessoires ===================== */
+function kettle(x,y,a,sx=1,sy=1){
+  const H='M-268,-6 Q-282,-122 -182,-124 Q-84,-122 -94,-6';
+  return `<g transform="${tf(x,y,a,.74*sx,.74*sy)}">`+
+  `<path d="${H}" fill="none" stroke="${INK}" stroke-width="26" stroke-linecap="round"/><path d="${H}" fill="none" stroke="${MINT_D}" stroke-width="15" stroke-linecap="round"/>`+
+  P([[-80,118],[-58,70],[-32,28],[-9,-3],[10,6],[-12,42],[-38,88],[-56,130]],{fill:MINT,key:11,sw:5})+
+  P([[-300,150],[-62,150],[-46,110],[-58,40],[-95,-10],[-150,-28],[-215,-28],[-270,-10],[-305,40],[-316,110]],{fill:MINT,key:12,sw:5})+
+  `<path d="M-280,40 Q-272,4 -236,-12" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" opacity=".8"/>`+
+  `<path d="M-286,74 L-286,92" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" opacity=".8"/>`+
+  P(rrPts(-322,132,268,28,12),{fill:MINT_D,key:13,sw:5})+
+  P(ellPts(-182,-30,54,12,18),{fill:MINT_D,key:14,sw:5})+
+  P(ellPts(-182,-48,16,12,12),{fill:MINT_D,key:15,sw:5})+`</g>`;
+}
+function soapCube(x,y,s,a=0){
+  return `<g transform="${tf(x,y,a,s)}">`+
+  P([[-36,-24],[-25,-37],[47,-37],[36,-24]],{fill:'#CDD285',key:21,step:20})+
+  P([[36,-24],[47,-37],[47,14],[36,27]],{fill:'#959C4D',key:22,step:20})+
+  P(rrPts(-36,-24,72,51,7),{fill:'#B2B862',key:23,step:20})+
+  tx('72%',0,10,{size:20,font:'disp',fill:'#7F8641',anchor:'middle'})+
+  `<path d="M-28,-14 L-28,16" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".45"/></g>`;
+}
+function grater(x,y,a,soapPos,soapS,soapOn){
+  let holes='';
+  for(let r=0,yy=-176;yy<=-22;yy+=20,r++){for(const c of[-23,0,23]){const hx=c+(r%2?11:0);if(hx>30)continue;holes+=`<path d="M${hx-7},${yy} Q${hx},${yy+7} ${hx+7},${yy}" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`;}}
+  return `<g transform="${tf(x,y,a)}">`+
+  P(rrPts(-24,-240,48,50,16),{fill:'#5E6B7D',key:31,step:20})+P(ellPts(0,-224,10,7,12),{fill:PAPER,key:32,sw:3,step:0})+
+  P(rrPts(-44,-196,88,196,12),{fill:'#DCE2E7',key:33})+
+  `<path d="M-34,-186 L-34,-14" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>`+holes+
+  (soapOn?soapCube(14,soapPos,soapS*.9,0):'')+`</g>`;
+}
+function woodSpoon(H,B,op=1){
+  const dx=H[0]-B[0],dy=H[1]-B[1],L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,ang=Math.atan2(uy,ux)*180/Math.PI;
+  const N=[B[0]+ux*40,B[1]+uy*40];
+  return `<g${op<1?` opacity="${op}"`:''}>`+ln(N[0],N[1],H[0],H[1],INK,24)+ln(N[0],N[1],H[0],H[1],'#DDA866',15)+
+  ln(N[0]+ux*30,N[1]+uy*30-2,H[0]-ux*20,H[1]-uy*20-2,'#B9834A',2.5)+
+  `<g transform="${tf(B[0],B[1],ang)}">${P(ellPts(0,0,40,24,18),{fill:'#DDA866',key:41,sw:5})}<path d="M-22,-8 Q-6,-16 12,-12" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/></g></g>`;
+}
+function tableSpoon(x,y,a,pile){
+  // origine = centre du cuilleron ; manche vers le haut-droite ; gant au bout
+  let g=`<g transform="${tf(x,y,a)}">`;
+  g+=ln(30,-4,196,-40,INK,15)+ln(30,-4,196,-40,'#CBD3DA',8);
+  g+=pile;
+  g+=P([[-46,-4],[-30,16],[0,24],[30,16],[46,-4],[20,2],[-20,2]],{fill:'#CBD3DA',key:51,step:16});
+  g+=`<path d="M-30,6 Q-10,14 14,10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>`;
+  g+=fist(204,-42,38)+`</g>`;
+  return g;
+}
+function fist(x,y,a){
+  return `<g transform="${tf(x,y,a)}">`+
+  P(rrPts(26,-40,74,80,12),{fill:'#E2B53A',key:61,step:18})+ln(40,-36,40,36,INK,3)+
+  P(rrPts(-38,-34,76,68,28),{fill:'#F5D25A',key:62,step:18})+
+  P(ellPts(-6,-34,26,12,14),{fill:'#F5D25A',key:63,step:0})+
+  `<path d="M-30,-12 Q-38,-4 -30,4 M-30,8 Q-38,16 -30,24" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`+
+  `<path d="M-18,-22 Q-6,-28 10,-24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/></g>`;
+}
+function gloveIcon(x,y,s){
+  const fingers=[[-14,-8,-16,-34],[-4,-10,-5,-40],[6,-10,6,-40],[15,-8,16,-32],[-17,8,-31,-6]];
+  let g=`<g transform="${tf(x,y,0,s)}">`;
+  for(const f of fingers)g+=ln(f[0],f[1],f[2],f[3],INK,14);
+  g+=P(rrPts(-22,-14,44,40,12),{fill:'#F5D25A',key:71,step:0,sw:4});
+  for(const f of fingers)g+=ln(f[0],f[1],f[2],f[3],'#F5D25A',7);
+  g+=`<rect x="-19" y="-11" width="38" height="34" rx="10" fill="#F5D25A"/>`;
+  g+=P(rrPts(-23,22,46,16,4),{fill:'#E2B53A',key:72,step:0,sw:4});
+  return g+'</g>';
+}
+function dropper(x,y,a,sx=1,sy=1){
+  // origine = centre du flacon ; embout en (0,-118)
+  return `<g transform="${tf(x,y,a,sx,sy)}">`+
+  P([[-7,-118],[7,-118],[12,-92],[-12,-92]],{fill:'#FFFFFF',key:81,step:10,sw:3.5})+
+  P(rrPts(-24,-94,48,24,6),{fill:'#3A3940',key:82,step:12,sw:3.5})+
+  P([[-30,-70],[30,-70],[46,-40],[46,70],[-46,70],[-46,-40]],{fill:'#C8863A',key:83,step:22})+
+  P(rrPts(-38,-18,76,64,6),{fill:'#FFF6E2',key:84,step:18,sw:3})+
+  tx('lavande',0,10,{size:21,fill:'#7A5BA8',anchor:'middle'})+
+  ln(-4,40,-4,20,'#6E8F4E',2.5)+`<circle cx="-4" cy="18" r="3.6" fill="#9C80CC"/><circle cx="0" cy="24" r="3.2" fill="#9C80CC"/><circle cx="-8" cy="26" r="3" fill="#9C80CC"/>`+
+  `<path d="M-36,-30 L-36,-4" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/></g>`;
+}
+function blender(x,y,a=0){
+  // origine = bas de la cloche
+  return `<g transform="${tf(x,y,a)}">`+
+  P(rrPts(-11,-330,22,290,6),{fill:'#CBD3DA',key:91,step:30,sw:4})+
+  P([[-38,0],[-22,-50],[22,-50],[38,0],[24,-8],[12,0],[0,-8],[-12,0],[-24,-8]],{fill:'#CBD3DA',key:92,step:14})+
+  P(rrPts(-50,-530,100,206,34),{fill:'#EFEAE0',key:93})+
+  P(rrPts(-52,-350,104,30,10),{fill:'#D9D2C4',key:94,step:20})+
+  P(ellPts(0,-450,13,13,12),{fill:AC,key:95,step:0,sw:3.5})+
+  `<path d="M-34,-500 L-34,-370" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".7"/></g>`;
+}
+function shaving(x,y,r,s,col,op=1){return `<g transform="${tf(x,y,r,s)}"${op<1?` opacity="${f1(op*100)/100}"`:''}><path d="M-12,3 C-11,-9 9,-11 12,-1 C8,-5 -4,-5 -6,4 Z" fill="${col}" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/></g>`;}
+function crystal(x,y,r,s,op=1){return `<g transform="${tf(x,y,r)}"${op<1?` opacity="${f1(op*100)/100}"`:''}><path d="M0,${-s*.6} L${s*.55},0 L0,${s*.6} L${-s*.55},0 Z" fill="#FFFFFF" stroke="#6F7E92" stroke-width="2.2" stroke-linejoin="round"/></g>`;}
+function sparkle4(x,y,s,fill='#F7E7A6',op=1){return `<path d="M${x},${y-s} Q${x},${y} ${x+s},${y} Q${x},${y} ${x},${y+s} Q${x},${y} ${x-s},${y} Q${x},${y} ${x},${y-s}Z" fill="${fill}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"${op<1?` opacity="${f1(op*100)/100}"`:''}/>`;}
+
+/* ===================== état de l'eau ===================== */
+function kettleState(T){
+  const u=T-ST[0];
+  let x=300,y=548,a=0,sx=1,sy=1;
+  const sIn=spring(u,1.7,6.5);
+  x=lerp(-260,300,sIn); y=lerp(300,548,sIn); a=-18*(1-sIn)+6*ring(u-.1,2,5);
+  if(u>.5){a=lerp(a,-10,eo(prog(u,.5,.75)));}
+  if(u>.75){a=lerp(-10,62,back(prog(u,.75,1.02)));}
+  if(u>1.02){a=62+10*prog(u,1.02,2.95)+.8*Math.sin(u*30);}
+  if(u>2.95){a=lerp(72,0,back(prog(u,2.95,3.25)));}
+  const sq=.05*ring(u-.42,3,7); sx=1+sq; sy=1-sq;
+  if(u>3.28){const e=ei(prog(u,3.28,3.7));x=lerp(300,-320,e);y=lerp(548,260,e);a=lerp(0,-25,e);}
+  return{x,y,a,sx,sy,vis:u>-0.01&&u<3.75};
+}
+function graterState(T){
+  const u=T-ST[1];
+  const sIn=spring(u,1.6,6.5);
+  let x=lerp(1250,GR_BASE[0],sIn),y=lerp(250,GR_BASE[1],sIn),a=24+14*(1-sIn);
+  let rub=0;
+  if(u>.6&&u<3.1){rub=Math.sin(2*Math.PI*(u-.6)/.34);x+=3*rub;}
+  if(u>3.25){const e=ei(prog(u,3.25,3.75));x=lerp(GR_BASE[0],1250,e);y=lerp(GR_BASE[1],200,e);a=lerp(24,50,e);}
+  return{x,y,a,rub,vis:u>-0.01&&u<3.8};
+}
+function tspoonState(T){
+  const u=T-ST[3];
+  const sIn=spring(u,1.6,6.5);
+  let x=lerp(1200,428,sIn),y=lerp(380,566,sIn),a=12*(1-sIn);
+  if(u>.55)a=lerp(0,10,eo(prog(u,.55,.75)));
+  if(u>.75)a=lerp(10,-38,back(prog(u,.75,1.08)));
+  if(u>1.08&&u<2.25)a=-38+5*Math.sin((u-1.08)*30)*(1-prog(u,1.6,2.2));
+  if(u>2.25)a=lerp(-38,0,back(prog(u,2.25,2.55)));
+  if(u>2.9){const e=ei(prog(u,2.9,3.4));x=lerp(428,1200,e);y=lerp(566,300,e);}
+  return{x,y,a,vis:u>-0.01&&u<3.45};
+}
+function dropperState(T){
+  const u=T-LS;
+  const sIn=spring(u,1.7,6.5);
+  let x=lerp(-160,452,sIn),y=lerp(240,470,sIn),a=-20*(1-sIn),sx=1,sy=1;
+  if(u>.5)a=lerp(0,180,back(prog(u,.5,.95)));
+  if(u>.95)a=180+2*Math.sin(u*9);
+  for(const td of DROP_T){const w=T-td+.08;if(w>0&&w<.3){const k=Math.sin(Math.PI*w/.3);sx=1+.06*k;sy=1-.09*k;}}
+  if(u>2.95)a=lerp(180,360,back(prog(u,2.95,3.25)));
+  if(u>3.15){const e=ei(prog(u,3.15,3.5));x=lerp(452,-200,e);y=lerp(470,250,e);}
+  return{x,y,a,sx,sy,vis:u>-0.01&&u<3.5};
+}
+function blenderState(T){
+  const u=T-(RS+1.85);
+  const sIn=spring(u,1.8,7);
+  let x=448,y=lerp(120,905,sIn);
+  let vib=0;
+  if(u>.45&&u<1.55){vib=1;x+=3.5*Math.sin(T*97);y+=2.5*Math.cos(T*83);}
+  if(u>1.62){const e=ei(prog(u,1.62,2.0));y=lerp(905,-40,e);}
+  return{x,y,vib,vis:u>-0.01&&u<2.0};
+}
+
+/* ===================== RENDU D'UNE IMAGE ===================== */
+function render(T){
+  T=clamp(T,0,MAIN);
+  BOIL=Math.floor(T*10);
+  const o=[], defs=[];
+
+  /* ---- état global ---- */
+  const pourP=eio(prog(T,ST[0]+1.05,ST[0]+2.95));
+  const landed=SHAV.filter(s=>T>=s.t0+s.tl).length;
+  const soapP=landed/SHAV.length;
+  const v=pourP+.04*soapP;
+  const dissolve=eio(prog(T,11.7,14.4));
+  const dropsLanded=DROP_T.filter(td=>T>=td+DROP_FALL).length;
+  const cryLanded=CRY.filter(c=>T>=c.t0+.38).length;
+  const gelP=eio(prog(T,RS+.4,RS+1.8));
+  const mixP=eio(prog(T,RS+2.4,RS+3.3));
+  const stirI=prog(T,11.45,11.9)*(1-prog(T,14.3,14.7));
+  const pourI=prog(T,ST[0]+1.0,ST[0]+1.2)*(1-prog(T,ST[0]+2.9,ST[0]+3.1));
+  const bl=blenderState(T);
+  const mixI=bl.vib;
+  const liqCol=mix(mix(mix(WATER,MILK,dissolve),GEL,gelP),LAV,dropsLanded/10*.35);
+  const liqOp=lerp(lerp(.6,.9,dissolve),.95,gelP);
+
+  /* ---- rebonds du bocal ---- */
+  const jIn=spring(T-2.72,2.1,6.5);
+  let q=.02*ring(T-(ST[0]+1.05),3,6)+.045*ring(T-(RS+2.1),3.2,6)+.06*ring(T-26.78,3,6)+.03*ring(T-2.95,3,6);
+  SQ={sx:1+q,sy:1-q,s:jIn};
+  const showJar=T>2.72;
+
+  /* ---- surface du liquide ---- */
+  const yl=levelY(v);
+  const amp=(3+5*stirI+3*pourI+5*mixI)*(1-.75*gelP*(1-mixP));
+  const lumps=10*gelP*(1-mixP);
+  const dip=24*stirI;
+  const surfLocal=x=>yl+amp*Math.sin(x*.028+T*3.6)+amp*.45*Math.sin(x*.071-T*2.3)+dip*Math.exp(-((x/95)**2))+lumps*(Math.sin(x*.09+1.3)*.6+Math.sin(x*.23+.4)*.4);
+  const wave=[];for(let x=-200;x<=200;x+=12)wave.push([x,surfLocal(x)]);
+  const waveW=Jp(wave);
+  const surfW=J(0,yl)[1];
+  const innerW=Jp(INNER);
+  defs.push(`<clipPath id="ci"><path d="${smooth(innerW,true)}"/></clipPath>`);
+  const above=[[-1200,surfLocal(-200)],...wave,[1200,surfLocal(200)]];
+  const aboveW=Jp(above);aboveW.push([2000,-500],[-1000,-500]);
+  defs.push(`<clipPath id="ca"><path d="M${aboveW.map(p=>f1(p[0])+','+f1(p[1])).join('L')}Z"/></clipPath>`);
+
+  /* ============ BOCAL : arrière ============ */
+  const inside=[], sub=[], over=[], post=[];
+  if(showJar){
+    inside.push(P(Jp(BODY),{fill:GLASS,op:.55,stroke:'none',key:101}));
+  }
+
+  /* ---- cuillère en bois (étape 3) ---- */
+  let spoonSVG='';
+  {const u=T-ST[2];
+   if(u>-0.01&&u<3.95){
+     const sIn=spring(u,1.6,6.5);
+     const stir=prog(u,.45,.6)*(1-prog(u,3.3,3.45));
+     const th=2*Math.PI*(u-.45)/.75;
+     let B=[JX+105*Math.cos(th)*stir, surfW+70+22*Math.sin(th)*stir];
+     let H=[JX+150+30*Math.cos(th)*stir, 405+8*Math.sin(th)*stir];
+     const off=(1-sIn);B=[B[0]+380*off,B[1]-460*off];H=[H[0]+380*off,H[1]-460*off];
+     if(u>3.45){const e=ei(prog(u,3.45,3.95));B=[B[0]+300*e,B[1]-700*e];H=[H[0]+300*e,H[1]-700*e];}
+     spoonSVG=woodSpoon(H,B);
+   }}
+  /* ---- mixeur (étape 6) ---- */
+  const blenderSVG=bl.vis?blender(bl.x,bl.y):'';
+
+  /* ---- copeaux ---- */
+  const shavFall=[], shavFloat=[];
+  for(const s of SHAV){
+    if(T<s.t0)continue;const dt=T-s.t0;
+    const x0=GR_BASE[0]+s.dx,y0=GR_BASE[1]+6;
+    if(dt<s.tl){shavFall.push(shaving(x0+s.vx*dt,y0+s.vy*dt+750*dt*dt,s.rot0+s.spin*dt,s.sz,s.col));continue;}
+    const lt=dt-s.tl;const xl=x0+s.vx*s.tl;
+    let fx=xl+s.drift*(1-Math.exp(-lt*1.5))+6*Math.sin(T*1.7+s.th0);
+    let fy=surfW+s.depth+3*Math.sin(T*2.3+s.th0);
+    fx=clamp(fx,JX-150,JX+150);
+    const sp=clamp((T-11.5)/.5);
+    if(sp>0){const th=s.th0+(T-11.5)*(2*Math.PI/.75);const ox=JX+Math.cos(th)*s.rad,oy=surfW+40+s.depth*2.5+Math.sin(th)*s.rad*.2;fx=lerp(fx,ox,eio(sp));fy=lerp(fy,oy,eio(sp));}
+    const dis=clamp((T-(11.9+s.d0*1.9))/.8);
+    if(dis<1)shavFloat.push(shaving(fx,fy,s.rot0+s.spin*s.tl+25*Math.sin(T*1.3+s.th0),s.sz*(1-.7*dis),s.col,1-dis));
+  }
+
+  /* ---- cristaux ---- */
+  const ts=tspoonState(T);
+  const cryFall=[], crySink=[], fizz=[];
+  let pile='';
+  for(const c of CRY){
+    if(T<c.t0){ if(ts.vis)pile+=crystal(c.lx,c.ly,c.rot0,c.sz); continue; }
+    const st=tspoonState(c.t0);const p0=rot(c.lx,c.ly,st.a);const x0=st.x+p0[0],y0=st.y+p0[1];
+    const dt=T-c.t0;const landY=surfW+4;
+    const A=850,Bv=c.vy,C=y0-landY;const tl=(-Bv+Math.sqrt(Bv*Bv-4*A*C))/(2*A);
+    if(dt<tl){cryFall.push(crystal(x0+c.vx*dt,y0+c.vy*dt+850*dt*dt,c.rot0+c.spin*dt,c.sz));continue;}
+    const lt=dt-tl;const xl=clamp(x0+c.vx*tl,JX-150,JX+150);
+    const yy=landY+c.depth*eo(clamp(lt/.4))+c.sink*lt;
+    const dis=clamp((lt-.5-c.d0*.6)/.7);
+    if(dis<1)crySink.push(crystal(xl,yy,c.rot0+40*lt,c.sz*(1-.5*dis),1-dis));
+    for(let b=0;b<3;b++){const bt=lt-.15-b*.22-c.d0*.2;if(bt>0&&bt<.9){const by=yy-bt*160;if(by>surfW+4)fizz.push(`<circle cx="${f1(xl+6*Math.sin(bt*14+b))}" cy="${f1(by)}" r="${f1(2.5+b*1.2)}" fill="#fff" stroke="${INK}" stroke-width="1.6" opacity=".85"/>`);}}
+  }
+
+  /* ---- gouttes ---- */
+  const drops=[], ripples=[];
+  const dS=dropperState(T);
+  for(const td of DROP_T){
+    const dt=T-td;
+    if(dt<-0.08)continue;
+    const mx=452,my=470+118;
+    if(dt<0){const g=(dt+.08)/.08;drops.push(`<path transform="${tf(mx,my+6*g,0,.4+.6*g)}" d="M0,-9 C6,-2 8,4 0,9 C-8,4 -6,-2 0,-9Z" fill="#B49AE0" stroke="${INK}" stroke-width="2.4"/>`);continue;}
+    if(dt<DROP_FALL){const yy=my+6+(surfW-my)*Math.pow(dt/DROP_FALL,2);drops.push(`<path transform="${tf(mx,yy,0,1,1.15)}" d="M0,-9 C6,-2 8,4 0,9 C-8,4 -6,-2 0,-9Z" fill="#B49AE0" stroke="${INK}" stroke-width="2.4"/>`);continue;}
+    const rt=dt-DROP_FALL;
+    if(rt<.6){const r=10+70*eo(rt/.6);ripples.push(`<ellipse cx="${mx}" cy="${f1(surfW+2)}" rx="${f1(r)}" ry="${f1(r*.22)}" fill="none" stroke="#9C80CC" stroke-width="${f1(4*(1-rt/.6)+1)}" opacity="${f1((1-rt/.6)*100)/100}"/>`);}
+  }
+
+  /* ---- jet d'eau ---- */
+  const kS=kettleState(T);
+  let stream='';
+  {const u=T-ST[0];
+   if(u>.98&&u<3.15){
+     const tip=[kS.x+2,kS.y+2];
+     const head=eo(prog(u,.98,1.12)), tail=ei(prog(u,2.92,3.12));
+     const end=[tip[0]+40,surfW];const c=[tip[0]+34,tip[1]+30];
+     const pts=[];for(let i=0;i<=14;i++){const s=lerp(tail,head,i/14);const a=(1-s)*(1-s),b=2*(1-s)*s,d=s*s;pts.push([a*tip[0]+b*c[0]+d*end[0]+1.5*Math.sin(T*40+i),a*tip[1]+b*c[1]+d*end[1]]);}
+     const d=smooth(pts,false);
+     stream=`<path d="${d}" stroke="${INK}" stroke-width="17" fill="none" stroke-linecap="round"/><path d="${d}" stroke="#BFE2F2" stroke-width="10" fill="none" stroke-linecap="round"/><path d="${d}" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7" transform="translate(-2,0)"/>`;
+     if(head>.95&&tail<.5){for(let k=0;k<4;k++){const ph=(T*3+k*.25)%1;const sx=end[0]+(k-1.5)*16*ph;const sy=surfW-40*Math.sin(Math.PI*ph);stream+=`<circle cx="${f1(sx)}" cy="${f1(sy)}" r="${f1(5*(1-ph)+2)}" fill="#BFE2F2" stroke="${INK}" stroke-width="2"/>`;}}
+   }}
+
+  /* ---- swirl + bulles de mixage ---- */
+  const swirl=[];
+  if(stirI>0){for(let k=0;k<3;k++){const th=T*8+k*2.1;const rx=60+k*38,ry=12+k*6;const a0=th,a1=th+1.6;const p=[];for(let i=0;i<=10;i++){const a=lerp(a0,a1,i/10);p.push([JX+Math.cos(a)*rx,surfW+60+k*40+Math.sin(a)*ry]);}swirl.push(`<path d="${smooth(p,false)}" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity="${f1(stirI*.7*100)/100}"/>`);}}
+  if(T>RS+2.3&&T<RS+3.7){const r=rng(5);for(let k=0;k<18;k++){const ph=(T*1.6+r())%1;const bx=JX+(r()-.5)*300;const by=JBW-40-ph*(JBW-40-surfW-8);const op=Math.sin(Math.PI*ph)*(1-prog(T,RS+3.4,RS+3.7));swirl.push(`<circle cx="${f1(bx+8*Math.sin(T*6+k))}" cy="${f1(by)}" r="${f1(3+r()*5)}" fill="#fff" stroke="${INK}" stroke-width="1.8" opacity="${f1(op*.9*100)/100}"/>`);}}
+
+  /* ============ composition de l'intérieur du bocal ============ */
+  if(showJar){
+    inside.push(P(Jp(ellPts(0,-12,166,15,24)),{fill:GLASS_D,op:.6,stroke:'none',key:102,step:0}));
+    // objets immergés (teintés par le liquide qui passe devant)
+    inside.push(spoonSVG,blenderSVG);
+    inside.push(`<g clip-path="url(#ci)">${shavFloat.join('')}${crySink.join('')}</g>`);
+    // liquide
+    if(v>.01){
+      const lp=[...wave,[200,520],[-200,520]];
+      inside.push(`<g clip-path="url(#ci)"><path d="${smooth(Jp(lp),true)}" fill="${liqCol}" opacity="${f1(liqOp*100)/100}"/>`+
+        `<path d="${smooth(waveW,false)}" stroke="#fff" stroke-width="7" fill="none" opacity=".6"/>`+
+        `<path d="${smooth(waveW,false)}" stroke="${mix(liqCol,INK,.35)}" stroke-width="3" fill="none"/>`+
+        swirl.join('')+ripples.join('')+fizz.join('')+`</g>`);
+    }
+    // parties émergées de la cuillère / du mixeur
+    inside.push(`<g clip-path="url(#ca)">${spoonSVG}${blenderSVG}</g>`);
+    inside.push(shavFall.join(''),cryFall.join(''),drops.join(''),stream);
+    // avant du bocal
+    inside.push(P(Jp([[-186,446],[-160,470],[160,470],[186,446],[186,482],[-186,482]]),{fill:GLASS_D,op:.55,stroke:'none',key:103,step:0}));
+    inside.push(P(Jp(BODY),{key:104,sw:4.5}));
+    inside.push(P(Jp([[-178,448],[-150,466],[150,466],[178,448]]),{closed:false,key:105,sw:3,op:.55}));
+    const hl1=Jp([[-163,128],[-163,380]]),hl2=Jp([[-140,160],[-140,250]]);
+    inside.push(ln(hl1[0][0],hl1[0][1],hl1[1][0],hl1[1][1],'#fff',12,.85),ln(hl2[0][0],hl2[0][1],hl2[1][0],hl2[1][1],'#fff',6,.7));
+    inside.push(P(Jp(rrPts(-174,-12,348,36,8)),{fill:'#E6F2F6',op:.6,stroke:'none',key:106}));
+    inside.push(P(Jp(rrPts(-174,-12,348,36,8)),{key:107,sw:4.5}));
+    inside.push(P(Jp([[-168,6],[168,6]]),{closed:false,key:108,sw:2.5,op:.5}));
+    inside.push(P(Jp(ellPts(0,-12,172,16,26)),{key:109,sw:4.5,step:0}));
+    const hl3=Jp([[-150,-2],[-110,-2]]);inside.push(ln(hl3[0][0],hl3[0][1],hl3[1][0],hl3[1][1],'#fff',6,.8));
+  }
+  o.push(...inside);
+
+  /* ---- graduations ---- */
+  if(showJar){
+    const marks=[[.25,'250 mL'],[.5,'500 mL'],[.75,'750 mL'],[1,'1 L']];
+    const gIn=prog(T,ST[0]+.5,ST[0]+.9);
+    for(const[mv,lab] of marks){
+      const yy=J(0,levelY(mv))[1];const xx=J(195,0)[0]+14;
+      const reached=v>=mv-.005;
+      const op=gIn*clamp((v-(mv-.45))/.2+ (T>ST[0]+3?1:0))*(T>ST[1]?.75:1);
+      if(op<=0)continue;
+      const c=reached?AC:GRAY;
+      const pop=reached?1+.25*ring(T-(ST[0]+1.05+eio.length*0)-0,0,1):1;
+      o.push(`<g opacity="${f1(clamp(op)*100)/100}">${ln(xx,yy,xx+24,yy,reached?AC:GRAY,reached?5:3.5)}${tx(lab,xx+34,yy+10,{size:30,fill:reached?INK:GRAY})}</g>`);
+    }
+    // ligne cible pointillée à 1 L pendant le versement
+    const tgt=prog(T,ST[0]+.6,ST[0]+.9)*(1-prog(T,ST[0]+2.9,ST[0]+3.2));
+    if(tgt>0){const a=J(-180,L1),b=J(180,L1);o.push(`<path d="M${f1(a[0])},${f1(a[1])}L${f1(b[0])},${f1(b[1])}" stroke="${INK}" stroke-width="3" stroke-dasharray="12 10" opacity="${f1(tgt*.45*100)/100}"/>`);}
+  }
+
+  /* ============ ACCESSOIRES ============ */
+  // vapeur
+  const steamAmt=prog(T,ST[0]+1.6,ST[0]+2.4)*(1-prog(T,14.2,15.2));
+  if(steamAmt>0&&showJar){for(let k=0;k<3;k++){const ph=(T*.55+k/3)%1;const bx=JX-70+k*70;const y0=596-ph*190;const pts=[];for(let i=0;i<7;i++){pts.push([bx+14*Math.sin(i*1.1+T*2+k*2),y0-i*16]);}o.push(`<path d="${smooth(pts,false)}" stroke="#AAA4B3" stroke-width="6" fill="none" stroke-linecap="round" opacity="${f1(steamAmt*Math.sin(Math.PI*ph)*.75*100)/100}"/>`);}}
+  // bouilloire
+  if(kS.vis)o.push(kettle(kS.x,kS.y,kS.a,kS.sx,kS.sy));
+  // râpe + savon
+  {const g=graterState(T);if(g.vis){const sP=-105+62*g.rub;o.push(grater(g.x,g.y,g.a,sP,1-.32*soapP,true));}}
+  // cuillère à soupe + gant
+  if(ts.vis)o.push(tableSpoon(ts.x,ts.y,ts.a,pile));
+  // compte-gouttes
+  if(dS.vis)o.push(dropper(dS.x,dS.y,dS.a,dS.sx,dS.sy));
+  // traits de vibration du mixeur
+  if(bl.vis&&bl.vib){for(const s of[-1,1]){for(let k=0;k<3;k++){const yy=bl.y-470+k*40;const xx=bl.x+s*(70+6*Math.sin(T*50+k));o.push(ln(xx,yy,xx+s*26,yy-8,INK,4,.8));}}}
+
+  /* ---- étiquette finale + éclats + bulles ---- */
+  if(T>FIN){
+    const w=T-26.75;
+    if(w>0){
+      const s=1+.6*(1-spring(w,2.4,7.5));const c=J(0,300);
+      o.push(`<g transform="${tf(c[0],c[1],-4+3*ring(w,2,5),s)}" opacity="${f1(clamp(w/.08)*100)/100}">`+
+        P(rrPts(-130,-78,260,156,14),{fill:'#FFF8E7',key:121,sw:4.5})+
+        P(rrPts(-116,-64,232,128,10),{stroke:AC,sw:3,key:122,step:30})+
+        bigTx('LESSIVE',0,8,fit('LESSIVE',58,210),{anchor:'middle'})+
+        tx('maison',0,48,{size:36,fill:INK,anchor:'middle'})+
+        `<path d="M78,-50 Q96,-66 106,-46 Q90,-38 78,-50Z" fill="${AC}" stroke="${INK}" stroke-width="2.6"/>`+`</g>`);
+    }
+    const sp=spring(T-27.0,2.2,6);
+    if(T>27.0){const cx=JX,cy=J(0,260)[1];const ang=[200,222,244,296,318,340,180,0];
+      ang.forEach((a,i)=>{const r=a*Math.PI/180;const L=(30+6*Math.sin(T*5+i))*sp;const r0=230+(i%2)*14;const x1=cx+Math.cos(r)*r0,y1=cy+Math.sin(r)*r0*1.15;o.push(ln(x1,y1,x1+Math.cos(r)*L,y1+Math.sin(r)*L*1.15,i%2?YEL:AC,6));});}
+    for(let k=0;k<6;k++){const t0=27.1+k*.38;const bt=T-t0;if(bt<0||bt>2.4)continue;const r=rng(40+k);const bx=JX+(r()-.5)*240+14*Math.sin(bt*3+k);const by=600-bt*150;const rr=(12+r()*14)*(bt>2.2?1+3*(bt-2.2):1);const op=bt>2.2?1-(bt-2.2)/.2:clamp(bt/.15);o.push(`<g opacity="${f1(op*100)/100}"><circle cx="${f1(bx)}" cy="${f1(by)}" r="${f1(rr)}" fill="#fff" fill-opacity=".35" stroke="${INK}" stroke-width="2.6"/><path d="M${f1(bx-rr*.5)},${f1(by-rr*.2)} A${f1(rr*.6)},${f1(rr*.6)} 0 0 1 ${f1(bx-rr*.1)},${f1(by-rr*.55)}" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g>`);}
+  }
+
+  /* ---- nuit ---- */
+  const night=prog(T,RS+.05,RS+.45)*(1-prog(T,RS+1.75,RS+2.1));
+  if(night>0){
+    o.push(`<rect y="-100" width="1080" height="2100" fill="#25305C" opacity="${f1(night*.24*100)/100}"/>`);
+    const mr=spring(T-(RS+.1),1.6,6);const mx=790,my=lerp(600,470,mr);
+    defs.push(`<mask id="mm"><rect width="1080" height="1920" fill="#fff"/><circle cx="${mx+26}" cy="${f1(my-16)}" r="52" fill="#000"/></mask><clipPath id="mc"><circle cx="${mx}" cy="${f1(my)}" r="54"/></clipPath>`);
+    o.push(`<g opacity="${f1(night*100)/100}"><circle cx="${mx}" cy="${f1(my)}" r="54" fill="#F7E7A6" stroke="${INK}" stroke-width="4.5" mask="url(#mm)"/><circle cx="${mx+26}" cy="${f1(my-16)}" r="52" fill="none" stroke="${INK}" stroke-width="4.5" clip-path="url(#mc)"/></g>`);
+    [[140,470,16],[230,560,11],[690,430,13],[860,620,10],[120,690,12],[700,560,8]].forEach(([x,y,s],i)=>{const tw=.75+.25*Math.sin(T*7+i*2);o.push(sparkle4(x,y,s*tw*spring(T-RS-.2-i*.06,2,6),'#F7E7A6',night));});
+    for(let k=0;k<3;k++){const zt=T-RS-.3-k*.42;if(zt<0)continue;const ph=(zt%1.3)/1.3;o.push(tx('z',JX+40+k*26+16*Math.sin(ph*6),590-ph*170,{size:40+k*12,fill:INK,op:night*Math.sin(Math.PI*ph)}));}
+  }
+
+  const scene=o.splice(0);
+  o.push(`<g transform="translate(0,28)">${scene.join('')}`);
+  /* ============ INTERFACE ============ */
+  /* ---- titre ---- */
+  const ttl=[];
+  {
+    const S0=108;const str=R.title;const W=mw(str,S0);
+    const mv=eio(prog(T,2.35,2.95));
+    const cx=490,cy=lerp(880,302,mv),sc=lerp(1.05,.88,mv);
+    let g='';let acc=0;
+    for(let i=0;i<str.length;i++){const ch=str[i];const cw=mw(ch,S0);const x=-W/2+mw(str.slice(0,i),S0);
+      if(ch!==' '){const w=T-(.15+i*.055);if(w>0){const s=spring(w,2.4,7);const r=10*ring(w,2.2,6)*(i%2?1:-1);
+        g+=`<g transform="translate(${f1(x+cw/2)},${f1(-60*(1-clamp(w/.25)))}) rotate(${f1(r)}) scale(${f1(s*100)/100}) translate(${f1(-cw/2)},0)">${bigTx(ch,0,0,S0)}</g>`;}}}
+    ttl.push(`<g transform="translate(${cx},${f1(cy)}) scale(${f1(sc*1000)/1000})">${g}</g>`);
+    const iOp=prog(T,1.15,1.45)*(1-prog(T,2.2,2.45));
+    if(iOp>0)ttl.push(tx(R.intro,490,960,{size:44,fill:TXT,anchor:'middle',op:iOp}));
+    const sOp=prog(T,2.75,3.1);
+    if(sOp>0)ttl.push(tx(R.sub,490,lerp(372,360,eo(sOp)),{size:36,fill:TXT,anchor:'middle',op:sOp}));
+  }
+
+  /* ---- carte ---- */
+  {
+    const cIn=spring(T-2.95,1.9,7);
+    if(T>2.95){
+      let si=0;for(let i=0;i<6;i++)if(T>=ST[i])si=i;
+      const isEnd=T>=FIN;
+      const t0=isEnd?FIN:ST[si];const w=T-t0;
+      const bs=1+.035*ring(w,3,8);
+      const X=90,Y=1105,Wc=800,Hc=320;
+      let g='';
+      g+=P(rrPts(X+11,Y+11,Wc,Hc,22),{fill:ACS,stroke:'none',key:131});
+      g+=P(rrPts(X,Y,Wc,Hc,22),{fill:CARD,key:132,sw:4.5});
+      const cy=14*(1-eo(clamp(w/.28)));const cop=clamp(w/.15);
+      let c='';
+      const qs=.55+.45*spring(w-.04,2.6,7);
+      if(!isEnd){
+        const s=R.steps[si];
+        c+=tx(`ÉTAPE ${si+1} SUR 6`,130,1160,{size:32,fill:AC,ls:1.5});
+        const qS=fit(s.qty,104,700);
+        c+=`<g transform="translate(130,1264) scale(${f1(qs*100)/100}) translate(-130,-1264)">${bigTx(s.qty,130,1264,qS)}</g>`;
+        c+=tx(s.name,130,1322,{size:fit(s.name,50,720),font:'disp',fill:INK});
+        c+=tx(s.detail,130,1364,{size:34,fill:TXT});
+        if(s.glove)c+=gloveIcon(130+mw(s.detail,34,'hand')+34,1352,.62);
+        // barre de progression
+        let p=0,val='';
+        if(si===0){p=pourP;val=`${dec(pourP)} / 1 L`;}
+        if(si===1){p=soapP;val=`${Math.round(soapP*R.soapG)} / ${R.soapG} g`;}
+        if(si===2){p=dissolve;val=`${Math.round(p*100)} % fondu`;}
+        if(si===3){p=cryLanded/CRY.length;val=`${dec(p)} / 1`;}
+        if(si===4){p=prog(T,RS+.3,RS+3.6);val=p<.5?'zzz…':p<1?'on mixe…':'lisse !';}
+        if(si===5){p=dropsLanded/R.drops;val=`${dropsLanded} / ${R.drops}`;}
+        c+=P(rrPts(130,1386,480,20,10),{fill:'#fff',key:133,sw:3,step:30});
+        if(p>.01)c+=`<rect x="133" y="1389" width="${f1(474*p)}" height="14" rx="7" fill="${AC}"/>`;
+        c+=tx(val,630,1403,{size:30,fill:INK});
+      }else{
+        c+=tx(R.end.kicker,130,1160,{size:32,fill:AC,ls:1.5});
+        c+=`<g transform="translate(130,1268) scale(${f1(qs*100)/100}) translate(-130,-1268)">${bigTx(R.end.big,130,1268,fit(R.end.big,104,700))}</g>`;
+        c+=tx(R.end.line,130,1330,{size:fit(R.end.line,48,720),font:'disp',fill:INK});
+        c+=tx(R.end.detail,130,1378,{size:34,fill:TXT});
+      }
+      g+=`<g transform="translate(0,${f1(cy)})" opacity="${f1(cop*100)/100}">${c}</g>`;
+      const cyIn=(1-cIn)*140;
+      o.push(`<g transform="translate(0,${f1(cyIn)}) translate(490,1265) scale(${f1(bs*1000)/1000}) translate(-490,-1265)" opacity="${f1(clamp((T-2.95)/.15)*100)/100}">${g}</g>`);
+    }
+  }
+
+  /* ---- frise des étapes ---- */
+  {
+    const Y=1490;const xs=[0,1,2,3,4,5].map(i=>130+i*144);
+    let g='';
+    for(let i=0;i<5;i++){
+      const a=xs[i]+30,b=xs[i+1]-30;const pin=spring(T-2.85-i*.06,2,7);if(pin<=0)continue;
+      g+=ln(a,Y,b,Y,'#DAD6DC',4,clamp(pin));
+      const fp=eio(prog(T,DONE[i],DONE[i]+.35));if(fp>0)g+=ln(a,Y,lerp(a,b,fp),Y,AC,5);
+    }
+    for(let i=0;i<6;i++){
+      const pin=spring(T-2.85-i*.06,2.2,7);if(pin<=0)continue;
+      const done=T>=DONE[i],active=!done&&T>=ST[i];
+      const dw=T-DONE[i];
+      let s=pin*(active?1+.06*Math.sin(T*6):1)*(done?1+.25*ring(dw,2.5,6):1);
+      let c=`<g transform="translate(${xs[i]},${Y}) scale(${f1(s*1000)/1000})">`;
+      if(done){c+=P(ellPts(0,0,27,27,16),{fill:AC,key:140+i,sw:4,step:0});const k=clamp(dw/.2);c+=`<path d="M-11,1 L-3,9 L12,-9" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40" stroke-dashoffset="${f1(40*(1-k))}"/>`;}
+      else{c+=P(ellPts(0,0,27,27,16),{fill:PAPER,stroke:active?INK:'#C9C5CC',sw:active?4.5:3.5,key:140+i,step:0});c+=tx(String(i+1),0,10,{size:30,fill:active?INK:'#A7A3AB',anchor:'middle'});}
+      c+='</g>';
+      g+=c;
+      g+=tx(R.steps[i].label,xs[i],Y+62,{size:27,fill:done?INK:active?AC:'#A7A3AB',anchor:'middle',op:clamp(pin)});
+    }
+    o.push(g);
+  }
+  o.push('</g>',...ttl);
+
+  document.getElementById('scene').innerHTML=`<defs>${defs.join('')}</defs>`+o.join('');
+}
+
+
+/* ===================== ACCROCHE (0 → HOOK) ===================== */
+const RED='#E8686E', RED_D='#8E3B44', STAMP='#E0525B';
+const COINS=Array.from({length:12},(_,k)=>({t0:.22+k*.1,side:k%2?1:-1,y0:840+((k*37)%80),sp:3+((k*29)%5)}));
+function jug(x,y,sx,sy,a=0){
+  const BL='#5BA7E0',BD='#3E86C2';
+  let g=`<g transform="${tf(x,y,a,sx,sy)}">`;
+  g+=P(rrPts(14,-476,128,126,44),{fill:BL,key:201})+P(ellPts(78,-418,30,21,16),{fill:PAPER,key:202,step:0,sw:4});
+  g+=P(rrPts(-150,-372,300,372,50),{fill:BL,key:203});
+  g+=P(rrPts(-110,-394,70,30,8),{fill:BD,key:204,step:20});
+  g+=P(rrPts(-120,-446,90,58,12),{fill:'#F28C38',key:205,step:20});
+  for(let i=0;i<4;i++)g+=ln(-104+i*20,-436,-104+i*20,-398,'#C96A22',3);
+  g+=P(rrPts(-116,-296,232,206,20),{fill:'#FFFFFF',key:206});
+  g+=tx('LESSIVE',0,-212,{size:54,font:'disp',fill:BD,anchor:'middle'});
+  g+=tx('ultra · 3 L',0,-168,{size:32,fill:TXT,anchor:'middle'});
+  g+=`<circle cx="-70" cy="-128" r="12" fill="none" stroke="${BL}" stroke-width="3"/><circle cx="-44" cy="-118" r="7" fill="none" stroke="${BL}" stroke-width="3"/><circle cx="64" cy="-124" r="10" fill="none" stroke="${BL}" stroke-width="3"/>`;
+  g+=`<path d="M-128,-330 L-128,-60" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".5"/>`;
+  return g+'</g>';
+}
+function coin(x,y,ph,s=1){
+  const c=Math.cos(ph),rx=Math.max(3,26*Math.abs(c));
+  return `<g transform="${tf(x,y,0,s)}"><ellipse rx="${f1(rx+3)}" ry="27" fill="#D9A23A" stroke="${INK}" stroke-width="3.5"/><ellipse rx="${f1(rx)}" ry="24" fill="#F5C64F"/>`+
+    (Math.abs(c)>.45?`<text y="10" font-family="${FAM.disp}" font-size="30" fill="#B07D1E" text-anchor="middle" transform="scale(${f1(Math.abs(c)*100)/100},1)">€</text>`:'')+`</g>`;
+}
+function renderHook(t){
+  BOIL=Math.floor(t*10);
+  const H=R.hook,o=[];
+  const out=eio(prog(t,HOOK-.4,HOOK));
+  const shake=12*ring(t-2.0,6,9);
+  const JXh=490,JYh=1190;
+  let q=0;for(const c of COINS)q+=.035*ring(t-(c.t0+.5),3,8);
+  q+=.06*ring(t-2.0,3,6);
+  const jIn=spring(t-.05,1.8,6.5);
+  const jy=JYh+700*(1-jIn);
+  // pièces (derrière le texte)
+  for(const c of COINS){const p=(t-c.t0)/.5;if(p<0||p>=1)continue;
+    const xs=c.side<0?-60:1140,ys=c.y0,xe=JXh-75,ye=JYh-455*.95;
+    const x=lerp(xs,xe,p),y=lerp(ys,ye,p)-180*4*p*(1-p);
+    o.push(coin(x,y,t*c.sp*3,.95));}
+  o.push(jug(JXh,jy,.95*(1+q),.95*(1-q)));
+  // étiquette prix qui se balance
+  {const hx=JXh+.95*120,hy=jy-.95*440;const a=18*Math.sin(t*5)+30*ring(t-.4,1.5,3);
+   o.push(`<g transform="${tf(hx,hy,a)}">${ln(0,0,0,70,INK,3)}<g transform="translate(0,70) rotate(-8)">${P(rrPts(-46,0,92,58,10),{fill:'#FFF6E2',key:211,step:16,sw:3.5})}${tx('€€€',0,40,{size:34,font:'disp',fill:RED,anchor:'middle'})}</g></g>`);}
+  // textes
+  const kIn=eo(prog(t,0,.25));
+  o.push(tx(H.kicker,490,360-20*(1-kIn),{size:50,fill:TXT,anchor:'middle',op:kIn}));
+  const v=Math.round(H.amount*eo(prog(t,.3,1.6)));
+  const nIn=prog(t,.12,.3);
+  const ns=(1+.18*ring(t-1.6,2.5,6))*(.6+.4*spring(t-.12,2.4,7));
+  const num=`${v} ${H.unit}`;const nS=fit(`${H.amount} ${H.unit}`,236,760);
+  o.push(`<g transform="translate(490,600) scale(${f1(ns*1000)/1000}) translate(-490,-600)" opacity="${f1(nIn*100)/100}">${bigTx(num,490,600,nS,{fill:RED,shadow:RED_D,anchor:'middle'})}</g>`);
+  const lIn=spring(t-.45,2.4,7);
+  if(t>.45)o.push(`<g transform="translate(490,680) scale(${f1(lIn*100)/100}) translate(-490,-680)">${tx(H.line,490,680,{size:fit(H.line,62,800),font:'disp',fill:INK,anchor:'middle'})}</g>`);
+  // tampon
+  if(t>1.92){const w=t-1.92;const s=1+1.3*(1-spring(w,2.6,9));const op=clamp(w/.06);
+    let g=`<g transform="${tf(490,1000,-10,s)}" opacity="${f1(op*100)/100}">`;
+    g+=P(rrPts(-250,-78,500,140,16),{fill:'#FFF',stroke:STAMP,sw:9,key:221,op:.92});
+    g+=P(rrPts(-232,-62,464,108,10),{stroke:STAMP,sw:3.5,key:222});
+    g+=tx(H.stamp,0,26,{size:fit(H.stamp,88,430),font:'disp',fill:STAMP,anchor:'middle'});
+    o.push(g+'</g>');
+    if(w<.5){for(let i=0;i<8;i++){const a=i/8*Math.PI*2;const r0=290+120*eo(w/.5),r1=r0+40*(1-w/.5);o.push(ln(490+Math.cos(a)*r0,1000+Math.sin(a)*r0*.5,490+Math.cos(a)*r1,1000+Math.sin(a)*r1*.5,STAMP,6,1-w/.5));}}}
+  // réponse maison
+  const qIn=eo(prog(t,2.4,2.6));
+  if(qIn>0)o.push(tx(H.q,490,1300-12*(1-qIn),{size:46,fill:TXT,anchor:'middle',op:qIn}));
+  if(t>2.62){const ps=spring(t-2.62,2.4,7);o.push(`<g transform="translate(490,1408) scale(${f1(ps*1000)/1000}) translate(-490,-1408)">${bigTx(H.punch,490,1408,fit(H.punch,112,760),{anchor:'middle'})}</g>`);}
+  const sIn=eo(prog(t,2.8,3.0));
+  if(sIn>0)o.push(tx(H.punchSub,490,1460,{size:42,fill:INK,anchor:'middle',op:sIn}));
+  const srcIn=prog(t,2.9,3.2);
+  if(srcIn>0)o.push(tx(H.source,490,1540,{size:24,fill:'#9B97A0',anchor:'middle',op:srcIn}));
+  document.getElementById('scene').innerHTML=`<g transform="translate(${f1(shake)},0) translate(490,960) scale(${f1((1-.06*out)*1000)/1000}) translate(-490,-960)" opacity="${f1((1-out)*100)/100}">${o.join('')}</g>`;
+}
+const frame=t=>t<HOOK?renderHook(t):render(t-HOOK);
+
+/* ===================== lecture / export ===================== */
+const params=new URLSearchParams(location.search);
+const EXPORT=params.has('export');
+if(EXPORT)document.body.classList.add('export');
+function layout(){if(EXPORT)return;const st=document.getElementById('stage');const s=Math.min(innerWidth/1080,(innerHeight-40)/1920);st.style.transform=`scale(${s})`;}
+addEventListener('resize',layout);layout();
+window.DURATION=DUR;
+window.renderAt=t=>frame(t);
+Promise.all([document.fonts.load("108px 'Luckiest Guy'"),document.fonts.load("40px 'Patrick Hand'")]).then(()=>document.fonts.ready).then(()=>{
+  window.READY=true;
+  if(EXPORT||params.has('t')){frame(parseFloat(params.get('t')||'0'));return;}
+  let t0=performance.now(),paused=false,pt=0;
+  const fill=document.getElementById('fill'),pp=document.getElementById('pp');
+  const cur=()=>paused?pt:((performance.now()-t0)/1000)%(DUR+1.2);
+  const snd=document.getElementById('snd'),sb=document.getElementById('snd-b');let soundOn=false;
+  function syncSnd(t){if(!soundOn)return;if(paused||t>=DUR){if(!snd.paused)snd.pause();return;}if(snd.paused){snd.currentTime=t;snd.play().catch(()=>{});}else if(Math.abs(snd.currentTime-t)>.12)snd.currentTime=t;}
+  sb.addEventListener('click',e=>{e.stopPropagation();soundOn=!soundOn;sb.textContent=soundOn?'🔊 son':'🔇 son';if(soundOn){snd.currentTime=Math.min(cur(),DUR);snd.play().catch(()=>{});}else snd.pause();});
+  function loop(){const t=cur();frame(Math.min(t,DUR));syncSnd(t);fill.style.width=(Math.min(t,DUR)/DUR*100)+'%';requestAnimationFrame(loop);}
+  function toggle(){if(paused){t0=performance.now()-pt*1000;paused=false;pp.textContent='❚❚';}else{pt=cur();paused=true;pp.textContent='▶';}}
+  document.getElementById('stage').addEventListener('click',toggle);pp.addEventListener('click',toggle);
+  document.getElementById('rs').addEventListener('click',()=>{t0=performance.now();if(paused){pt=0;}});
+  document.getElementById('bar').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();const t=clamp((e.clientX-r.left)/r.width)*DUR;t0=performance.now()-t*1000;if(paused)pt=t;});
+  requestAnimationFrame(loop);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1343 @@
+{
+ "signature": {
+  "fichier": "blocs/marque/son/signature.wav",
+  "duree_s": 0.9,
+  "description": "Signature de la chaîne : trois notes de marimba chaud, si4 – mi5 – sol#5 (mi majeur), une toutes les 6 images (0 / 0,2 / 0,4 s), la dernière tenue ; petite pièce. 1re note à 0,0 s : la caler sur l'impact du bouton.",
+  "lufs_m_max": -8.2,
+  "crete_vraie_dbfs": -1.0,
+  "mono": {
+   "correlation_gd": 0.86,
+   "perte_en_mono_db": -0.3
+  },
+  "tonalite": "mi majeur",
+  "notes": [
+   {
+    "nom": "si4",
+    "midi": 71,
+    "hz": 493.88,
+    "debut_s": 0.0,
+    "debut_image": 0,
+    "velocite": 0.74,
+    "extinction_s": 0.24
+   },
+   {
+    "nom": "mi5",
+    "midi": 76,
+    "hz": 659.26,
+    "debut_s": 0.2,
+    "debut_image": 6,
+    "velocite": 0.84,
+    "extinction_s": 0.27
+   },
+   {
+    "nom": "sol#5",
+    "midi": 80,
+    "hz": 830.61,
+    "debut_s": 0.4,
+    "debut_image": 12,
+    "velocite": 1.0,
+    "extinction_s": 0.33
+   }
+  ],
+  "appui": {
+   "nom": "mi4",
+   "hz": 329.63,
+   "debut_s": 0.4,
+   "note": "note d'appui très douce sous la dernière note (fondamentale de l'accord)"
+  },
+  "repere_s": {
+   "notes": [
+    0.0,
+    0.2,
+    0.4
+   ]
+  },
+  "niveau_vs_voix_lu": -5.0,
+  "gain_db_conseille": -13.9,
+  "gain_db_conseille_note": "gain du fichier quand la voix a_demain.mp3 (= prise 2) est jouée à 0 dB ; si la voix est jouée à G dB, ajouter G",
+  "gain_db_par_prise": {
+   "a_demain_1": -14.9,
+   "a_demain_2": -15.9,
+   "a_demain_3": -15.9
+  }
+ },
+ "bouton_clac": {
+  "fichier": "blocs/marque/son/bouton_clac.wav",
+  "duree_s": 0.6,
+  "description": "Le gros bouton en blocs qu'on enfonce : clic net + « thunk » grave (impact à 0,0 s), petit ressort à 0,067 s (la touche repart), « toc » de retour en butée à 0,133 s.",
+  "lufs_m_max": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "mono": {
+   "correlation_gd": 0.95,
+   "perte_en_mono_db": -0.1
+  },
+  "repere_s": {
+   "impact": 0.0,
+   "fond_de_course": 0.009,
+   "ressort": 0.0667,
+   "retour": 0.1333
+  },
+  "niveau_vs_voix_lu": -4.0,
+  "gain_db_conseille": -8.9,
+  "gain_db_conseille_note": "gain du fichier quand la voix a_demain.mp3 (= prise 2) est jouée à 0 dB ; si la voix est jouée à G dB, ajouter G",
+  "gain_db_par_prise": {
+   "a_demain_1": -9.9,
+   "a_demain_2": -11.9,
+   "a_demain_3": -10.9
+  }
+ },
+ "etincelle_marque": {
+  "fichier": "blocs/marque/son/etincelle_marque.wav",
+  "duree_s": 0.7,
+  "description": "Petit scintillement du clin d'œil : trois tings de cristal (sol#6, si6, mi7) puis une poussière de grains aigus en stéréo. Début à 0,0 s.",
+  "lufs_m_max": -6.5,
+  "crete_vraie_dbfs": -1.0,
+  "mono": {
+   "correlation_gd": 0.77,
+   "perte_en_mono_db": -0.6
+  },
+  "repere_s": {
+   "tings": [
+    0.0,
+    0.045,
+    0.09
+   ]
+  },
+  "niveau_vs_voix_lu": -13.0,
+  "gain_db_conseille": -23.6,
+  "gain_db_conseille_note": "gain du fichier quand la voix a_demain.mp3 (= prise 2) est jouée à 0 dB ; si la voix est jouée à G dB, ajouter G",
+  "gain_db_par_prise": {
+   "a_demain_1": -24.6,
+   "a_demain_2": -23.6,
+   "a_demain_3": -25.6
+  }
+ },
+ "_voix": {
+  "prises": {
+   "a_demain_1": {
+    "duree_fichier_s": 1.2,
+    "debut_mot_s": 0.37,
+    "accent_s": 0.51,
+    "fin_voix_s": 0.89,
+    "couper_apres_s": 1.04,
+    "clic_en_fin_de_fichier": true,
+    "crete_dbfs": -7.9,
+    "lufs_m_max": -18.1,
+    "spectre_par_octave_db": {
+     "125-250": -8.4,
+     "250-500": -4.1,
+     "500-1000": -7.0,
+     "1000-2000": -7.1,
+     "2000-4000": -13.9,
+     "4000-8000": -28.1
+    },
+    "melodie": {
+     "depart": "105 Hz (sol#2 +28 c)",
+     "sommet": "236 Hz (la#3 +18 c)",
+     "tenue_finale": "208 Hz (sol#3 +3 c)",
+     "tenue_finale_hz": 208.0
+    },
+    "fichier": "blocs/marque/voix/a_demain_1.mp3"
+   },
+   "a_demain_2": {
+    "duree_fichier_s": 1.2,
+    "debut_mot_s": 0.22,
+    "accent_s": 0.4,
+    "fin_voix_s": 0.85,
+    "couper_apres_s": 1.0,
+    "clic_en_fin_de_fichier": false,
+    "crete_dbfs": -5.7,
+    "lufs_m_max": -17.1,
+    "spectre_par_octave_db": {
+     "125-250": -10.0,
+     "250-500": -4.2,
+     "500-1000": -6.5,
+     "1000-2000": -5.9,
+     "2000-4000": -15.8,
+     "4000-8000": -30.8
+    },
+    "melodie": {
+     "depart": "128 Hz (do3 -37 c)",
+     "sommet": "253 Hz (si3 +42 c)",
+     "tenue_finale": "208 Hz (sol#3 +1 c)",
+     "tenue_finale_hz": 207.8
+    },
+    "fichier": "blocs/marque/voix/a_demain_2.mp3"
+   },
+   "a_demain_3": {
+    "duree_fichier_s": 1.12,
+    "debut_mot_s": 0.2,
+    "accent_s": 0.39,
+    "fin_voix_s": 0.82,
+    "couper_apres_s": 0.97,
+    "clic_en_fin_de_fichier": false,
+    "crete_dbfs": -7.3,
+    "lufs_m_max": -19.1,
+    "spectre_par_octave_db": {
+     "125-250": -8.1,
+     "250-500": -4.2,
+     "500-1000": -7.1,
+     "1000-2000": -6.6,
+     "2000-4000": -14.7,
+     "4000-8000": -27.6
+    },
+    "melodie": {
+     "depart": "146 Hz (ré3 -5 c)",
+     "sommet": "237 Hz (la#3 +26 c)",
+     "tenue_finale": "214 Hz (la3 -48 c)",
+     "tenue_finale_hz": 214.0
+    },
+    "fichier": "blocs/marque/voix/a_demain_3.mp3"
+   }
+  },
+  "a_demain_mp3": {
+   "fichier": "blocs/marque/voix/a_demain.mp3",
+   "identique_a_la_prise": 2
+  },
+  "note": "debut_mot_s = début réel du mot « À » dans le fichier (avant : silence et souffle) ; accent_s = début de la syllabe « -main » ; fin_voix_s = fin utile ; couper_apres_s = où couper le fichier (fondu de 60 ms) pour enlever sa queue, indispensable si clic_en_fin_de_fichier. Ce sont ces repères, pas le début du fichier, qu'on cale par rapport à l'impact."
+ },
+ "fin_demo": {
+  "fichier": "blocs/marque/son/fin_demo.wav",
+  "duree_s": 1.4,
+  "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 1), « -main » sur l'impact, 1.4 s, -14 LUFS.",
+  "mise_en_place": "sur_le_mot",
+  "prise": 1,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.3,
+  "lufs_m_max": -11.0,
+  "limiteur_reduction_max_db": 3.7,
+  "voix_degagee_pct": 83.1,
+  "signature_degagee_par_note_pct": [
+   56,
+   83,
+   100
+  ],
+  "elements": {
+   "bouton_clac": {
+    "debut_s": 0.2667,
+    "debut_image": 8.0,
+    "gain_db_voix_a_0": -9.9,
+    "gain_db_dans_la_demo": -3.5,
+    "crete_dans_la_demo_dbfs": -4.5
+   },
+   "signature": {
+    "debut_s": 0.2667,
+    "debut_image": 8.0,
+    "notes_s": [
+     0.2667,
+     0.4667,
+     0.6667
+    ],
+    "gain_db_voix_a_0": -14.9,
+    "gain_db_dans_la_demo": -8.5,
+    "crete_dans_la_demo_dbfs": -9.5
+   },
+   "voix": {
+    "fichier": "blocs/marque/voix/a_demain_1.mp3",
+    "debut_fichier_s": -0.2767,
+    "debut_fichier_image": -8.3,
+    "rogner_debut_s": 0.2767,
+    "rogner_debut_images": 8.3,
+    "mot_s": 0.0933,
+    "accent_s": 0.2333,
+    "fin_s": 0.6133,
+    "gain_db_voix_a_0": 0.0,
+    "gain_db_dans_la_demo": 6.4,
+    "crete_dans_la_demo_dbfs": -1.4
+   }
+  },
+  "silence_final_s": 0.233
+ },
+ "_fin": {
+  "duree_images": 42,
+  "duree_s": 1.4,
+  "impact_image": 8,
+  "impact_s": 0.2667,
+  "regle": "Tout se cale sur l'IMPACT du bouton (image I). bouton_clac et signature commencent à I ; les notes de la signature tombent à I, I+6 et I+12 images. La voix : la syllabe « -main » commence à I−1 image (le « m » juste avant le clac, la voyelle s'ouvre sur l'impact) ; la voix se tait vers I+11 à I+14 et la 3e note (sol#5, à I+12) prend le relais du sol#3 final de la voix. Le fichier voix commence donc à I − 1 − accent_s × 30 images : si c'est avant le début de la fin de marque, soit on rogne ce début (silence et souffle : rien d'utile avant debut_mot_s), soit on fait partir la voix dans les dernières images du plan précédent. L'étincelle (facultative) à I+12, avec la 3e note. La signature finit à I+27 images.",
+  "relatif_a_l_impact_images": {
+   "bouton_clac": 0,
+   "signature": 0,
+   "signature_notes": [
+    0,
+    6,
+    12
+   ],
+   "signature_fin": 27,
+   "voix_syllabe_main": -1.0,
+   "etincelle_marque": 12.0
+  },
+  "relatif_a_l_impact_s": {
+   "bouton_clac": 0.0,
+   "signature": 0.0,
+   "signature_notes": [
+    0.0,
+    0.2,
+    0.4
+   ],
+   "signature_fin": 0.9,
+   "voix_syllabe_main": -0.0333,
+   "etincelle_marque": 0.4
+  },
+  "voix_par_prise": {
+   "a_demain_1": {
+    "debut_fichier_vs_impact_s": -0.5433,
+    "debut_fichier_vs_impact_images": -16.3,
+    "mot_vs_impact_images": -5.2,
+    "fin_voix_vs_impact_images": 10.4,
+    "impact_image_mini_sans_rogner": 17,
+    "avec_impact_actuel": {
+     "debut_fichier_s": -0.2767,
+     "debut_fichier_image": -8.3,
+     "rogner_debut_s": 0.2767,
+     "rogner_debut_images": 8.3,
+     "fin_voix_s": 0.6133
+    }
+   },
+   "a_demain_2": {
+    "debut_fichier_vs_impact_s": -0.4333,
+    "debut_fichier_vs_impact_images": -13.0,
+    "mot_vs_impact_images": -6.4,
+    "fin_voix_vs_impact_images": 12.5,
+    "impact_image_mini_sans_rogner": 13,
+    "avec_impact_actuel": {
+     "debut_fichier_s": -0.1667,
+     "debut_fichier_image": -5.0,
+     "rogner_debut_s": 0.1667,
+     "rogner_debut_images": 5.0,
+     "fin_voix_s": 0.6833
+    }
+   },
+   "a_demain_3": {
+    "debut_fichier_vs_impact_s": -0.4233,
+    "debut_fichier_vs_impact_images": -12.7,
+    "mot_vs_impact_images": -6.7,
+    "fin_voix_vs_impact_images": 11.9,
+    "impact_image_mini_sans_rogner": 13,
+    "avec_impact_actuel": {
+     "debut_fichier_s": -0.1567,
+     "debut_fichier_image": -4.7,
+     "rogner_debut_s": 0.1567,
+     "rogner_debut_images": 4.7,
+     "fin_voix_s": 0.6633
+    }
+   },
+   "a_demain": {
+    "debut_fichier_vs_impact_s": -0.4333,
+    "debut_fichier_vs_impact_images": -13.0,
+    "mot_vs_impact_images": -6.4,
+    "fin_voix_vs_impact_images": 12.5,
+    "impact_image_mini_sans_rogner": 13,
+    "avec_impact_actuel": {
+     "debut_fichier_s": -0.1667,
+     "debut_fichier_image": -5.0,
+     "rogner_debut_s": 0.1667,
+     "rogner_debut_images": 5.0,
+     "fin_voix_s": 0.6833
+    }
+   }
+  },
+  "variante_voix_apres": {
+   "mot_vs_impact_images": 14,
+   "note": "le mot « À » commence 14 images après l'impact : on entend d'abord le clac et les trois notes, puis la voix sur la résonance. Plus lisible pour la signature, mais la voix arrive tard et finit au ras de la coupe."
+  },
+  "niveaux_vs_voix_lu": {
+   "bouton_clac": -4.0,
+   "signature": -5.0,
+   "etincelle_marque": -13.0,
+   "note": "écart de loudness momentanée maximale (fenêtre 400 ms) entre chaque élément et la voix : gain du son = gain de la voix dans la vidéo + gain_db_conseille"
+  },
+  "balayage_place_de_la_voix": {
+   "a_demain_1": [
+    {
+     "mot_vs_impact_images": -10,
+     "mot_vs_impact_s": -0.333,
+     "voix_degagee_pct": 89.7,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -9,
+     "mot_vs_impact_s": -0.3,
+     "voix_degagee_pct": 88.7,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -8,
+     "mot_vs_impact_s": -0.267,
+     "voix_degagee_pct": 88.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -7,
+     "mot_vs_impact_s": -0.233,
+     "voix_degagee_pct": 88.0,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -6,
+     "mot_vs_impact_s": -0.2,
+     "voix_degagee_pct": 86.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -5,
+     "mot_vs_impact_s": -0.167,
+     "voix_degagee_pct": 85.7,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -4,
+     "mot_vs_impact_s": -0.133,
+     "voix_degagee_pct": 84.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -3,
+     "mot_vs_impact_s": -0.1,
+     "voix_degagee_pct": 84.6,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -2,
+     "mot_vs_impact_s": -0.067,
+     "voix_degagee_pct": 81.0,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -1,
+     "mot_vs_impact_s": -0.033,
+     "voix_degagee_pct": 81.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 0,
+     "mot_vs_impact_s": 0.0,
+     "voix_degagee_pct": 79.0,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 1,
+     "mot_vs_impact_s": 0.033,
+     "voix_degagee_pct": 76.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 2,
+     "mot_vs_impact_s": 0.067,
+     "voix_degagee_pct": 77.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 3,
+     "mot_vs_impact_s": 0.1,
+     "voix_degagee_pct": 78.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 4,
+     "mot_vs_impact_s": 0.133,
+     "voix_degagee_pct": 78.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 5,
+     "mot_vs_impact_s": 0.167,
+     "voix_degagee_pct": 75.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 6,
+     "mot_vs_impact_s": 0.2,
+     "voix_degagee_pct": 77.6,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 7,
+     "mot_vs_impact_s": 0.233,
+     "voix_degagee_pct": 76.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 8,
+     "mot_vs_impact_s": 0.267,
+     "voix_degagee_pct": 75.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 9,
+     "mot_vs_impact_s": 0.3,
+     "voix_degagee_pct": 77.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 10,
+     "mot_vs_impact_s": 0.333,
+     "voix_degagee_pct": 79.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 11,
+     "mot_vs_impact_s": 0.367,
+     "voix_degagee_pct": 80.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 12,
+     "mot_vs_impact_s": 0.4,
+     "voix_degagee_pct": 83.6,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 13,
+     "mot_vs_impact_s": 0.433,
+     "voix_degagee_pct": 83.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 14,
+     "mot_vs_impact_s": 0.467,
+     "voix_degagee_pct": 84.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 15,
+     "mot_vs_impact_s": 0.5,
+     "voix_degagee_pct": 85.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 16,
+     "mot_vs_impact_s": 0.533,
+     "voix_degagee_pct": 85.5,
+     "voix_finie_avant_la_coupe": true
+    }
+   ],
+   "a_demain_2": [
+    {
+     "mot_vs_impact_images": -10,
+     "mot_vs_impact_s": -0.333,
+     "voix_degagee_pct": 87.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -9,
+     "mot_vs_impact_s": -0.3,
+     "voix_degagee_pct": 87.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -8,
+     "mot_vs_impact_s": -0.267,
+     "voix_degagee_pct": 85.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -7,
+     "mot_vs_impact_s": -0.233,
+     "voix_degagee_pct": 83.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -6,
+     "mot_vs_impact_s": -0.2,
+     "voix_degagee_pct": 82.2,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -5,
+     "mot_vs_impact_s": -0.167,
+     "voix_degagee_pct": 81.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -4,
+     "mot_vs_impact_s": -0.133,
+     "voix_degagee_pct": 81.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -3,
+     "mot_vs_impact_s": -0.1,
+     "voix_degagee_pct": 78.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -2,
+     "mot_vs_impact_s": -0.067,
+     "voix_degagee_pct": 77.2,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -1,
+     "mot_vs_impact_s": -0.033,
+     "voix_degagee_pct": 75.7,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 0,
+     "mot_vs_impact_s": 0.0,
+     "voix_degagee_pct": 73.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 1,
+     "mot_vs_impact_s": 0.033,
+     "voix_degagee_pct": 75.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 2,
+     "mot_vs_impact_s": 0.067,
+     "voix_degagee_pct": 76.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 3,
+     "mot_vs_impact_s": 0.1,
+     "voix_degagee_pct": 75.2,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 4,
+     "mot_vs_impact_s": 0.133,
+     "voix_degagee_pct": 74.7,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 5,
+     "mot_vs_impact_s": 0.167,
+     "voix_degagee_pct": 77.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 6,
+     "mot_vs_impact_s": 0.2,
+     "voix_degagee_pct": 78.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 7,
+     "mot_vs_impact_s": 0.233,
+     "voix_degagee_pct": 80.2,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 8,
+     "mot_vs_impact_s": 0.267,
+     "voix_degagee_pct": 82.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 9,
+     "mot_vs_impact_s": 0.3,
+     "voix_degagee_pct": 82.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 10,
+     "mot_vs_impact_s": 0.333,
+     "voix_degagee_pct": 84.6,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 11,
+     "mot_vs_impact_s": 0.367,
+     "voix_degagee_pct": 86.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 12,
+     "mot_vs_impact_s": 0.4,
+     "voix_degagee_pct": 86.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 13,
+     "mot_vs_impact_s": 0.433,
+     "voix_degagee_pct": 86.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 14,
+     "mot_vs_impact_s": 0.467,
+     "voix_degagee_pct": 87.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 15,
+     "mot_vs_impact_s": 0.5,
+     "voix_degagee_pct": 87.4,
+     "voix_finie_avant_la_coupe": false
+    },
+    {
+     "mot_vs_impact_images": 16,
+     "mot_vs_impact_s": 0.533,
+     "voix_degagee_pct": 87.6,
+     "voix_finie_avant_la_coupe": false
+    }
+   ],
+   "a_demain_3": [
+    {
+     "mot_vs_impact_images": -10,
+     "mot_vs_impact_s": -0.333,
+     "voix_degagee_pct": 87.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -9,
+     "mot_vs_impact_s": -0.3,
+     "voix_degagee_pct": 87.2,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -8,
+     "mot_vs_impact_s": -0.267,
+     "voix_degagee_pct": 84.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -7,
+     "mot_vs_impact_s": -0.233,
+     "voix_degagee_pct": 83.0,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -6,
+     "mot_vs_impact_s": -0.2,
+     "voix_degagee_pct": 81.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -5,
+     "mot_vs_impact_s": -0.167,
+     "voix_degagee_pct": 81.7,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -4,
+     "mot_vs_impact_s": -0.133,
+     "voix_degagee_pct": 80.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -3,
+     "mot_vs_impact_s": -0.1,
+     "voix_degagee_pct": 79.2,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -2,
+     "mot_vs_impact_s": -0.067,
+     "voix_degagee_pct": 79.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": -1,
+     "mot_vs_impact_s": -0.033,
+     "voix_degagee_pct": 78.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 0,
+     "mot_vs_impact_s": 0.0,
+     "voix_degagee_pct": 77.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 1,
+     "mot_vs_impact_s": 0.033,
+     "voix_degagee_pct": 77.8,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 2,
+     "mot_vs_impact_s": 0.067,
+     "voix_degagee_pct": 79.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 3,
+     "mot_vs_impact_s": 0.1,
+     "voix_degagee_pct": 79.6,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 4,
+     "mot_vs_impact_s": 0.133,
+     "voix_degagee_pct": 78.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 5,
+     "mot_vs_impact_s": 0.167,
+     "voix_degagee_pct": 79.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 6,
+     "mot_vs_impact_s": 0.2,
+     "voix_degagee_pct": 80.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 7,
+     "mot_vs_impact_s": 0.233,
+     "voix_degagee_pct": 81.9,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 8,
+     "mot_vs_impact_s": 0.267,
+     "voix_degagee_pct": 84.0,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 9,
+     "mot_vs_impact_s": 0.3,
+     "voix_degagee_pct": 85.4,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 10,
+     "mot_vs_impact_s": 0.333,
+     "voix_degagee_pct": 86.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 11,
+     "mot_vs_impact_s": 0.367,
+     "voix_degagee_pct": 88.6,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 12,
+     "mot_vs_impact_s": 0.4,
+     "voix_degagee_pct": 88.5,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 13,
+     "mot_vs_impact_s": 0.433,
+     "voix_degagee_pct": 88.3,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 14,
+     "mot_vs_impact_s": 0.467,
+     "voix_degagee_pct": 89.1,
+     "voix_finie_avant_la_coupe": true
+    },
+    {
+     "mot_vs_impact_images": 15,
+     "mot_vs_impact_s": 0.5,
+     "voix_degagee_pct": 90.7,
+     "voix_finie_avant_la_coupe": false
+    },
+    {
+     "mot_vs_impact_images": 16,
+     "mot_vs_impact_s": 0.533,
+     "voix_degagee_pct": 90.4,
+     "voix_finie_avant_la_coupe": false
+    }
+   ]
+  },
+  "variantes_a_ecouter": {
+   "fin_prise1": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise1.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 1), « -main » sur l'impact, 1.4 s, -14 LUFS.",
+    "mise_en_place": "sur_le_mot",
+    "prise": 1,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -11.0,
+    "limiteur_reduction_max_db": 3.7,
+    "voix_degagee_pct": 83.1,
+    "signature_degagee_par_note_pct": [
+     56,
+     83,
+     100
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -9.9,
+      "gain_db_dans_la_demo": -3.5,
+      "crete_dans_la_demo_dbfs": -4.5
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -14.9,
+      "gain_db_dans_la_demo": -8.5,
+      "crete_dans_la_demo_dbfs": -9.5
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_1.mp3",
+      "debut_fichier_s": -0.2767,
+      "debut_fichier_image": -8.3,
+      "rogner_debut_s": 0.2767,
+      "rogner_debut_images": 8.3,
+      "mot_s": 0.0933,
+      "accent_s": 0.2333,
+      "fin_s": 0.6133,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 6.4,
+      "crete_dans_la_demo_dbfs": -1.4
+     }
+    },
+    "silence_final_s": 0.233
+   },
+   "fin_prise1_etincelle": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise1_etincelle.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 1) + étincelle, « -main » sur l'impact, 1.4 s, -14 LUFS.",
+    "mise_en_place": "sur_le_mot",
+    "prise": 1,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -10.8,
+    "limiteur_reduction_max_db": 4.1,
+    "voix_degagee_pct": 83.1,
+    "signature_degagee_par_note_pct": [
+     56,
+     83,
+     100
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -9.9,
+      "gain_db_dans_la_demo": -3.1,
+      "crete_dans_la_demo_dbfs": -4.1
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -14.9,
+      "gain_db_dans_la_demo": -8.1,
+      "crete_dans_la_demo_dbfs": -9.1
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_1.mp3",
+      "debut_fichier_s": -0.2767,
+      "debut_fichier_image": -8.3,
+      "rogner_debut_s": 0.2767,
+      "rogner_debut_images": 8.3,
+      "mot_s": 0.0933,
+      "accent_s": 0.2333,
+      "fin_s": 0.6133,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 6.8,
+      "crete_dans_la_demo_dbfs": -1.0
+     },
+     "etincelle_marque": {
+      "debut_s": 0.6667,
+      "debut_image": 20.0,
+      "gain_db_voix_a_0": -24.6,
+      "gain_db_dans_la_demo": -17.8,
+      "crete_dans_la_demo_dbfs": -18.8
+     }
+    },
+    "silence_final_s": 0.233
+   },
+   "fin_prise1_voix_apres": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise1_voix_apres.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 1), voix après la signature, 1.4 s, -14 LUFS.",
+    "mise_en_place": "voix_apres",
+    "prise": 1,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -11.6,
+    "limiteur_reduction_max_db": 0.2,
+    "voix_degagee_pct": 84.1,
+    "signature_degagee_par_note_pct": [
+     96,
+     100,
+     84
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -9.9,
+      "gain_db_dans_la_demo": -3.9,
+      "crete_dans_la_demo_dbfs": -4.9
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -14.9,
+      "gain_db_dans_la_demo": -8.9,
+      "crete_dans_la_demo_dbfs": -9.9
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_1.mp3",
+      "debut_fichier_s": 0.3633,
+      "debut_fichier_image": 10.9,
+      "rogner_debut_s": 0.0,
+      "rogner_debut_images": 0.0,
+      "mot_s": 0.7333,
+      "accent_s": 0.8733,
+      "fin_s": 1.2533,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 6.0,
+      "crete_dans_la_demo_dbfs": -1.8
+     }
+    },
+    "silence_final_s": 0.147
+   },
+   "fin_prise2": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise2.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 2), « -main » sur l'impact, 1.4 s, -14 LUFS.",
+    "mise_en_place": "sur_le_mot",
+    "prise": 2,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -11.1,
+    "limiteur_reduction_max_db": 1.1,
+    "voix_degagee_pct": 82.3,
+    "signature_degagee_par_note_pct": [
+     51,
+     63,
+     100
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -8.9,
+      "gain_db_dans_la_demo": -4.1,
+      "crete_dans_la_demo_dbfs": -5.1
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -13.9,
+      "gain_db_dans_la_demo": -9.1,
+      "crete_dans_la_demo_dbfs": -10.1
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_2.mp3",
+      "debut_fichier_s": -0.1667,
+      "debut_fichier_image": -5.0,
+      "rogner_debut_s": 0.1667,
+      "rogner_debut_images": 5.0,
+      "mot_s": 0.0533,
+      "accent_s": 0.2333,
+      "fin_s": 0.6833,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 4.8,
+      "crete_dans_la_demo_dbfs": -1.3
+     }
+    },
+    "silence_final_s": 0.233
+   },
+   "fin_prise2_etincelle": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise2_etincelle.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 2) + étincelle, « -main » sur l'impact, 1.4 s, -14 LUFS.",
+    "mise_en_place": "sur_le_mot",
+    "prise": 2,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -10.9,
+    "limiteur_reduction_max_db": 1.6,
+    "voix_degagee_pct": 82.2,
+    "signature_degagee_par_note_pct": [
+     51,
+     63,
+     100
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -8.9,
+      "gain_db_dans_la_demo": -3.6,
+      "crete_dans_la_demo_dbfs": -4.6
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -13.9,
+      "gain_db_dans_la_demo": -8.6,
+      "crete_dans_la_demo_dbfs": -9.6
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_2.mp3",
+      "debut_fichier_s": -0.1667,
+      "debut_fichier_image": -5.0,
+      "rogner_debut_s": 0.1667,
+      "rogner_debut_images": 5.0,
+      "mot_s": 0.0533,
+      "accent_s": 0.2333,
+      "fin_s": 0.6833,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 5.3,
+      "crete_dans_la_demo_dbfs": -0.8
+     },
+     "etincelle_marque": {
+      "debut_s": 0.6667,
+      "debut_image": 20.0,
+      "gain_db_voix_a_0": -23.6,
+      "gain_db_dans_la_demo": -18.3,
+      "crete_dans_la_demo_dbfs": -19.3
+     }
+    },
+    "silence_final_s": 0.233
+   },
+   "fin_prise2_voix_apres": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise2_voix_apres.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 2), voix après la signature, 1.4 s, -14 LUFS.",
+    "mise_en_place": "voix_apres",
+    "prise": 2,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -11.7,
+    "limiteur_reduction_max_db": 0.5,
+    "voix_degagee_pct": 87.2,
+    "signature_degagee_par_note_pct": [
+     96,
+     100,
+     93
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -8.9,
+      "gain_db_dans_la_demo": -3.7,
+      "crete_dans_la_demo_dbfs": -4.7
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -13.9,
+      "gain_db_dans_la_demo": -8.7,
+      "crete_dans_la_demo_dbfs": -9.7
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_2.mp3",
+      "debut_fichier_s": 0.5133,
+      "debut_fichier_image": 15.4,
+      "rogner_debut_s": 0.0,
+      "rogner_debut_images": 0.0,
+      "mot_s": 0.7333,
+      "accent_s": 0.9133,
+      "fin_s": 1.3633,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 5.2,
+      "crete_dans_la_demo_dbfs": -0.9
+     }
+    },
+    "silence_final_s": 0.037
+   },
+   "fin_prise3": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise3.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 3), « -main » sur l'impact, 1.4 s, -14 LUFS.",
+    "mise_en_place": "sur_le_mot",
+    "prise": 3,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -11.2,
+    "limiteur_reduction_max_db": 2.6,
+    "voix_degagee_pct": 82.1,
+    "signature_degagee_par_note_pct": [
+     54,
+     73,
+     100
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -10.9,
+      "gain_db_dans_la_demo": -3.7,
+      "crete_dans_la_demo_dbfs": -4.7
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -15.9,
+      "gain_db_dans_la_demo": -8.7,
+      "crete_dans_la_demo_dbfs": -9.7
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_3.mp3",
+      "debut_fichier_s": -0.1567,
+      "debut_fichier_image": -4.7,
+      "rogner_debut_s": 0.1567,
+      "rogner_debut_images": 4.7,
+      "mot_s": 0.0433,
+      "accent_s": 0.2333,
+      "fin_s": 0.6633,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 7.2,
+      "crete_dans_la_demo_dbfs": -0.0
+     }
+    },
+    "silence_final_s": 0.233
+   },
+   "fin_prise3_etincelle": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise3_etincelle.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 3) + étincelle, « -main » sur l'impact, 1.4 s, -14 LUFS.",
+    "mise_en_place": "sur_le_mot",
+    "prise": 3,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -11.0,
+    "limiteur_reduction_max_db": 3.1,
+    "voix_degagee_pct": 81.9,
+    "signature_degagee_par_note_pct": [
+     54,
+     73,
+     100
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -10.9,
+      "gain_db_dans_la_demo": -3.2,
+      "crete_dans_la_demo_dbfs": -4.2
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -15.9,
+      "gain_db_dans_la_demo": -8.2,
+      "crete_dans_la_demo_dbfs": -9.2
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_3.mp3",
+      "debut_fichier_s": -0.1567,
+      "debut_fichier_image": -4.7,
+      "rogner_debut_s": 0.1567,
+      "rogner_debut_images": 4.7,
+      "mot_s": 0.0433,
+      "accent_s": 0.2333,
+      "fin_s": 0.6633,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 7.7,
+      "crete_dans_la_demo_dbfs": 0.5
+     },
+     "etincelle_marque": {
+      "debut_s": 0.6667,
+      "debut_image": 20.0,
+      "gain_db_voix_a_0": -25.6,
+      "gain_db_dans_la_demo": -17.9,
+      "crete_dans_la_demo_dbfs": -18.9
+     }
+    },
+    "silence_final_s": 0.233
+   },
+   "fin_prise3_voix_apres": {
+    "fichier": "out/blocs/marque/son_controle/fin_prise3_voix_apres.wav",
+    "duree_s": 1.4,
+    "description": "Démonstration de la fin de marque (contrôle) : clac + signature + voix « À demain ! » (prise 3), voix après la signature, 1.4 s, -14 LUFS.",
+    "mise_en_place": "voix_apres",
+    "prise": 3,
+    "lufs_i": -14.0,
+    "crete_vraie_dbfs": -1.3,
+    "lufs_m_max": -12.0,
+    "limiteur_reduction_max_db": 1.3,
+    "voix_degagee_pct": 89.5,
+    "signature_degagee_par_note_pct": [
+     96,
+     100,
+     78
+    ],
+    "elements": {
+     "bouton_clac": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "gain_db_voix_a_0": -10.9,
+      "gain_db_dans_la_demo": -3.7,
+      "crete_dans_la_demo_dbfs": -4.7
+     },
+     "signature": {
+      "debut_s": 0.2667,
+      "debut_image": 8.0,
+      "notes_s": [
+       0.2667,
+       0.4667,
+       0.6667
+      ],
+      "gain_db_voix_a_0": -15.9,
+      "gain_db_dans_la_demo": -8.7,
+      "crete_dans_la_demo_dbfs": -9.7
+     },
+     "voix": {
+      "fichier": "blocs/marque/voix/a_demain_3.mp3",
+      "debut_fichier_s": 0.5333,
+      "debut_fichier_image": 16.0,
+      "rogner_debut_s": 0.0,
+      "rogner_debut_images": 0.0,
+      "mot_s": 0.7333,
+      "accent_s": 0.9233,
+      "fin_s": 1.3533,
+      "gain_db_voix_a_0": 0.0,
+      "gain_db_dans_la_demo": 7.2,
+      "crete_dans_la_demo_dbfs": -0.0
+     }
+    },
+    "silence_final_s": 0.047
+   }
+  }
+ },
+ "_info": {
+  "genere_par": "audio/marque_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "sons : crête à -1 dBFS (niveau = gain_db_conseille au mixage) ; démonstrations : -14 LUFS intégrés, crête vraie ≤ -1 dBTP (limiteur)",
+  "chemins": "relatifs au dossier public/ (staticFile de Remotion), sauf les variantes à écouter (relatives à la racine du projet, dans out/)"
+ }
+}

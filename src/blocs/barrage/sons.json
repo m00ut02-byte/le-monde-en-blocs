@@ -1,0 +1,829 @@
+{
+ "impact_buche": {
+  "fichier": "blocs/barrage/son/impact_buche.wav",
+  "duree_s": 1.4,
+  "description": "Bûche lâchée sur le barrage : choc de bois sourd, terre, grondement. Impact à 0,0 s.",
+  "lufs_m_max": -11.8,
+  "lufs_i": -19.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -8.2
+ },
+ "swing_buche": {
+  "fichier": "blocs/barrage/son/swing_buche.wav",
+  "duree_s": 0.36,
+  "description": "Souffle court d'un objet lourd qui descend ; finit pile au bout du fichier (0,36 s) : caler la fin sur l'impact.",
+  "lufs_m_max": -8.4,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.6
+ },
+ "craquement_branches": {
+  "fichier": "blocs/barrage/son/craquement_branches.wav",
+  "duree_s": 1.1,
+  "description": "Branchages qui craquent sous un poids, brindilles, feuilles froissées. Début à 0,0 s.",
+  "lufs_m_max": -12.9,
+  "lufs_i": -20.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -7.1
+ },
+ "eclats": {
+  "fichier": "blocs/barrage/son/eclats.wav",
+  "duree_s": 1.5,
+  "description": "Éclats qui retombent après un impact : copeaux, mottes de boue, gouttes (0,1-1,2 s).",
+  "lufs_m_max": -19.4,
+  "lufs_i": -22.9,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -0.6
+ },
+ "huard": {
+  "fichier": "blocs/barrage/son/huard.wav",
+  "duree_s": 5.96,
+  "description": "Plongeon huard lointain, cri plaintif à trois notes, très réverbéré (ambiance du lac).",
+  "lufs_m_max": -9.4,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -10.6
+ },
+ "whoosh_envol": {
+  "fichier": "blocs/barrage/son/whoosh_envol.wav",
+  "duree_s": 1.933,
+  "description": "Grand souffle d'envol pour le recul vers le ciel (S02) : monte pendant 1.33 s (durée de S02 recalculée depuis timing.ts) puis traîne 0,6 s.",
+  "lufs_m_max": -8.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -0.7,
+  "repere_s": {
+   "sommet": 1.333
+  },
+  "gain_db_conseille": -11.2
+ },
+ "vent_altitude": {
+  "fichier": "blocs/barrage/son/vent_altitude.wav",
+  "duree_s": 8.0,
+  "description": "Vent d'altitude en rafales avec sifflements (vue satellite, globe). Boucle de 8 s.",
+  "lufs_m_max": -11.7,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -15.8
+ },
+ "radio_souffle": {
+  "fichier": "blocs/barrage/son/radio_souffle.wav",
+  "duree_s": 4.0,
+  "description": "Ambiance « image satellite » : souffle radio feutré, grésillements, nappe très grave. 4 s, fondus aux bouts.",
+  "lufs_m_max": -21.7,
+  "lufs_i": -23.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -10.9
+ },
+ "tics_mesure": {
+  "fichier": "blocs/barrage/son/tics_mesure.wav",
+  "duree_s": 2.0,
+  "description": "Tics doux pendant le tracé de la ligne de mesure : un tic toutes les 3 images pendant 1.80 s (placer la 1re image du tracé à 0,0 s).",
+  "lufs_m_max": -17.2,
+  "lufs_i": -17.9,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -2.8
+ },
+ "ding": {
+  "fichier": "blocs/barrage/son/ding.wav",
+  "duree_s": 1.8,
+  "description": "« Ding » propre (cloche claire en la6) : le chiffre « 800 m » s'affiche. Frappe à 0,0 s.",
+  "lufs_m_max": -2.3,
+  "lufs_i": -7.9,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -17.7
+ },
+ "activite_eau": {
+  "fichier": "blocs/barrage/son/activite_eau.wav",
+  "duree_s": 4.5,
+  "description": "Castors qui nagent : coups de pattes, remous, petit plongeon vers 2,2 s.",
+  "lufs_m_max": -14.4,
+  "lufs_i": -19.0,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -5.6
+ },
+ "queue_claque": {
+  "fichier": "blocs/barrage/son/queue_claque.wav",
+  "duree_s": 2.6,
+  "description": "Claquement de queue de castor sur l'eau, gerbe, écho sur le lac. Impact à 0,0 s.",
+  "lufs_m_max": -13.3,
+  "lufs_i": -21.2,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -6.7
+ },
+ "branches_portees": {
+  "fichier": "blocs/barrage/son/branches_portees.wav",
+  "duree_s": 1.8,
+  "description": "Branches feuillues portées ou traînées : feuilles qui froissent, brindilles qui raclent (1,8 s).",
+  "lufs_m_max": -7.8,
+  "lufs_i": -9.7,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -12.2
+ },
+ "boue_tassee": {
+  "fichier": "blocs/barrage/son/boue_tassee.wav",
+  "duree_s": 2.2,
+  "description": "Trois tapes de boue tassée par les pattes à 0,0 / 0,5 / 1,25 s : claque humide, succion, bulles.",
+  "lufs_m_max": -14.4,
+  "lufs_i": -20.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tapes": [
+    0.0,
+    0.5,
+    1.25
+   ]
+  },
+  "gain_db_conseille": -5.6
+ },
+ "etincelle": {
+  "fichier": "blocs/barrage/son/etincelle.wav",
+  "duree_s": 1.4,
+  "description": "Petite étincelle cristalline (clin d'œil, dents orange qui brillent) : arpège de 4 « tings » dès 0,0 s.",
+  "lufs_m_max": -5.1,
+  "lufs_i": -11.9,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -14.9
+ },
+ "clavier_rafale": {
+  "fichier": "blocs/barrage/son/clavier_rafale.wav",
+  "duree_s": 3.4,
+  "description": "Frappe au clavier en rafale (le chercheur tape) : rythme humain, barres d'espace, une hésitation, « Entrée » appuyée vers 2,9 s. Petite pièce.",
+  "lufs_m_max": -23.7,
+  "lufs_i": -26.9,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": 0.0
+ },
+ "clavier_touches": {
+  "fichier": "blocs/barrage/son/clavier_touches.wav",
+  "duree_s": 1.9,
+  "description": "Quatre touches isolées à 0,0 / 0,45 / 0,85 (barre d'espace) / 1,4 s, pour caler une frappe sur un geste.",
+  "lufs_m_max": -26.9,
+  "lufs_i": -29.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "touches": [
+    0.0,
+    0.45,
+    0.85,
+    1.4
+   ]
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clavier_entree": {
+  "fichier": "blocs/barrage/son/clavier_entree.wav",
+  "duree_s": 0.3,
+  "description": "Une touche « Entrée » franche (appui à 0,0 s, relâchement ≈ 0,1 s).",
+  "lufs_m_max": -24.0,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": 0.0
+ },
+ "souris_clic": {
+  "fichier": "blocs/barrage/son/souris_clic.wav",
+  "duree_s": 0.16,
+  "description": "Clic de souris (micro-interrupteur) : appui à 0,0 s, relâchement à 0,06 s.",
+  "lufs_m_max": -22.4,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -0.8,
+  "gain_db_conseille": 0.0
+ },
+ "souris_double_clic": {
+  "fichier": "blocs/barrage/son/souris_double_clic.wav",
+  "duree_s": 0.4,
+  "description": "Double-clic de souris : clics à 0,0 et 0,17 s.",
+  "lufs_m_max": -25.3,
+  "lufs_i": -27.8,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": 0.0
+ },
+ "ui_zoom_bloup": {
+  "fichier": "blocs/barrage/son/ui_zoom_bloup.wav",
+  "duree_s": 0.7,
+  "description": "Son d'interface 2007 quand l'image satellite zoome : « bloup » rond qui monte + second bloup + souffle de zoom. Attaque à 0,0 s.",
+  "lufs_m_max": -8.8,
+  "lufs_i": -14.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.2
+ },
+ "ventilateur_pc": {
+  "fichier": "blocs/barrage/son/ventilateur_pc.wav",
+  "duree_s": 8.0,
+  "description": "Ventilateur d'ordinateur de bureau + sifflement de disque dur + grattements de tête de lecture. Boucle de 8 s (ambiance du bureau du chercheur, à mettre bas).",
+  "lufs_m_max": -10.1,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -29.0
+ },
+ "whoosh_planete": {
+  "fichier": "blocs/barrage/son/whoosh_planete.wav",
+  "duree_s": 3.6,
+  "description": "Whoosh spatial : la Terre en blocs qui tourne / caméra qui monte en orbite. Grondement + souffle à effet de phase gauche -> droite + scintillement d'étoiles ; sommet à 1,6 s, fin 3,6 s.",
+  "lufs_m_max": -10.1,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "sommet": 1.6
+  },
+  "gain_db_conseille": -9.9
+ },
+ "repere_carte": {
+  "fichier": "blocs/barrage/son/repere_carte.wav",
+  "duree_s": 1.6,
+  "description": "Repère qui tombe sur la carte : petit choc boisé avec rebond (impact à 0,0 s) puis « ding » léger à 0,09 s.",
+  "lufs_m_max": -13.0,
+  "lufs_i": -19.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "ding": 0.09
+  },
+  "gain_db_conseille": -7.0
+ },
+ "question_comique": {
+  "fichier": "blocs/barrage/son/question_comique.wav",
+  "duree_s": 0.95,
+  "description": "« ? » comique : « toc » de woodblock à 0,0 s puis sifflet à coulisse qui monte en questionnant (0,06-0,7 s).",
+  "lufs_m_max": -7.8,
+  "lufs_i": -9.5,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -12.2
+ },
+ "rongement_bois": {
+  "fichier": "blocs/barrage/son/rongement_bois.wav",
+  "duree_s": 4.0,
+  "description": "Castor qui ronge un tronc : séries rapides de coups d'incisives qui arrachent des copeaux (≈ 6-7 par seconde), petites pauses. Boucle de 4 s.",
+  "lufs_m_max": -15.5,
+  "lufs_i": -18.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -11.8
+ },
+ "arbre_chute": {
+  "fichier": "blocs/barrage/son/arbre_chute.wav",
+  "duree_s": 5.6,
+  "description": "Arbre qui cède et tombe : grincements (0-1,5 s), craquement (0,7 s), grand craquement qui fend le tronc (1,55 s), chute dans les feuilles (1,8-3,2 s), IMPACT au sol à 3,2 s, rebond 3,44 s, feuilles qui se posent.",
+  "lufs_m_max": -10.2,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "craquement": 1.55,
+   "chute": 1.8,
+   "impact": 3.2
+  },
+  "gain_db_conseille": -9.8
+ },
+ "eclaboussure": {
+  "fichier": "blocs/barrage/son/eclaboussure.wav",
+  "duree_s": 1.8,
+  "description": "Éclaboussure moyenne (branche ou castor qui plonge) : impact à 0,0 s, ploc, gerbe, gouttes.",
+  "lufs_m_max": -10.4,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -9.6
+ },
+ "bulles_eau": {
+  "fichier": "blocs/barrage/son/bulles_eau.wav",
+  "duree_s": 2.2,
+  "description": "Bulles sous l'eau : grosses bulles « gloup » puis chapelet de petites bulles qui montent, étouffé (2,2 s).",
+  "lufs_m_max": -9.8,
+  "lufs_i": -15.5,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -10.2
+ },
+ "ambiance_sous_marine": {
+  "fichier": "blocs/barrage/son/ambiance_sous_marine.wav",
+  "duree_s": 10.0,
+  "description": "Ambiance sous-marine étouffée : grondement qui ondule, pression grave, bulles lointaines. Boucle de 10 s (vue en coupe de la hutte).",
+  "lufs_m_max": -11.7,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.6
+ },
+ "glace_formation": {
+  "fichier": "blocs/barrage/son/glace_formation.wav",
+  "duree_s": 4.2,
+  "description": "La glace se forme : crépitements cristallins de plus en plus denses, tintements, deux « piou » de lac gelé (1,3 et 2,9 s), craquement sourd (2,2 s). 4,2 s.",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "piou": [
+    1.3,
+    2.9
+   ],
+   "craquement": 2.2
+  },
+  "gain_db_conseille": -9.5
+ },
+ "vent_hiver": {
+  "fichier": "blocs/barrage/son/vent_hiver.wav",
+  "duree_s": 10.0,
+  "description": "Vent d'hiver âpre en rafales, sifflements aigus, poudrerie. Boucle de 10 s.",
+  "lufs_m_max": -9.4,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -0.8,
+  "boucle": true,
+  "gain_db_conseille": -17.1
+ },
+ "saisons_defilement": {
+  "fichier": "blocs/barrage/son/saisons_defilement.wav",
+  "duree_s": 0.9,
+  "description": "Une saison qui passe : petit whoosh montant puis tic d'horloge boisé à 0,45 s (caler le tic sur la coupe de saison ; à répéter).",
+  "lufs_m_max": -11.4,
+  "lufs_i": -12.5,
+  "crete_vraie_dbfs": -0.5,
+  "repere_s": {
+   "tic": 0.45
+  },
+  "gain_db_conseille": -8.6
+ },
+ "compteur_annee_tic": {
+  "fichier": "blocs/barrage/son/compteur_annee_tic.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes (l'année change). Clic à 0,007 s. Alterner avec compteur_annee_tic_b.",
+  "lufs_m_max": -23.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "compteur_annee_tic_b": {
+  "fichier": "blocs/barrage/son/compteur_annee_tic_b.wav",
+  "duree_s": 0.22,
+  "description": "Variante un peu plus grave du tic de compteur (alterner pour éviter l'effet mitraillette).",
+  "lufs_m_max": -23.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "pas_marais": {
+  "fichier": "blocs/barrage/son/pas_marais.wav",
+  "duree_s": 2.9,
+  "description": "Quatre pas qui pataugent dans le marais (pieds à 0,0 / 0,62 / 1,22 / 1,86 s), succion quand le pied se lève, gouttes.",
+  "lufs_m_max": -15.4,
+  "lufs_i": -19.2,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "pas": [
+    0.0,
+    0.62,
+    1.22,
+    1.86
+   ]
+  },
+  "gain_db_conseille": -4.6
+ },
+ "moustiques": {
+  "fichier": "blocs/barrage/son/moustiques.wav",
+  "duree_s": 8.0,
+  "description": "Trois moustiques qui tournent autour de la tête (Doppler, gauche-droite). Boucle de 8 s.",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.4
+ },
+ "claque_joue": {
+  "fichier": "blocs/barrage/son/claque_joue.wav",
+  "duree_s": 0.7,
+  "description": "Claque sur la joue (moustique écrasé) : claquement de peau sec et charnu. Impact à 0,0 s.",
+  "lufs_m_max": -17.3,
+  "lufs_i": -23.1,
+  "crete_vraie_dbfs": -0.9,
+  "gain_db_conseille": -2.7
+ },
+ "jingle_victoire": {
+  "fichier": "blocs/barrage/son/jingle_victoire.wav",
+  "duree_s": 3.0,
+  "description": "Petit jingle de victoire (synthé chaud, ré majeur, 100 BPM) : anacrouse en doubles croches, accord tenu sur le temps fort à 0,6 s (l'explorateur lève les bras).",
+  "lufs_m_max": -9.5,
+  "lufs_i": -12.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "temps_fort": 0.6
+  },
+  "gain_db_conseille": -10.5
+ },
+ "ambiance_marais_boreal": {
+  "fichier": "blocs/barrage/son/ambiance_marais_boreal.wav",
+  "duree_s": 20.0,
+  "description": "Ambiance de marais boréal : clapotis, bulles, vent dans les roseaux, bruant à gorge blanche lointain (≈ 2,5 / 11 / 17,5 s), pépiements, insectes. Boucle de 20 s.",
+  "lufs_m_max": -15.2,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -0.9,
+  "boucle": true,
+  "gain_db_conseille": -11.9
+ },
+ "musique_final": {
+  "fichier": "blocs/barrage/son/musique_final.wav",
+  "duree_s": 3.6,
+  "description": "Ponctuation musicale finale en ré majeur (même timbres que la musique) : accent à 0,0 s, roulement de marimba, glockenspiel ; résonne 3,6 s.",
+  "lufs_m_max": -9.1,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -10.9
+ },
+ "musique": {
+  "fichier": "blocs/barrage/son/musique.wav",
+  "duree_s": 45.0,
+  "description": "Fond musical « documentaire ludique et curieux », 100 BPM, ré majeur, 45 s (à couper) : marimba, pizzicati, basse ronde, nappe, petites percussions ; variation calme et étouffée 19,2-26,4 s, montée 26,4-28,8 s, reprise avec tic-tac 28,8-33,6 s, remontée finale dès 33,6 s, fondu 43,4-45 s. Voir « _musique » pour les temps.",
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -11.4,
+  "gain_db_conseille": -9.8,
+  "sonie_par_section_lufs": {
+   "intro": -23.1,
+   "A": -16.0,
+   "calme": -22.0,
+   "montee": -14.5,
+   "accelere": -15.8,
+   "final": -14.3
+  }
+ },
+ "musique_melodie": {
+  "fichier": "blocs/barrage/son/musique_melodie.wav",
+  "duree_s": 45.0,
+  "description": "Stem de la musique : marimba (thème), célesta (partie calme), glockenspiel (final). Même gain que musique.wav : la somme des 5 stems redonne musique.wav.",
+  "lufs_m_max": -13.5
+ },
+ "musique_cordes": {
+  "fichier": "blocs/barrage/son/musique_cordes.wav",
+  "duree_s": 45.0,
+  "description": "Stem de la musique : pizzicati. Même gain que musique.wav : la somme des 5 stems redonne musique.wav.",
+  "lufs_m_max": -18.8
+ },
+ "musique_basse": {
+  "fichier": "blocs/barrage/son/musique_basse.wav",
+  "duree_s": 45.0,
+  "description": "Stem de la musique : basse ronde. Même gain que musique.wav : la somme des 5 stems redonne musique.wav.",
+  "lufs_m_max": -16.3
+ },
+ "musique_nappe": {
+  "fichier": "blocs/barrage/son/musique_nappe.wav",
+  "duree_s": 45.0,
+  "description": "Stem de la musique : nappe de synthé chaude. Même gain que musique.wav : la somme des 5 stems redonne musique.wav.",
+  "lufs_m_max": -24.4
+ },
+ "musique_percussions": {
+  "fichier": "blocs/barrage/son/musique_percussions.wav",
+  "duree_s": 45.0,
+  "description": "Stem de la musique : shaker, grosse caisse douce, claquements de doigts, woodblock, tambourin, montée, cymbale douce. Même gain que musique.wav : la somme des 5 stems redonne musique.wav.",
+  "lufs_m_max": -18.0
+ },
+ "_musique": {
+  "fichier": "blocs/barrage/son/musique.wav",
+  "bpm": 100,
+  "temps_par_mesure": 4,
+  "tonalite": "ré majeur",
+  "duree_s": 45.0,
+  "premier_temps_s": 0.0,
+  "temps_s": 0.6,
+  "mesure_s": 2.4,
+  "temps_images": 18.0,
+  "mesure_images": 72.0,
+  "note": "Le 1er temps fort est à 0,0 s du fichier. À 30 i/s, 1 temps = 18 images et 1 mesure = 72 images pile : si la musique démarre à l'image M0 de la vidéo, les temps tombent sur M0 + 18 k. Les stems ont le même gain que musique.wav (leur somme = musique.wav) : baisser la nappe et la mélodie sous la voix, garder basse et percussions.",
+  "temps": [
+   0.0,
+   0.6,
+   1.2,
+   1.8,
+   2.4,
+   3.0,
+   3.6,
+   4.2,
+   4.8,
+   5.4,
+   6.0,
+   6.6,
+   7.2,
+   7.8,
+   8.4,
+   9.0,
+   9.6,
+   10.2,
+   10.8,
+   11.4,
+   12.0,
+   12.6,
+   13.2,
+   13.8,
+   14.4,
+   15.0,
+   15.6,
+   16.2,
+   16.8,
+   17.4,
+   18.0,
+   18.6,
+   19.2,
+   19.8,
+   20.4,
+   21.0,
+   21.6,
+   22.2,
+   22.8,
+   23.4,
+   24.0,
+   24.6,
+   25.2,
+   25.8,
+   26.4,
+   27.0,
+   27.6,
+   28.2,
+   28.8,
+   29.4,
+   30.0,
+   30.6,
+   31.2,
+   31.8,
+   32.4,
+   33.0,
+   33.6,
+   34.2,
+   34.8,
+   35.4,
+   36.0,
+   36.6,
+   37.2,
+   37.8,
+   38.4,
+   39.0,
+   39.6,
+   40.2,
+   40.8,
+   41.4,
+   42.0,
+   42.6,
+   43.2,
+   43.8,
+   44.4,
+   45.0
+  ],
+  "mesures": [
+   0.0,
+   2.4,
+   4.8,
+   7.2,
+   9.6,
+   12.0,
+   14.4,
+   16.8,
+   19.2,
+   21.6,
+   24.0,
+   26.4,
+   28.8,
+   31.2,
+   33.6,
+   36.0,
+   38.4,
+   40.8,
+   43.2
+  ],
+  "temps_image": [
+   0,
+   18,
+   36,
+   54,
+   72,
+   90,
+   108,
+   126,
+   144,
+   162,
+   180,
+   198,
+   216,
+   234,
+   252,
+   270,
+   288,
+   306,
+   324,
+   342,
+   360,
+   378,
+   396,
+   414,
+   432,
+   450,
+   468,
+   486,
+   504,
+   522,
+   540,
+   558,
+   576,
+   594,
+   612,
+   630,
+   648,
+   666,
+   684,
+   702,
+   720,
+   738,
+   756,
+   774,
+   792,
+   810,
+   828,
+   846,
+   864,
+   882,
+   900,
+   918,
+   936,
+   954,
+   972,
+   990,
+   1008,
+   1026,
+   1044,
+   1062,
+   1080,
+   1098,
+   1116,
+   1134,
+   1152,
+   1170,
+   1188,
+   1206,
+   1224,
+   1242,
+   1260,
+   1278,
+   1296,
+   1314,
+   1332,
+   1350
+  ],
+  "mesures_image": [
+   0,
+   72,
+   144,
+   216,
+   288,
+   360,
+   432,
+   504,
+   576,
+   648,
+   720,
+   792,
+   864,
+   936,
+   1008,
+   1080,
+   1152,
+   1224,
+   1296
+  ],
+  "accords": [
+   [
+    "D"
+   ],
+   [
+    "Bm7"
+   ],
+   [
+    "G"
+   ],
+   [
+    "E7",
+    "A7"
+   ],
+   [
+    "D"
+   ],
+   [
+    "Bm7"
+   ],
+   [
+    "G"
+   ],
+   [
+    "E7",
+    "A7"
+   ],
+   [
+    "Gmaj7"
+   ],
+   [
+    "F#m7"
+   ],
+   [
+    "Em9"
+   ],
+   [
+    "A7sus4",
+    "A7"
+   ],
+   [
+    "D"
+   ],
+   [
+    "Bm7"
+   ],
+   [
+    "G"
+   ],
+   [
+    "E7",
+    "A7"
+   ],
+   [
+    "D"
+   ],
+   [
+    "Bm7"
+   ],
+   [
+    "G"
+   ],
+   [
+    "E7",
+    "A7"
+   ]
+  ],
+  "sections": [
+   {
+    "nom": "intro",
+    "debut_mesure": 0,
+    "fin_mesure": 2,
+    "note": "pizzicati + shaker légers, la marimba s'annonce",
+    "debut_s": 0.0,
+    "fin_s": 4.8
+   },
+   {
+    "nom": "A",
+    "debut_mesure": 2,
+    "fin_mesure": 8,
+    "note": "thème curieux à la marimba, basse, petites percussions",
+    "debut_s": 4.8,
+    "fin_s": 19.2
+   },
+   {
+    "nom": "calme",
+    "debut_mesure": 8,
+    "fin_mesure": 11,
+    "note": "variation calme et étouffée (coupe sous l'eau) : nappe filtrée, célesta, basse tenue",
+    "debut_s": 19.2,
+    "fin_s": 26.4
+   },
+   {
+    "nom": "montee",
+    "debut_mesure": 11,
+    "fin_mesure": 12,
+    "note": "le filtre s'ouvre, arpège de marimba qui monte, souffle qui enfle jusqu'au temps fort de la mesure 12",
+    "debut_s": 26.4,
+    "fin_s": 28.8
+   },
+   {
+    "nom": "accelere",
+    "debut_mesure": 12,
+    "fin_mesure": 14,
+    "note": "reprise du thème avec tic-tac de woodblock en croches (l'accéléré 1980 -> 1990)",
+    "debut_s": 28.8,
+    "fin_s": 33.6
+   },
+   {
+    "nom": "final",
+    "debut_mesure": 14,
+    "fin_mesure": 19,
+    "note": "remontée finale : glockenspiel en doublure, tambourin, shaker en doubles croches ; fondu 43,4-45 s",
+    "debut_s": 33.6,
+    "fin_s": 45.0
+   }
+  ],
+  "stems": {
+   "melodie": "blocs/barrage/son/musique_melodie.wav",
+   "cordes": "blocs/barrage/son/musique_cordes.wav",
+   "basse": "blocs/barrage/son/musique_basse.wav",
+   "nappe": "blocs/barrage/son/musique_nappe.wav",
+   "percussions": "blocs/barrage/son/musique_percussions.wav"
+  },
+  "fondu_fin_s": [
+   43.4,
+   44.8
+  ]
+ },
+ "_info": {
+  "genere_par": "audio/barrage_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête à -1 dBFS (niveau de mixage = gain_db au mixage) ; musique et stems : gain commun, crête vraie ≤ -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début"
+ }
+}

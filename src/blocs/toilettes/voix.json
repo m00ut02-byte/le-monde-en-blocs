@@ -1,0 +1,1404 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/toilettes/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Si tu creuses un trou au fond de ton jardin, tu as des toilettes.",
+      "affiche": "Si tu creuses un trou au fond de ton jardin, tu as des toilettes.",
+      "fichier": "blocs/toilettes/voix/L01.wav",
+      "debut_s": 0.0,
+      "duree_s": 2.675,
+      "mots": [
+        {
+          "mot": "Si",
+          "debut_s": 0.09,
+          "fin_s": 0.21
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.21,
+          "fin_s": 0.33
+        },
+        {
+          "mot": "creuses",
+          "debut_s": 0.33,
+          "fin_s": 0.57
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.57,
+          "fin_s": 0.69
+        },
+        {
+          "mot": "trou",
+          "debut_s": 0.69,
+          "fin_s": 0.85
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.85,
+          "fin_s": 0.97
+        },
+        {
+          "mot": "fond",
+          "debut_s": 0.97,
+          "fin_s": 1.09
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.09,
+          "fin_s": 1.21
+        },
+        {
+          "mot": "ton",
+          "debut_s": 1.21,
+          "fin_s": 1.33
+        },
+        {
+          "mot": "jardin,",
+          "debut_s": 1.33,
+          "fin_s": 1.93
+        },
+        {
+          "mot": "tu",
+          "debut_s": 1.93,
+          "fin_s": 2.01
+        },
+        {
+          "mot": "as",
+          "debut_s": 2.01,
+          "fin_s": 2.13
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.13,
+          "fin_s": 2.21
+        },
+        {
+          "mot": "toilettes.",
+          "debut_s": 2.21,
+          "fin_s": 2.595
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Mais ça sent fort, et l'hiver, personne n'a envie de sortir.",
+      "affiche": "Mais ça sent fort, et l'hiver, personne n'a envie de sortir.",
+      "fichier": "blocs/toilettes/voix/L02.wav",
+      "debut_s": 2.82,
+      "duree_s": 2.79,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.132,
+          "fin_s": 0.23
+        },
+        {
+          "mot": "ça",
+          "debut_s": 0.23,
+          "fin_s": 0.39
+        },
+        {
+          "mot": "sent",
+          "debut_s": 0.39,
+          "fin_s": 0.63
+        },
+        {
+          "mot": "fort,",
+          "debut_s": 0.63,
+          "fin_s": 1.03
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.03,
+          "fin_s": 1.137
+        },
+        {
+          "mot": "l'hiver,",
+          "debut_s": 1.137,
+          "fin_s": 1.67
+        },
+        {
+          "mot": "personne",
+          "debut_s": 1.67,
+          "fin_s": 2.017
+        },
+        {
+          "mot": "n'a",
+          "debut_s": 2.017,
+          "fin_s": 2.15
+        },
+        {
+          "mot": "envie",
+          "debut_s": 2.15,
+          "fin_s": 2.283
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.283,
+          "fin_s": 2.43
+        },
+        {
+          "mot": "sortir.",
+          "debut_s": 2.43,
+          "fin_s": 2.71
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Alors tu poses une cuvette dans la maison, avec un tuyau qui file sous le jardin.",
+      "affiche": "Alors tu poses une cuvette dans la maison, avec un tuyau qui file sous le jardin.",
+      "fichier": "blocs/toilettes/voix/L03.wav",
+      "debut_s": 5.73,
+      "duree_s": 3.34,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.112,
+          "fin_s": 0.36
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.36,
+          "fin_s": 0.52
+        },
+        {
+          "mot": "poses",
+          "debut_s": 0.52,
+          "fin_s": 0.68
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.68,
+          "fin_s": 0.84
+        },
+        {
+          "mot": "cuvette",
+          "debut_s": 0.84,
+          "fin_s": 1.107
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.107,
+          "fin_s": 1.24
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.24,
+          "fin_s": 1.36
+        },
+        {
+          "mot": "maison,",
+          "debut_s": 1.36,
+          "fin_s": 1.8
+        },
+        {
+          "mot": "avec",
+          "debut_s": 1.8,
+          "fin_s": 2.0
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.0,
+          "fin_s": 2.12
+        },
+        {
+          "mot": "tuyau",
+          "debut_s": 2.12,
+          "fin_s": 2.44
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.44,
+          "fin_s": 2.72
+        },
+        {
+          "mot": "file",
+          "debut_s": 2.72,
+          "fin_s": 2.867
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.867,
+          "fin_s": 2.96
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.96,
+          "fin_s": 3.04
+        },
+        {
+          "mot": "jardin.",
+          "debut_s": 3.04,
+          "fin_s": 3.26
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Mais pour tout pousser dans le tuyau, il faut de l'eau. Alors tu ajoutes un réservoir, qui se remplit seul grâce à un flotteur.",
+      "affiche": "Mais pour tout pousser dans le tuyau, il faut de l'eau. Alors tu ajoutes un réservoir, qui se remplit seul grâce à un flotteur.",
+      "fichier": "blocs/toilettes/voix/L04.wav",
+      "debut_s": 9.27,
+      "duree_s": 5.19,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.165,
+          "fin_s": 0.26
+        },
+        {
+          "mot": "pour",
+          "debut_s": 0.26,
+          "fin_s": 0.42
+        },
+        {
+          "mot": "tout",
+          "debut_s": 0.42,
+          "fin_s": 0.54
+        },
+        {
+          "mot": "pousser",
+          "debut_s": 0.54,
+          "fin_s": 0.767
+        },
+        {
+          "mot": "dans",
+          "debut_s": 0.767,
+          "fin_s": 0.86
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.86,
+          "fin_s": 0.94
+        },
+        {
+          "mot": "tuyau,",
+          "debut_s": 0.94,
+          "fin_s": 1.38
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.38,
+          "fin_s": 1.567
+        },
+        {
+          "mot": "faut",
+          "debut_s": 1.567,
+          "fin_s": 1.7
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.7,
+          "fin_s": 1.753
+        },
+        {
+          "mot": "l'eau.",
+          "debut_s": 1.753,
+          "fin_s": 2.125
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.125,
+          "fin_s": 2.42
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.42,
+          "fin_s": 2.5
+        },
+        {
+          "mot": "ajoutes",
+          "debut_s": 2.5,
+          "fin_s": 2.78
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.78,
+          "fin_s": 2.9
+        },
+        {
+          "mot": "réservoir,",
+          "debut_s": 2.9,
+          "fin_s": 3.513
+        },
+        {
+          "mot": "qui",
+          "debut_s": 3.513,
+          "fin_s": 3.62
+        },
+        {
+          "mot": "se",
+          "debut_s": 3.62,
+          "fin_s": 3.78
+        },
+        {
+          "mot": "remplit",
+          "debut_s": 3.78,
+          "fin_s": 4.1
+        },
+        {
+          "mot": "seul",
+          "debut_s": 4.1,
+          "fin_s": 4.34
+        },
+        {
+          "mot": "grâce",
+          "debut_s": 4.34,
+          "fin_s": 4.607
+        },
+        {
+          "mot": "à",
+          "debut_s": 4.607,
+          "fin_s": 4.66
+        },
+        {
+          "mot": "un",
+          "debut_s": 4.66,
+          "fin_s": 4.78
+        },
+        {
+          "mot": "flotteur.",
+          "debut_s": 4.78,
+          "fin_s": 5.11
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Mais les odeurs du trou remontent par le tuyau, jusque dans ta salle de bain.",
+      "affiche": "Mais les odeurs du trou remontent par le tuyau, jusque dans ta salle de bain.",
+      "fichier": "blocs/toilettes/voix/L05.wav",
+      "debut_s": 14.64,
+      "duree_s": 3.395,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.09,
+          "fin_s": 0.25
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.25,
+          "fin_s": 0.41
+        },
+        {
+          "mot": "odeurs",
+          "debut_s": 0.41,
+          "fin_s": 0.73
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.73,
+          "fin_s": 0.85
+        },
+        {
+          "mot": "trou",
+          "debut_s": 0.85,
+          "fin_s": 1.13
+        },
+        {
+          "mot": "remontent",
+          "debut_s": 1.13,
+          "fin_s": 1.53
+        },
+        {
+          "mot": "par",
+          "debut_s": 1.53,
+          "fin_s": 1.65
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.65,
+          "fin_s": 1.77
+        },
+        {
+          "mot": "tuyau,",
+          "debut_s": 1.77,
+          "fin_s": 2.33
+        },
+        {
+          "mot": "jusque",
+          "debut_s": 2.33,
+          "fin_s": 2.677
+        },
+        {
+          "mot": "dans",
+          "debut_s": 2.677,
+          "fin_s": 2.81
+        },
+        {
+          "mot": "ta",
+          "debut_s": 2.81,
+          "fin_s": 2.93
+        },
+        {
+          "mot": "salle",
+          "debut_s": 2.93,
+          "fin_s": 3.09
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.09,
+          "fin_s": 3.21
+        },
+        {
+          "mot": "bain.",
+          "debut_s": 3.21,
+          "fin_s": 3.315
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Alors tu tords le tuyau en S : l'eau qui reste au fond bouche le passage. C'est un siphon.",
+      "affiche": "Alors tu tords le tuyau en S : l'eau qui reste au fond bouche le passage. C'est un siphon.",
+      "fichier": "blocs/toilettes/voix/L06.wav",
+      "debut_s": 18.155,
+      "duree_s": 4.465,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.096,
+          "fin_s": 0.336
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.336,
+          "fin_s": 0.536
+        },
+        {
+          "mot": "tords",
+          "debut_s": 0.536,
+          "fin_s": 0.736
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.736,
+          "fin_s": 0.896
+        },
+        {
+          "mot": "tuyau",
+          "debut_s": 0.896,
+          "fin_s": 1.216
+        },
+        {
+          "mot": "en",
+          "debut_s": 1.216,
+          "fin_s": 1.536
+        },
+        {
+          "mot": "S :",
+          "debut_s": 1.536,
+          "fin_s": 1.79
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 1.79,
+          "fin_s": 2.056
+        },
+        {
+          "mot": "qui",
+          "debut_s": 2.056,
+          "fin_s": 2.176
+        },
+        {
+          "mot": "reste",
+          "debut_s": 2.176,
+          "fin_s": 2.416
+        },
+        {
+          "mot": "au",
+          "debut_s": 2.416,
+          "fin_s": 2.536
+        },
+        {
+          "mot": "fond",
+          "debut_s": 2.536,
+          "fin_s": 2.843
+        },
+        {
+          "mot": "bouche",
+          "debut_s": 2.843,
+          "fin_s": 3.056
+        },
+        {
+          "mot": "le",
+          "debut_s": 3.056,
+          "fin_s": 3.256
+        },
+        {
+          "mot": "passage.",
+          "debut_s": 3.256,
+          "fin_s": 3.765
+        },
+        {
+          "mot": "C'est",
+          "debut_s": 3.765,
+          "fin_s": 4.016
+        },
+        {
+          "mot": "un",
+          "debut_s": 4.016,
+          "fin_s": 4.136
+        },
+        {
+          "mot": "siphon.",
+          "debut_s": 4.136,
+          "fin_s": 4.385
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Mais quand tu tires la chasse, l'eau qui dévale aspire celle des autres siphons. Le glouglou de ton lavabo, c'est ça.",
+      "affiche": "Mais quand tu tires la chasse, l'eau qui dévale aspire celle des autres siphons. Le glouglou de ton lavabo, c'est ça.",
+      "fichier": "blocs/toilettes/voix/L07.wav",
+      "debut_s": 22.75,
+      "duree_s": 5.205,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.136,
+          "fin_s": 0.221
+        },
+        {
+          "mot": "quand",
+          "debut_s": 0.221,
+          "fin_s": 0.341
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.341,
+          "fin_s": 0.461
+        },
+        {
+          "mot": "tires",
+          "debut_s": 0.461,
+          "fin_s": 0.621
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.621,
+          "fin_s": 0.781
+        },
+        {
+          "mot": "chasse,",
+          "debut_s": 0.781,
+          "fin_s": 1.261
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 1.261,
+          "fin_s": 1.461
+        },
+        {
+          "mot": "qui",
+          "debut_s": 1.461,
+          "fin_s": 1.581
+        },
+        {
+          "mot": "dévale",
+          "debut_s": 1.581,
+          "fin_s": 1.981
+        },
+        {
+          "mot": "aspire",
+          "debut_s": 1.981,
+          "fin_s": 2.421
+        },
+        {
+          "mot": "celle",
+          "debut_s": 2.421,
+          "fin_s": 2.621
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.621,
+          "fin_s": 2.781
+        },
+        {
+          "mot": "autres",
+          "debut_s": 2.781,
+          "fin_s": 3.061
+        },
+        {
+          "mot": "siphons.",
+          "debut_s": 3.061,
+          "fin_s": 3.535
+        },
+        {
+          "mot": "Le",
+          "debut_s": 3.535,
+          "fin_s": 3.741
+        },
+        {
+          "mot": "glouglou",
+          "debut_s": 3.741,
+          "fin_s": 4.061
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.061,
+          "fin_s": 4.181
+        },
+        {
+          "mot": "ton",
+          "debut_s": 4.181,
+          "fin_s": 4.301
+        },
+        {
+          "mot": "lavabo,",
+          "debut_s": 4.301,
+          "fin_s": 4.861
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 4.861,
+          "fin_s": 5.021
+        },
+        {
+          "mot": "ça.",
+          "debut_s": 5.021,
+          "fin_s": 5.125
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Alors tu fais monter un tuyau au-dessus du toit, juste pour laisser entrer l'air.",
+      "affiche": "Alors tu fais monter un tuyau au-dessus du toit, juste pour laisser entrer l'air.",
+      "fichier": "blocs/toilettes/voix/L08.wav",
+      "debut_s": 28.075,
+      "duree_s": 3.49,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.096,
+          "fin_s": 0.336
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.336,
+          "fin_s": 0.469
+        },
+        {
+          "mot": "fais",
+          "debut_s": 0.469,
+          "fin_s": 0.616
+        },
+        {
+          "mot": "monter",
+          "debut_s": 0.616,
+          "fin_s": 0.816
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.816,
+          "fin_s": 0.936
+        },
+        {
+          "mot": "tuyau",
+          "debut_s": 0.936,
+          "fin_s": 1.296
+        },
+        {
+          "mot": "au-dessus",
+          "debut_s": 1.296,
+          "fin_s": 1.776
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.776,
+          "fin_s": 1.896
+        },
+        {
+          "mot": "toit,",
+          "debut_s": 1.896,
+          "fin_s": 2.336
+        },
+        {
+          "mot": "juste",
+          "debut_s": 2.336,
+          "fin_s": 2.696
+        },
+        {
+          "mot": "pour",
+          "debut_s": 2.696,
+          "fin_s": 2.776
+        },
+        {
+          "mot": "laisser",
+          "debut_s": 2.776,
+          "fin_s": 3.056
+        },
+        {
+          "mot": "entrer",
+          "debut_s": 3.056,
+          "fin_s": 3.256
+        },
+        {
+          "mot": "l'air.",
+          "debut_s": 3.256,
+          "fin_s": 3.41
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Mais si le tuyau du jardin est trop plat, tout stagne. Et s'il est trop penché, l'eau file seule et abandonne le reste.",
+      "affiche": "Mais si le tuyau du jardin est trop plat, tout stagne. Et s'il est trop penché, l'eau file seule et abandonne le reste.",
+      "fichier": "blocs/toilettes/voix/L09.wav",
+      "debut_s": 31.74,
+      "duree_s": 5.295,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.176,
+          "fin_s": 0.231
+        },
+        {
+          "mot": "si",
+          "debut_s": 0.231,
+          "fin_s": 0.351
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.351,
+          "fin_s": 0.431
+        },
+        {
+          "mot": "tuyau",
+          "debut_s": 0.431,
+          "fin_s": 0.711
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.711,
+          "fin_s": 0.831
+        },
+        {
+          "mot": "jardin",
+          "debut_s": 0.831,
+          "fin_s": 1.111
+        },
+        {
+          "mot": "est",
+          "debut_s": 1.111,
+          "fin_s": 1.231
+        },
+        {
+          "mot": "trop",
+          "debut_s": 1.231,
+          "fin_s": 1.591
+        },
+        {
+          "mot": "plat,",
+          "debut_s": 1.591,
+          "fin_s": 1.78
+        },
+        {
+          "mot": "tout",
+          "debut_s": 1.78,
+          "fin_s": 2.031
+        },
+        {
+          "mot": "stagne.",
+          "debut_s": 2.031,
+          "fin_s": 2.51
+        },
+        {
+          "mot": "Et",
+          "debut_s": 2.51,
+          "fin_s": 2.724
+        },
+        {
+          "mot": "s'il",
+          "debut_s": 2.724,
+          "fin_s": 2.871
+        },
+        {
+          "mot": "est",
+          "debut_s": 2.871,
+          "fin_s": 2.951
+        },
+        {
+          "mot": "trop",
+          "debut_s": 2.951,
+          "fin_s": 3.151
+        },
+        {
+          "mot": "penché,",
+          "debut_s": 3.151,
+          "fin_s": 3.751
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 3.751,
+          "fin_s": 3.991
+        },
+        {
+          "mot": "file",
+          "debut_s": 3.991,
+          "fin_s": 4.191
+        },
+        {
+          "mot": "seule",
+          "debut_s": 4.191,
+          "fin_s": 4.391
+        },
+        {
+          "mot": "et",
+          "debut_s": 4.391,
+          "fin_s": 4.511
+        },
+        {
+          "mot": "abandonne",
+          "debut_s": 4.511,
+          "fin_s": 4.871
+        },
+        {
+          "mot": "le",
+          "debut_s": 4.871,
+          "fin_s": 5.115
+        },
+        {
+          "mot": "reste.",
+          "debut_s": 5.115,
+          "fin_s": 5.215
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Alors tu le penches juste un peu : un à trois centimètres par mètre.",
+      "affiche": "Alors tu le penches juste un peu : 1 à 3 centimètres par mètre.",
+      "fichier": "blocs/toilettes/voix/L10.wav",
+      "debut_s": 37.15,
+      "duree_s": 3.21,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.134,
+          "fin_s": 0.341
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.341,
+          "fin_s": 0.461
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.461,
+          "fin_s": 0.581
+        },
+        {
+          "mot": "penches",
+          "debut_s": 0.581,
+          "fin_s": 0.981
+        },
+        {
+          "mot": "juste",
+          "debut_s": 0.981,
+          "fin_s": 1.208
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.208,
+          "fin_s": 1.301
+        },
+        {
+          "mot": "peu :",
+          "debut_s": 1.301,
+          "fin_s": 1.61
+        },
+        {
+          "mot": "1",
+          "debut_s": 1.61,
+          "fin_s": 1.981
+        },
+        {
+          "mot": "à",
+          "debut_s": 1.981,
+          "fin_s": 2.061
+        },
+        {
+          "mot": "3",
+          "debut_s": 2.061,
+          "fin_s": 2.221
+        },
+        {
+          "mot": "centimètres",
+          "debut_s": 2.221,
+          "fin_s": 2.781
+        },
+        {
+          "mot": "par",
+          "debut_s": 2.781,
+          "fin_s": 3.03
+        },
+        {
+          "mot": "mètre.",
+          "debut_s": 3.03,
+          "fin_s": 3.13
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Mais ton trou finit par déborder. Alors tu enterres une grande cuve : la fosse septique.",
+      "affiche": "Mais ton trou finit par déborder. Alors tu enterres une grande cuve : la fosse septique.",
+      "fichier": "blocs/toilettes/voix/L11.wav",
+      "debut_s": 40.5,
+      "duree_s": 4.28,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.148,
+          "fin_s": 0.232
+        },
+        {
+          "mot": "ton",
+          "debut_s": 0.232,
+          "fin_s": 0.392
+        },
+        {
+          "mot": "trou",
+          "debut_s": 0.392,
+          "fin_s": 0.632
+        },
+        {
+          "mot": "finit",
+          "debut_s": 0.632,
+          "fin_s": 0.872
+        },
+        {
+          "mot": "par",
+          "debut_s": 0.872,
+          "fin_s": 1.032
+        },
+        {
+          "mot": "déborder.",
+          "debut_s": 1.032,
+          "fin_s": 1.645
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 1.645,
+          "fin_s": 1.952
+        },
+        {
+          "mot": "tu",
+          "debut_s": 1.952,
+          "fin_s": 2.072
+        },
+        {
+          "mot": "enterres",
+          "debut_s": 2.072,
+          "fin_s": 2.392
+        },
+        {
+          "mot": "une",
+          "debut_s": 2.392,
+          "fin_s": 2.552
+        },
+        {
+          "mot": "grande",
+          "debut_s": 2.552,
+          "fin_s": 2.872
+        },
+        {
+          "mot": "cuve :",
+          "debut_s": 2.872,
+          "fin_s": 3.265
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.265,
+          "fin_s": 3.592
+        },
+        {
+          "mot": "fosse",
+          "debut_s": 3.592,
+          "fin_s": 3.832
+        },
+        {
+          "mot": "septique.",
+          "debut_s": 3.832,
+          "fin_s": 4.2
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Dedans, le lourd coule au fond, le gras flotte en croûte, et des bactéries dévorent le tout.",
+      "affiche": "Dedans, le lourd coule au fond, le gras flotte en croûte, et des bactéries dévorent le tout.",
+      "fichier": "blocs/toilettes/voix/L12.wav",
+      "debut_s": 44.895,
+      "duree_s": 4.415,
+      "mots": [
+        {
+          "mot": "Dedans,",
+          "debut_s": 0.15,
+          "fin_s": 0.664
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.664,
+          "fin_s": 0.757
+        },
+        {
+          "mot": "lourd",
+          "debut_s": 0.757,
+          "fin_s": 1.077
+        },
+        {
+          "mot": "coule",
+          "debut_s": 1.077,
+          "fin_s": 1.277
+        },
+        {
+          "mot": "au",
+          "debut_s": 1.277,
+          "fin_s": 1.397
+        },
+        {
+          "mot": "fond,",
+          "debut_s": 1.397,
+          "fin_s": 1.757
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.757,
+          "fin_s": 1.917
+        },
+        {
+          "mot": "gras",
+          "debut_s": 1.917,
+          "fin_s": 2.197
+        },
+        {
+          "mot": "flotte",
+          "debut_s": 2.197,
+          "fin_s": 2.437
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.437,
+          "fin_s": 2.557
+        },
+        {
+          "mot": "croûte,",
+          "debut_s": 2.557,
+          "fin_s": 2.957
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.957,
+          "fin_s": 3.117
+        },
+        {
+          "mot": "des",
+          "debut_s": 3.117,
+          "fin_s": 3.237
+        },
+        {
+          "mot": "bactéries",
+          "debut_s": 3.237,
+          "fin_s": 3.797
+        },
+        {
+          "mot": "dévorent",
+          "debut_s": 3.797,
+          "fin_s": 4.157
+        },
+        {
+          "mot": "le",
+          "debut_s": 4.157,
+          "fin_s": 4.235
+        },
+        {
+          "mot": "tout.",
+          "debut_s": 4.235,
+          "fin_s": 4.335
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "texte": "Mais l'eau qui en sort est encore sale. Alors tu l'envoies dans des drains percés, couchés dans du gravier.",
+      "affiche": "Mais l'eau qui en sort est encore sale. Alors tu l'envoies dans des drains percés, couchés dans du gravier.",
+      "fichier": "blocs/toilettes/voix/L13.wav",
+      "debut_s": 49.465,
+      "duree_s": 4.28,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.141,
+          "fin_s": 0.227
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 0.227,
+          "fin_s": 0.387
+        },
+        {
+          "mot": "qui",
+          "debut_s": 0.387,
+          "fin_s": 0.547
+        },
+        {
+          "mot": "en",
+          "debut_s": 0.547,
+          "fin_s": 0.707
+        },
+        {
+          "mot": "sort",
+          "debut_s": 0.707,
+          "fin_s": 0.867
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.867,
+          "fin_s": 1.027
+        },
+        {
+          "mot": "encore",
+          "debut_s": 1.027,
+          "fin_s": 1.507
+        },
+        {
+          "mot": "sale.",
+          "debut_s": 1.507,
+          "fin_s": 1.8
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 1.8,
+          "fin_s": 2.027
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.027,
+          "fin_s": 2.107
+        },
+        {
+          "mot": "l'envoies",
+          "debut_s": 2.107,
+          "fin_s": 2.414
+        },
+        {
+          "mot": "dans",
+          "debut_s": 2.414,
+          "fin_s": 2.547
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.547,
+          "fin_s": 2.667
+        },
+        {
+          "mot": "drains",
+          "debut_s": 2.667,
+          "fin_s": 3.027
+        },
+        {
+          "mot": "percés,",
+          "debut_s": 3.027,
+          "fin_s": 3.34
+        },
+        {
+          "mot": "couchés",
+          "debut_s": 3.34,
+          "fin_s": 3.694
+        },
+        {
+          "mot": "dans",
+          "debut_s": 3.694,
+          "fin_s": 3.827
+        },
+        {
+          "mot": "du",
+          "debut_s": 3.827,
+          "fin_s": 3.947
+        },
+        {
+          "mot": "gravier.",
+          "debut_s": 3.947,
+          "fin_s": 4.2
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "texte": "La terre et ses microbes finissent le travail, et l'eau retourne propre à la nappe.",
+      "affiche": "La terre et ses microbes finissent le travail, et l'eau retourne propre à la nappe.",
+      "fichier": "blocs/toilettes/voix/L14.wav",
+      "debut_s": 53.87,
+      "duree_s": 3.52,
+      "mots": [
+        {
+          "mot": "La",
+          "debut_s": 0.142,
+          "fin_s": 0.302
+        },
+        {
+          "mot": "terre",
+          "debut_s": 0.302,
+          "fin_s": 0.462
+        },
+        {
+          "mot": "et",
+          "debut_s": 0.462,
+          "fin_s": 0.582
+        },
+        {
+          "mot": "ses",
+          "debut_s": 0.582,
+          "fin_s": 0.702
+        },
+        {
+          "mot": "microbes",
+          "debut_s": 0.702,
+          "fin_s": 1.102
+        },
+        {
+          "mot": "finissent",
+          "debut_s": 1.102,
+          "fin_s": 1.382
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.382,
+          "fin_s": 1.502
+        },
+        {
+          "mot": "travail,",
+          "debut_s": 1.502,
+          "fin_s": 2.062
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.062,
+          "fin_s": 2.195
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 2.195,
+          "fin_s": 2.382
+        },
+        {
+          "mot": "retourne",
+          "debut_s": 2.382,
+          "fin_s": 2.782
+        },
+        {
+          "mot": "propre",
+          "debut_s": 2.782,
+          "fin_s": 3.022
+        },
+        {
+          "mot": "à",
+          "debut_s": 3.022,
+          "fin_s": 3.075
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.075,
+          "fin_s": 3.182
+        },
+        {
+          "mot": "nappe.",
+          "debut_s": 3.182,
+          "fin_s": 3.44
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "texte": "Ajoute un rouleau de papier et un verrou. Félicitations, tu as construit des toilettes.",
+      "affiche": "Ajoute un rouleau de papier et un verrou. Félicitations, tu as construit des toilettes.",
+      "fichier": "blocs/toilettes/voix/L15.wav",
+      "debut_s": 57.475,
+      "duree_s": 4.035,
+      "mots": [
+        {
+          "mot": "Ajoute",
+          "debut_s": 0.139,
+          "fin_s": 0.419
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.419,
+          "fin_s": 0.499
+        },
+        {
+          "mot": "rouleau",
+          "debut_s": 0.499,
+          "fin_s": 0.699
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.699,
+          "fin_s": 0.859
+        },
+        {
+          "mot": "papier",
+          "debut_s": 0.859,
+          "fin_s": 1.219
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.219,
+          "fin_s": 1.339
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.339,
+          "fin_s": 1.499
+        },
+        {
+          "mot": "verrou.",
+          "debut_s": 1.499,
+          "fin_s": 1.98
+        },
+        {
+          "mot": "Félicitations,",
+          "debut_s": 1.98,
+          "fin_s": 2.855
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.855,
+          "fin_s": 3.019
+        },
+        {
+          "mot": "as",
+          "debut_s": 3.019,
+          "fin_s": 3.179
+        },
+        {
+          "mot": "construit",
+          "debut_s": 3.179,
+          "fin_s": 3.499
+        },
+        {
+          "mot": "des",
+          "debut_s": 3.499,
+          "fin_s": 3.619
+        },
+        {
+          "mot": "toilettes.",
+          "debut_s": 3.619,
+          "fin_s": 3.955
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+ "fabien": {
+  "path": "unmute-prod-website/fabieng-enhanced-v2.wav",
+  "groupe": "demo",
+  "licence": "CC0",
+  "note": "Voix de la démo Unmute (enregistrée par Kyutai)"
+ },
+ "developpeuse": {
+  "path": "unmute-prod-website/developpeuse-3.wav",
+  "groupe": "demo",
+  "licence": "CC0",
+  "note": "Voix de la démo Unmute (enregistrée par Kyutai)"
+ },
+ "don-ssa": {
+  "path": "voice-donations/SSA150803_enhanced.wav",
+  "groupe": "dons",
+  "licence": "CC0",
+  "note": "Bénévole francophone"
+ },
+ "don-erick": {
+  "path": "voice-donations/Erick_enhanced.wav",
+  "groupe": "dons",
+  "licence": "CC0",
+  "note": "Bénévole francophone"
+ },
+ "don-2181": {
+  "path": "voice-donations/2181_enhanced.wav",
+  "groupe": "dons",
+  "licence": "CC0",
+  "note": "Bénévole (lit en français et en anglais)"
+ },
+ "don-karti": {
+  "path": "voice-donations/Karti_enhanced.wav",
+  "groupe": "dons",
+  "licence": "CC0",
+  "note": "Bénévole (français détecté avec moins de certitude)"
+ },
+ "livre01": {
+  "path": "cml-tts/fr/10087_11650_000028-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre02": {
+  "path": "cml-tts/fr/10177_10625_000134-0003_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre03": {
+  "path": "cml-tts/fr/10179_11051_000005-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre04": {
+  "path": "cml-tts/fr/12080_11650_000047-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre05": {
+  "path": "cml-tts/fr/12205_11650_000004-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre06": {
+  "path": "cml-tts/fr/12977_10625_000037-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre07": {
+  "path": "cml-tts/fr/1406_1028_000009-0003_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre08": {
+  "path": "cml-tts/fr/1591_1028_000108-0004_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre09": {
+  "path": "cml-tts/fr/1770_1028_000036-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre10": {
+  "path": "cml-tts/fr/2114_1656_000053-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre11": {
+  "path": "cml-tts/fr/2154_2576_000020-0003_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre12": {
+  "path": "cml-tts/fr/2216_1745_000007-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre13": {
+  "path": "cml-tts/fr/2223_1745_000009-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre14": {
+  "path": "cml-tts/fr/2465_1943_000152-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre15": {
+  "path": "cml-tts/fr/296_1028_000022-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre16": {
+  "path": "cml-tts/fr/3267_1902_000075-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre17": {
+  "path": "cml-tts/fr/4193_3103_000004-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre18": {
+  "path": "cml-tts/fr/4482_3103_000063-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre19": {
+  "path": "cml-tts/fr/4724_3731_000031-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre20": {
+  "path": "cml-tts/fr/4937_3731_000004-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre21": {
+  "path": "cml-tts/fr/5207_3078_000031-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre22": {
+  "path": "cml-tts/fr/5476_3103_000072-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre23": {
+  "path": "cml-tts/fr/577_394_000070-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre24": {
+  "path": "cml-tts/fr/5790_4893_000052-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre25": {
+  "path": "cml-tts/fr/579_2548_000015-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre26": {
+  "path": "cml-tts/fr/5830_4703_000037-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre27": {
+  "path": "cml-tts/fr/6318_7016_000027-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre28": {
+  "path": "cml-tts/fr/7142_2432_000124-0003_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre29": {
+  "path": "cml-tts/fr/7400_2928_000100-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre30": {
+  "path": "cml-tts/fr/7591_6742_000149-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre31": {
+  "path": "cml-tts/fr/7601_7727_000062-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre32": {
+  "path": "cml-tts/fr/7762_8734_000048-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre33": {
+  "path": "cml-tts/fr/8128_7016_000047-0002_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre34": {
+  "path": "cml-tts/fr/928_486_000075-0001_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "livre35": {
+  "path": "cml-tts/fr/9834_9697_000150-0003_enhanced.wav",
+  "groupe": "livres",
+  "licence": "CC-BY 4.0",
+  "note": ""
+ },
+ "degaulle": {
+  "path": "unmute-prod-website/degaulle-2.wav",
+  "groupe": "fun",
+  "licence": "domaine public ?",
+  "note": "Appel du 18 juin 1940 : à éviter dans une vidéo monétisée"
+ }
+}

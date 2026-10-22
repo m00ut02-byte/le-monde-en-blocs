@@ -1,0 +1,679 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/pyramide/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "La Grande Pyramide, c'est environ un bloc posé… toutes les DEUX MINUTES.",
+      "affiche": "La Grande Pyramide, c'est environ un bloc posé toutes les 2 minutes.",
+      "fichier": "blocs/pyramide/voix/L01.wav",
+      "debut_s": 0.01,
+      "duree_s": 4.235,
+      "mots": [
+        {
+          "mot": "La",
+          "debut_s": 0.05,
+          "fin_s": 0.237
+        },
+        {
+          "mot": "Grande",
+          "debut_s": 0.237,
+          "fin_s": 0.477
+        },
+        {
+          "mot": "Pyramide,",
+          "debut_s": 0.477,
+          "fin_s": 1.117
+        },
+        {
+          "mot": "c'est",
+          "debut_s": 1.117,
+          "fin_s": 1.357
+        },
+        {
+          "mot": "environ",
+          "debut_s": 1.357,
+          "fin_s": 1.757
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.757,
+          "fin_s": 1.917
+        },
+        {
+          "mot": "bloc",
+          "debut_s": 1.917,
+          "fin_s": 2.237
+        },
+        {
+          "mot": "posé",
+          "debut_s": 2.237,
+          "fin_s": 2.92
+        },
+        {
+          "mot": "toutes",
+          "debut_s": 2.92,
+          "fin_s": 3.197
+        },
+        {
+          "mot": "les",
+          "debut_s": 3.197,
+          "fin_s": 3.517
+        },
+        {
+          "mot": "2",
+          "debut_s": 3.517,
+          "fin_s": 3.677
+        },
+        {
+          "mot": "minutes.",
+          "debut_s": 3.677,
+          "fin_s": 4.155
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "En comptant dix heures par jour — tous les jours.",
+      "affiche": "En comptant 10 heures par jour, tous les jours.",
+      "fichier": "blocs/pyramide/voix/L02.wav",
+      "debut_s": 4.575,
+      "duree_s": 2.345,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.143,
+          "fin_s": 0.192
+        },
+        {
+          "mot": "comptant",
+          "debut_s": 0.192,
+          "fin_s": 0.592
+        },
+        {
+          "mot": "10",
+          "debut_s": 0.592,
+          "fin_s": 0.712
+        },
+        {
+          "mot": "heures",
+          "debut_s": 0.712,
+          "fin_s": 0.952
+        },
+        {
+          "mot": "par",
+          "debut_s": 0.952,
+          "fin_s": 1.112
+        },
+        {
+          "mot": "jour,",
+          "debut_s": 1.112,
+          "fin_s": 1.765
+        },
+        {
+          "mot": "tous",
+          "debut_s": 1.765,
+          "fin_s": 1.912
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.912,
+          "fin_s": 2.072
+        },
+        {
+          "mot": "jours.",
+          "debut_s": 2.072,
+          "fin_s": 2.265
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Pendant une vingtaine d'années, selon la tradition.",
+      "affiche": "Pendant une vingtaine d'années, selon la tradition.",
+      "fichier": "blocs/pyramide/voix/L03.wav",
+      "debut_s": 7.185,
+      "duree_s": 2.12,
+      "mots": [
+        {
+          "mot": "Pendant",
+          "debut_s": 0.03,
+          "fin_s": 0.342
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.342,
+          "fin_s": 0.502
+        },
+        {
+          "mot": "vingtaine",
+          "debut_s": 0.502,
+          "fin_s": 0.849
+        },
+        {
+          "mot": "d'années,",
+          "debut_s": 0.849,
+          "fin_s": 1.302
+        },
+        {
+          "mot": "selon",
+          "debut_s": 1.302,
+          "fin_s": 1.502
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.502,
+          "fin_s": 1.622
+        },
+        {
+          "mot": "tradition.",
+          "debut_s": 1.622,
+          "fin_s": 2.04
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Fais le compte : environ deux virgule trois MILLIONS de blocs !",
+      "affiche": "Fais le compte : environ 2,3 millions de blocs.",
+      "fichier": "blocs/pyramide/voix/L04.wav",
+      "debut_s": 9.46,
+      "duree_s": 3.465,
+      "mots": [
+        {
+          "mot": "Fais",
+          "debut_s": 0.14,
+          "fin_s": 0.267
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.267,
+          "fin_s": 0.387
+        },
+        {
+          "mot": "compte :",
+          "debut_s": 0.387,
+          "fin_s": 0.835
+        },
+        {
+          "mot": "environ",
+          "debut_s": 0.835,
+          "fin_s": 1.507
+        },
+        {
+          "mot": "2,3",
+          "debut_s": 1.507,
+          "fin_s": 2.467
+        },
+        {
+          "mot": "millions",
+          "debut_s": 2.467,
+          "fin_s": 2.947
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.947,
+          "fin_s": 3.067
+        },
+        {
+          "mot": "blocs.",
+          "debut_s": 3.067,
+          "fin_s": 3.385
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Sans fer ni chariot à roues : du cuivre… de la pierre… du bois.",
+      "affiche": "Sans fer ni chariot à roues : du cuivre, de la pierre, du bois.",
+      "fichier": "blocs/pyramide/voix/L05.wav",
+      "debut_s": 13.095,
+      "duree_s": 4.055,
+      "mots": [
+        {
+          "mot": "Sans",
+          "debut_s": 0.03,
+          "fin_s": 0.473
+        },
+        {
+          "mot": "fer",
+          "debut_s": 0.473,
+          "fin_s": 0.673
+        },
+        {
+          "mot": "ni",
+          "debut_s": 0.673,
+          "fin_s": 0.913
+        },
+        {
+          "mot": "chariot",
+          "debut_s": 0.913,
+          "fin_s": 1.233
+        },
+        {
+          "mot": "à",
+          "debut_s": 1.233,
+          "fin_s": 1.313
+        },
+        {
+          "mot": "roues :",
+          "debut_s": 1.313,
+          "fin_s": 1.745
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.745,
+          "fin_s": 2.033
+        },
+        {
+          "mot": "cuivre,",
+          "debut_s": 2.033,
+          "fin_s": 2.63
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.63,
+          "fin_s": 2.793
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.793,
+          "fin_s": 2.913
+        },
+        {
+          "mot": "pierre,",
+          "debut_s": 2.913,
+          "fin_s": 3.515
+        },
+        {
+          "mot": "du",
+          "debut_s": 3.515,
+          "fin_s": 3.793
+        },
+        {
+          "mot": "bois.",
+          "debut_s": 3.793,
+          "fin_s": 3.975
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Deux à trois tonnes le bloc, en moyenne.",
+      "affiche": "2 à 3 tonnes le bloc, en moyenne.",
+      "fichier": "blocs/pyramide/voix/L06.wav",
+      "debut_s": 17.275,
+      "duree_s": 2.66,
+      "mots": [
+        {
+          "mot": "2",
+          "debut_s": 0.2,
+          "fin_s": 0.5
+        },
+        {
+          "mot": "à",
+          "debut_s": 0.5,
+          "fin_s": 0.7
+        },
+        {
+          "mot": "3",
+          "debut_s": 0.7,
+          "fin_s": 1.133
+        },
+        {
+          "mot": "tonnes",
+          "debut_s": 1.133,
+          "fin_s": 1.373
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.373,
+          "fin_s": 1.533
+        },
+        {
+          "mot": "bloc,",
+          "debut_s": 1.533,
+          "fin_s": 2.066
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.066,
+          "fin_s": 2.173
+        },
+        {
+          "mot": "moyenne.",
+          "debut_s": 2.173,
+          "fin_s": 2.58
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Alors, comment tenir ce rythme ? Une carrière… juste à côté.",
+      "affiche": "Alors, comment tenir ce rythme ? Une carrière juste à côté.",
+      "fichier": "blocs/pyramide/voix/L07.wav",
+      "debut_s": 20.155,
+      "duree_s": 3.395,
+      "mots": [
+        {
+          "mot": "Alors,",
+          "debut_s": 0.096,
+          "fin_s": 0.736
+        },
+        {
+          "mot": "comment",
+          "debut_s": 0.736,
+          "fin_s": 0.896
+        },
+        {
+          "mot": "tenir",
+          "debut_s": 0.896,
+          "fin_s": 1.176
+        },
+        {
+          "mot": "ce",
+          "debut_s": 1.176,
+          "fin_s": 1.296
+        },
+        {
+          "mot": "rythme ?",
+          "debut_s": 1.296,
+          "fin_s": 1.88
+        },
+        {
+          "mot": "Une",
+          "debut_s": 1.88,
+          "fin_s": 2.096
+        },
+        {
+          "mot": "carrière",
+          "debut_s": 2.096,
+          "fin_s": 2.736
+        },
+        {
+          "mot": "juste",
+          "debut_s": 2.736,
+          "fin_s": 2.976
+        },
+        {
+          "mot": "à",
+          "debut_s": 2.976,
+          "fin_s": 3.056
+        },
+        {
+          "mot": "côté.",
+          "debut_s": 3.056,
+          "fin_s": 3.315
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Peut-être en mouillant le sable : en labo, l'effort est divisé par deux… environ.",
+      "affiche": "Peut-être en mouillant le sable : en labo, l'effort est divisé par deux, environ.",
+      "fichier": "blocs/pyramide/voix/L08.wav",
+      "debut_s": 23.675,
+      "duree_s": 3.81,
+      "mots": [
+        {
+          "mot": "Peut-être",
+          "debut_s": 0.089,
+          "fin_s": 0.416
+        },
+        {
+          "mot": "en",
+          "debut_s": 0.416,
+          "fin_s": 0.523
+        },
+        {
+          "mot": "mouillant",
+          "debut_s": 0.523,
+          "fin_s": 0.776
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.776,
+          "fin_s": 0.856
+        },
+        {
+          "mot": "sable :",
+          "debut_s": 0.856,
+          "fin_s": 1.39
+        },
+        {
+          "mot": "en",
+          "debut_s": 1.39,
+          "fin_s": 1.536
+        },
+        {
+          "mot": "labo,",
+          "debut_s": 1.536,
+          "fin_s": 2.016
+        },
+        {
+          "mot": "l'effort",
+          "debut_s": 2.016,
+          "fin_s": 2.376
+        },
+        {
+          "mot": "est",
+          "debut_s": 2.376,
+          "fin_s": 2.496
+        },
+        {
+          "mot": "divisé",
+          "debut_s": 2.496,
+          "fin_s": 2.936
+        },
+        {
+          "mot": "par",
+          "debut_s": 2.936,
+          "fin_s": 3.096
+        },
+        {
+          "mot": "deux,",
+          "debut_s": 3.096,
+          "fin_s": 3.483
+        },
+        {
+          "mot": "environ.",
+          "debut_s": 3.483,
+          "fin_s": 3.73
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Et des bras — de quelques milliers à vingt mille hommes.",
+      "affiche": "Et des bras : de quelques milliers à 20 000 hommes.",
+      "fichier": "blocs/pyramide/voix/L09.wav",
+      "debut_s": 27.635,
+      "duree_s": 2.795,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.129,
+          "fin_s": 0.216
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.216,
+          "fin_s": 0.376
+        },
+        {
+          "mot": "bras :",
+          "debut_s": 0.376,
+          "fin_s": 0.956
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.956,
+          "fin_s": 1.096
+        },
+        {
+          "mot": "quelques",
+          "debut_s": 1.096,
+          "fin_s": 1.416
+        },
+        {
+          "mot": "milliers",
+          "debut_s": 1.416,
+          "fin_s": 2.056
+        },
+        {
+          "mot": "à",
+          "debut_s": 2.056,
+          "fin_s": 2.136
+        },
+        {
+          "mot": "20",
+          "debut_s": 2.136,
+          "fin_s": 2.316
+        },
+        {
+          "mot": "000",
+          "debut_s": 2.316,
+          "fin_s": 2.496
+        },
+        {
+          "mot": "hommes.",
+          "debut_s": 2.496,
+          "fin_s": 2.715
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Des Égyptiens mobilisés et nourris — PAS des esclaves.",
+      "affiche": "Des Égyptiens mobilisés et nourris, pas des esclaves.",
+      "fichier": "blocs/pyramide/voix/L10.wav",
+      "debut_s": 30.53,
+      "duree_s": 3.285,
+      "mots": [
+        {
+          "mot": "Des",
+          "debut_s": 0.121,
+          "fin_s": 0.281
+        },
+        {
+          "mot": "Égyptiens",
+          "debut_s": 0.281,
+          "fin_s": 0.801
+        },
+        {
+          "mot": "mobilisés",
+          "debut_s": 0.801,
+          "fin_s": 1.561
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.561,
+          "fin_s": 1.681
+        },
+        {
+          "mot": "nourris,",
+          "debut_s": 1.681,
+          "fin_s": 2.295
+        },
+        {
+          "mot": "pas",
+          "debut_s": 2.295,
+          "fin_s": 2.681
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.681,
+          "fin_s": 2.841
+        },
+        {
+          "mot": "esclaves.",
+          "debut_s": 2.841,
+          "fin_s": 3.205
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Qui tirait les blocs ? On le sait. Comment ils montaient ?… On en débat encore.",
+      "affiche": "Qui tirait les blocs ? On le sait. Comment ils montaient ? On en débat encore.",
+      "fichier": "blocs/pyramide/voix/L11.wav",
+      "debut_s": 34.01,
+      "duree_s": 4.13,
+      "mots": [
+        {
+          "mot": "Qui",
+          "debut_s": 0.081,
+          "fin_s": 0.241
+        },
+        {
+          "mot": "tirait",
+          "debut_s": 0.241,
+          "fin_s": 0.441
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.441,
+          "fin_s": 0.561
+        },
+        {
+          "mot": "blocs ?",
+          "debut_s": 0.561,
+          "fin_s": 1.13
+        },
+        {
+          "mot": "On",
+          "debut_s": 1.13,
+          "fin_s": 1.281
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.281,
+          "fin_s": 1.361
+        },
+        {
+          "mot": "sait.",
+          "debut_s": 1.361,
+          "fin_s": 1.82
+        },
+        {
+          "mot": "Comment",
+          "debut_s": 1.82,
+          "fin_s": 2.161
+        },
+        {
+          "mot": "ils",
+          "debut_s": 2.161,
+          "fin_s": 2.321
+        },
+        {
+          "mot": "montaient ?",
+          "debut_s": 2.321,
+          "fin_s": 3.13
+        },
+        {
+          "mot": "On",
+          "debut_s": 3.13,
+          "fin_s": 3.281
+        },
+        {
+          "mot": "en",
+          "debut_s": 3.281,
+          "fin_s": 3.441
+        },
+        {
+          "mot": "débat",
+          "debut_s": 3.441,
+          "fin_s": 3.801
+        },
+        {
+          "mot": "encore.",
+          "debut_s": 3.801,
+          "fin_s": 4.05
+        }
+      ]
+    }
+  ]
+}

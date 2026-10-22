@@ -1,0 +1,628 @@
+{
+  "voix": "fabien",
+  "credit": "Voix off : Kyutai TTS 1.6B (CC-BY 4.0), voix « fabien » (Kyutai, CC0).",
+  "provisoire": false,
+  "note": "Voix finale. `texte` = ce qui est prononcé, `affiche` = sous-titres (inchangé). `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 800 » = « huit cents », « 2007, » = « deux mille sept, », « 1980, » = « mille neuf cent quatre-vingts, », « 2014. » = « deux mille quatorze. »). debut_s / fin_s en secondes depuis le début du .wav : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin de la voix. Temps = pas de 80 ms du modèle, recalés sur la reprise réelle de la voix pour un mot qui suit une pause ; précision d'environ 0,1 s.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Ce barrage de castors se voit depuis l'espace.",
+      "affiche": "Ce barrage de castors se voit depuis l'espace.",
+      "fichier": "blocs/barrage/voix/L01.wav",
+      "duree_s": 2.41,
+      "mots": [
+        {
+          "mot": "Ce",
+          "debut_s": 0.04,
+          "fin_s": 0.17
+        },
+        {
+          "mot": "barrage",
+          "debut_s": 0.17,
+          "fin_s": 0.41
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.41,
+          "fin_s": 0.57
+        },
+        {
+          "mot": "castors",
+          "debut_s": 0.57,
+          "fin_s": 0.89
+        },
+        {
+          "mot": "se",
+          "debut_s": 0.89,
+          "fin_s": 1.05
+        },
+        {
+          "mot": "voit",
+          "debut_s": 1.05,
+          "fin_s": 1.21
+        },
+        {
+          "mot": "depuis",
+          "debut_s": 1.21,
+          "fin_s": 1.53
+        },
+        {
+          "mot": "l'espace.",
+          "debut_s": 1.53,
+          "fin_s": 2.37
+        }
+      ],
+      "prise": "L1_fabien_s14_l0 (reprise du test castor : L1.wav)"
+    },
+    {
+      "id": "L02",
+      "texte": "Huit cents mètres, le plus long du monde.",
+      "affiche": "800 mètres : le plus long du monde.",
+      "fichier": "blocs/barrage/voix/L02.wav",
+      "duree_s": 2.57,
+      "mots": [
+        {
+          "mot": "800",
+          "debut_s": 0.04,
+          "fin_s": 0.425
+        },
+        {
+          "mot": "mètres :",
+          "debut_s": 0.425,
+          "fin_s": 1.18
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.18,
+          "fin_s": 1.385
+        },
+        {
+          "mot": "plus",
+          "debut_s": 1.385,
+          "fin_s": 1.675
+        },
+        {
+          "mot": "long",
+          "debut_s": 1.675,
+          "fin_s": 1.845
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.845,
+          "fin_s": 2.015
+        },
+        {
+          "mot": "monde.",
+          "debut_s": 2.015,
+          "fin_s": 2.53
+        }
+      ],
+      "prise": "L02_fabien_s18_l0"
+    },
+    {
+      "id": "L03",
+      "texte": "Et pourtant, personne ne le connaissait.",
+      "affiche": "Et pourtant, personne ne le connaissait.",
+      "fichier": "blocs/barrage/voix/L03.wav",
+      "duree_s": 1.91,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.04,
+          "fin_s": 0.1
+        },
+        {
+          "mot": "pourtant,",
+          "debut_s": 0.1,
+          "fin_s": 0.75
+        },
+        {
+          "mot": "personne",
+          "debut_s": 0.75,
+          "fin_s": 1.06
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.06,
+          "fin_s": 1.24
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.24,
+          "fin_s": 1.43
+        },
+        {
+          "mot": "connaissait.",
+          "debut_s": 1.43,
+          "fin_s": 1.87
+        }
+      ],
+      "prise": "L03_fabien_s4_l0"
+    },
+    {
+      "id": "L04",
+      "texte": "En deux mille sept, un chercheur le repère… sur Google Earth.",
+      "affiche": "En 2007, un chercheur le repère… sur Google Earth.",
+      "fichier": "blocs/barrage/voix/L04.wav",
+      "duree_s": 3.185,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.04,
+          "fin_s": 0.16
+        },
+        {
+          "mot": "2007,",
+          "debut_s": 0.16,
+          "fin_s": 1.0
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.0,
+          "fin_s": 1.12
+        },
+        {
+          "mot": "chercheur",
+          "debut_s": 1.12,
+          "fin_s": 1.47
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.47,
+          "fin_s": 1.62
+        },
+        {
+          "mot": "repère…",
+          "debut_s": 1.62,
+          "fin_s": 2.36
+        },
+        {
+          "mot": "sur",
+          "debut_s": 2.36,
+          "fin_s": 2.49
+        },
+        {
+          "mot": "Google",
+          "debut_s": 2.49,
+          "fin_s": 2.73
+        },
+        {
+          "mot": "Earth.",
+          "debut_s": 2.73,
+          "fin_s": 3.16
+        }
+      ],
+      "prise": "L04_fabien_s7_l-1"
+    },
+    {
+      "id": "L05",
+      "texte": "Il est perdu au fond du parc Wood Buffalo, sans route ni sentier.",
+      "affiche": "Il est perdu au fond du parc Wood Buffalo, sans route ni sentier.",
+      "fichier": "blocs/barrage/voix/L05.wav",
+      "duree_s": 3.535,
+      "mots": [
+        {
+          "mot": "Il",
+          "debut_s": 0.04,
+          "fin_s": 0.165
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.165,
+          "fin_s": 0.305
+        },
+        {
+          "mot": "perdu",
+          "debut_s": 0.305,
+          "fin_s": 0.525
+        },
+        {
+          "mot": "au",
+          "debut_s": 0.525,
+          "fin_s": 0.735
+        },
+        {
+          "mot": "fond",
+          "debut_s": 0.735,
+          "fin_s": 0.905
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.905,
+          "fin_s": 1.115
+        },
+        {
+          "mot": "parc",
+          "debut_s": 1.115,
+          "fin_s": 1.435
+        },
+        {
+          "mot": "Wood",
+          "debut_s": 1.435,
+          "fin_s": 1.765
+        },
+        {
+          "mot": "Buffalo,",
+          "debut_s": 1.765,
+          "fin_s": 2.455
+        },
+        {
+          "mot": "sans",
+          "debut_s": 2.455,
+          "fin_s": 2.645
+        },
+        {
+          "mot": "route",
+          "debut_s": 2.645,
+          "fin_s": 2.885
+        },
+        {
+          "mot": "ni",
+          "debut_s": 2.885,
+          "fin_s": 3.135
+        },
+        {
+          "mot": "sentier.",
+          "debut_s": 3.135,
+          "fin_s": 3.495
+        }
+      ],
+      "prise": "L05_fabien_s9_l0"
+    },
+    {
+      "id": "L06",
+      "texte": "Pour le bâtir : des branches, de la boue… et des dents orange, durcies au fer.",
+      "affiche": "Pour le bâtir : des branches, de la boue… et des dents orange, durcies au fer.",
+      "fichier": "blocs/barrage/voix/L06.wav",
+      "duree_s": 4.24,
+      "mots": [
+        {
+          "mot": "Pour",
+          "debut_s": 0.04,
+          "fin_s": 0.17
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.17,
+          "fin_s": 0.32
+        },
+        {
+          "mot": "bâtir :",
+          "debut_s": 0.32,
+          "fin_s": 0.57
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.57,
+          "fin_s": 0.71
+        },
+        {
+          "mot": "branches,",
+          "debut_s": 0.71,
+          "fin_s": 1.24
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.24,
+          "fin_s": 1.36
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.36,
+          "fin_s": 1.5
+        },
+        {
+          "mot": "boue…",
+          "debut_s": 1.5,
+          "fin_s": 2.35
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.35,
+          "fin_s": 2.46
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.46,
+          "fin_s": 2.57
+        },
+        {
+          "mot": "dents",
+          "debut_s": 2.57,
+          "fin_s": 2.795
+        },
+        {
+          "mot": "orange,",
+          "debut_s": 2.795,
+          "fin_s": 3.435
+        },
+        {
+          "mot": "durcies",
+          "debut_s": 3.435,
+          "fin_s": 3.75
+        },
+        {
+          "mot": "au",
+          "debut_s": 3.75,
+          "fin_s": 3.92
+        },
+        {
+          "mot": "fer.",
+          "debut_s": 3.92,
+          "fin_s": 4.2
+        }
+      ],
+      "prise": "L06_fabien_s6_l-1"
+    },
+    {
+      "id": "L07",
+      "texte": "Le but : un lac assez profond pour que l'entrée de la hutte reste sous l'eau, même sous la glace.",
+      "affiche": "Le but : un lac assez profond pour que l'entrée de la hutte reste sous l'eau, même sous la glace.",
+      "fichier": "blocs/barrage/voix/L07.wav",
+      "duree_s": 4.965,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.04,
+          "fin_s": 0.17
+        },
+        {
+          "mot": "but :",
+          "debut_s": 0.17,
+          "fin_s": 0.39
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.39,
+          "fin_s": 0.57
+        },
+        {
+          "mot": "lac",
+          "debut_s": 0.57,
+          "fin_s": 0.83
+        },
+        {
+          "mot": "assez",
+          "debut_s": 0.83,
+          "fin_s": 1.13
+        },
+        {
+          "mot": "profond",
+          "debut_s": 1.13,
+          "fin_s": 1.62
+        },
+        {
+          "mot": "pour",
+          "debut_s": 1.62,
+          "fin_s": 1.8
+        },
+        {
+          "mot": "que",
+          "debut_s": 1.8,
+          "fin_s": 1.935
+        },
+        {
+          "mot": "l'entrée",
+          "debut_s": 1.935,
+          "fin_s": 2.35
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.35,
+          "fin_s": 2.49
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.49,
+          "fin_s": 2.64
+        },
+        {
+          "mot": "hutte",
+          "debut_s": 2.64,
+          "fin_s": 3.02
+        },
+        {
+          "mot": "reste",
+          "debut_s": 3.02,
+          "fin_s": 3.31
+        },
+        {
+          "mot": "sous",
+          "debut_s": 3.31,
+          "fin_s": 3.535
+        },
+        {
+          "mot": "l'eau,",
+          "debut_s": 3.535,
+          "fin_s": 3.99
+        },
+        {
+          "mot": "même",
+          "debut_s": 3.99,
+          "fin_s": 4.19
+        },
+        {
+          "mot": "sous",
+          "debut_s": 4.19,
+          "fin_s": 4.35
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.35,
+          "fin_s": 4.5
+        },
+        {
+          "mot": "glace.",
+          "debut_s": 4.5,
+          "fin_s": 4.925
+        }
+      ],
+      "prise": "L07_fabien_s10_l-1"
+    },
+    {
+      "id": "L08",
+      "texte": "En mille neuf cent quatre-vingts, il n'existait pas. Dix ans plus tard, il était là.",
+      "affiche": "En 1980, il n'existait pas. 10 ans plus tard, il était là.",
+      "fichier": "blocs/barrage/voix/L08.wav",
+      "duree_s": 4.15,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.04,
+          "fin_s": 0.155
+        },
+        {
+          "mot": "1980,",
+          "debut_s": 0.155,
+          "fin_s": 1.665
+        },
+        {
+          "mot": "il",
+          "debut_s": 1.665,
+          "fin_s": 1.77
+        },
+        {
+          "mot": "n'existait",
+          "debut_s": 1.77,
+          "fin_s": 2.195
+        },
+        {
+          "mot": "pas.",
+          "debut_s": 2.195,
+          "fin_s": 2.79
+        },
+        {
+          "mot": "10",
+          "debut_s": 2.79,
+          "fin_s": 3.005
+        },
+        {
+          "mot": "ans",
+          "debut_s": 3.005,
+          "fin_s": 3.135
+        },
+        {
+          "mot": "plus",
+          "debut_s": 3.135,
+          "fin_s": 3.305
+        },
+        {
+          "mot": "tard,",
+          "debut_s": 3.305,
+          "fin_s": 3.655
+        },
+        {
+          "mot": "il",
+          "debut_s": 3.655,
+          "fin_s": 3.765
+        },
+        {
+          "mot": "était",
+          "debut_s": 3.765,
+          "fin_s": 3.935
+        },
+        {
+          "mot": "là.",
+          "debut_s": 3.935,
+          "fin_s": 4.11
+        }
+      ],
+      "prise": "L08_fabien_s14_l-1"
+    },
+    {
+      "id": "L09",
+      "texte": "Bâti par des générations de castors.",
+      "affiche": "Bâti par des générations de castors.",
+      "fichier": "blocs/barrage/voix/L09.wav",
+      "duree_s": 2.17,
+      "mots": [
+        {
+          "mot": "Bâti",
+          "debut_s": 0.04,
+          "fin_s": 0.365
+        },
+        {
+          "mot": "par",
+          "debut_s": 0.365,
+          "fin_s": 0.605
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.605,
+          "fin_s": 0.765
+        },
+        {
+          "mot": "générations",
+          "debut_s": 0.765,
+          "fin_s": 1.245
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.245,
+          "fin_s": 1.405
+        },
+        {
+          "mot": "castors.",
+          "debut_s": 1.405,
+          "fin_s": 2.13
+        }
+      ],
+      "prise": "L3_fabien_s8_l0 (reprise du test castor : L3.wav)"
+    },
+    {
+      "id": "L10",
+      "texte": "Le premier humain à marcher dessus ? C'était en deux mille quatorze.",
+      "affiche": "Le premier humain à marcher dessus ? C'était en 2014.",
+      "fichier": "blocs/barrage/voix/L10.wav",
+      "duree_s": 3.485,
+      "mots": [
+        {
+          "mot": "Le",
+          "debut_s": 0.04,
+          "fin_s": 0.2
+        },
+        {
+          "mot": "premier",
+          "debut_s": 0.2,
+          "fin_s": 0.48
+        },
+        {
+          "mot": "humain",
+          "debut_s": 0.48,
+          "fin_s": 0.82
+        },
+        {
+          "mot": "à",
+          "debut_s": 0.82,
+          "fin_s": 0.96
+        },
+        {
+          "mot": "marcher",
+          "debut_s": 0.96,
+          "fin_s": 1.29
+        },
+        {
+          "mot": "dessus ?",
+          "debut_s": 1.29,
+          "fin_s": 2.04
+        },
+        {
+          "mot": "C'était",
+          "debut_s": 2.04,
+          "fin_s": 2.33
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.33,
+          "fin_s": 2.51
+        },
+        {
+          "mot": "2014.",
+          "debut_s": 2.51,
+          "fin_s": 3.445
+        }
+      ],
+      "prise": "L10_fabien_s9_l-1"
+    }
+  ]
+}

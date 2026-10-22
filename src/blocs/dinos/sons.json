@@ -1,0 +1,891 @@
+{
+ "eclair_teleport": {
+  "fichier": "blocs/dinos/son/eclair_teleport.wav",
+  "duree_s": 2.6,
+  "description": "Éclair de téléportation : montée aiguë qui se charge (0,0-0,5 s), COUP électrique + boum à 0,5 s, arcs crépitants, scintillement (2,6 s).",
+  "plans": "S01 le voyageur apparaît (caler 0,5 s sur le flash blanc)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.0,
+  "lufs_i": -18.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "flash": 0.5
+  },
+  "gain_db_conseille": -7.0
+ },
+ "ambiance_foret": {
+  "fichier": "blocs/dinos/son/ambiance_foret.wav",
+  "duree_s": 12.0,
+  "description": "Forêt du Crétacé : souffle chaud et humide, insectes qui grésillent, cris lointains étranges (hululements graves, bramements rauques), aucun oiseau moderne. Boucle de 12 s.",
+  "plans": "S01 dès l'image 0 (après l'éclair), S02, S03, S09 (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.2,
+  "lufs_i": -11.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.2
+ },
+ "rugissement_lointain": {
+  "fichier": "blocs/dinos/son/rugissement_lointain.wav",
+  "duree_s": 4.0,
+  "description": "Rugissement lointain du T-rex, étouffé par la distance : attaque rauque à 0,25 s, grondement qui s'étire jusqu'à 2,6 s, écho de vallée (4,0 s).",
+  "plans": "S01 sur « T-rex » (caler 0,25 s sur la silhouette dans la brume)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.25
+  },
+  "gain_db_conseille": -9.5
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/dinos/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S01, S05, S10, S12 : Mondo surgit (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/dinos/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S02, S04, S07, S09 : pastilles de priorité « 1 », « 2 », « 3 », « 4 » (alterner a / b / c) ; S05 étiquette « 10 M »",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/dinos/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "idem (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_c": {
+  "fichier": "blocs/dinos/son/pop_etiquette_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise c (sol5). (repris des vidéos précédentes)",
+  "plans": "S01 hook « 68 MILLIONS D'ANNÉES » ; S09 tampons barrés « HERBE », « BLÉ », « FRUITS » (un pop par tampon)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -4.1,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "fronde_froisse": {
+  "fichier": "blocs/dinos/son/fronde_froisse.wav",
+  "duree_s": 1.7,
+  "description": "Une grande fronde de fougère qui se froisse et glisse sur le voyageur (1,7 s, repris de la vidéo des termites).",
+  "plans": "S02 il s'accroupit sous la fronde (caler 0,0 s sur le mouvement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.2,
+  "lufs_i": -10.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -10.8
+ },
+ "vent_leger": {
+  "fichier": "blocs/dinos/son/vent_leger.wav",
+  "duree_s": 10.0,
+  "description": "Brise chaude et humide dans les feuilles (repris de la vidéo Gibraltar). Boucle de 10 s.",
+  "plans": "S02, S04, S09 : fond très bas (sous l'ambiance de forêt)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.1,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.2
+ },
+ "lezard_detale": {
+  "fichier": "blocs/dinos/son/lezard_detale.wav",
+  "duree_s": 1.4,
+  "description": "Petit lézard qui détale dans les feuilles : trottinement minuscule et rapide (0,0-0,95 s), froissement qui s'éloigne (1,4 s).",
+  "plans": "S03 le lézard traverse la clairière (caler 0,0 s sur son départ)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.9,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.1
+ },
+ "raptor_feule": {
+  "fichier": "blocs/dinos/son/raptor_feule.wav",
+  "duree_s": 1.7,
+  "description": "Feulement du raptor : trois « kek » secs (0,0 / 0,16 / 0,3 s), souffle sifflant, petit cri aigu qui monte (1,0-1,5 s) (1,7 s).",
+  "plans": "S03 le raptor surgit des fougères (caler 0,0 s sur son apparition)",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.2,
+  "lufs_i": -9.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "kek": 0.0,
+   "cri": 1.0
+  },
+  "gain_db_conseille": -14.8
+ },
+ "raptor_course": {
+  "fichier": "blocs/dinos/son/raptor_course.wav",
+  "duree_s": 2.0,
+  "description": "Course du raptor : sept foulées sèches de plus en plus rapprochées (0,0-0,95 s), BOND à 1,25 s, atterrissage à 1,45 s, claquement de mâchoire à 1,5 s (2,0 s).",
+  "plans": "S03 le raptor court puis rattrape le lézard d'un bond (caler 1,45 s sur l'atterrissage, avant la coupe)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "bond": 1.2,
+   "atterrit": 1.45
+  },
+  "gain_db_conseille": -8.3
+ },
+ "riviere_lente": {
+  "fichier": "blocs/dinos/son/riviere_lente.wav",
+  "duree_s": 10.0,
+  "description": "Rivière brune et lente : écoulement large et doux, ondulations, clapotis et glouglous sur la berge. Boucle de 10 s.",
+  "plans": "S04 et S05 (tout le plan, fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.5,
+  "lufs_i": -12.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.4
+ },
+ "croco_bulles": {
+  "fichier": "blocs/dinos/son/croco_bulles.wav",
+  "duree_s": 1.8,
+  "description": "Bulles du Deinosuchus qui remonte : douze bulles de plus en plus grosses (0,0-1,2 s), grosse bulle à 1,3 s (1,8 s).",
+  "plans": "S05 les deux yeux émergent (caler 1,3 s sur l'apparition des yeux)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.3,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "grosse": 1.3
+  },
+  "gain_db_conseille": -10.7
+ },
+ "croco_gerbe": {
+  "fichier": "blocs/dinos/son/croco_gerbe.wav",
+  "duree_s": 2.2,
+  "description": "Gerbe d'eau quand la gueule jaillit : explosion à 0,0 s, retombée de gouttes (0,2-1,6 s) (2,2 s).",
+  "plans": "S05 la gueule jaillit de l'eau (caler 0,0 s sur le jaillissement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.6,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "jaillit": 0.0
+  },
+  "gain_db_conseille": -10.4
+ },
+ "croco_claque": {
+  "fichier": "blocs/dinos/son/croco_claque.wav",
+  "duree_s": 1.0,
+  "description": "Claquement de mâchoire énorme et mouillé à 0,0 s, second claquement plus sec à 0,07 s (1,0 s).",
+  "plans": "S05 les mâchoires claquent dans le vide (caler 0,0 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.6,
+  "lufs_i": -19.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -7.4
+ },
+ "chute_fesses": {
+  "fichier": "blocs/dinos/son/chute_fesses.wav",
+  "duree_s": 1.3,
+  "description": "Chute sur les fesses dans la boue : THUD à 0,0 s, splotch, rebond mou à 0,28 s (1,3 s).",
+  "plans": "S05 le voyageur recule et tombe (caler 0,0 s sur l'impact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -18.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.6
+ },
+ "mondo_ohoh": {
+  "fichier": "blocs/dinos/son/mondo_ohoh.wav",
+  "duree_s": 1.1,
+  "description": "Mondo grimace « oh oh » : deux notes de marimba qui descendent (0,0 et 0,28 s), petit frisson (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S10 Mondo arrête la main (caler 0,0 s sur son geste) ; S12 Mondo se cache les yeux",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.9,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "oh": 0.0,
+   "oh2": 0.28
+  },
+  "gain_db_conseille": -14.1
+ },
+ "archet_frotte": {
+  "fichier": "blocs/dinos/son/archet_frotte.wav",
+  "duree_s": 3.4,
+  "description": "L'archet frotte le bâton : sept allers-retours de bois sur bois qui crissent, de plus en plus rapides (0,0-2,9 s), souffle de fumée (3,4 s).",
+  "plans": "S06 le voyageur frotte (caler 0,0 s sur le premier aller-retour)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.3,
+  "lufs_i": -14.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "dernier": 2.55,
+   "fumee": 2.7
+  },
+  "gain_db_conseille": -9.7
+ },
+ "feu_prend": {
+  "fichier": "blocs/dinos/son/feu_prend.wav",
+  "duree_s": 3.2,
+  "description": "Le feu prend : braise qui crépite (0,0-1,0 s), « fouf » de la flamme à 1,05 s, crépitement qui s'installe (3,2 s).",
+  "plans": "S06 la flamme apparaît (caler 1,05 s sur la flamme)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "fouf": 1.05
+  },
+  "gain_db_conseille": -8.8
+ },
+ "feu_crepite": {
+  "fichier": "blocs/dinos/son/feu_crepite.wav",
+  "duree_s": 6.0,
+  "description": "Feu qui crépite : ronflement grave, craquements de braises, pops, souffle chaud (repris de la vidéo maison). Boucle de 6 s.",
+  "plans": "S06 après `feu_prend`, S08 (nuit, plan entier), S11 (fond) ; bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.3,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.2
+ },
+ "gamelle_bout": {
+  "fichier": "blocs/dinos/son/gamelle_bout.wav",
+  "duree_s": 6.0,
+  "description": "La gamelle bout : grosses bulles qui crèvent, murmure de l'eau, vapeur qui siffle, tintements du métal. Boucle de 6 s.",
+  "plans": "S06 la gamelle sur le feu (dès qu'elle bout)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.5,
+  "lufs_i": -13.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.2
+ },
+ "bulles_microbes": {
+  "fichier": "blocs/dinos/son/bulles_microbes.wav",
+  "duree_s": 1.4,
+  "description": "Petites bulles qui éclatent à la surface : dix « plic » aigus (0,0-1,1 s) (repris de la vidéo 15 toilettes) (1,4 s).",
+  "plans": "S06 les microbes pixel disparaissent dans les bulles",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -6.3
+ },
+ "scintillement_court": {
+  "fichier": "blocs/dinos/son/scintillement_court.wav",
+  "duree_s": 0.9,
+  "description": "Petit scintillement (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S12 le globe s'allume / S06 les microbes disparaissent dans les bulles",
+  "categorie": "habillage",
+  "lufs_m_max": -8.8,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "pas_troupeau": {
+  "fichier": "blocs/dinos/son/pas_troupeau.wav",
+  "duree_s": 7.0,
+  "description": "Le troupeau de tricératops passe en dessous : pas lourds irréguliers qui font trembler le sol (premier à 0,3 s), sommet vers 3,5 s, puis ils s'éloignent (7,0 s).",
+  "plans": "S07 le troupeau passe sur le sentier (caler 0,0 s sur son entrée à l'écran, le sol tremble)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sommet": 3.5
+  },
+  "gain_db_conseille": -8.4
+ },
+ "grillons_nuit": {
+  "fichier": "blocs/dinos/son/grillons_nuit.wav",
+  "duree_s": 8.0,
+  "description": "Grillons de nuit chauds (repris de la vidéo tunnel). Boucle de 8 s.",
+  "plans": "S08 toute la nuit (fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.3,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.1
+ },
+ "moustiques": {
+  "fichier": "blocs/dinos/son/moustiques.wav",
+  "duree_s": 8.0,
+  "description": "Moustiques qui bourdonnent autour du feu (repris de la vidéo barrage). Boucle de 8 s.",
+  "plans": "S08 sur « moustiques » (les chasser avec la fumée : baisser peu à peu)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.4
+ },
+ "tampon_toxique": {
+  "fichier": "blocs/dinos/son/tampon_toxique.wav",
+  "duree_s": 1.8,
+  "description": "Coup de tampon TOXIQUE : THUD à 0,0 s, claquement net, buzzer d'alarme descendant à deux tons (0,12-0,75 s) (1,8 s).",
+  "plans": "S10 le panneau « TOXIQUE » est frappé (caler 0,0 s sur le tampon)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.5,
+  "lufs_i": -8.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tampon": 0.0,
+   "buzzer": 0.12
+  },
+  "gain_db_conseille": -12.5
+ },
+ "larve_croc": {
+  "fichier": "blocs/dinos/son/larve_croc.wav",
+  "duree_s": 0.9,
+  "description": "Croc de larve : croquant gras (0,0-0,15 s), éclatement mou à 0,12 s, mastication (0,3-0,7 s) (0,9 s).",
+  "plans": "S11 il croque la larve (caler 0,0 s sur la bouchée)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -16.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "croc": 0.0
+  },
+  "gain_db_conseille": -9.6
+ },
+ "beurk_trombone": {
+  "fichier": "blocs/dinos/son/beurk_trombone.wav",
+  "duree_s": 1.4,
+  "description": "« Beurk » muet : petit trombone triste (glissando 330 -> 170 Hz, wah-wah qui se ferme), sans voix (1,4 s).",
+  "plans": "S11 la grimace du voyageur (caler 0,0 s sur le début de la grimace)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -9.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.9
+ },
+ "jingle_content": {
+  "fichier": "blocs/dinos/son/jingle_content.wav",
+  "duree_s": 1.6,
+  "description": "Petit jingle content : quatre notes de marimba qui montent (0,0 / 0,12 / 0,24 / 0,36 s) + carillon (1,6 s).",
+  "plans": "S11 il lève le pouce (caler 0,36 s sur le pouce)",
+  "categorie": "habillage",
+  "lufs_m_max": -9.2,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "pouce": 0.36
+  },
+  "gain_db_conseille": -13.8
+ },
+ "mondo_sourit": {
+  "fichier": "blocs/dinos/son/mondo_sourit.wav",
+  "duree_s": 0.9,
+  "description": "Mondo sourit : trois notes chaudes de marimba qui montent (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S11 le voyageur approuve, Mondo content",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.9
+ },
+ "alerte_ping": {
+  "fichier": "blocs/dinos/son/alerte_ping.wav",
+  "duree_s": 1.2,
+  "description": "Ping d'alerte du globe : deux pulsations de sonar (0,0 et 0,3 s) puis scintillement (1,2 s).",
+  "plans": "S12 la zone rouge s'allume sur le globe (caler 0,0 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.8,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ping": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "grondement_final": {
+  "fichier": "blocs/dinos/son/grondement_final.wav",
+  "duree_s": 5.0,
+  "description": "Grondement grave final : sol qui vibre, grognement sous-grave qui enfle (0,0-2,8 s), souffle rauque d'un animal énorme tout près (5,0 s).",
+  "plans": "S12 le T-rex se dresse derrière le voyageur (démarrer au début du recul)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.2,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sommet": 2.1
+  },
+  "gain_db_conseille": -10.8
+ },
+ "trex_pas": {
+  "fichier": "blocs/dinos/son/trex_pas.wav",
+  "duree_s": 3.4,
+  "description": "Deux pas géants du T-rex : boum sous-grave à 0,15 s puis à 1,55 s (plus proche), craquements de branches (3,4 s).",
+  "plans": "S12 le T-rex avance derrière le voyageur (caler 0,15 s / 1,55 s sur ses pas)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -16.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pas1": 0.15,
+   "pas2": 1.55
+  },
+  "gain_db_conseille": -7.5
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/dinos/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S12 le recul final sur le camp et le T-rex ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/dinos/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/dinos/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "musique": {
+  "fichier": "blocs/dinos/son/musique.wav",
+  "duree_s": 60.9,
+  "description": "Musique de toute la vidéo, aventure légère et ludique (marimba, percussions de bois) à ≈ 112 bpm : relance sur chaque « Priorité » (L02, L04, L07, L09), suspense (mineur + battement grave) sur S03, S05 et S12, fin chaleureuse sur « ailleurs » (L12). Composée à partir du minutage (0,0 s = image 0). Voir « _musique ».",
+  "plans": "S01 à S12 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -21.2,
+  "lra_lu": 4.2,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -13.1,
+  "gain_db_conseille": -3.8,
+  "sonie_par_section_lufs": {
+   "A": -20.8,
+   "B": -21.3,
+   "C": -21.6,
+   "D": -21.1,
+   "E": -22.1,
+   "F": -22.1
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/dinos/son/musique_percussions.wav",
+  "duree_s": 60.9,
+  "description": "Piste séparée de la musique : tambour de bois, grosse peau douce, claps, hochet, woodblock, cymbale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -25.9,
+  "lufs_m_max": -16.1
+ },
+ "musique_basse": {
+  "fichier": "blocs/dinos/son/musique_basse.wav",
+  "duree_s": 60.9,
+  "description": "Piste séparée de la musique : basse ronde (do, la, ré, fa, sol, mi). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -35.3,
+  "lufs_m_max": -30.5
+ },
+ "musique_melodie": {
+  "fichier": "blocs/dinos/son/musique_melodie.wav",
+  "duree_s": 60.9,
+  "description": "Piste séparée de la musique : marimba, pizzicati, carillon et cors. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -23.7,
+  "lufs_m_max": -16.0
+ },
+ "musique_nappe": {
+  "fichier": "blocs/dinos/son/musique_nappe.wav",
+  "duree_s": 60.9,
+  "description": "Piste séparée de la musique : nappe tenue : sombre sur les phrases « Mais… », claire sur les « Alors… », chaleureuse sur « ailleurs ». Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -28.5,
+  "lufs_m_max": -24.3
+ },
+ "_musique": {
+  "fichier": "blocs/dinos/son/musique.wav",
+  "duree_s": 60.9,
+  "duree_images": 1827,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur (aventure) / la mineur - ré mineur - fa - mi mineur (suspense S03, S05, S12 avec battement de tambour grave) ; fin do majeur 9 - fa majeur 7 sur « ailleurs »",
+  "tempos_bpm": {
+   "nominal": 112,
+   "min": 107.6,
+   "max": 114.4
+  },
+  "pas_s_par_segment": [
+   0.5576,
+   0.5267,
+   0.5372,
+   0.5246,
+   0.5324
+  ],
+  "ancres_grille": [
+   {
+    "s": 0.0,
+    "temps": 0
+   },
+   {
+    "s": 6.133,
+    "temps": 11
+   },
+   {
+    "s": 14.033,
+    "temps": 26
+   },
+   {
+    "s": 28.0,
+    "temps": 52
+   },
+   {
+    "s": 37.967,
+    "temps": 71
+   },
+   {
+    "s": 56.6,
+    "temps": 106
+   }
+  ],
+  "temps_forts_s": [
+   0.0,
+   1.667,
+   6.133,
+   14.033,
+   28.0,
+   37.967,
+   56.6,
+   56.6
+  ],
+  "temps_forts": [
+   {
+    "nom": "depart",
+    "s": 0.0,
+    "image": 0,
+    "note": "image 0 : tambour et carillon, la pulsation démarre (hook « 68 MILLIONS D'ANNÉES »)"
+   },
+   {
+    "nom": "68_millions",
+    "s": 1.667,
+    "image": 50,
+    "note": "S01 « 68 » : arpège de marimba qui monte (le mot-clé s'allume)"
+   },
+   {
+    "nom": "alors_L02",
+    "s": 6.133,
+    "image": 184,
+    "note": "L02 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L04",
+    "s": 14.033,
+    "image": 421,
+    "note": "L04 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L07",
+    "s": 28.0,
+    "image": 840,
+    "note": "L07 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L09",
+    "s": 37.967,
+    "image": 1139,
+    "note": "L09 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "felicitations",
+    "s": 56.6,
+    "image": 1698,
+    "note": "S15 « Félicitations » : do majeur 9, carillon, cors, accord chaleureux"
+   },
+   {
+    "nom": "accord_final",
+    "s": 56.6,
+    "image": 1698,
+    "note": "S15 accord final de do majeur 9, qui s'éteint à la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01",
+    "debut_s": 0.0,
+    "fin_s": 6.133,
+    "debut_image": 0,
+    "fin_image": 184,
+    "gain_db": -10.4
+   },
+   {
+    "nom": "B",
+    "plan": "S02-S03",
+    "debut_s": 6.133,
+    "fin_s": 14.033,
+    "debut_image": 184,
+    "fin_image": 421,
+    "gain_db": -10.2
+   },
+   {
+    "nom": "C",
+    "plan": "S04-S06",
+    "debut_s": 14.033,
+    "fin_s": 28.0,
+    "debut_image": 421,
+    "fin_image": 840,
+    "gain_db": -9.7
+   },
+   {
+    "nom": "D",
+    "plan": "S07-S08",
+    "debut_s": 28.0,
+    "fin_s": 37.967,
+    "debut_image": 840,
+    "fin_image": 1139,
+    "gain_db": -10.4
+   },
+   {
+    "nom": "E",
+    "plan": "S09-S12",
+    "debut_s": 37.967,
+    "fin_s": 56.6,
+    "debut_image": 1139,
+    "fin_image": 1698,
+    "gain_db": -9.7
+   },
+   {
+    "nom": "F",
+    "plan": "S12",
+    "debut_s": 56.6,
+    "fin_s": 59.5,
+    "debut_image": 1698,
+    "fin_image": 1785,
+    "gain_db": -13.4
+   }
+  ],
+  "gains_section_db": {
+   "A": -10.4,
+   "B": -10.2,
+   "C": -9.7,
+   "D": -10.4,
+   "E": -9.7,
+   "F": -13.4
+  },
+  "fin_musique_s": 59.5,
+  "fin_musique_image": 1785,
+  "coupe_musique_image": 1785,
+  "coupure_s": 59.5,
+  "coupure_image": 1785,
+  "stems": {
+   "percussions": "blocs/dinos/son/musique_percussions.wav",
+   "basse": "blocs/dinos/son/musique_basse.wav",
+   "melodie": "blocs/dinos/son/musique_melodie.wav",
+   "nappe": "blocs/dinos/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -28.9,
+   "basse": -36.8,
+   "melodie": -26.3,
+   "nappe": -30.9
+  },
+  "minutage": {
+   "duration": 1827,
+   "shots": {
+    "S01": [
+     0,
+     177
+    ],
+    "S02": [
+     177,
+     323
+    ],
+    "S03": [
+     323,
+     410
+    ],
+    "S04": [
+     410,
+     526
+    ],
+    "S05": [
+     526,
+     695
+    ],
+    "S06": [
+     695,
+     833
+    ],
+    "S07": [
+     833,
+     958
+    ],
+    "S08": [
+     958,
+     1125
+    ],
+    "S09": [
+     1125,
+     1295
+    ],
+    "S10": [
+     1295,
+     1397
+    ],
+    "S11": [
+     1397,
+     1544
+    ],
+    "S12": [
+     1544,
+     1785
+    ]
+   },
+   "voix": {
+    "L01": [
+     5,
+     168
+    ],
+    "L02": [
+     182,
+     318
+    ],
+    "L03": [
+     328,
+     401
+    ],
+    "L04": [
+     415,
+     521
+    ],
+    "L05": [
+     531,
+     688
+    ],
+    "L06": [
+     700,
+     824
+    ],
+    "L07": [
+     838,
+     951
+    ],
+    "L08": [
+     963,
+     1116
+    ],
+    "L09": [
+     1130,
+     1290
+    ],
+    "L10": [
+     1300,
+     1390
+    ],
+    "L11": [
+     1402,
+     1529
+    ],
+    "L12": [
+     1549,
+     1710
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 et dure EXACTEMENT toute la vidéo (DURATION). Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). Pulsation régulière à ≈ 112 bpm (grille élastique) ancrée sur chaque « Priorité » (L02, L04, L07, L09 = relances `alors_Lxx` dans temps_forts : roulé de hochet, marimba qui monte, accent de carillon sur le mot) et sur « ailleurs » (L12 : accord chaleureux, après le suspense de S12). La note finale tient jusqu'à la fin de marque où un fondu de 0,8 s l'éteint. Toujours en sourdine sous la voix : gain_db_conseille ≈ -25 LUFS intégré. Si timing.ts change : python audio/dinos_sons.py --seulement musique (SANS --cache)."
+ },
+ "_info": {
+  "genere_par": "audio/dinos_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (clac a-b-c, tuyau_clipse a-b, miam a-b-c, terre a-b, whoosh coupe a-b, pop a-b-c) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30).",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C2: Cue[] = [{ id: 'c2_glouglou', image: motDe('L07', 'glouglou') - im(sons.glouglou_siphon.repere_s.debut), son: 'glouglou_siphon' }];",
+  "regeneration": "python audio/dinos_sons.py --seulement musique   (après un changement de timing.ts, SANS --cache)"
+ }
+}

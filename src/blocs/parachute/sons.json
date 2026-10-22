@@ -1,0 +1,1029 @@
+{
+ "avion_passage": {
+  "fichier": "blocs/parachute/son/avion_passage.wav",
+  "duree_s": 5.2,
+  "description": "Bimoteur à hélices (années 40) qui passe au-dessus : deux moteurs désaccordés, effet Doppler, il enfle, passe de gauche à droite et s'éloigne (5,2 s). Le passage, le plus fort et le plus grave, est à 2,3 s.",
+  "plans": "S01 « depuis un avion » (caler 2,3 s sur le passage de l'avion dans le cadre)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.0,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "passage": 2.3
+  },
+  "gain_db_conseille": -10.0
+ },
+ "avion_loin": {
+  "fichier": "blocs/parachute/son/avion_loin.wav",
+  "duree_s": 6.0,
+  "description": "Moteurs d'avion lointains, boucle parfaite de 6 s : ronron grave sans aigus. Fond des plans en plein ciel, sous la voix.",
+  "plans": "S01, S02 (fond, quand l'avion est loin) ; fin de S11 très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.9,
+  "lufs_i": -10.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.1
+ },
+ "vent_chute": {
+  "fichier": "blocs/parachute/son/vent_chute.wav",
+  "duree_s": 8.0,
+  "description": "Vent de chute libre, boucle de 8 s : souffle vif, deux sifflements qui dérivent, sans sable.",
+  "plans": "S01, S11 (fond du ciel, sous la voix)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.3
+ },
+ "toile_pop": {
+  "fichier": "blocs/parachute/son/toile_pop.wav",
+  "duree_s": 1.1,
+  "description": "Le parachute s'ouvre : « pop » feutré (coup d'air sourd + frémissement de toile qui se tend). Début à 0,0 s.",
+  "plans": "S01 parachutes qui s'ouvrent derrière l'avion (« pop, pop »), S02, S11",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -9.6
+ },
+ "toile_claque": {
+  "fichier": "blocs/parachute/son/toile_claque.wav",
+  "duree_s": 1.5,
+  "description": "La toile claque dans le vent : six claquements qui s'espacent et faiblissent (0,0 / 0,17 / 0,34 / 0,53 / 0,72 / 0,95 s) sur un frémissement.",
+  "plans": "S01, S02, S11 (parachute qui se gonfle ou ballotte)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.6,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claques": [
+    0.0,
+    0.17,
+    0.34,
+    0.53,
+    0.72,
+    0.95
+   ]
+  },
+  "gain_db_conseille": -7.4
+ },
+ "toile_affaisse": {
+  "fichier": "blocs/parachute/son/toile_affaisse.wav",
+  "duree_s": 2.4,
+  "description": "La toile s'affaisse sur l'herbe : long soupir d'air qui s'assombrit, deux ou trois plis qui retombent (2,4 s).",
+  "plans": "S02 premier parachute au sol ; S10 parachutes affaissés ; S11 atterrissage",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.4,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.6
+ },
+ "caisse_sol_herbe": {
+  "fichier": "blocs/parachute/son/caisse_sol_herbe.wav",
+  "duree_s": 1.0,
+  "description": "La caisse touche l'herbe : coup sourd de bois qui s'enfonce, herbe écrasée, petit rebond feutré à 0,16 s. Impact à 0,0 s.",
+  "plans": "S02 premier atterrissage ; S10 ; S11 atterrissage de Geronimo ; S08 essais",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.2,
+  "lufs_i": -19.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "rebond": 0.16
+  },
+  "gain_db_conseille": -7.8
+ },
+ "caisse_sol_table": {
+  "fichier": "blocs/parachute/son/caisse_sol_table.wav",
+  "duree_s": 0.9,
+  "description": "La caisse se pose sur la table du plan technique : bois sur bois, sec et clair, rebond à 0,11 s. Impact à 0,0 s.",
+  "plans": "S07 la caisse touche la table (juste avant le clac)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0,
+   "rebond": 0.11
+  },
+  "gain_db_conseille": -8.0
+ },
+ "caisse_clac_a": {
+  "fichier": "blocs/parachute/son/caisse_clac_a.wav",
+  "duree_s": 0.6,
+  "description": "LEITMOTIV « CLAC », prise 1 : la caisse s'ouvre. Sangles qui lâchent (0,0 s), deux moitiés de bois qui claquent d'un coup (0,011 s), la charnière rebondit à 0,085 et 0,14 s. Sec, net. Impact à 0,011 s.",
+  "plans": "S07 (la démonstration), S08 chaque essai, S09 la caisse de Geronimo, S10 caisses qui s'ouvrent, S11",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -17.4,
+  "lufs_i": -20.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.011
+  },
+  "gain_db_conseille": 0.0
+ },
+ "caisse_clac_b": {
+  "fichier": "blocs/parachute/son/caisse_clac_b.wav",
+  "duree_s": 0.6,
+  "description": "LEITMOTIV « CLAC », prise 2 (bois un peu plus grave). Impact à 0,011 s. Alterner a / b / c.",
+  "plans": "S08 essai 2, S10",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -17.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -2.6,
+  "repere_s": {
+   "impact": 0.011
+  },
+  "gain_db_conseille": 0.0
+ },
+ "caisse_clac_c": {
+  "fichier": "blocs/parachute/son/caisse_clac_c.wav",
+  "duree_s": 0.6,
+  "description": "LEITMOTIV « CLAC », prise 3 (bois un peu plus clair). Impact à 0,011 s. Alterner a / b / c.",
+  "plans": "S08 essai 3, S10, S11",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -17.4,
+  "lufs_i": -23.2,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "impact": 0.011
+  },
+  "gain_db_conseille": 0.0
+ },
+ "pas_mule": {
+  "fichier": "blocs/parachute/son/pas_mule.wav",
+  "duree_s": 2.6,
+  "description": "Pas de mule chargée de deux caisses, au pas : « clop-clop » (sabots à 0,0 / 0,2 / 0,55 / 0,75 s, puis +1,1 s), caisses de bois qui s'entrechoquent, petit grelot (2,6 s).",
+  "plans": "S05 la mule avance (en boucle en la rejouant toutes les 1,1 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.3,
+  "lufs_i": -19.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sabots": [
+    0.0,
+    0.2,
+    0.55,
+    0.75,
+    1.1,
+    1.3,
+    1.65,
+    1.85
+   ],
+   "foulee": 1.1
+  },
+  "gain_db_conseille": -2.7
+ },
+ "braiment_mule": {
+  "fichier": "blocs/parachute/son/braiment_mule.wav",
+  "duree_s": 1.05,
+  "description": "Braiment BREF et comique : « hi- » rauque qui monte (0,0-0,3 s) puis « -han » qui retombe (0,27-0,8 s). Début à 0,0 s.",
+  "plans": "S05 « paniquaient » (la mule renifle puis brait)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.3,
+  "lufs_i": -11.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "han": 0.27
+  },
+  "gain_db_conseille": -9.7
+ },
+ "ruade": {
+  "fichier": "blocs/parachute/son/ruade.wav",
+  "duree_s": 1.0,
+  "description": "Ruade : « pff » de naseau, fouet de la patte, choc dans les caisses à 0,14 s, cliquetis de bois. Impact à 0,14 s.",
+  "plans": "S05 la mule rue",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.8,
+  "lufs_i": -18.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.14
+  },
+  "gain_db_conseille": -6.2
+ },
+ "galop_eloigne": {
+  "fichier": "blocs/parachute/son/galop_eloigne.wav",
+  "duree_s": 3.4,
+  "description": "Galop de mule qui s'éloigne : foulée de 0,4 s en trois temps, de plus en plus faible et sourde, glisse vers la droite (3,4 s).",
+  "plans": "S05 la mule détale, le garde court derrière",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "foulee": 0.4
+  },
+  "gain_db_conseille": -6.6
+ },
+ "halete_castor": {
+  "fichier": "blocs/parachute/son/halete_castor.wav",
+  "duree_s": 1.8,
+  "description": "Castor qui halète de chaleur : quatre cycles de 0,44 s (expiration « haah » puis inspiration plus claire). Expirations à 0,0 / 0,44 / 0,88 / 1,32 s.",
+  "plans": "S05 « surchauffaient » (castor en sueur dans sa caisse)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -14.1,
+  "crete_vraie_dbfs": -0.9,
+  "repere_s": {
+   "expirations": [
+    0.0,
+    0.44,
+    0.88,
+    1.32
+   ]
+  },
+  "gain_db_conseille": -9.1
+ },
+ "soupir_castor": {
+  "fichier": "blocs/parachute/son/soupir_castor.wav",
+  "duree_s": 1.5,
+  "description": "Petit soupir de castor blasé : souffle long qui s'éteint, voix esquissée au début (1,5 s). Début à 0,0 s.",
+  "plans": "S08 Geronimo blasé à chaque essai ; S09 « il soupire »",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.9,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -10.1
+ },
+ "cri_castor": {
+  "fichier": "blocs/parachute/son/cri_castor.wav",
+  "duree_s": 0.6,
+  "description": "Cri BREF de castor surpris : « iip ! » qui monte à 1 900 Hz puis retombe, petit « ip » à 0,3 s (0,6 s). Début à 0,0 s.",
+  "plans": "S01 le castor affolé quand la toile s'ouvre ; S05 quand la mule rue",
+  "categorie": "bruitage",
+  "lufs_m_max": -4.7,
+  "lufs_i": -9.4,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -15.3
+ },
+ "clapotis": {
+  "fichier": "blocs/parachute/son/clapotis.wav",
+  "duree_s": 6.0,
+  "description": "Clapotis tranquille du lac contre le chalet, boucle de 6 s : vaguelettes, bulles, filet d'eau.",
+  "plans": "S03 fond du chalet inondé ; S10 ruisseau (très bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -15.1,
+  "lufs_i": -18.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.8
+ },
+ "eau_monte": {
+  "fichier": "blocs/parachute/son/eau_monte.wav",
+  "duree_s": 3.2,
+  "description": "L'eau monte autour du chalet : souffle qui enfle, bulles de plus en plus nombreuses et de plus en plus aiguës, « gloups » graves (3,2 s).",
+  "plans": "S03 « inondaient tout » (l'eau monte d'un cran)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -6.3
+ },
+ "plouf": {
+  "fichier": "blocs/parachute/son/plouf.wav",
+  "duree_s": 1.8,
+  "description": "Un castor plonge à l'eau (éclaboussure du barrage, 1,8 s). Impact à 0,0 s.",
+  "plans": "S10 castors qui filent au ruisseau ; S11 Geronimo et les trois femelles vers l'eau",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -9.6
+ },
+ "tas_tissu": {
+  "fichier": "blocs/parachute/son/tas_tissu.wav",
+  "duree_s": 1.9,
+  "description": "Le tas de parachutes dégringole sur le garde : « whoump » de tissu (0,0 s), paquets qui roulent (0,13-1,1 s), froissements (1,9 s).",
+  "plans": "S06 « plein » (le tas tombe sur le garde)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.3,
+  "lufs_i": -15.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "chute": 0.0
+  },
+  "gain_db_conseille": -10.7
+ },
+ "porte_hangar": {
+  "fichier": "blocs/parachute/son/porte_hangar.wav",
+  "duree_s": 2.6,
+  "description": "Porte coulissante de hangar : roulement sur le rail et grincement (0,0-2,0 s), butée métallique à 2,0 s (2,6 s).",
+  "plans": "S06 le garde ouvre la porte (caler 2,0 s sur l'arrêt de la porte)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.5,
+  "lufs_i": -12.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "butee": 2.0
+  },
+  "gain_db_conseille": -8.5
+ },
+ "ding_idee": {
+  "fichier": "blocs/parachute/son/ding_idee.wav",
+  "duree_s": 1.7,
+  "description": "« Ding » d'idée : deux cloches claires qui montent (sol6 à 0,0 s, ré7 à 0,11 s), reflet cristallin (1,7 s).",
+  "plans": "S06 l'ampoule s'allume",
+  "categorie": "habillage",
+  "lufs_m_max": -6.0,
+  "lufs_i": -11.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -17.0
+ },
+ "ding_final": {
+  "fichier": "blocs/parachute/son/ding_final.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » final du compteur : la6 plein et sa quinte, long (2,4 s). Frappe à 0,0 s.",
+  "plans": "S02 le compteur atteint 76 (sur « seize ») ; S10 « 75 SUR 76 »",
+  "categorie": "habillage",
+  "lufs_m_max": -4.0,
+  "lufs_i": -9.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.0
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/parachute/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b.",
+  "plans": "S02 compteur de castors (un tic par castor ou par paquet)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/parachute/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes, un peu plus grave. Alterner avec a.",
+  "plans": "S02 ; S08 compteur d'essais",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement": {
+  "fichier": "blocs/parachute/son/tics_roulement.wav",
+  "duree_s": 2.0,
+  "description": "Le compteur déroule à toute vitesse : tics de plus en plus serrés (14 -> 30 par seconde) qui finissent NET au bout du fichier (2,0 s) : caler la FIN sur le « ding_final » ; rogner le début à volonté.",
+  "plans": "S02 compteur de 0 à 76 (finir sur « seize »)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.0
+  },
+  "gain_db_conseille": -2.6
+ },
+ "tampon_claque": {
+  "fichier": "blocs/parachute/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon claque : claque plate + coup sourd, petit rebond du manche. Impact à 0,0 s.",
+  "plans": "S01 tampon « 1948 » ; S06 « SURPLUS · 1945 » ; S04 « AUCUNE ROUTE »",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -7.8
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/parachute/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe, 1er : bond élastique qui s'élance et s'arrête sur un petit « tup » (0,34 s + queue).",
+  "plans": "Coupes S02->S03, S04->S05 (alterner a / b)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -12.1
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/parachute/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, 2e : un rien plus long et plus aigu (0,42 s + queue).",
+  "plans": "Coupes S05->S06, S08->S09, S10->S11",
+  "categorie": "habillage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -12.1
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/parachute/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul ou de panoramique : monte et s'élargit 1,3 s, retombe 0,5 s.",
+  "plans": "S02 grand recul sur la vallée ; S01 bascule vers l'avion",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "arbre_ronge_loin": {
+  "fichier": "blocs/parachute/son/arbre_ronge_loin.wav",
+  "duree_s": 6.325,
+  "description": "Arbre rongé qui tombe AU LOIN : craquement à 0,5 s, impact à 2,0 s, assombri et noyé dans un grand écho.",
+  "plans": "S10 « un premier arbre rongé tombe au fond »",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "craquement": 0.5,
+   "impact": 2.0
+  },
+  "gain_db_conseille": -6.6
+ },
+ "ambiance_vallee": {
+  "fichier": "blocs/parachute/son/ambiance_vallee.wav",
+  "duree_s": 16.0,
+  "description": "Ambiance de vallée de montagne en été, boucle de 16 s : ruisseau, vent dans les sapins, oiseaux lointains, bourdon d'insectes.",
+  "plans": "S02 (très bas), S10, S11 (fond de la vallée)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.4,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.5
+ },
+ "musique": {
+  "fichier": "blocs/parachute/son/musique.wav",
+  "duree_s": 43.767,
+  "description": "Musique de toute la vidéo, composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et la fin.",
+  "plans": "S01 à S11 (éteinte avant la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -19.7,
+  "lra_lu": 7.0,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -12.1,
+  "gain_db_conseille": -4.3,
+  "sonie_par_section_lufs": {
+   "A": -19.6,
+   "B": -20.3,
+   "C": -21.0,
+   "D": -21.1,
+   "E": -22.6,
+   "F": -17.1,
+   "G": -17.5
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/parachute/son/musique_percussions.wav",
+  "duree_s": 43.767,
+  "description": "Piste séparée de la musique : caisse claire militaire discrète, grosse caisse, tambour sur cadre, woodblock, cymbale douce, souffles de montée. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -29.7,
+  "lufs_m_max": -18.5
+ },
+ "musique_basse": {
+  "fichier": "blocs/parachute/son/musique_basse.wav",
+  "duree_s": 43.767,
+  "description": "Piste séparée de la musique : basse ronde. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -25.5,
+  "lufs_m_max": -21.2
+ },
+ "musique_melodie": {
+  "fichier": "blocs/parachute/son/musique_melodie.wav",
+  "duree_s": 43.767,
+  "description": "Piste séparée de la musique : pizzicati, marimba, harpe, cor doux, glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -22.3,
+  "lufs_m_max": -13.3
+ },
+ "musique_nappe": {
+  "fichier": "blocs/parachute/son/musique_nappe.wav",
+  "duree_s": 43.767,
+  "description": "Piste séparée de la musique : cordes tenues (fin de S09, S10, S11). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -20.8,
+  "lufs_m_max": -17.0
+ },
+ "_musique": {
+  "fichier": "blocs/parachute/son/musique.wav",
+  "duree_s": 43.767,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur (S01-S08, S10-S11), la mineur et touches de mineur dans le gag, fa majeur à la fin de S09",
+  "temps_forts_s": [
+   3.733,
+   5.5,
+   13.767,
+   16.6,
+   17.933,
+   20.633,
+   23.633,
+   24.813,
+   28.744,
+   29.578,
+   30.311,
+   33.267,
+   35.433,
+   36.767,
+   37.667,
+   38.867,
+   40.9
+  ],
+  "temps_forts": [
+   {
+    "nom": "avion",
+    "s": 3.733,
+    "image": 112,
+    "note": "passage de l'avion (caisse claire militaire) — source : repère avion_passage de CUES_C1 + 2,3 s (passage dans le fichier)"
+   },
+   {
+    "nom": "compteur76",
+    "s": 5.5,
+    "image": 165,
+    "note": "le compteur atteint 76 (accord plein, grosse caisse) — source : repère ding_final de CUES_C1"
+   },
+   {
+    "nom": "route",
+    "s": 13.767,
+    "image": 413,
+    "note": "« aucune route » : glockenspiel"
+   },
+   {
+    "nom": "surchauffe",
+    "s": 16.6,
+    "image": 498,
+    "note": "« surchauffaient » : la pulsation s'emballe"
+   },
+   {
+    "nom": "panique",
+    "s": 17.933,
+    "image": 538,
+    "note": "« paniquaient » : cavalcade de marimba"
+   },
+   {
+    "nom": "tas",
+    "s": 20.633,
+    "image": 619,
+    "note": "le tas de parachutes dégringole : gamme descendante"
+   },
+   {
+    "nom": "ouvre",
+    "s": 23.633,
+    "image": 709,
+    "note": "« s'ouvre » : arpège de harpe"
+   },
+   {
+    "nom": "silence_clac",
+    "s": 24.813,
+    "image": 744,
+    "note": "la musique se tait : place au CLAC de la caisse (reprise au plan S08)"
+   },
+   {
+    "nom": "chute1",
+    "s": 28.744,
+    "image": 862,
+    "note": "chute n° 1 (de plus en plus lasse)"
+   },
+   {
+    "nom": "chute2",
+    "s": 29.578,
+    "image": 887,
+    "note": "chute n° 2 (de plus en plus lasse)"
+   },
+   {
+    "nom": "chute3",
+    "s": 30.311,
+    "image": 909,
+    "note": "chute n° 3 (de plus en plus lasse)"
+   },
+   {
+    "nom": "caisse",
+    "s": 33.267,
+    "image": 998,
+    "note": "« caisse » : il rentre dans sa caisse (fa majeur, cor doux)"
+   },
+   {
+    "nom": "seul",
+    "s": 35.433,
+    "image": 1063,
+    "note": "« un seul » : grosse caisse"
+   },
+   {
+    "nom": "bilan76",
+    "s": 36.767,
+    "image": 1103,
+    "note": "« 76 » : accord éclatant"
+   },
+   {
+    "nom": "question",
+    "s": 37.667,
+    "image": 1130,
+    "note": "« Et Geronimo ? » : accord suspendu"
+   },
+   {
+    "nom": "premier",
+    "s": 38.867,
+    "image": 1166,
+    "note": "« Premier » : le thème fier démarre"
+   },
+   {
+    "nom": "final",
+    "s": 40.9,
+    "image": 1227,
+    "note": "« femelles » : GRAND ACCORD FINAL, il s'éteint avant la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "titre": "le largage (S01-S02)",
+    "debut_s": 0.0,
+    "fin_s": 8.467,
+    "debut_image": 0,
+    "fin_image": 254,
+    "pas_s": [
+     0.533,
+     0.442
+    ],
+    "note": "pizzicati malicieux en do majeur, caisse claire militaire pour l'avion, montée de marimba vers le 76, accord plein + grosse caisse sur le ding"
+   },
+   {
+    "nom": "B",
+    "titre": "le problème (S03-S05)",
+    "debut_s": 8.467,
+    "fin_s": 18.967,
+    "debut_image": 254,
+    "fin_image": 569,
+    "pas_s": [
+     0.528,
+     0.467,
+     0.567,
+     0.444
+    ],
+    "note": "la mineur soucieux mais léger, puis maquette mystérieuse (basse qui marche, glockenspiel), puis gag de la mule : pulsation qui s'emballe et cavalcade chromatique"
+   },
+   {
+    "nom": "C",
+    "titre": "le hangar et l'idée (S06-S07)",
+    "debut_s": 18.967,
+    "fin_s": 25.7,
+    "debut_image": 569,
+    "fin_image": 771,
+    "pas_s": [
+     0.556,
+     0.478,
+     0.522,
+     0.433
+    ],
+    "note": "basse sur la pointe des pieds + motif de caisse claire militaire, gamme descendante sur la chute du tas, ostinato de marimba net pour le plan technique, silence pour le clac"
+   },
+   {
+    "nom": "D",
+    "titre": "Geronimo blasé (S08)",
+    "debut_s": 25.7,
+    "fin_s": 30.867,
+    "debut_image": 771,
+    "fin_image": 926,
+    "pas_s": [
+     0.609,
+     0.833
+    ],
+    "note": "bas et paresseux, trois chutes en pizzicati de plus en plus lasses"
+   },
+   {
+    "nom": "E",
+    "titre": "l'attendrissement (S09)",
+    "debut_s": 30.867,
+    "fin_s": 34.233,
+    "debut_image": 926,
+    "fin_image": 1027,
+    "pas_s": [
+     0.6
+    ],
+    "note": "cordes tenues, marimba douce, cor doux et glockenspiel, retour dans la caisse sur fa majeur"
+   },
+   {
+    "nom": "F",
+    "titre": "le bilan (S10)",
+    "debut_s": 34.233,
+    "fin_s": 37.667,
+    "debut_image": 1027,
+    "fin_image": 1130,
+    "pas_s": [
+     0.507
+    ],
+    "note": "large, fier et chaleureux : nappe, thème au cor et à la harpe, grosse caisse"
+   },
+   {
+    "nom": "G",
+    "titre": "la fin fière (S11)",
+    "debut_s": 37.667,
+    "fin_s": 42.367,
+    "debut_image": 1130,
+    "fin_image": 1271,
+    "pas_s": [
+     0.6,
+     0.508
+    ],
+    "note": "accord suspendu sur la question, thème qui monte, grand accord final sur « femelles », extinction avant la fin de marque"
+   }
+  ],
+  "grilles": {
+   "A": {
+    "ancres": [
+     [
+      0.0,
+      0
+     ],
+     [
+      3.733,
+      7
+     ],
+     [
+      5.5,
+      11
+     ]
+    ],
+    "pas_s": [
+     0.533,
+     0.442
+    ]
+   },
+   "B": {
+    "ancres": [
+     [
+      8.467,
+      0
+     ],
+     [
+      11.633,
+      6
+     ],
+     [
+      14.9,
+      13
+     ],
+     [
+      16.6,
+      16
+     ],
+     [
+      17.933,
+      19
+     ]
+    ],
+    "pas_s": [
+     0.528,
+     0.467,
+     0.567,
+     0.444
+    ]
+   },
+   "C": {
+    "ancres": [
+     [
+      18.967,
+      0
+     ],
+     [
+      20.633,
+      3
+     ],
+     [
+      22.067,
+      6
+     ],
+     [
+      23.633,
+      9
+     ],
+     [
+      24.933,
+      12
+     ]
+    ],
+    "pas_s": [
+     0.556,
+     0.478,
+     0.522,
+     0.433
+    ]
+   },
+   "D": {
+    "ancres": [
+     [
+      25.7,
+      0
+     ],
+     [
+      28.744,
+      5
+     ],
+     [
+      29.578,
+      6
+     ]
+    ],
+    "pas_s": [
+     0.609,
+     0.833
+    ]
+   },
+   "E": {
+    "ancres": [
+     [
+      30.867,
+      0
+     ],
+     [
+      33.267,
+      4
+     ]
+    ],
+    "pas_s": [
+     0.6
+    ]
+   },
+   "F": {
+    "ancres": [
+     [
+      34.233,
+      0
+     ],
+     [
+      36.767,
+      5
+     ]
+    ],
+    "pas_s": [
+     0.507
+    ]
+   },
+   "G": {
+    "ancres": [
+     [
+      37.667,
+      0
+     ],
+     [
+      38.867,
+      2
+     ],
+     [
+      40.9,
+      6
+     ]
+    ],
+    "pas_s": [
+     0.6,
+     0.508
+    ]
+   }
+  },
+  "fin_musique_s": 42.367,
+  "fin_musique_image": 1271,
+  "stems": {
+   "percussions": "blocs/parachute/son/musique_percussions.wav",
+   "basse": "blocs/parachute/son/musique_basse.wav",
+   "melodie": "blocs/parachute/son/musique_melodie.wav",
+   "nappe": "blocs/parachute/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -35.2,
+   "basse": -26.9,
+   "melodie": -25.7,
+   "nappe": -29.2
+  },
+  "minutage": {
+   "duration": 1313,
+   "shots": {
+    "S01": [
+     0,
+     142
+    ],
+    "S02": [
+     142,
+     254
+    ],
+    "S03": [
+     254,
+     349
+    ],
+    "S04": [
+     349,
+     447
+    ],
+    "S05": [
+     447,
+     569
+    ],
+    "S06": [
+     569,
+     662
+    ],
+    "S07": [
+     662,
+     771
+    ],
+    "S08": [
+     771,
+     926
+    ],
+    "S09": [
+     926,
+     1027
+    ],
+    "S10": [
+     1027,
+     1130
+    ],
+    "S11": [
+     1130,
+     1271
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     138
+    ],
+    "L02": [
+     148,
+     242
+    ],
+    "L03": [
+     260,
+     342
+    ],
+    "L04": [
+     355,
+     440
+    ],
+    "L05": [
+     453,
+     551
+    ],
+    "L06": [
+     575,
+     652
+    ],
+    "L07": [
+     668,
+     757
+    ],
+    "L08": [
+     777,
+     920
+    ],
+    "L09": [
+     932,
+     1009
+    ],
+    "L10": [
+     1033,
+     1124
+    ],
+    "L11": [
+     1136,
+     1241
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). La musique est DÉJÀ éteinte à fin_musique_s (= début de la fin de marque, fondu de 0,9 s) : rien à couper. Si le minutage ou les repères changent : python audio/parachute_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/parachute_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (a / b / c) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes"
+ }
+}

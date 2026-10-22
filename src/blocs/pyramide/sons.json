@@ -1,0 +1,1154 @@
+{
+ "toc_a": {
+  "fichier": "blocs/pyramide/son/toc_a.wav",
+  "duree_s": 1.15,
+  "description": "LEITMOTIV, prise 1 : le bloc se cale dans son logement. Pierre contre pierre (mat), corps grave, coup sourd, second contact contre le voisin 35 ms après, gravier écrasé, souffle de poussière. Impact à 0,0 s.",
+  "plans": "S01 « posé » ; S02 1er toc ; partout où un bloc se pose",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.3,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -1.2,
+  "gain_db_conseille": -2.7
+ },
+ "toc_b": {
+  "fichier": "blocs/pyramide/son/toc_b.wav",
+  "duree_s": 1.15,
+  "description": "LEITMOTIV, prise 2 (un rien plus grave). Impact à 0,0 s.",
+  "plans": "S02 2e toc ; alterner avec a et c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.3,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -2.7
+ },
+ "toc_c": {
+  "fichier": "blocs/pyramide/son/toc_c.wav",
+  "duree_s": 1.15,
+  "description": "LEITMOTIV, prise 3 (un rien plus clair). Impact à 0,0 s.",
+  "plans": "S02 3e toc ; alterner avec a et b",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.3,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -2.6,
+  "gain_db_conseille": -2.7
+ },
+ "toc_court_a": {
+  "fichier": "blocs/pyramide/son/toc_court_a.wav",
+  "duree_s": 0.32,
+  "description": "« Toc » court et léger pour l'accéléré (0,32 s, sans second contact ni poussière longue) : s'enchaîne de plus en plus vite jusqu'au roulement. Alterner a / b / c.",
+  "plans": "S03 chaque assise qui « pop » ; S11 dernier à-coup au pied du mur",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -2.4
+ },
+ "toc_court_b": {
+  "fichier": "blocs/pyramide/son/toc_court_b.wav",
+  "duree_s": 0.32,
+  "description": "« Toc » court, variante un peu plus grave.",
+  "plans": "S03",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.7,
+  "gain_db_conseille": -2.4
+ },
+ "toc_court_c": {
+  "fichier": "blocs/pyramide/son/toc_court_c.wav",
+  "duree_s": 0.32,
+  "description": "« Toc » court, variante un peu plus claire.",
+  "plans": "S03",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.7,
+  "gain_db_conseille": -2.4
+ },
+ "toc_accelere": {
+  "fichier": "blocs/pyramide/son/toc_accelere.wav",
+  "duree_s": 1.933,
+  "description": "L'accéléré TOUT FAIT : toc_court enchaînés de plus en plus vite jusqu'au roulement, (intervalles de 0,37 s à 0,06 s, puis roulement qui enfle), pendant 1,43 s = de la coupe de S03 au mot « tradition » (recalculé depuis le minutage). Poser le début sur la coupe de S03 ; les mêmes instants sont joués par les percussions de la musique.",
+  "plans": "S03 (à la place de toc_court posés un à un)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coups": [
+    0.0,
+    0.373,
+    0.639,
+    0.827,
+    0.961,
+    1.056,
+    1.123,
+    1.185,
+    1.247,
+    1.309,
+    1.371
+   ],
+   "fin": 1.433
+  },
+  "gain_db_conseille": -2.1
+ },
+ "toc_final": {
+  "fichier": "blocs/pyramide/son/toc_final.wav",
+  "duree_s": 2.3,
+  "description": "GROS « toc » : le compteur se bloque sur « ≈ 2 300 000 ». Deux couches (bloc énorme + coup très grave), longue poussière, gravats qui roulent, queue de plein air. Impact à 0,0 s.",
+  "plans": "S04 blocage du compteur",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -9.2,
+  "lufs_i": -16.3,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -3.8
+ },
+ "traineau_racle_a": {
+  "fichier": "blocs/pyramide/son/traineau_racle_a.wav",
+  "duree_s": 0.9,
+  "description": "À-coup court du traîneau : les patins chargés raclent la roche sablée 0,45 s, le bois gémit, le traîneau se pose (petit coup sourd à 0,42 s). Début du mouvement à 0,0 s.",
+  "plans": "S01 à-coups avant « posé » ; S02 ; S07 « rythme » ; S09 ; S10 ; S11",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -15.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arret": 0.42
+  },
+  "gain_db_conseille": -8.0
+ },
+ "traineau_racle_b": {
+  "fichier": "blocs/pyramide/son/traineau_racle_b.wav",
+  "duree_s": 1.15,
+  "description": "À-coup plus long du traîneau (0,7 s), même matière. Alterner avec a.",
+  "plans": "S07 ; S09 ; S11 arrivée au pied",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.0,
+  "lufs_i": -14.5,
+  "crete_vraie_dbfs": -2.0,
+  "repere_s": {
+   "arret": 0.67
+  },
+  "gain_db_conseille": -8.0
+ },
+ "glisse_bloc": {
+  "fichier": "blocs/pyramide/son/glisse_bloc.wav",
+  "duree_s": 0.42,
+  "description": "Le bloc glisse du traîneau vers son logement : frottement de pierre qui enfle et finit PILE au bout du fichier (0,42 s) : caler la FIN sur le « toc ».",
+  "plans": "S01, S02 juste avant chaque toc",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -15.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 0.42
+  },
+  "gain_db_conseille": -8.3
+ },
+ "bois_frotte": {
+  "fichier": "blocs/pyramide/son/bois_frotte.wav",
+  "duree_s": 0.85,
+  "description": "Bois qui frotte sur du bois (levier glissé dans son encoche, traîneau vide qu'on dégage) : rêche, saccadé, 0,7 s.",
+  "plans": "S01, S02 dégagement du traîneau ; S05 leviers glissés sous le bloc",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -9.1
+ },
+ "levier_craque": {
+  "fichier": "blocs/pyramide/son/levier_craque.wav",
+  "duree_s": 1.1,
+  "description": "Levier de bois qui plie : gémissement qui monte (0-0,5 s), craquement sec des fibres à 0,5 s, petit coup sourd.",
+  "plans": "S05 « bois » (caler le craquement, 0,5 s, sur le décollement) ; S01 leviers",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.4,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "craquement": 0.5
+  },
+  "gain_db_conseille": -4.6
+ },
+ "corde_grince": {
+  "fichier": "blocs/pyramide/son/corde_grince.wav",
+  "duree_s": 1.6,
+  "description": "Corde épaisse qui grince sous la tension : trois grincements (0,0 / 0,5 / 0,95 s) de plus en plus tendus.",
+  "plans": "S09 mains sur la corde ; S07 ; S10",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -16.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "grincements": [
+    0.0,
+    0.5,
+    0.95
+   ]
+  },
+  "gain_db_conseille": -6.9
+ },
+ "corde_grince_court": {
+  "fichier": "blocs/pyramide/son/corde_grince_court.wav",
+  "duree_s": 0.6,
+  "description": "Un seul grincement de corde (0,45 s), pour ponctuer un à-coup.",
+  "plans": "S01, S02, S07, S09, S10 sur chaque à-coup",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.5,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -3.5
+ },
+ "maillet_ciseau_a": {
+  "fichier": "blocs/pyramide/son/maillet_ciseau_a.wav",
+  "duree_s": 0.45,
+  "description": "Maillet de bois sur ciseau de cuivre, prise 1 : « toc » de bois mat, métal mou très amorti (aucun tintement), calcaire qui s'effrite. Frappe à 0,0 s.",
+  "plans": "S05 carrier du bas ; gros plan « cuivre »",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -20.9,
+  "crete_vraie_dbfs": -3.2,
+  "gain_db_conseille": -2.1
+ },
+ "maillet_ciseau_b": {
+  "fichier": "blocs/pyramide/son/maillet_ciseau_b.wav",
+  "duree_s": 0.45,
+  "description": "Maillet sur ciseau, prise 2.",
+  "plans": "S05 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -20.9,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -2.1
+ },
+ "maillet_ciseau_c": {
+  "fichier": "blocs/pyramide/son/maillet_ciseau_c.wav",
+  "duree_s": 0.45,
+  "description": "Maillet sur ciseau, prise 3.",
+  "plans": "S05 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -2.4,
+  "gain_db_conseille": -2.1
+ },
+ "pic_pierre_a": {
+  "fichier": "blocs/pyramide/son/pic_pierre_a.wav",
+  "duree_s": 0.5,
+  "description": "Pic à tête de pierre sur le calcaire, prise 1 : choc sec pierre contre pierre, plus dur et plus clair que le maillet, miettes. Frappe à 0,0 s.",
+  "plans": "S05 carrier du haut ; « pierre »",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.4,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -3.6
+ },
+ "pic_pierre_b": {
+  "fichier": "blocs/pyramide/son/pic_pierre_b.wav",
+  "duree_s": 0.5,
+  "description": "Pic de pierre, prise 2.",
+  "plans": "S05 (alterner : le « tic, tac » des deux carriers)",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.4,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -1.8,
+  "gain_db_conseille": -3.6
+ },
+ "eclats_pierre": {
+  "fichier": "blocs/pyramide/son/eclats_pierre.wav",
+  "duree_s": 1.4,
+  "description": "Éclats de calcaire qui retombent et rebondissent sur la roche (0,05-1,1 s), filet de sable.",
+  "plans": "S05 après les coups ; S01 après le toc (léger)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.6,
+  "lufs_i": -16.3,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -5.4
+ },
+ "bloc_decolle": {
+  "fichier": "blocs/pyramide/son/bloc_decolle.wav",
+  "duree_s": 1.6,
+  "description": "Notre bloc se décolle du banc : micro-fissures (0,0-0,2 s), CRAC du calcaire à 0,2 s, coup sourd du bloc qui bouge d'un cran (0,24 s), bouffée de poussière, miettes.",
+  "plans": "S05 « bois » (caler le crac, 0,2 s, sur le décollement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.8,
+  "lufs_i": -16.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "crac": 0.2,
+   "coup": 0.24
+  },
+  "gain_db_conseille": -6.2
+ },
+ "pieds_patinent": {
+  "fichier": "blocs/pyramide/son/pieds_patinent.wav",
+  "duree_s": 1.35,
+  "description": "Pieds nus qui patinent dans le sable : quatre appuis qui dérapent (0,0 / 0,2 / 0,37 / 0,52 s) puis une longue glissade (0,66-1,1 s).",
+  "plans": "S06 « 2 à 3 » (finir la glissade sur « tonnes »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -11.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "appuis": [
+    0.0,
+    0.2,
+    0.37,
+    0.52
+   ],
+   "glissade": 0.66
+  },
+  "gain_db_conseille": -9.6
+ },
+ "etiquette_choc": {
+  "fichier": "blocs/pyramide/son/etiquette_choc.wav",
+  "duree_s": 0.75,
+  "description": "L'étiquette s'abat sur le bloc : coup sourd et plat, court, petit souffle de poussière. Impact à 0,0 s.",
+  "plans": "S06 « tonnes » ; S09 étiquette ; toute étiquette qui se pose lourdement",
+  "categorie": "habillage",
+  "lufs_m_max": -13.6,
+  "lufs_i": -19.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -9.4
+ },
+ "souffle_poussiere": {
+  "fichier": "blocs/pyramide/son/souffle_poussiere.wav",
+  "duree_s": 0.9,
+  "description": "Bouffée de poussière seule (sans choc), large en stéréo, 0,9 s.",
+  "plans": "S06 poussière du sol qui saute ; S11 arrêt au pied ; renfort d'un toc",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.3
+ },
+ "ho_hisse": {
+  "fichier": "blocs/pyramide/son/ho_hisse.wav",
+  "duree_s": 1.7,
+  "description": "« Ho… hisse » d'une équipe en synthèse vocale à formants : le meneur lance « ho » (0,0 s), la file répond « hisse » (0,62 s : l'à-coup). EXPÉRIMENTAL : à valider à l'oreille ; en cas de doute utiliser han_equipe.",
+  "plans": "S09 l'homme de tête donne la cadence",
+  "categorie": "voix",
+  "lufs_m_max": -13.4,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ho": 0.0,
+   "hisse": 0.62
+  },
+  "experimental": true,
+  "gain_db_conseille": -10.6
+ },
+ "han_equipe_a": {
+  "fichier": "blocs/pyramide/son/han_equipe_a.wav",
+  "duree_s": 0.95,
+  "description": "« Han ! » d'effort collectif (6 hommes, grave, bref) puis l'air relâché. Attaque à 0,0 s. Repli sûr du « ho hisse ».",
+  "plans": "S01, S02, S07, S09, S10, S11 sur les à-coups",
+  "categorie": "voix",
+  "lufs_m_max": -13.7,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.7,
+  "gain_db_conseille": -10.3
+ },
+ "han_equipe_b": {
+  "fichier": "blocs/pyramide/son/han_equipe_b.wav",
+  "duree_s": 0.95,
+  "description": "« Han ! » collectif, autre équipe (alterner avec a).",
+  "plans": "idem",
+  "categorie": "voix",
+  "lufs_m_max": -13.7,
+  "lufs_i": -18.1,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -10.3
+ },
+ "foule_effort": {
+  "fichier": "blocs/pyramide/son/foule_effort.wav",
+  "duree_s": 8.0,
+  "description": "Foule à l'effort devinée : dizaines de voix qui ahanent sans cadence commune, piétinement dans le sable, cordes. Lointain, diffus. Boucle de 8 s.",
+  "plans": "S09 recul sur la file (monter pendant le recul) ; S10 très bas",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.5,
+  "lufs_i": -15.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -16.1
+ },
+ "ambiance_chantier": {
+  "fichier": "blocs/pyramide/son/ambiance_chantier.wav",
+  "duree_s": 12.0,
+  "description": "Chantier lointain : « toc » épars, tic-tac de maillets de deux équipes, voix indistinctes, traîneau qui racle, air chaud. Boucle de 12 s.",
+  "plans": "S01, S02, S05-S07, S09-S11 en fond très bas (pas en S03, S04, S08)",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.4,
+  "lufs_i": -20.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -11.1
+ },
+ "gorgees_eau": {
+  "fichier": "blocs/pyramide/son/gorgees_eau.wav",
+  "duree_s": 2.0,
+  "description": "L'ouvrier boit à la jarre : trois gorgées (0,05 / 0,47 / 0,88 s) avec la résonance de la terre cuite, puis un « ah » soufflé (1,35 s).",
+  "plans": "S10 « nourris »",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.5,
+  "lufs_i": -15.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "gorgees": [
+    0.05,
+    0.47,
+    0.88
+   ],
+   "ah": 1.35
+  },
+  "gain_db_conseille": -8.5
+ },
+ "vent_sable": {
+  "fichier": "blocs/pyramide/son/vent_sable.wav",
+  "duree_s": 10.0,
+  "description": "Vent de sable sur le plateau : rafales chaudes, deux sifflements sourds, sable qui grésille. Boucle de 10 s.",
+  "plans": "S01, S03, S04, S07, S09, S11 (1) en fond",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.7
+ },
+ "vent_seul": {
+  "fichier": "blocs/pyramide/son/vent_seul.wav",
+  "duree_s": 9.0,
+  "description": "Le vent SEUL du silence final (9 s, pas une boucle) : une rafale se lève dans la première seconde, puis le vent retombe et erre. Le démarrer à la coupure de la musique.",
+  "plans": "S11 (3) en haut du chantier, jusqu'à la fin de marque",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -15.7,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -16.3
+ },
+ "sable_laboure": {
+  "fichier": "blocs/pyramide/son/sable_laboure.wav",
+  "duree_s": 1.25,
+  "description": "Maquette : le patin laboure le sable SEC par deux à-coups (0,0-0,4 s et 0,55-1,0 s), le bourrelet s'éboule entre les deux. Proche, mat.",
+  "plans": "S08 couloir sec",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.9,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "a_coups": [
+    0.0,
+    0.55
+   ]
+  },
+  "gain_db_conseille": -10.1
+ },
+ "gouttes_sable": {
+  "fichier": "blocs/pyramide/son/gouttes_sable.wav",
+  "duree_s": 0.9,
+  "description": "Quelques gouttes sur le sable (0,0 / 0,14 / 0,3 / 0,41 s) : « pt » mat du sable qui boit, à peine un « plic ».",
+  "plans": "S08 « mouillant »",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.7,
+  "lufs_i": -20.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "gouttes": [
+    0.0,
+    0.14,
+    0.3,
+    0.41
+   ]
+  },
+  "gain_db_conseille": -3.3
+ },
+ "glisse_sable_humide": {
+  "fichier": "blocs/pyramide/son/glisse_sable_humide.wav",
+  "duree_s": 0.85,
+  "description": "Le mini-traîneau file sur le sable humide : glissement lisse, sans grain ni à-coup (0,75 s).",
+  "plans": "S08 « divisé »",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -9.6,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.9
+ },
+ "ding_resultat": {
+  "fichier": "blocs/pyramide/son/ding_resultat.wav",
+  "duree_s": 1.3,
+  "description": "Petit « ding » de résultat : deux notes légères qui montent (la6 à 0,0 s, ré7 à 0,09 s).",
+  "plans": "S08 « par deux » (« EFFORT ÷ 2 »)",
+  "categorie": "habillage",
+  "lufs_m_max": -6.3,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -16.7
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/pyramide/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b.",
+  "plans": "S03 années ; S04 un tic par bond de caméra",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/pyramide/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, variante plus grave.",
+  "plans": "S03, S04",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement": {
+  "fichier": "blocs/pyramide/son/tics_roulement.wav",
+  "duree_s": 2.0,
+  "description": "Le compteur déroule à toute vitesse : tics de plus en plus serrés (14 -> 30 par seconde) qui finissent NET au bout du fichier (2,0 s) : caler la FIN sur toc_final ; rogner le début à volonté.",
+  "plans": "S04 « 2,3 millions »",
+  "categorie": "habillage",
+  "lufs_m_max": -20.4,
+  "lufs_i": -23.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.0
+  },
+  "gain_db_conseille": -2.6
+ },
+ "tic_verrou": {
+  "fichier": "blocs/pyramide/son/tic_verrou.wav",
+  "duree_s": 0.26,
+  "description": "Le cadre de visée se verrouille : tic sec en deux temps (cran à 0,0 s, verrou à 0,028 s), mécanique, sans note.",
+  "plans": "S04 départ ; S05 « NOTRE BLOC » ; S06, S07, S09, S10 clignotements ; S11",
+  "categorie": "habillage",
+  "lufs_m_max": -19.9,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "verrou": 0.028
+  },
+  "gain_db_conseille": -3.1
+ },
+ "whoosh_bond_a": {
+  "fichier": "blocs/pyramide/son/whoosh_bond_a.wav",
+  "duree_s": 0.54,
+  "description": "Bond élastique de la caméra, 1er bond : souffle court qui s'élance et s'arrête sur un petit « tup » (0,34 s).",
+  "plans": "S04 1er bond (le cube -> la rangée)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "arret": 0.34
+  },
+  "gain_db_conseille": -12.1
+ },
+ "whoosh_bond_b": {
+  "fichier": "blocs/pyramide/son/whoosh_bond_b.wav",
+  "duree_s": 0.56,
+  "description": "Bond de caméra, 2e bond (un peu plus haut et plus large).",
+  "plans": "S04 2e bond (la rangée -> la face)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arret": 0.36
+  },
+  "gain_db_conseille": -12.1
+ },
+ "whoosh_bond_c": {
+  "fichier": "blocs/pyramide/son/whoosh_bond_c.wav",
+  "duree_s": 0.62,
+  "description": "Bond de caméra, 3e bond (le plus grand).",
+  "plans": "S04 dernier bond (la pyramide entière)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arret": 0.42
+  },
+  "gain_db_conseille": -12.2
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/pyramide/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul ou de panoramique rapide : monte et s'élargit 1,3 s (sommet à 1,3 s), retombe 0,5 s.",
+  "plans": "S01 recul sur « toutes les 2 minutes » ; S07 panoramique « Une carrière »",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "tampon_claque": {
+  "fichier": "blocs/pyramide/son/tampon_claque.wav",
+  "duree_s": 0.55,
+  "description": "Le tampon claque : claque plate + coup sourd, petit rebond du manche. Impact à 0,0 s.",
+  "plans": "S05 tampon « IL Y A PLUS DE 4 500 ANS »",
+  "categorie": "habillage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -7.8
+ },
+ "ding": {
+  "fichier": "blocs/pyramide/son/ding.wav",
+  "duree_s": 1.8,
+  "description": "« Ding » propre (cloche claire en la6, dans le ton de la musique). Frappe à 0,0 s.",
+  "plans": "S03 « 20 ANS » ; S07 « JUSTE À CÔTÉ »",
+  "categorie": "habillage",
+  "lufs_m_max": -2.3,
+  "lufs_i": -7.8,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -20.7
+ },
+ "question": {
+  "fichier": "blocs/pyramide/son/question.wav",
+  "duree_s": 2.6,
+  "description": "Le grand « ? » de la chute, dans le silence : coup de tambour sur cadre sourd + claquoir (0,0 s), trois notes de harpe qui montent par quintes et restent en suspens (0,0 / 0,13 / 0,27 s). Intrigué, pas comique.",
+  "plans": "S11 « débat »",
+  "categorie": "habillage",
+  "lufs_m_max": -9.8,
+  "lufs_i": -13.3,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -13.2
+ },
+ "vague_ravalement": {
+  "fichier": "blocs/pyramide/son/vague_ravalement.wav",
+  "duree_s": 1.217,
+  "description": "La vague du ravalement descend du sommet à la base : frottement de pierre polie dont la hauteur DESCEND, 0,87 s (= fin de la voix de L03 -> coupe de S04, recalculé) puis se pose 0,35 s.",
+  "plans": "S03 fin (ravalement) ; S04 « blocs » (la vague referme le parement)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.0,
+  "lufs_i": -10.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "base": 0.867
+  },
+  "gain_db_conseille": -15.0
+ },
+ "riser_arete": {
+  "fichier": "blocs/pyramide/son/riser_arete.wav",
+  "duree_s": 1.033,
+  "description": "Montée de la remontée de l'arête : souffle qui grimpe, sifflement, tremblement qui accélère, 1,03 s (= « Comment » -> sommet, recalculé) ; enfle jusqu'à la FIN du fichier et se coupe net : caler la fin sur l'arrivée en haut (= coupure de la musique).",
+  "plans": "S11 (2) « Comment ils montaient ? »",
+  "categorie": "habillage",
+  "lufs_m_max": -8.3,
+  "lufs_i": -15.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.033
+  },
+  "gain_db_conseille": -14.7
+ },
+ "riser_arete_long": {
+  "fichier": "blocs/pyramide/son/riser_arete_long.wav",
+  "duree_s": 2.6,
+  "description": "La même montée en version longue (2,6 s, durée fixe), si la remontée de l'arête dure plus longtemps à l'image : caler la FIN du fichier sur l'arrivée en haut et rogner le début (fondu d'entrée de 0,2 s) à la durée voulue.",
+  "plans": "S11 (2), à la place de riser_arete",
+  "categorie": "habillage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 2.6
+  },
+  "gain_db_conseille": -14.9
+ },
+ "musique": {
+  "fichier": "blocs/pyramide/son/musique.wav",
+  "duree_s": 42.967,
+  "description": "Musique de toute la vidéo, composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections, les temps forts et la coupure.",
+  "plans": "S01 à S11 (couper net à _musique.coupure_s)",
+  "categorie": "musique",
+  "lufs_i": -17.6,
+  "lra_lu": 4.2,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -10.5,
+  "gain_db_conseille": -6.4,
+  "sonie_par_section_lufs": {
+   "A": -18.1,
+   "B": -16.7,
+   "C": -18.6,
+   "D": -19.1,
+   "E": -17.0,
+   "F": -17.0
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/pyramide/son/musique_percussions.wav",
+  "duree_s": 42.967,
+  "description": "Piste séparée de la musique : tambour sur cadre (doum, tek, ka), grand tambour, tambour de bois, claquoirs, hochet, mains, woodblock, souffles de montée. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -22.0,
+  "lufs_m_max": -13.5
+ },
+ "musique_basse": {
+  "fichier": "blocs/pyramide/son/musique_basse.wav",
+  "duree_s": 42.967,
+  "description": "Piste séparée de la musique : basse ronde. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -24.8,
+  "lufs_m_max": -17.5
+ },
+ "musique_melodie": {
+  "fichier": "blocs/pyramide/son/musique_melodie.wav",
+  "duree_s": 42.967,
+  "description": "Piste séparée de la musique : harpe, marimba, cor doux, pizzicati, glockenspiel. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -20.8,
+  "lufs_m_max": -11.9
+ },
+ "musique_nappe": {
+  "fichier": "blocs/pyramide/son/musique_nappe.wav",
+  "duree_s": 42.967,
+  "description": "Piste séparée de la musique : nappe de cordes tenues (bourdon de ré, accords). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S11",
+  "categorie": "musique",
+  "lufs_i": -24.4,
+  "lufs_m_max": -18.6
+ },
+ "_musique": {
+  "fichier": "blocs/pyramide/son/musique.wav",
+  "duree_s": 42.967,
+  "premier_temps_s": 0.0,
+  "tonalite": "ré dorien (S01-S08, S11), fa majeur (S09-S10)",
+  "tempo_bpm": {
+   "A": 128.6,
+   "B": 123.8,
+   "C": 67.9,
+   "D": 135.8,
+   "E": 65.8,
+   "F": null
+  },
+  "pulsation_s": 0.4667,
+  "temps_C_s": 0.8833,
+  "temps_forts_s": [
+   2.733,
+   5.233,
+   6.167,
+   7.033,
+   7.267,
+   8.7,
+   12.6,
+   16.1,
+   16.967,
+   17.867,
+   19.667,
+   23.767,
+   28.033,
+   28.467,
+   30.133,
+   33.8,
+   34.667,
+   38.6,
+   39.633
+  ],
+  "temps_forts": [
+   {
+    "nom": "toc_1",
+    "s": 2.733,
+    "image": 82,
+    "note": "temps fort de la pulsation : y poser le « toc »"
+   },
+   {
+    "nom": "toc_2",
+    "s": 5.233,
+    "image": 157,
+    "note": "temps fort de la pulsation : y poser le « toc »"
+   },
+   {
+    "nom": "toc_3",
+    "s": 6.167,
+    "image": 185,
+    "note": "temps fort de la pulsation : y poser le « toc »"
+   },
+   {
+    "nom": "toc_4",
+    "s": 7.033,
+    "image": 211,
+    "note": "temps fort de la pulsation : y poser le « toc »"
+   },
+   {
+    "nom": "accelerando",
+    "s": 7.267,
+    "image": 218,
+    "note": "début de l'accelerando (coupe de S03)"
+   },
+   {
+    "nom": "tradition",
+    "s": 8.7,
+    "image": 261,
+    "note": "arrivée de l'accelerando : accord ouvert (poser le ding « 20 ANS »)"
+   },
+   {
+    "nom": "millions",
+    "s": 12.6,
+    "image": 378,
+    "note": "GRAND ACCORD (ré, quinte ouverte + neuvième)"
+   },
+   {
+    "nom": "cuivre",
+    "s": 16.1,
+    "image": 483,
+    "note": "temps de la mesure : le geste tombe dessus (maillet, pic, levier)"
+   },
+   {
+    "nom": "pierre",
+    "s": 16.967,
+    "image": 509,
+    "note": "temps de la mesure : le geste tombe dessus (maillet, pic, levier)"
+   },
+   {
+    "nom": "bois",
+    "s": 17.867,
+    "image": 536,
+    "note": "temps de la mesure : le geste tombe dessus (maillet, pic, levier)"
+   },
+   {
+    "nom": "tonnes",
+    "s": 19.667,
+    "image": 590,
+    "note": "temps de la mesure : l'étiquette s'abat"
+   },
+   {
+    "nom": "carriere",
+    "s": 23.767,
+    "image": 713,
+    "note": "révélation : l'harmonie s'ouvre en ré, la harpe s'envole (début du panoramique)"
+   },
+   {
+    "nom": "divise",
+    "s": 28.033,
+    "image": 841,
+    "note": "le trait de marimba s'élance (le traîneau file)"
+   },
+   {
+    "nom": "par_deux",
+    "s": 28.467,
+    "image": 854,
+    "note": "arrivée du trait : poser le ding de résultat"
+   },
+   {
+    "nom": "bras",
+    "s": 30.133,
+    "image": 904,
+    "note": "entrée du thème large (fa majeur)"
+   },
+   {
+    "nom": "mobilises",
+    "s": 33.8,
+    "image": 1014,
+    "note": "temps de la mesure : l'à-coup de la file"
+   },
+   {
+    "nom": "nourris",
+    "s": 34.667,
+    "image": 1040,
+    "note": "temps de la mesure (si bémol : l'accord le plus chaud)"
+   },
+   {
+    "nom": "montee",
+    "s": 38.6,
+    "image": 1158,
+    "note": "début de la montée le long de l'arête"
+   },
+   {
+    "nom": "haut",
+    "s": 39.633,
+    "image": 1189,
+    "note": "sommet de la montée : COUPURE NETTE conseillée ici (le « toc » ne vient pas)"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "titre": "le métronome (S01-S02)",
+    "debut_s": 0.0,
+    "fin_s": 7.267,
+    "debut_image": 0,
+    "fin_image": 218,
+    "bpm": 128.6,
+    "note": "pulsation sourde de tambour sur cadre, claquoirs et hochet ; temps forts = les 4 « toc » ; bourdon de ré"
+   },
+   {
+    "nom": "B",
+    "titre": "le compte (S03-S04)",
+    "debut_s": 7.267,
+    "fin_s": 13.867,
+    "debut_image": 218,
+    "fin_image": 416,
+    "bpm": 123.8,
+    "note": "accelerando (loi de montée) jusqu'au roulement, accord ouvert sur « tradition », glissando de harpe descendant pendant le ravalement, pulsation doublée et roulement en crescendo, GRAND ACCORD sur « millions »"
+   },
+   {
+    "nom": "C",
+    "titre": "la carrière et la question (S05-S07)",
+    "debut_s": 13.867,
+    "fin_s": 25.333,
+    "debut_image": 416,
+    "fin_image": 760,
+    "bpm": 67.9,
+    "note": "motif documentaire curieux en ré dorien : harpe en doubles croches, marimba, basse ronde, tambour sur cadre léger ; « cuivre / pierre / bois » et « tonnes » sur les temps ; l'harmonie s'ouvre sur « carrière »"
+   },
+   {
+    "nom": "D",
+    "titre": "le labo (S08)",
+    "debut_s": 25.333,
+    "fin_s": 29.567,
+    "debut_image": 760,
+    "fin_image": 887,
+    "bpm": 135.8,
+    "note": "sec et joueur : marimba piquée qui bute (couloir sec), pizzicati, woodblock ; trait montant sur « divisé », arrivée sur « par deux », clin d'œil sur « environ » puis silence"
+   },
+   {
+    "nom": "E",
+    "titre": "les bras (S09-S10)",
+    "debut_s": 29.567,
+    "fin_s": 36.567,
+    "debut_image": 887,
+    "fin_image": 1097,
+    "bpm": 65.8,
+    "note": "large et chaleureux, fa majeur (fa, do/mi, ré mineur 7, si bémol, do) : nappe de cordes, harpe en sextolets, thème tenu (cor doux + harpe), grand tambour un temps sur deux"
+   },
+   {
+    "nom": "F",
+    "titre": "la chute (S11)",
+    "debut_s": 36.567,
+    "fin_s": 42.967,
+    "debut_image": 1097,
+    "fin_image": 1289,
+    "bpm": null,
+    "note": "arrivée en ré mineur, deux accords sur « On le sait », puis montée de 1,03 s (gamme de harpe, paliers ré-mi-fa-sol-la suspendu, tics de bois qui accélèrent, roulement) ; après le sommet : seul l'accord suspendu s'éteint (à couper net au mixage)"
+   }
+  ],
+  "temps_par_section_s": {
+   "A": [
+    0.233,
+    0.733,
+    1.233,
+    1.733,
+    2.233,
+    2.733,
+    3.233,
+    3.733,
+    4.233,
+    4.733,
+    5.233,
+    5.7,
+    6.167,
+    6.6,
+    7.033
+   ],
+   "B": [
+    9.933,
+    10.418,
+    10.903,
+    11.388,
+    11.873,
+    12.358
+   ],
+   "C": [
+    14.1,
+    14.9,
+    15.7,
+    16.533,
+    17.417,
+    18.317,
+    19.217,
+    20.117,
+    21.017,
+    21.927,
+    22.847,
+    23.767,
+    24.55,
+    25.333
+   ],
+   "D": [
+    25.333,
+    25.783,
+    26.233,
+    26.683,
+    27.133,
+    27.583,
+    28.033,
+    28.467,
+    28.9
+   ],
+   "E": [
+    30.133,
+    31.017,
+    31.9,
+    32.85,
+    33.8,
+    34.667,
+    35.617,
+    36.567
+   ]
+  },
+  "accelere": {
+   "debut_s": 7.267,
+   "fin_s": 8.7,
+   "premier_intervalle_s": 0.373,
+   "coups_s": [
+    7.267,
+    7.64,
+    7.905,
+    8.094,
+    8.227,
+    8.322,
+    8.39,
+    8.452,
+    8.514,
+    8.576,
+    8.638
+   ]
+  },
+  "montee_s": [
+   38.6,
+   39.633
+  ],
+  "coupure_s": 39.633,
+  "coupure_image": 1189,
+  "source_tocs": "repères des chapitres (CUES_C1 : toc_a / toc_b / toc_c)",
+  "source_accord": "repère toc_final de CUES_C2",
+  "source_sommet": "repère vent_seul de CUES_C5",
+  "stems": {
+   "percussions": "blocs/pyramide/son/musique_percussions.wav",
+   "basse": "blocs/pyramide/son/musique_basse.wav",
+   "melodie": "blocs/pyramide/son/musique_melodie.wav",
+   "nappe": "blocs/pyramide/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -24.9,
+   "basse": -26.4,
+   "melodie": -23.8,
+   "nappe": -27.6
+  },
+  "minutage": {
+   "duration": 1289,
+   "shots": {
+    "S01": [
+     0,
+     135
+    ],
+    "S02": [
+     135,
+     218
+    ],
+    "S03": [
+     218,
+     298
+    ],
+    "S04": [
+     298,
+     416
+    ],
+    "S05": [
+     416,
+     550
+    ],
+    "S06": [
+     550,
+     644
+    ],
+    "S07": [
+     644,
+     760
+    ],
+    "S08": [
+     760,
+     887
+    ],
+    "S09": [
+     887,
+     984
+    ],
+    "S10": [
+     984,
+     1097
+    ],
+    "S11": [
+     1097,
+     1247
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     131
+    ],
+    "L02": [
+     141,
+     212
+    ],
+    "L03": [
+     224,
+     288
+    ],
+    "L04": [
+     304,
+     408
+    ],
+    "L05": [
+     422,
+     544
+    ],
+    "L06": [
+     556,
+     636
+    ],
+    "L07": [
+     650,
+     752
+    ],
+    "L08": [
+     766,
+     881
+    ],
+    "L09": [
+     893,
+     977
+    ],
+    "L10": [
+     990,
+     1089
+    ],
+    "L11": [
+     1103,
+     1227
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo (0,0 s du fichier = image 0) et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav : leur somme redonne musique.wav. La coupure nette du haut du chantier n'est PAS faite : couper toutes les pistes à coupure_s (fondu de 30 à 60 ms) et démarrer vent_seul. Si le minutage change : python audio/pyramide_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/pyramide_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (a / b / c) ramenées à la même sonie (crête entre -1 et -5 dBFS) ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "telephone": "sons et musique équilibrés en mesurant aussi la sonie après un passe-haut à 300 Hz",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes"
+ }
+}

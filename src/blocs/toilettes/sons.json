@@ -1,0 +1,1333 @@
+{
+ "clac_a": {
+  "fichier": "blocs/toilettes/son/clac_a.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV (repris vidéo 14) : une pièce se pose : tak sec, corps de bois, tonk sourd, petit rebond (0,5 s). Impact à 0,0 s. Prise a, la plus grave.",
+  "plans": "chaque pièce qui se pose : cuvette S03, réservoir S04, tuyau S06, chapeau S08, cuve S11, drains S13, rouleau / verrou S15 (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.7,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -2.4,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_b": {
+  "fichier": "blocs/toilettes/son/clac_b.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise b (médium).",
+  "plans": "idem (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.7,
+  "lufs_i": -19.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_c": {
+  "fichier": "blocs/toilettes/son/clac_c.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise c (la plus claire).",
+  "plans": "idem (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.7,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -2.3,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "trou_creuse": {
+  "fichier": "blocs/toilettes/son/trou_creuse.wav",
+  "duree_s": 2.8,
+  "description": "Le trou se creuse (repris de `tranchee_ouvre`, vidéo 14) : terre qui racle (0-1,8 s), mottes qui retombent, grondement, poussière (2,8 s).",
+  "plans": "S01 sur « creuses » (caler 0,0 s sur le début du creusement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.8
+ },
+ "cabane_pose": {
+  "fichier": "blocs/toilettes/son/cabane_pose.wav",
+  "duree_s": 1.7,
+  "description": "La cabane de planches se pose sur le trou : cinq planches qui claquent (0,0-0,3 s), THUD de bois plein à 0,45 s, grincement de tassement (1,7 s).",
+  "plans": "S01 la cabane se pose (caler 0,45 s sur le contact avec le sol)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.8,
+  "lufs_i": -15.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "thud": 0.45
+  },
+  "gain_db_conseille": -6.2
+ },
+ "cabane_porte_grince": {
+  "fichier": "blocs/toilettes/son/cabane_porte_grince.wav",
+  "duree_s": 1.9,
+  "description": "La porte de cabane grince sur ses gonds (0,0-1,2 s), puis claque mollement à 1,35 s (1,9 s).",
+  "plans": "S02 la porte de la cabane (caler 1,35 s sur le claquement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.0,
+  "lufs_i": -21.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "claque": 1.35
+  },
+  "gain_db_conseille": -3.0
+ },
+ "mouches": {
+  "fichier": "blocs/toilettes/son/mouches.wav",
+  "duree_s": 6.0,
+  "description": "Trois mouches qui bourdonnent, vol irrégulier, très discret. Boucle de 6 s.",
+  "plans": "S02 autour de la cabane (début du plan, bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.9,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.8
+ },
+ "volutes_montent": {
+  "fichier": "blocs/toilettes/son/volutes_montent.wav",
+  "duree_s": 3.2,
+  "description": "Volutes vertes d'odeur qui montent : souffle mou et ondulant (280 -> 1 300 Hz), sommet vers 1,6 s (3,2 s).",
+  "plans": "S02 volutes autour de la cabane ; S05 volutes qui remontent le tuyau et sortent de la cuvette",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sommet": 1.6
+  },
+  "gain_db_conseille": -8.7
+ },
+ "vent_hiver": {
+  "fichier": "blocs/toilettes/son/vent_hiver.wav",
+  "duree_s": 10.0,
+  "description": "Vent d'hiver glacé (repris vidéo 14) : souffle en rafales, sifflements aigus, grésil de neige. Boucle de 10 s.",
+  "plans": "S02 dès la bascule en hiver, jusqu'à la fin du plan (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.9
+ },
+ "bascule_hiver": {
+  "fichier": "blocs/toilettes/son/bascule_hiver.wav",
+  "duree_s": 2.2,
+  "description": "Le décor bascule en hiver (repris vidéo 14) : coup de vent glacé qui monte (sommet 0,9 s), scintillement de givre (2,2 s).",
+  "plans": "S02 sur « hiver » (caler 0,9 s sur la neige qui s'installe)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.5,
+  "lufs_i": -10.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 0.9
+  },
+  "gain_db_conseille": -12.5
+ },
+ "mondo_grelotte": {
+  "fichier": "blocs/toilettes/son/mondo_grelotte.wav",
+  "duree_s": 1.9,
+  "description": "Mondo grelotte (repris vidéo 12) : dents qui claquent (0,0-1,5 s), tremblement de vibraphone, souffle « brrr » (1,9 s).",
+  "plans": "S02 Mondo grelotte devant la cabane (début à son apparition)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.7,
+  "lufs_i": -15.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.3
+ },
+ "oiseaux_printemps": {
+  "fichier": "blocs/toilettes/son/oiseaux_printemps.wav",
+  "duree_s": 10.0,
+  "description": "Oiseaux de printemps (repris vidéo 14) : trilles, sifflements, tchip, brise douce. Boucle de 10 s.",
+  "plans": "S01 dès l'image 0 (bas), S15 le circuit fini",
+  "categorie": "ambiance",
+  "lufs_m_max": -6.2,
+  "lufs_i": -11.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.7
+ },
+ "cuvette_pose": {
+  "fichier": "blocs/toilettes/son/cuvette_pose.wav",
+  "duree_s": 1.5,
+  "description": "La cuvette de porcelaine se pose : tintement de céramique, corps creux, choc sourd, clac à 0,0 s, petit rebond (1,5 s).",
+  "plans": "S03 la cuvette se pose dans la salle de bain (caler 0,0 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.6,
+  "lufs_i": -20.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -7.4
+ },
+ "tuyau_enterre_pose": {
+  "fichier": "blocs/toilettes/son/tuyau_enterre_pose.wav",
+  "duree_s": 2.0,
+  "description": "Le tuyau d'évacuation file sous le jardin : glissement de plastique (0,0-1,2 s) puis TONK creux d'arrivée à 1,2 s (2,0 s).",
+  "plans": "S03 le tuyau part de la maison et arrive au trou (caler 1,2 s sur son arrivée)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -15.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "tonk": 1.2
+  },
+  "gain_db_conseille": -7.5
+ },
+ "tuyau_clipse_a": {
+  "fichier": "blocs/toilettes/son/tuyau_clipse_a.wav",
+  "duree_s": 0.9,
+  "description": "Un bout de tuyau se clipse : tonk creux de plastique à 0,0 s (0,9 s). Prise a.",
+  "plans": "S06 le tuyau sous la cuvette, S13 chaque tuyau de drain (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -16.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tonk": 0.0
+  },
+  "gain_db_conseille": -9.2
+ },
+ "tuyau_clipse_b": {
+  "fichier": "blocs/toilettes/son/tuyau_clipse_b.wav",
+  "duree_s": 0.9,
+  "description": "Un bout de tuyau se clipse, prise b (plus aiguë).",
+  "plans": "S06, S13 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.4,
+  "repere_s": {
+   "tonk": 0.0
+  },
+  "gain_db_conseille": -9.2
+ },
+ "eau_tuyau": {
+  "fichier": "blocs/toilettes/son/eau_tuyau.wav",
+  "duree_s": 6.0,
+  "description": "Eau qui file dans un tuyau enterré (repris vidéo 14) : écoulement grave étouffé, gargouillis, résonances creuses. Boucle de 6 s.",
+  "plans": "S03 l'eau dans le tuyau, S10 l'eau qui glisse à bonne pente, S11 le trou qui se remplit",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.0
+ },
+ "chasse_eau": {
+  "fichier": "blocs/toilettes/son/chasse_eau.wav",
+  "duree_s": 5.0,
+  "description": "LA CHASSE D'EAU (vedette) : clonk du levier à 0,0 s, ruée d'eau qui s'assombrit (0,12-3,0 s), tourbillon, gargouillis serrés, grand glou-glou final à 3,3 / 3,55 s, aspiration d'air, dernières gouttes (5,0 s).",
+  "plans": "S04 la chasse part (caler 0,0 s sur le levier / le départ de l'eau) ; S07 la chasse qui dévale",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.8,
+  "lufs_i": -12.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "levier": 0.0,
+   "flux": 0.12,
+   "gloup_final": 3.3
+  },
+  "gain_db_conseille": -10.2
+ },
+ "reservoir_remplit": {
+  "fichier": "blocs/toilettes/son/reservoir_remplit.wav",
+  "duree_s": 6.0,
+  "description": "Le réservoir se remplit par le robinet à flotteur : clic d'ouverture à 0,0 s, sifflement de soupape et chute d'eau dont la résonance MONTE, le flotteur coupe net à 5,0 s (tic, plic, gouttes) (6,0 s).",
+  "plans": "S04 après la chasse : le flotteur descend, le robinet s'ouvre (0,0 s), le niveau remonte, le flotteur referme (5,0 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -11.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ouvre": 0.0,
+   "ferme": 5.0
+  },
+  "gain_db_conseille": -9.9
+ },
+ "plic_flotteur_a": {
+  "fichier": "blocs/toilettes/son/plic_flotteur_a.wav",
+  "duree_s": 0.5,
+  "description": "Le flotteur bouge sur son bras : tok creux de plastique à 0,0 s + petit bloup d'eau (0,5 s). Prise a (grave) : le flotteur DESCEND.",
+  "plans": "S04 le flotteur descend avec le niveau",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tok": 0.0
+  },
+  "gain_db_conseille": -8.4
+ },
+ "plic_flotteur_b": {
+  "fichier": "blocs/toilettes/son/plic_flotteur_b.wav",
+  "duree_s": 0.5,
+  "description": "Le flotteur bouge, prise b (plus aiguë) : le flotteur REMONTE et referme le robinet.",
+  "plans": "S04 le flotteur remonte et coupe le robinet (caler 0,0 s sur la fermeture)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tok": 0.0
+  },
+  "gain_db_conseille": -9.2
+ },
+ "tuyau_tord": {
+  "fichier": "blocs/toilettes/son/tuyau_tord.wav",
+  "duree_s": 1.4,
+  "description": "Le tuyau plastique se plie en S : grincement (0,0-0,9 s) puis TONK de butée à 1,0 s (1,4 s).",
+  "plans": "S06 sur « tords » (caler 1,0 s sur le clac de fin de pliage ; ajouter clac_x au même instant)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.8,
+  "lufs_i": -19.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "tonk": 1.0
+  },
+  "gain_db_conseille": -4.2
+ },
+ "bouchon_eau": {
+  "fichier": "blocs/toilettes/son/bouchon_eau.wav",
+  "duree_s": 1.2,
+  "description": "Le coude se remplit d'eau : bloup grave à 0,0 s, deux clapotis (0,28 / 0,5 s), plic final à 0,9 s (1,2 s).",
+  "plans": "S06 sur « bouche » (l'eau bleue se pose dans le creux du S)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.3,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "bloup": 0.0
+  },
+  "gain_db_conseille": -11.7
+ },
+ "volute_butte": {
+  "fichier": "blocs/toilettes/son/volute_butte.wav",
+  "duree_s": 1.4,
+  "description": "Les volutes butent sur le bouchon d'eau : petit choc mat à 0,0 s et soupir qui retombe (1,4 s).",
+  "plans": "S06 les volutes vertes butent sur le bouchon d'eau",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.8,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "choc": 0.0
+  },
+  "gain_db_conseille": -10.2
+ },
+ "colonne_devale": {
+  "fichier": "blocs/toilettes/son/colonne_devale.wav",
+  "duree_s": 3.2,
+  "description": "L'eau dévale la colonne de chute : ruée dans le tube qui s'assombrit en s'éloignant, glub d'arrivée à 2,6 s (3,2 s).",
+  "plans": "S07 sur « chasse » / « dévale » (caler 0,0 s sur le départ de l'eau en haut de la colonne)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.2,
+  "lufs_i": -14.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "arrivee": 2.6
+  },
+  "gain_db_conseille": -9.8
+ },
+ "glouglou_siphon": {
+  "fichier": "blocs/toilettes/son/glouglou_siphon.wav",
+  "duree_s": 4.2,
+  "description": "LE GLOUGLOU DU SIPHON (vedette) : grondement (0-0,6 s), glou-glou par grappes de plus en plus graves et serrées (0,30-2,5 s), bégaiement, grand SLURP qui monte (sommet 3,0 s), souffle d'air dans le siphon vide, dernier bloup à 3,75 s (4,2 s).",
+  "plans": "S07 sur « glouglou » : le siphon du lavabo se vide (caler 0,30 s sur la première bulle, le slurp à 3,0 s sur le niveau qui disparaît)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.3,
+   "slurp": 3.0,
+   "bloup_final": 3.75
+  },
+  "gain_db_conseille": -11.3
+ },
+ "bulles_petites": {
+  "fichier": "blocs/toilettes/son/bulles_petites.wav",
+  "duree_s": 1.4,
+  "description": "Petites bulles qui éclatent dans le siphon : dix plic aigus (0,0-1,1 s), de moins en moins forts (1,4 s).",
+  "plans": "S07 bulles qui remontent dans le lavabo",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -6.3
+ },
+ "mondo_ohoh": {
+  "fichier": "blocs/toilettes/son/mondo_ohoh.wav",
+  "duree_s": 1.1,
+  "description": "Mondo grimace « oh oh » : deux notes de marimba qui descendent (0,0 et 0,28 s), petit frisson (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S07 Mondo sursaute au glouglou ; S02 il se pince le nez (caler 0,0 s sur la grimace)",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.9,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "oh": 0.0,
+   "oh2": 0.28
+  },
+  "gain_db_conseille": -14.1
+ },
+ "colonne_monte": {
+  "fichier": "blocs/toilettes/son/colonne_monte.wav",
+  "duree_s": 2.2,
+  "description": "La colonne monte et sort du toit : glissement de plastique (0,0-1,4 s) puis TONK d'arrêt à 1,4 s (2,2 s).",
+  "plans": "S08 sur « toit » (caler 1,4 s sur la sortie de la colonne au-dessus des tuiles)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.3,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "tonk": 1.4
+  },
+  "gain_db_conseille": -6.7
+ },
+ "chapeau_pose": {
+  "fichier": "blocs/toilettes/son/chapeau_pose.wav",
+  "duree_s": 1.2,
+  "description": "Le chapeau de ventilation se clipse en haut : tonk métallique creux à 0,0 s, deux clics de fixation (1,2 s).",
+  "plans": "S08 le chapeau se pose en haut de la colonne",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.0,
+  "lufs_i": -16.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -11.0
+ },
+ "air_colonne": {
+  "fichier": "blocs/toilettes/son/air_colonne.wav",
+  "duree_s": 3.4,
+  "description": "L'air entre par le haut de la colonne : souffle qui gonfle dans un tube, sommet à 1,2 s, puis retombe (3,4 s).",
+  "plans": "S08 sur « air » : les flèches d'air bleu clair entrent par le haut (caler 1,2 s sur l'arrivée des flèches)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.2,
+  "lufs_i": -13.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sommet": 1.2
+  },
+  "gain_db_conseille": -9.8
+ },
+ "air_neuf": {
+  "fichier": "blocs/toilettes/son/air_neuf.wav",
+  "duree_s": 2.0,
+  "description": "De l'air neuf (repris vidéo 14) : souffle clair (sommet 0,6 s), trois notes de carillon qui montent (2,0 s).",
+  "plans": "S08 les siphons restent pleins (le carillon rassurant, sur « laisser entrer l'air »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.2,
+  "lufs_i": -10.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "carillon": 0.5
+  },
+  "gain_db_conseille": -12.8
+ },
+ "eau_stagne": {
+  "fichier": "blocs/toilettes/son/eau_stagne.wav",
+  "duree_s": 6.0,
+  "description": "Eau qui stagne dans un tuyau trop plat : clapot sourd et lent, ronronnement grave, rares bloup épais. Boucle de 6 s.",
+  "plans": "S09 première moitié : tuyau trop plat, tout stagne",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -11.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.1
+ },
+ "eau_file": {
+  "fichier": "blocs/toilettes/son/eau_file.wav",
+  "duree_s": 6.0,
+  "description": "Eau qui FILE dans un tuyau trop penché : écoulement clair et fort, gargouillis denses, résonances creuses. Boucle de 6 s.",
+  "plans": "S09 seconde moitié : tuyau très penché, l'eau file seule",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.5,
+  "lufs_i": -9.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -22.1
+ },
+ "cubes_restent": {
+  "fichier": "blocs/toilettes/son/cubes_restent.wav",
+  "duree_s": 2.2,
+  "description": "Les petits cubes restent derrière : sept tok mats et discrets de plus en plus espacés (2,2 s).",
+  "plans": "S09 sur « abandonne » (les cubes gris-brun restent dans le tuyau, l'eau file)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -21.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.05
+  },
+  "gain_db_conseille": -5.5
+ },
+ "tuyau_penche": {
+  "fichier": "blocs/toilettes/son/tuyau_penche.wav",
+  "duree_s": 1.4,
+  "description": "Le tuyau prend sa pente douce : grincement léger (0,0-0,8 s), tonk de butée à 0,85 s (1,4 s).",
+  "plans": "S10 sur « penches » (caler 0,85 s sur la fin du basculement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.6,
+  "lufs_i": -17.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "tonk": 0.85
+  },
+  "gain_db_conseille": -5.4
+ },
+ "deborde": {
+  "fichier": "blocs/toilettes/son/deborde.wav",
+  "duree_s": 3.4,
+  "description": "Le trou déborde : bouillonnement de plus en plus dense, filet qui enfle et coule par-dessus (1,0-3,0 s), clapot final à 2,9 s (3,4 s).",
+  "plans": "S11 sur « déborder » (l'eau gris-brun monte puis coule par-dessus le bord)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.3,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "clapot": 2.9
+  },
+  "gain_db_conseille": -9.7
+ },
+ "cuve_pose": {
+  "fichier": "blocs/toilettes/son/cuve_pose.wav",
+  "duree_s": 2.4,
+  "description": "La grande cuve de béton se pose dans la terre (GROS thud) : choc à 0,0 s, boum creux (55 / 110 / 230 Hz), clac, grondement de terre, grains, tassement (2,4 s).",
+  "plans": "S11 sur « cuve » / « fosse » (caler 0,0 s sur le contact avec le fond du trou)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -20.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.7
+ },
+ "couches_fosse": {
+  "fichier": "blocs/toilettes/son/couches_fosse.wav",
+  "duree_s": 3.6,
+  "description": "Les trois couches se forment : lourd qui se dépose (bloum à 0,0 s), eau qui s'étale (swish à 1,1 s), croûte de gras qui se fige (crépitement + pof à 2,1 s) (3,6 s).",
+  "plans": "S12 sur « lourd » (0,0 s), « gras » (caler 2,1 s) ; le swish d'eau entre les deux",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.5,
+  "lufs_i": -16.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "depot": 0.0,
+   "eau": 1.1,
+   "croute": 2.1
+  },
+  "gain_db_conseille": -14.5
+ },
+ "miam_a": {
+  "fichier": "blocs/toilettes/son/miam_a.wav",
+  "duree_s": 0.3,
+  "description": "Un miam de bactérie pixel : deux notes carrées 8-bit qui glissent vers le bas, clic de dents (0,3 s). Prise a. Impact à 0,0 s.",
+  "plans": "S12 une bactérie grignote (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.3,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "miam": 0.0
+  },
+  "gain_db_conseille": -11.7
+ },
+ "miam_b": {
+  "fichier": "blocs/toilettes/son/miam_b.wav",
+  "duree_s": 0.3,
+  "description": "Un miam de bactérie pixel, prise b.",
+  "plans": "S12 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.3,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.4,
+  "repere_s": {
+   "miam": 0.0
+  },
+  "gain_db_conseille": -11.7
+ },
+ "miam_c": {
+  "fichier": "blocs/toilettes/son/miam_c.wav",
+  "duree_s": 0.3,
+  "description": "Un miam de bactérie pixel, prise c (la plus aiguë).",
+  "plans": "S12 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.3,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.6,
+  "repere_s": {
+   "miam": 0.0
+  },
+  "gain_db_conseille": -11.7
+ },
+ "miam_rafale": {
+  "fichier": "blocs/toilettes/son/miam_rafale.wav",
+  "duree_s": 1.7,
+  "description": "Les bactéries grignotent : huit miam pixel de hauteurs différentes, de plus en plus rapprochés (0,0 -> 1,2 s) (1,7 s).",
+  "plans": "S12 sur « bactéries » (l'ensemble qui grignote le dépôt)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.3,
+  "lufs_i": -11.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -9.7
+ },
+ "fosse_bulles": {
+  "fichier": "blocs/toilettes/son/fosse_bulles.wav",
+  "duree_s": 6.0,
+  "description": "Bulles lentes et épaisses qui crèvent dans la fosse, murmure sourd. Boucle de 6 s.",
+  "plans": "S12 fond de la fosse en coupe (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.4,
+  "lufs_i": -17.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -14.4
+ },
+ "terre_pelletees": {
+  "fichier": "blocs/toilettes/son/terre_pelletees.wav",
+  "duree_s": 3.4,
+  "description": "Cinq pelletées de terre de suite (départs 0,0 / 0,6 / 1,15 / 1,8 / 2,35 s), tas qui s'écroule à 2,5 s (3,4 s). Les « pof » tombent à 0,18 / 0,78 / 1,33 / 1,98 / 2,53 s. (repris des vidéos précédentes)",
+  "plans": "S01 le trou se creuse : cinq pelletées de suite (pof à 0,18 / 0,78 / 1,33 / 1,98 / 2,53 s) ; S11 la cabane et le trou sont recouverts",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pof": [
+    0.18,
+    0.78,
+    1.33,
+    1.98,
+    2.53
+   ]
+  },
+  "gain_db_conseille": -7.3
+ },
+ "gravier_deverse": {
+  "fichier": "blocs/toilettes/son/gravier_deverse.wav",
+  "duree_s": 3.2,
+  "description": "Du gravier qu'on déverse : cascade de grains et grondement (0,05-2,2 s), cailloux qui claquent, éboulis qui se tasse (2,4-3,0 s) (3,2 s).",
+  "plans": "S13 sur « gravier » (caler 0,05 s sur le début de la chute dans la tranchée)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.5,
+  "lufs_i": -10.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.05,
+   "tasse": 2.4
+  },
+  "gain_db_conseille": -10.5
+ },
+ "suintement": {
+  "fichier": "blocs/toilettes/son/suintement.wav",
+  "duree_s": 6.0,
+  "description": "L'eau suinte par les trous du tuyau : petites gouttes claires, filet fin. Boucle de 6 s.",
+  "plans": "S13 sur « percés » / S14 début : l'eau suinte par les trous (bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -14.3,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -14.3
+ },
+ "eau_s_eclaircit": {
+  "fichier": "blocs/toilettes/son/eau_s_eclaircit.wav",
+  "duree_s": 4.2,
+  "description": "L'eau se filtre dans le sol et s'éclaircit : gargouillis sombre qui s'éclaircit (0-1,6 s) puis brillance claire et sept tintements qui montent (2,2-3,7 s) (4,2 s).",
+  "plans": "S14 sur « terre » / « propre » (l'eau descend de gris à bleu limpide ; caler 2,4 s sur le moment où elle est claire)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.6,
+  "lufs_i": -10.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "clair": 2.4
+  },
+  "gain_db_conseille": -12.4
+ },
+ "goutte_nappe": {
+  "fichier": "blocs/toilettes/son/goutte_nappe.wav",
+  "duree_s": 3.0,
+  "description": "Une goutte tombe dans la nappe : ploc plein à 0,0 s, gros écho de salle, deux ronds dans l'eau, scintillement (3,0 s).",
+  "plans": "S14 sur « nappe » (la goutte claire rejoint la nappe ; caler 0,0 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.7,
+  "lufs_i": -18.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "plic": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "rouleau_pop": {
+  "fichier": "blocs/toilettes/son/rouleau_pop.wav",
+  "duree_s": 1.3,
+  "description": "Le rouleau de papier se pose : pop à 0,0 s, le rouleau tourne (cliquetis qui ralentit, 0,12-0,95 s), pat de fin à 0,98 s (1,3 s).",
+  "plans": "S15 sur « rouleau » (caler 0,0 s sur le pop de pose)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -21.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.0,
+   "fin": 0.98
+  },
+  "gain_db_conseille": -7.3
+ },
+ "verrou_clic": {
+  "fichier": "blocs/toilettes/son/verrou_clic.wav",
+  "duree_s": 0.8,
+  "description": "Le verrou se ferme : glissement métallique (0-0,12 s), CLAC de la tige à 0,13 s, petit ressort à 0,2 s (0,8 s).",
+  "plans": "S15 sur « verrou » (caler 0,13 s sur le claquement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.3,
+  "lufs_i": -17.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clic": 0.13
+  },
+  "gain_db_conseille": -7.7
+ },
+ "felicitations_ding": {
+  "fichier": "blocs/toilettes/son/felicitations_ding.wav",
+  "duree_s": 2.6,
+  "description": "Félicitations (repris vidéo 14) : arpège de carillon en do majeur (0,0 / 0,09 / 0,18 / 0,27 s), accord de marimba, scintillement (2,6 s).",
+  "plans": "S15 sur « Félicitations » (caler 0,27 s sur l'accord)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.0,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "accord": 0.27
+  },
+  "gain_db_conseille": -15.0
+ },
+ "terre_pelletee_a": {
+  "fichier": "blocs/toilettes/son/terre_pelletee_a.wav",
+  "duree_s": 0.9,
+  "description": "Une pelletée de terre sur la conduite : chuintement (0-0,35 s), mottes, « pof » sourd à 0,18 s (0,9 s). Prise a. (repris des vidéos précédentes)",
+  "plans": "S01 une pelletée de terre au bord du trou (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -16.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pof": 0.18
+  },
+  "gain_db_conseille": -6.6
+ },
+ "terre_pelletee_b": {
+  "fichier": "blocs/toilettes/son/terre_pelletee_b.wav",
+  "duree_s": 0.9,
+  "description": "Une pelletée de terre, prise b. (repris des vidéos précédentes)",
+  "plans": "S01 idem (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.3,
+  "repere_s": {
+   "pof": 0.18
+  },
+  "gain_db_conseille": -6.6
+ },
+ "souffle_poussiere": {
+  "fichier": "blocs/toilettes/son/souffle_poussiere.wav",
+  "duree_s": 0.9,
+  "description": "Bouffée de poussière seule (sans choc), large en stéréo, 0,9 s (reprise de la vidéo 1). (repris des vidéos précédentes)",
+  "plans": "S01 la cabane se pose, S11 la cuve se pose (renfort de poussière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.3
+ },
+ "mondo_sourit": {
+  "fichier": "blocs/toilettes/son/mondo_sourit.wav",
+  "duree_s": 0.9,
+  "description": "Mondo sourit : trois notes chaudes de marimba qui montent (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S15 Mondo content (reste pour la fin de marque)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.9
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/toilettes/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S02, S07, S15 : Mondo surgit à l'écran (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/toilettes/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S06 « SIPHON » ; S10 « 1 À 3 CM / M » ; S11 « FOSSE SEPTIQUE » (alterner a / b / c)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/toilettes/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "idem (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_c": {
+  "fichier": "blocs/toilettes/son/pop_etiquette_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise c (sol5). (repris des vidéos précédentes)",
+  "plans": "S01 le mot-clé « TOILETTES » s'allume ; idem (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -4.1,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "scintillement_court": {
+  "fichier": "blocs/toilettes/son/scintillement_court.wav",
+  "duree_s": 0.9,
+  "description": "Petit scintillement (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S14 l'eau devient limpide ; S15 le circuit complet",
+  "categorie": "habillage",
+  "lufs_m_max": -8.8,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/toilettes/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12, S13->S14 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/toilettes/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11, S12->S13, S14->S15 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/toilettes/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S15 le recul sur toute la maison et le jardin ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "musique": {
+  "fichier": "blocs/toilettes/son/musique.wav",
+  "duree_s": 67.667,
+  "description": "Musique de toute la vidéo, « tuto chill » de chantier : pulsation régulière à ≈ 112 bpm, relance avant chaque « Alors… » (L03, L06, L08, L10, L11, L13), mineure sur les « Mais… », majeure sur les « Alors… », chaleureuse en S15. Composée à partir du minutage (0,0 s = image 0). Voir « _musique ».",
+  "plans": "S01 à S15 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -22.4,
+  "lra_lu": 4.7,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -14.4,
+  "gain_db_conseille": -2.6,
+  "sonie_par_section_lufs": {
+   "A": -22.3,
+   "B": -23.0,
+   "C": -22.8,
+   "D": -22.9,
+   "E": -22.6,
+   "F": -22.9,
+   "G": -23.4,
+   "H": -23.2
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/toilettes/son/musique_percussions.wav",
+  "duree_s": 67.667,
+  "description": "Piste séparée de la musique : tambour de bois, grosse peau douce, claps, hochet, woodblock, cymbale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -27.2,
+  "lufs_m_max": -16.9
+ },
+ "musique_basse": {
+  "fichier": "blocs/toilettes/son/musique_basse.wav",
+  "duree_s": 67.667,
+  "description": "Piste séparée de la musique : basse ronde (do, la, ré, fa, sol, mi). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -36.4,
+  "lufs_m_max": -30.8
+ },
+ "musique_melodie": {
+  "fichier": "blocs/toilettes/son/musique_melodie.wav",
+  "duree_s": 67.667,
+  "description": "Piste séparée de la musique : marimba, pizzicati, carillon et cors. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -24.8,
+  "lufs_m_max": -16.8
+ },
+ "musique_nappe": {
+  "fichier": "blocs/toilettes/son/musique_nappe.wav",
+  "duree_s": 67.667,
+  "description": "Piste séparée de la musique : nappe tenue : sombre sur les phrases « Mais… », claire sur les « Alors… », chaleureuse en S15. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -29.6,
+  "lufs_m_max": -25.3
+ },
+ "_musique": {
+  "fichier": "blocs/toilettes/son/musique.wav",
+  "duree_s": 67.667,
+  "duree_images": 2030,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur / la mineur : phrases « Mais… » en la mineur - ré mineur - fa - mi mineur, phrases « Alors… » en do - fa - sol - do, S15 do majeur 9 - fa majeur 7",
+  "tempos_bpm": {
+   "nominal": 112,
+   "min": 110.7,
+   "max": 116.9
+  },
+  "pas_s_par_segment": [
+   0.525,
+   0.5347,
+   0.5421,
+   0.5241,
+   0.5133,
+   0.5278,
+   0.5417
+  ],
+  "ancres_grille": [
+   {
+    "s": 0.0,
+    "temps": 0
+   },
+   {
+    "s": 6.3,
+    "temps": 12
+   },
+   {
+    "s": 19.133,
+    "temps": 36
+   },
+   {
+    "s": 29.433,
+    "temps": 55
+   },
+   {
+    "s": 38.867,
+    "temps": 73
+   },
+   {
+    "s": 44.0,
+    "temps": 83
+   },
+   {
+    "s": 53.5,
+    "temps": 101
+   },
+   {
+    "s": 62.167,
+    "temps": 117
+   }
+  ],
+  "temps_forts_s": [
+   0.0,
+   2.3,
+   6.3,
+   19.133,
+   29.433,
+   38.867,
+   44.0,
+   53.5,
+   62.167,
+   65.417
+  ],
+  "temps_forts": [
+   {
+    "nom": "depart",
+    "s": 0.0,
+    "image": 0,
+    "note": "image 0 : tambour et carillon, la pulsation démarre (hook « UN TROU → DES TOILETTES »)"
+   },
+   {
+    "nom": "toilettes",
+    "s": 2.3,
+    "image": 69,
+    "note": "S01 « toilettes » : arpège de marimba qui monte (le mot-clé s'allume)"
+   },
+   {
+    "nom": "alors_L03",
+    "s": 6.3,
+    "image": 189,
+    "note": "L03 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L06",
+    "s": 19.133,
+    "image": 574,
+    "note": "L06 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L08",
+    "s": 29.433,
+    "image": 883,
+    "note": "L08 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L10",
+    "s": 38.867,
+    "image": 1166,
+    "note": "L10 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L11",
+    "s": 44.0,
+    "image": 1320,
+    "note": "L11 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L13",
+    "s": 53.5,
+    "image": 1605,
+    "note": "L13 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "felicitations",
+    "s": 62.167,
+    "image": 1865,
+    "note": "S15 « Félicitations » : do majeur 9, carillon, cors, accord chaleureux"
+   },
+   {
+    "nom": "accord_final",
+    "s": 65.417,
+    "image": 1962,
+    "note": "S15 accord final de do majeur 9, qui s'éteint à la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S02",
+    "debut_s": 0.0,
+    "fin_s": 6.3,
+    "debut_image": 0,
+    "fin_image": 189,
+    "gain_db": -9.6
+   },
+   {
+    "nom": "B",
+    "plan": "S03-S05",
+    "debut_s": 6.3,
+    "fin_s": 19.133,
+    "debut_image": 189,
+    "fin_image": 574,
+    "gain_db": -8.8
+   },
+   {
+    "nom": "C",
+    "plan": "S06-S07",
+    "debut_s": 19.133,
+    "fin_s": 29.433,
+    "debut_image": 574,
+    "fin_image": 883,
+    "gain_db": -9.3
+   },
+   {
+    "nom": "D",
+    "plan": "S08-S09",
+    "debut_s": 29.433,
+    "fin_s": 38.867,
+    "debut_image": 883,
+    "fin_image": 1166,
+    "gain_db": -9.8
+   },
+   {
+    "nom": "E",
+    "plan": "S10-S11",
+    "debut_s": 38.867,
+    "fin_s": 44.0,
+    "debut_image": 1166,
+    "fin_image": 1320,
+    "gain_db": -11.0
+   },
+   {
+    "nom": "F",
+    "plan": "S11-S13",
+    "debut_s": 44.0,
+    "fin_s": 53.5,
+    "debut_image": 1320,
+    "fin_image": 1605,
+    "gain_db": -10.1
+   },
+   {
+    "nom": "G",
+    "plan": "S13-S15",
+    "debut_s": 53.5,
+    "fin_s": 62.167,
+    "debut_image": 1605,
+    "fin_image": 1865,
+    "gain_db": -9.5
+   },
+   {
+    "nom": "H",
+    "plan": "S15",
+    "debut_s": 62.167,
+    "fin_s": 66.267,
+    "debut_image": 1865,
+    "fin_image": 1988,
+    "gain_db": -14.2
+   }
+  ],
+  "gains_section_db": {
+   "A": -9.6,
+   "B": -8.8,
+   "C": -9.3,
+   "D": -9.8,
+   "E": -11.0,
+   "F": -10.1,
+   "G": -9.5,
+   "H": -14.2
+  },
+  "fin_musique_s": 66.267,
+  "fin_musique_image": 1988,
+  "coupe_musique_image": 1988,
+  "coupure_s": 66.267,
+  "coupure_image": 1988,
+  "stems": {
+   "percussions": "blocs/toilettes/son/musique_percussions.wav",
+   "basse": "blocs/toilettes/son/musique_basse.wav",
+   "melodie": "blocs/toilettes/son/musique_melodie.wav",
+   "nappe": "blocs/toilettes/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -30.6,
+   "basse": -37.7,
+   "melodie": -27.3,
+   "nappe": -32.0
+  },
+  "minutage": {
+   "duration": 2030,
+   "shots": {
+    "S01": [
+     0,
+     87
+    ],
+    "S02": [
+     87,
+     181
+    ],
+    "S03": [
+     181,
+     290
+    ],
+    "S04": [
+     290,
+     456
+    ],
+    "S05": [
+     456,
+     566
+    ],
+    "S06": [
+     566,
+     710
+    ],
+    "S07": [
+     710,
+     875
+    ],
+    "S08": [
+     875,
+     990
+    ],
+    "S09": [
+     990,
+     1157
+    ],
+    "S10": [
+     1157,
+     1266
+    ],
+    "S11": [
+     1266,
+     1403
+    ],
+    "S12": [
+     1403,
+     1546
+    ],
+    "S13": [
+     1546,
+     1683
+    ],
+    "S14": [
+     1683,
+     1801
+    ],
+    "S15": [
+     1801,
+     1988
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     84
+    ],
+    "L02": [
+     92,
+     176
+    ],
+    "L03": [
+     186,
+     287
+    ],
+    "L04": [
+     295,
+     451
+    ],
+    "L05": [
+     461,
+     563
+    ],
+    "L06": [
+     571,
+     705
+    ],
+    "L07": [
+     715,
+     872
+    ],
+    "L08": [
+     880,
+     985
+    ],
+    "L09": [
+     995,
+     1154
+    ],
+    "L10": [
+     1162,
+     1259
+    ],
+    "L11": [
+     1271,
+     1400
+    ],
+    "L12": [
+     1408,
+     1541
+    ],
+    "L13": [
+     1551,
+     1680
+    ],
+    "L14": [
+     1688,
+     1794
+    ],
+    "L15": [
+     1806,
+     1928
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 et dure EXACTEMENT toute la vidéo (DURATION). Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). Pulsation régulière à ≈ 112 bpm (grille élastique) ancrée sur chaque « Alors » (L03, L06, L08, L10, L11, L13 = relances `alors_Lxx` dans temps_forts : roulé de hochet, marimba qui monte, accent de carillon sur le mot) et sur « Félicitations » (S15 : accord chaleureux). La note finale tient jusqu'à la fin de marque où un fondu de 0,8 s l'éteint. Toujours en sourdine sous la voix : gain_db_conseille ≈ -25 LUFS intégré. Si timing.ts change : python audio/toilettes_sons.py --seulement musique (SANS --cache)."
+ },
+ "_info": {
+  "genere_par": "audio/toilettes_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (clac a-b-c, tuyau_clipse a-b, miam a-b-c, terre a-b, whoosh coupe a-b, pop a-b-c) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30).",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C2: Cue[] = [{ id: 'c2_glouglou', image: motDe('L07', 'glouglou') - im(sons.glouglou_siphon.repere_s.debut), son: 'glouglou_siphon' }];",
+  "regeneration": "python audio/toilettes_sons.py --seulement musique   (après un changement de timing.ts, SANS --cache)"
+ }
+}

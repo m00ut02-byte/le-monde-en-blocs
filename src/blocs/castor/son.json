@@ -1,0 +1,30 @@
+{
+  "_note": "Cues de la bande-son du test castor. Les champs « image » et « fin » sont RECOPIÉS de src/blocs/castor/timing.ts (SHOTS, BEATS, VOIX) et de voix.json (durées réelles) : audio/castor_son.py les recalcule à chaque lancement à partir de « ancre » + « decalage » (et « fin_ancre » + « fin_decalage »), puis réécrit ce fichier. Ne modifier à la main que ancre/decalage/gain_db/pan/fondus/actif. Ancres possibles : BEATS.<nom>, SHOTS.<A-E>.from|to, VOIX.<L1-L3>.from|to, FIN_VOIX.<L1-L3> (début + durée réelle de voix.json), DURATION, ZERO.",
+  "fps": 30,
+  "duree_images": 262,
+  "timing": {"SHOTS": {"A": [0, 42], "B": [42, 82], "C": [82, 152], "D": [152, 224], "E": [224, 262]}, "BEATS": {"impactBuche": 24, "departRecul": 44, "mesureDebut": 88, "mesureFin": 116, "queueClaque": 155, "clinOeil": 246}, "VOIX": {"L1": [3, 76], "L2": [86, 145], "L3": [160, 226]}},
+  "mix": {"lufs_cible": -14.0, "plafond_dbtp": -1.0, "voix_rms_db": -15.0, "voix_presence_db": 3.5, "voix_presence_hz": 3000, "duck_db": {"ambiance": 7.0, "musique": 6.0, "bruitages": 3.0}},
+  "cues": [
+    {"id": "L1", "bus": "voix", "fichier": "blocs/castor/voix/L1.wav", "ancre": "VOIX.L1.from", "decalage": 0, "image": 3, "gain_db": 0},
+    {"id": "L2", "bus": "voix", "fichier": "blocs/castor/voix/L2.wav", "ancre": "VOIX.L2.from", "decalage": 0, "image": 86, "gain_db": 0},
+    {"id": "L3", "bus": "voix", "fichier": "blocs/castor/voix/L3.wav", "ancre": "VOIX.L3.from", "decalage": 0, "image": 160, "gain_db": 0},
+    {"id": "marais_A", "bus": "ambiance", "fichier": "blocs/castor/son/marais.wav", "ancre": "ZERO", "decalage": 0, "image": 0, "fin_ancre": "SHOTS.B.to", "fin_decalage": 0, "fin": 82, "fondu_entree_s": 0.0, "fondu_sortie_s": 1.8, "gain_db": -12},
+    {"id": "huard", "bus": "ambiance", "fichier": "blocs/castor/son/huard.wav", "ancre": "FIN_VOIX.L1", "decalage": 2, "image": 78, "gain_db": -20, "pan": -0.35},
+    {"id": "swing_buche", "bus": "bruitages", "fichier": "blocs/castor/son/swing_buche.wav", "ancre": "BEATS.impactBuche", "decalage": -10, "image": 14, "gain_db": -14, "pan": 0.1},
+    {"id": "impact_buche", "bus": "bruitages", "fichier": "blocs/castor/son/impact_buche.wav", "ancre": "BEATS.impactBuche", "decalage": 0, "image": 24, "gain_db": 6},
+    {"id": "craquement", "bus": "bruitages", "fichier": "blocs/castor/son/craquement_branches.wav", "ancre": "BEATS.impactBuche", "decalage": 0, "image": 24, "gain_db": -8},
+    {"id": "eclats", "bus": "bruitages", "fichier": "blocs/castor/son/eclats.wav", "ancre": "BEATS.impactBuche", "decalage": 2, "image": 26, "gain_db": -10},
+    {"id": "whoosh_envol", "bus": "bruitages", "fichier": "blocs/castor/son/whoosh_envol.wav", "ancre": "BEATS.departRecul", "decalage": -4, "image": 40, "gain_db": -11},
+    {"id": "vent_altitude", "bus": "ambiance", "fichier": "blocs/castor/son/vent_altitude.wav", "ancre": "SHOTS.B.from", "decalage": 4, "image": 46, "fin_ancre": "SHOTS.C.from", "fin_decalage": 14, "fin": 96, "fondu_entree_s": 0.25, "fondu_sortie_s": 0.6, "gain_db": -9},
+    {"id": "radio_souffle", "bus": "ambiance", "fichier": "blocs/castor/son/radio_souffle.wav", "ancre": "SHOTS.C.from", "decalage": 0, "image": 82, "fin_ancre": "SHOTS.C.to", "fin_decalage": 0, "fin": 152, "fondu_entree_s": 0.35, "fondu_sortie_s": 0.12, "gain_db": -12},
+    {"id": "tics_mesure", "bus": "bruitages", "fichier": "blocs/castor/son/tics_mesure.wav", "ancre": "BEATS.mesureDebut", "decalage": 0, "image": 88, "gain_db": -14},
+    {"id": "ding", "bus": "bruitages", "fichier": "blocs/castor/son/ding.wav", "ancre": "BEATS.mesureFin", "decalage": 0, "image": 116, "gain_db": -8},
+    {"id": "marais_D", "bus": "ambiance", "fichier": "blocs/castor/son/marais.wav", "ancre": "SHOTS.D.from", "decalage": 0, "image": 152, "fin_ancre": "DURATION", "fin_decalage": 0, "fin": 262, "fondu_entree_s": 0.06, "fondu_sortie_s": 0.4, "gain_db": -12, "pan": 0.0},
+    {"id": "activite_D", "bus": "ambiance", "fichier": "blocs/castor/son/activite_eau.wav", "ancre": "SHOTS.D.from", "decalage": 0, "image": 152, "fin_ancre": "SHOTS.E.from", "fin_decalage": 8, "fin": 232, "fondu_entree_s": 0.06, "fondu_sortie_s": 0.7, "gain_db": -11},
+    {"id": "queue_claque", "bus": "bruitages", "fichier": "blocs/castor/son/queue_claque.wav", "ancre": "BEATS.queueClaque", "decalage": 0, "image": 155, "gain_db": -2, "pan": 0.25},
+    {"id": "branches_portees", "bus": "bruitages", "fichier": "blocs/castor/son/branches_portees.wav", "ancre": "SHOTS.D.from", "decalage": 14, "image": 166, "gain_db": -20, "pan": -0.3},
+    {"id": "boue_tassee", "bus": "bruitages", "fichier": "blocs/castor/son/boue_tassee.wav", "ancre": "SHOTS.D.from", "decalage": 26, "image": 178, "gain_db": -13, "pan": 0.3},
+    {"id": "etincelle", "bus": "bruitages", "fichier": "blocs/castor/son/etincelle.wav", "ancre": "BEATS.clinOeil", "decalage": 0, "image": 246, "gain_db": -12, "pan": 0.15},
+    {"id": "musique", "bus": "musique", "fichier": "blocs/castor/son/musique.wav", "ancre": "ZERO", "decalage": 0, "image": 0, "fin_ancre": "DURATION", "fin_decalage": 0, "fin": 262, "fondu_entree_s": 0.3, "fondu_sortie_s": 0.5, "gain_db": -14, "actif": false}
+  ]
+}

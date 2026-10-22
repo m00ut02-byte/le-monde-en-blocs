@@ -1,0 +1,133 @@
+{
+  "voix": "fabien",
+  "credit": "Voix off : Kyutai TTS 1.6B (CC-BY 4.0), voix « fabien » (Kyutai, CC0).",
+  "lignes": [
+    {
+      "id": "L1",
+      "texte": "Ce barrage de castors se voit depuis l'espace.",
+      "fichier": "blocs/castor/voix/L1.wav",
+      "duree_s": 2.41,
+      "mots": [
+        {
+          "mot": "Ce",
+          "debut_s": 0.04,
+          "fin_s": 0.17
+        },
+        {
+          "mot": "barrage",
+          "debut_s": 0.17,
+          "fin_s": 0.41
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.41,
+          "fin_s": 0.57
+        },
+        {
+          "mot": "castors",
+          "debut_s": 0.57,
+          "fin_s": 0.89
+        },
+        {
+          "mot": "se",
+          "debut_s": 0.89,
+          "fin_s": 1.05
+        },
+        {
+          "mot": "voit",
+          "debut_s": 1.05,
+          "fin_s": 1.21
+        },
+        {
+          "mot": "depuis",
+          "debut_s": 1.21,
+          "fin_s": 1.53
+        },
+        {
+          "mot": "l'espace.",
+          "debut_s": 1.53,
+          "fin_s": 2.37
+        }
+      ],
+      "prise": "L1_fabien_s14_l0"
+    },
+    {
+      "id": "L2",
+      "texte": "Environ huit cents mètres de long.",
+      "fichier": "blocs/castor/voix/L2.wav",
+      "duree_s": 1.955,
+      "mots": [
+        {
+          "mot": "Environ",
+          "debut_s": 0.04,
+          "fin_s": 0.355
+        },
+        {
+          "mot": "huit",
+          "debut_s": 0.355,
+          "fin_s": 0.675
+        },
+        {
+          "mot": "cents",
+          "debut_s": 0.675,
+          "fin_s": 0.915
+        },
+        {
+          "mot": "mètres",
+          "debut_s": 0.915,
+          "fin_s": 1.395
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.395,
+          "fin_s": 1.635
+        },
+        {
+          "mot": "long.",
+          "debut_s": 1.635,
+          "fin_s": 1.915
+        }
+      ],
+      "prise": "L2_fabien_s6_l0"
+    },
+    {
+      "id": "L3",
+      "texte": "Bâti par des générations de castors.",
+      "fichier": "blocs/castor/voix/L3.wav",
+      "duree_s": 2.17,
+      "mots": [
+        {
+          "mot": "Bâti",
+          "debut_s": 0.04,
+          "fin_s": 0.365
+        },
+        {
+          "mot": "par",
+          "debut_s": 0.365,
+          "fin_s": 0.605
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.605,
+          "fin_s": 0.765
+        },
+        {
+          "mot": "générations",
+          "debut_s": 0.765,
+          "fin_s": 1.245
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.245,
+          "fin_s": 1.405
+        },
+        {
+          "mot": "castors.",
+          "debut_s": 1.405,
+          "fin_s": 2.13
+        }
+      ],
+      "prise": "L3_fabien_s8_l0"
+    }
+  ]
+}

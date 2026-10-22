@@ -1,0 +1,1154 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/gratteciel/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Si tu empiles cent étages de béton sur ton terrain, tu as un gratte-ciel.",
+      "affiche": "Si tu empiles 100 étages de béton sur ton terrain, tu as un gratte-ciel.",
+      "fichier": "blocs/gratteciel/voix/L01.wav",
+      "debut_s": 0.02,
+      "duree_s": 3.33,
+      "mots": [
+        {
+          "mot": "Si",
+          "debut_s": 0.07,
+          "fin_s": 0.23
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.23,
+          "fin_s": 0.39
+        },
+        {
+          "mot": "empiles",
+          "debut_s": 0.39,
+          "fin_s": 0.79
+        },
+        {
+          "mot": "100",
+          "debut_s": 0.79,
+          "fin_s": 0.95
+        },
+        {
+          "mot": "étages",
+          "debut_s": 0.95,
+          "fin_s": 1.23
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.23,
+          "fin_s": 1.35
+        },
+        {
+          "mot": "béton",
+          "debut_s": 1.35,
+          "fin_s": 1.67
+        },
+        {
+          "mot": "sur",
+          "debut_s": 1.67,
+          "fin_s": 1.83
+        },
+        {
+          "mot": "ton",
+          "debut_s": 1.83,
+          "fin_s": 2.07
+        },
+        {
+          "mot": "terrain,",
+          "debut_s": 2.07,
+          "fin_s": 2.47
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.47,
+          "fin_s": 2.59
+        },
+        {
+          "mot": "as",
+          "debut_s": 2.59,
+          "fin_s": 2.67
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.67,
+          "fin_s": 2.75
+        },
+        {
+          "mot": "gratte-ciel.",
+          "debut_s": 2.75,
+          "fin_s": 3.25
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Mais le sol est mou : la tour s'enfonce, et elle penche.",
+      "affiche": "Mais le sol est mou : la tour s'enfonce, et elle penche.",
+      "fichier": "blocs/gratteciel/voix/L02.wav",
+      "debut_s": 3.47,
+      "duree_s": 2.76,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.207,
+          "fin_s": 0.3
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.3,
+          "fin_s": 0.46
+        },
+        {
+          "mot": "sol",
+          "debut_s": 0.46,
+          "fin_s": 0.58
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.58,
+          "fin_s": 0.7
+        },
+        {
+          "mot": "mou :",
+          "debut_s": 0.7,
+          "fin_s": 1.127
+        },
+        {
+          "mot": "la",
+          "debut_s": 1.127,
+          "fin_s": 1.26
+        },
+        {
+          "mot": "tour",
+          "debut_s": 1.26,
+          "fin_s": 1.42
+        },
+        {
+          "mot": "s'enfonce,",
+          "debut_s": 1.42,
+          "fin_s": 2.06
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.06,
+          "fin_s": 2.22
+        },
+        {
+          "mot": "elle",
+          "debut_s": 2.22,
+          "fin_s": 2.38
+        },
+        {
+          "mot": "penche.",
+          "debut_s": 2.38,
+          "fin_s": 2.68
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Alors tu enfonces des pieux de béton jusqu'au rocher, sous une dalle épaisse.",
+      "affiche": "Alors tu enfonces des pieux de béton jusqu'au rocher, sous une dalle épaisse.",
+      "fichier": "blocs/gratteciel/voix/L03.wav",
+      "debut_s": 6.365,
+      "duree_s": 3.215,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.117,
+          "fin_s": 0.285
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.285,
+          "fin_s": 0.445
+        },
+        {
+          "mot": "enfonces",
+          "debut_s": 0.445,
+          "fin_s": 0.765
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.765,
+          "fin_s": 0.885
+        },
+        {
+          "mot": "pieux",
+          "debut_s": 0.885,
+          "fin_s": 1.045
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.045,
+          "fin_s": 1.165
+        },
+        {
+          "mot": "béton",
+          "debut_s": 1.165,
+          "fin_s": 1.485
+        },
+        {
+          "mot": "jusqu'au",
+          "debut_s": 1.485,
+          "fin_s": 1.885
+        },
+        {
+          "mot": "rocher,",
+          "debut_s": 1.885,
+          "fin_s": 2.285
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.285,
+          "fin_s": 2.445
+        },
+        {
+          "mot": "une",
+          "debut_s": 2.445,
+          "fin_s": 2.565
+        },
+        {
+          "mot": "dalle",
+          "debut_s": 2.565,
+          "fin_s": 2.765
+        },
+        {
+          "mot": "épaisse.",
+          "debut_s": 2.765,
+          "fin_s": 3.135
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Mais tout ce béton est si lourd que les étages du bas s'écrasent. Alors tu montes une ossature d'acier, plus légère et plus solide.",
+      "affiche": "Mais tout ce béton est si lourd que les étages du bas s'écrasent. Alors tu montes une ossature d'acier, plus légère et plus solide.",
+      "fichier": "blocs/gratteciel/voix/L04.wav",
+      "debut_s": 9.715,
+      "duree_s": 6.155,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.278,
+          "fin_s": 0.335
+        },
+        {
+          "mot": "tout",
+          "debut_s": 0.335,
+          "fin_s": 0.455
+        },
+        {
+          "mot": "ce",
+          "debut_s": 0.455,
+          "fin_s": 0.615
+        },
+        {
+          "mot": "béton",
+          "debut_s": 0.615,
+          "fin_s": 0.935
+        },
+        {
+          "mot": "est",
+          "debut_s": 0.935,
+          "fin_s": 1.095
+        },
+        {
+          "mot": "si",
+          "debut_s": 1.095,
+          "fin_s": 1.255
+        },
+        {
+          "mot": "lourd",
+          "debut_s": 1.255,
+          "fin_s": 1.575
+        },
+        {
+          "mot": "que",
+          "debut_s": 1.575,
+          "fin_s": 1.695
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.695,
+          "fin_s": 1.815
+        },
+        {
+          "mot": "étages",
+          "debut_s": 1.815,
+          "fin_s": 2.135
+        },
+        {
+          "mot": "du",
+          "debut_s": 2.135,
+          "fin_s": 2.295
+        },
+        {
+          "mot": "bas",
+          "debut_s": 2.295,
+          "fin_s": 2.428
+        },
+        {
+          "mot": "s'écrasent.",
+          "debut_s": 2.428,
+          "fin_s": 3.15
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 3.15,
+          "fin_s": 3.495
+        },
+        {
+          "mot": "tu",
+          "debut_s": 3.495,
+          "fin_s": 3.655
+        },
+        {
+          "mot": "montes",
+          "debut_s": 3.655,
+          "fin_s": 3.788
+        },
+        {
+          "mot": "une",
+          "debut_s": 3.788,
+          "fin_s": 3.895
+        },
+        {
+          "mot": "ossature",
+          "debut_s": 3.895,
+          "fin_s": 4.242
+        },
+        {
+          "mot": "d'acier,",
+          "debut_s": 4.242,
+          "fin_s": 4.802
+        },
+        {
+          "mot": "plus",
+          "debut_s": 4.802,
+          "fin_s": 4.895
+        },
+        {
+          "mot": "légère",
+          "debut_s": 4.895,
+          "fin_s": 5.415
+        },
+        {
+          "mot": "et",
+          "debut_s": 5.415,
+          "fin_s": 5.655
+        },
+        {
+          "mot": "plus",
+          "debut_s": 5.655,
+          "fin_s": 5.815
+        },
+        {
+          "mot": "solide.",
+          "debut_s": 5.815,
+          "fin_s": 6.075
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Mais le vent pousse la tour, qui plie comme un roseau. Alors tu coules un noyau de béton au centre, comme une colonne vertébrale.",
+      "affiche": "Mais le vent pousse la tour, qui plie comme un roseau. Alors tu coules un noyau de béton au centre, comme une colonne vertébrale.",
+      "fichier": "blocs/gratteciel/voix/L05.wav",
+      "debut_s": 16.025,
+      "duree_s": 5.805,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.138,
+          "fin_s": 0.225
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.225,
+          "fin_s": 0.425
+        },
+        {
+          "mot": "vent",
+          "debut_s": 0.425,
+          "fin_s": 0.625
+        },
+        {
+          "mot": "pousse",
+          "debut_s": 0.625,
+          "fin_s": 0.865
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.865,
+          "fin_s": 1.025
+        },
+        {
+          "mot": "tour,",
+          "debut_s": 1.025,
+          "fin_s": 1.345
+        },
+        {
+          "mot": "qui",
+          "debut_s": 1.345,
+          "fin_s": 1.585
+        },
+        {
+          "mot": "plie",
+          "debut_s": 1.585,
+          "fin_s": 1.905
+        },
+        {
+          "mot": "comme",
+          "debut_s": 1.905,
+          "fin_s": 2.105
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.105,
+          "fin_s": 2.265
+        },
+        {
+          "mot": "roseau.",
+          "debut_s": 2.265,
+          "fin_s": 2.73
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.73,
+          "fin_s": 3.025
+        },
+        {
+          "mot": "tu",
+          "debut_s": 3.025,
+          "fin_s": 3.185
+        },
+        {
+          "mot": "coules",
+          "debut_s": 3.185,
+          "fin_s": 3.345
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.345,
+          "fin_s": 3.505
+        },
+        {
+          "mot": "noyau",
+          "debut_s": 3.505,
+          "fin_s": 3.785
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.785,
+          "fin_s": 3.905
+        },
+        {
+          "mot": "béton",
+          "debut_s": 3.905,
+          "fin_s": 4.145
+        },
+        {
+          "mot": "au",
+          "debut_s": 4.145,
+          "fin_s": 4.305
+        },
+        {
+          "mot": "centre,",
+          "debut_s": 4.305,
+          "fin_s": 4.705
+        },
+        {
+          "mot": "comme",
+          "debut_s": 4.705,
+          "fin_s": 4.865
+        },
+        {
+          "mot": "une",
+          "debut_s": 4.865,
+          "fin_s": 5.025
+        },
+        {
+          "mot": "colonne",
+          "debut_s": 5.025,
+          "fin_s": 5.305
+        },
+        {
+          "mot": "vertébrale.",
+          "debut_s": 5.305,
+          "fin_s": 5.725
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Mais le vent tourbillonne autour des angles, et secoue la tour de gauche à droite.",
+      "affiche": "Mais le vent tourbillonne autour des angles, et secoue la tour de gauche à droite.",
+      "fichier": "blocs/gratteciel/voix/L06.wav",
+      "debut_s": 21.98,
+      "duree_s": 3.625,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.177,
+          "fin_s": 0.23
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.23,
+          "fin_s": 0.35
+        },
+        {
+          "mot": "vent",
+          "debut_s": 0.35,
+          "fin_s": 0.71
+        },
+        {
+          "mot": "tourbillonne",
+          "debut_s": 0.71,
+          "fin_s": 1.15
+        },
+        {
+          "mot": "autour",
+          "debut_s": 1.15,
+          "fin_s": 1.39
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.39,
+          "fin_s": 1.55
+        },
+        {
+          "mot": "angles,",
+          "debut_s": 1.55,
+          "fin_s": 1.87
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.87,
+          "fin_s": 2.15
+        },
+        {
+          "mot": "secoue",
+          "debut_s": 2.15,
+          "fin_s": 2.35
+        },
+        {
+          "mot": "la",
+          "debut_s": 2.35,
+          "fin_s": 2.63
+        },
+        {
+          "mot": "tour",
+          "debut_s": 2.63,
+          "fin_s": 2.83
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.83,
+          "fin_s": 2.95
+        },
+        {
+          "mot": "gauche",
+          "debut_s": 2.95,
+          "fin_s": 3.19
+        },
+        {
+          "mot": "à",
+          "debut_s": 3.19,
+          "fin_s": 3.31
+        },
+        {
+          "mot": "droite.",
+          "debut_s": 3.31,
+          "fin_s": 3.545
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Alors tu arrondis les angles, et tu affines le sommet.",
+      "affiche": "Alors tu arrondis les angles, et tu affines le sommet.",
+      "fichier": "blocs/gratteciel/voix/L07.wav",
+      "debut_s": 25.765,
+      "duree_s": 2.42,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.085,
+          "fin_s": 0.405
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.405,
+          "fin_s": 0.565
+        },
+        {
+          "mot": "arrondis",
+          "debut_s": 0.565,
+          "fin_s": 0.885
+        },
+        {
+          "mot": "les",
+          "debut_s": 0.885,
+          "fin_s": 1.045
+        },
+        {
+          "mot": "angles,",
+          "debut_s": 1.045,
+          "fin_s": 1.418
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.418,
+          "fin_s": 1.525
+        },
+        {
+          "mot": "tu",
+          "debut_s": 1.525,
+          "fin_s": 1.685
+        },
+        {
+          "mot": "affines",
+          "debut_s": 1.685,
+          "fin_s": 1.925
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.925,
+          "fin_s": 2.085
+        },
+        {
+          "mot": "sommet.",
+          "debut_s": 2.085,
+          "fin_s": 2.34
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Mais tout là-haut, ça balance encore, et les gens ont le mal de mer.",
+      "affiche": "Mais tout là-haut, ça balance encore, et les gens ont le mal de mer.",
+      "fichier": "blocs/gratteciel/voix/L08.wav",
+      "debut_s": 28.31,
+      "duree_s": 2.95,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.1,
+          "fin_s": 0.34
+        },
+        {
+          "mot": "tout",
+          "debut_s": 0.34,
+          "fin_s": 0.46
+        },
+        {
+          "mot": "là-haut,",
+          "debut_s": 0.46,
+          "fin_s": 0.9
+        },
+        {
+          "mot": "ça",
+          "debut_s": 0.9,
+          "fin_s": 1.06
+        },
+        {
+          "mot": "balance",
+          "debut_s": 1.06,
+          "fin_s": 1.42
+        },
+        {
+          "mot": "encore,",
+          "debut_s": 1.42,
+          "fin_s": 1.833
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.833,
+          "fin_s": 1.94
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.94,
+          "fin_s": 2.1
+        },
+        {
+          "mot": "gens",
+          "debut_s": 2.1,
+          "fin_s": 2.22
+        },
+        {
+          "mot": "ont",
+          "debut_s": 2.22,
+          "fin_s": 2.3
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.3,
+          "fin_s": 2.42
+        },
+        {
+          "mot": "mal",
+          "debut_s": 2.42,
+          "fin_s": 2.54
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.54,
+          "fin_s": 2.66
+        },
+        {
+          "mot": "mer.",
+          "debut_s": 2.66,
+          "fin_s": 2.87
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Alors tu suspends une boule d'acier de six cent soixante tonnes au sommet. Quand la tour penche d'un côté, la boule part de l'autre. C'est un amortisseur.",
+      "affiche": "Alors tu suspends une boule d'acier de 660 tonnes au sommet. Quand la tour penche d'un côté, la boule part de l'autre. C'est un amortisseur.",
+      "fichier": "blocs/gratteciel/voix/L09.wav",
+      "debut_s": 31.4,
+      "duree_s": 6.84,
+      "mots": [
+        {
+          "mot": "Alors",
+          "debut_s": 0.125,
+          "fin_s": 0.371
+        },
+        {
+          "mot": "tu",
+          "debut_s": 0.371,
+          "fin_s": 0.491
+        },
+        {
+          "mot": "suspends",
+          "debut_s": 0.491,
+          "fin_s": 0.851
+        },
+        {
+          "mot": "une",
+          "debut_s": 0.851,
+          "fin_s": 1.011
+        },
+        {
+          "mot": "boule",
+          "debut_s": 1.011,
+          "fin_s": 1.171
+        },
+        {
+          "mot": "d'acier",
+          "debut_s": 1.171,
+          "fin_s": 1.571
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.571,
+          "fin_s": 1.811
+        },
+        {
+          "mot": "660",
+          "debut_s": 1.811,
+          "fin_s": 2.611
+        },
+        {
+          "mot": "tonnes",
+          "debut_s": 2.611,
+          "fin_s": 2.771
+        },
+        {
+          "mot": "au",
+          "debut_s": 2.771,
+          "fin_s": 2.931
+        },
+        {
+          "mot": "sommet.",
+          "debut_s": 2.931,
+          "fin_s": 3.415
+        },
+        {
+          "mot": "Quand",
+          "debut_s": 3.415,
+          "fin_s": 3.571
+        },
+        {
+          "mot": "la",
+          "debut_s": 3.571,
+          "fin_s": 3.771
+        },
+        {
+          "mot": "tour",
+          "debut_s": 3.771,
+          "fin_s": 3.931
+        },
+        {
+          "mot": "penche",
+          "debut_s": 3.931,
+          "fin_s": 4.091
+        },
+        {
+          "mot": "d'un",
+          "debut_s": 4.091,
+          "fin_s": 4.251
+        },
+        {
+          "mot": "côté,",
+          "debut_s": 4.251,
+          "fin_s": 4.798
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.798,
+          "fin_s": 4.891
+        },
+        {
+          "mot": "boule",
+          "debut_s": 4.891,
+          "fin_s": 5.171
+        },
+        {
+          "mot": "part",
+          "debut_s": 5.171,
+          "fin_s": 5.371
+        },
+        {
+          "mot": "de",
+          "debut_s": 5.371,
+          "fin_s": 5.451
+        },
+        {
+          "mot": "l'autre.",
+          "debut_s": 5.451,
+          "fin_s": 5.88
+        },
+        {
+          "mot": "C'est",
+          "debut_s": 5.88,
+          "fin_s": 6.091
+        },
+        {
+          "mot": "un",
+          "debut_s": 6.091,
+          "fin_s": 6.211
+        },
+        {
+          "mot": "amortisseur.",
+          "debut_s": 6.211,
+          "fin_s": 6.76
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Mais l'eau du robinet n'arrive pas jusqu'en haut. Alors tu ajoutes des pompes et des réservoirs tous les vingt étages.",
+      "affiche": "Mais l'eau du robinet n'arrive pas jusqu'en haut. Alors tu ajoutes des pompes et des réservoirs tous les 20 étages.",
+      "fichier": "blocs/gratteciel/voix/L10.wav",
+      "debut_s": 38.33,
+      "duree_s": 4.965,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.161,
+          "fin_s": 0.321
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 0.321,
+          "fin_s": 0.481
+        },
+        {
+          "mot": "du",
+          "debut_s": 0.481,
+          "fin_s": 0.641
+        },
+        {
+          "mot": "robinet",
+          "debut_s": 0.641,
+          "fin_s": 0.988
+        },
+        {
+          "mot": "n'arrive",
+          "debut_s": 0.988,
+          "fin_s": 1.361
+        },
+        {
+          "mot": "pas",
+          "debut_s": 1.361,
+          "fin_s": 1.494
+        },
+        {
+          "mot": "jusqu'en",
+          "debut_s": 1.494,
+          "fin_s": 1.894
+        },
+        {
+          "mot": "haut.",
+          "debut_s": 1.894,
+          "fin_s": 2.185
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 2.185,
+          "fin_s": 2.481
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.481,
+          "fin_s": 2.641
+        },
+        {
+          "mot": "ajoutes",
+          "debut_s": 2.641,
+          "fin_s": 2.881
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.881,
+          "fin_s": 3.041
+        },
+        {
+          "mot": "pompes",
+          "debut_s": 3.041,
+          "fin_s": 3.254
+        },
+        {
+          "mot": "et",
+          "debut_s": 3.254,
+          "fin_s": 3.361
+        },
+        {
+          "mot": "des",
+          "debut_s": 3.361,
+          "fin_s": 3.521
+        },
+        {
+          "mot": "réservoirs",
+          "debut_s": 3.521,
+          "fin_s": 4.108
+        },
+        {
+          "mot": "tous",
+          "debut_s": 4.108,
+          "fin_s": 4.241
+        },
+        {
+          "mot": "les",
+          "debut_s": 4.241,
+          "fin_s": 4.401
+        },
+        {
+          "mot": "20",
+          "debut_s": 4.401,
+          "fin_s": 4.561
+        },
+        {
+          "mot": "étages.",
+          "debut_s": 4.561,
+          "fin_s": 4.885
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Mais un câble d'ascenseur assez long pour le dernier étage serait si lourd qu'il ne tiendrait plus. Alors tu changes d'ascenseur à mi-hauteur.",
+      "affiche": "Mais un câble d'ascenseur assez long pour le dernier étage serait si lourd qu'il ne tiendrait plus. Alors tu changes d'ascenseur à mi-hauteur.",
+      "fichier": "blocs/gratteciel/voix/L11.wav",
+      "debut_s": 43.42,
+      "duree_s": 6.19,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.178,
+          "fin_s": 0.231
+        },
+        {
+          "mot": "un",
+          "debut_s": 0.231,
+          "fin_s": 0.351
+        },
+        {
+          "mot": "câble",
+          "debut_s": 0.351,
+          "fin_s": 0.591
+        },
+        {
+          "mot": "d'ascenseur",
+          "debut_s": 0.591,
+          "fin_s": 1.231
+        },
+        {
+          "mot": "assez",
+          "debut_s": 1.231,
+          "fin_s": 1.578
+        },
+        {
+          "mot": "long",
+          "debut_s": 1.578,
+          "fin_s": 1.671
+        },
+        {
+          "mot": "pour",
+          "debut_s": 1.671,
+          "fin_s": 1.791
+        },
+        {
+          "mot": "le",
+          "debut_s": 1.791,
+          "fin_s": 1.911
+        },
+        {
+          "mot": "dernier",
+          "debut_s": 1.911,
+          "fin_s": 2.271
+        },
+        {
+          "mot": "étage",
+          "debut_s": 2.271,
+          "fin_s": 2.671
+        },
+        {
+          "mot": "serait",
+          "debut_s": 2.671,
+          "fin_s": 3.071
+        },
+        {
+          "mot": "si",
+          "debut_s": 3.071,
+          "fin_s": 3.191
+        },
+        {
+          "mot": "lourd",
+          "debut_s": 3.191,
+          "fin_s": 3.471
+        },
+        {
+          "mot": "qu'il",
+          "debut_s": 3.471,
+          "fin_s": 3.631
+        },
+        {
+          "mot": "ne",
+          "debut_s": 3.631,
+          "fin_s": 3.751
+        },
+        {
+          "mot": "tiendrait",
+          "debut_s": 3.751,
+          "fin_s": 4.231
+        },
+        {
+          "mot": "plus.",
+          "debut_s": 4.231,
+          "fin_s": 4.511
+        },
+        {
+          "mot": "Alors",
+          "debut_s": 4.511,
+          "fin_s": 4.831
+        },
+        {
+          "mot": "tu",
+          "debut_s": 4.831,
+          "fin_s": 4.991
+        },
+        {
+          "mot": "changes",
+          "debut_s": 4.991,
+          "fin_s": 5.111
+        },
+        {
+          "mot": "d'ascenseur",
+          "debut_s": 5.111,
+          "fin_s": 5.631
+        },
+        {
+          "mot": "à",
+          "debut_s": 5.631,
+          "fin_s": 5.684
+        },
+        {
+          "mot": "mi-hauteur.",
+          "debut_s": 5.684,
+          "fin_s": 6.11
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "Ajoute des vitres et un paratonnerre. Félicitations, tu as construit un gratte-ciel.",
+      "affiche": "Ajoute des vitres et un paratonnerre. Félicitations, tu as construit un gratte-ciel.",
+      "fichier": "blocs/gratteciel/voix/L12.wav",
+      "debut_s": 49.755,
+      "duree_s": 4.17,
+      "mots": [
+        {
+          "mot": "Ajoute",
+          "debut_s": 0.205,
+          "fin_s": 0.418
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.418,
+          "fin_s": 0.578
+        },
+        {
+          "mot": "vitres",
+          "debut_s": 0.578,
+          "fin_s": 0.938
+        },
+        {
+          "mot": "et",
+          "debut_s": 0.938,
+          "fin_s": 1.058
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.058,
+          "fin_s": 1.218
+        },
+        {
+          "mot": "paratonnerre.",
+          "debut_s": 1.218,
+          "fin_s": 2.035
+        },
+        {
+          "mot": "Félicitations,",
+          "debut_s": 2.035,
+          "fin_s": 2.9
+        },
+        {
+          "mot": "tu",
+          "debut_s": 2.9,
+          "fin_s": 3.058
+        },
+        {
+          "mot": "as",
+          "debut_s": 3.058,
+          "fin_s": 3.218
+        },
+        {
+          "mot": "construit",
+          "debut_s": 3.218,
+          "fin_s": 3.538
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.538,
+          "fin_s": 3.658
+        },
+        {
+          "mot": "gratte-ciel.",
+          "debut_s": 3.658,
+          "fin_s": 4.09
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "numero": 4,
+  "nom": "Wombat et ses cubes",
+  "video": "out/blocs/wombat/publication/le_monde_en_blocs_04_wombat.mp4",
+  "miniature": "out/blocs/wombat/publication/miniature.png",
+  "titre": "Cet animal fait des cubes : le wombat",
+  "youtube": {
+    "description": "Le wombat est le seul animal au monde qui fait des crottes en cubes : de vrais petits cubes d'environ 2 cm, près de cent par jour, posés en hauteur sur des pierres et des souches, sans doute pour marquer son territoire (un cube, ça ne roule pas).\nLe secret ? Un intestin d'une dizaine de mètres, dont la fin a des parois dures par endroits et souples à d'autres : à chaque contraction, les zones dures sculptent les coins. La découverte a même reçu un prix de la science qui fait rire, puis réfléchir.\nLe Monde en Blocs : un monde, un fait, chaque jour. Série ANIMAUX. Abonne-toi pour la suite, et à demain !",
+    "hashtags": "#lemondeenblocs #wombat #Shorts #animaux #insolite #australie",
+    "credit": "Voix : synthèse vocale ElevenLabs. Images, musique et bruitages : créés pour la chaîne."
+  },
+  "instagram": {
+    "legende": "Le wombat est le seul animal au monde qui fait des crottes en cubes. Près de cent par jour, posées sur des pierres et des souches.\nLe secret : un intestin d'une dizaine de mètres, aux parois dures ici, souples là, qui sculptent les coins à chaque contraction.\nLe Monde en Blocs : un monde, un fait, chaque jour. Suis la série ANIMAUX. À demain !",
+    "hashtags": "#wombat #animaux #australie #lemondeenblocs #saviezvous #insolite",
+    "alt": "Un wombat aux grands yeux noirs à côté d'une pile de petits cubes bruns, dans le bush australien."
+  },
+  "tiktok": {
+    "legende": "Le wombat est le seul animal au monde qui fait des crottes en cubes. Près de cent par jour, posées en hauteur.\nComment fabriquer des coins avec un tuyau rond ? La réponse est dans la vidéo, et elle a reçu un prix.\nLe Monde en Blocs : un monde, un fait, chaque jour. Série ANIMAUX. À demain !",
+    "hashtags": "#wombat #animaux #australie #insolite #lemondeenblocs #saviezvous #science"
+  },
+  "commentaire": "Un animal qui fabrique des cubes avec un tuyau rond, et un prix pour le prouver. Toi, quel autre animal tu aimerais voir dans la série pour la suite ?"
+}

@@ -1,0 +1,874 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/mccurdy/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Mille neuf cent soixante-seize. Une équipe de télé tourne dans un train fantôme, en Californie.",
+      "affiche": "1976. Une équipe de télé tourne dans un train fantôme, en Californie.",
+      "fichier": "blocs/mccurdy/voix/L01.wav",
+      "debut_s": 0.165,
+      "duree_s": 5.055,
+      "mots": [
+        {
+          "mot": "1976.",
+          "debut_s": 0.076,
+          "fin_s": 1.85
+        },
+        {
+          "mot": "Une",
+          "debut_s": 1.85,
+          "fin_s": 1.996
+        },
+        {
+          "mot": "équipe",
+          "debut_s": 1.996,
+          "fin_s": 2.276
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.276,
+          "fin_s": 2.396
+        },
+        {
+          "mot": "télé",
+          "debut_s": 2.396,
+          "fin_s": 2.796
+        },
+        {
+          "mot": "tourne",
+          "debut_s": 2.796,
+          "fin_s": 3.076
+        },
+        {
+          "mot": "dans",
+          "debut_s": 3.076,
+          "fin_s": 3.276
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.276,
+          "fin_s": 3.436
+        },
+        {
+          "mot": "train",
+          "debut_s": 3.436,
+          "fin_s": 3.596
+        },
+        {
+          "mot": "fantôme,",
+          "debut_s": 3.596,
+          "fin_s": 4.325
+        },
+        {
+          "mot": "en",
+          "debut_s": 4.325,
+          "fin_s": 4.476
+        },
+        {
+          "mot": "Californie.",
+          "debut_s": 4.476,
+          "fin_s": 4.975
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Un technicien déplace un mannequin pendu… et son bras se détache.",
+      "affiche": "Un technicien déplace un mannequin pendu… et son bras se détache.",
+      "fichier": "blocs/mccurdy/voix/L02.wav",
+      "debut_s": 5.86,
+      "duree_s": 3.95,
+      "mots": [
+        {
+          "mot": "Un",
+          "debut_s": 0.132,
+          "fin_s": 0.261
+        },
+        {
+          "mot": "technicien",
+          "debut_s": 0.261,
+          "fin_s": 0.701
+        },
+        {
+          "mot": "déplace",
+          "debut_s": 0.701,
+          "fin_s": 1.061
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.061,
+          "fin_s": 1.181
+        },
+        {
+          "mot": "mannequin",
+          "debut_s": 1.181,
+          "fin_s": 1.581
+        },
+        {
+          "mot": "pendu…",
+          "debut_s": 1.581,
+          "fin_s": 2.54
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.54,
+          "fin_s": 2.701
+        },
+        {
+          "mot": "son",
+          "debut_s": 2.701,
+          "fin_s": 2.861
+        },
+        {
+          "mot": "bras",
+          "debut_s": 2.861,
+          "fin_s": 3.181
+        },
+        {
+          "mot": "se",
+          "debut_s": 3.181,
+          "fin_s": 3.301
+        },
+        {
+          "mot": "détache.",
+          "debut_s": 3.301,
+          "fin_s": 3.87
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Dedans, il y a un os. Ce mannequin… était un HOMME.",
+      "affiche": "Dedans, il y a un os. Ce mannequin… était un homme.",
+      "fichier": "blocs/mccurdy/voix/L03.wav",
+      "debut_s": 10.31,
+      "duree_s": 4.365,
+      "mots": [
+        {
+          "mot": "Dedans,",
+          "debut_s": 0.097,
+          "fin_s": 0.99
+        },
+        {
+          "mot": "il",
+          "debut_s": 0.99,
+          "fin_s": 1.137
+        },
+        {
+          "mot": "y",
+          "debut_s": 1.137,
+          "fin_s": 1.217
+        },
+        {
+          "mot": "a",
+          "debut_s": 1.217,
+          "fin_s": 1.297
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.297,
+          "fin_s": 1.537
+        },
+        {
+          "mot": "os.",
+          "debut_s": 1.537,
+          "fin_s": 2.365
+        },
+        {
+          "mot": "Ce",
+          "debut_s": 2.365,
+          "fin_s": 2.577
+        },
+        {
+          "mot": "mannequin…",
+          "debut_s": 2.577,
+          "fin_s": 3.52
+        },
+        {
+          "mot": "était",
+          "debut_s": 3.52,
+          "fin_s": 3.857
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.857,
+          "fin_s": 4.017
+        },
+        {
+          "mot": "homme.",
+          "debut_s": 4.017,
+          "fin_s": 4.285
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Mille neuf cent onze, Oklahoma. Elmer McCurdy braque un train.",
+      "affiche": "1911, Oklahoma. Elmer McCurdy braque un train.",
+      "fichier": "blocs/mccurdy/voix/L04.wav",
+      "debut_s": 15.535,
+      "duree_s": 3.54,
+      "mots": [
+        {
+          "mot": "1911,",
+          "debut_s": 0.156,
+          "fin_s": 1.065
+        },
+        {
+          "mot": "Oklahoma.",
+          "debut_s": 1.065,
+          "fin_s": 1.93
+        },
+        {
+          "mot": "Elmer",
+          "debut_s": 1.93,
+          "fin_s": 2.319
+        },
+        {
+          "mot": "McCurdy",
+          "debut_s": 2.319,
+          "fin_s": 2.879
+        },
+        {
+          "mot": "braque",
+          "debut_s": 2.879,
+          "fin_s": 3.159
+        },
+        {
+          "mot": "un",
+          "debut_s": 3.159,
+          "fin_s": 3.279
+        },
+        {
+          "mot": "train.",
+          "debut_s": 3.279,
+          "fin_s": 3.46
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "Butin : quarante-six dollars et deux cruches de whisky. La police l'abat.",
+      "affiche": "Butin : 46 dollars et deux cruches de whisky. La police l'abat.",
+      "fichier": "blocs/mccurdy/voix/L05.wav",
+      "debut_s": 19.215,
+      "duree_s": 3.715,
+      "mots": [
+        {
+          "mot": "Butin :",
+          "debut_s": 0.306,
+          "fin_s": 0.57
+        },
+        {
+          "mot": "46",
+          "debut_s": 0.57,
+          "fin_s": 1.119
+        },
+        {
+          "mot": "dollars",
+          "debut_s": 1.119,
+          "fin_s": 1.599
+        },
+        {
+          "mot": "et",
+          "debut_s": 1.599,
+          "fin_s": 1.759
+        },
+        {
+          "mot": "deux",
+          "debut_s": 1.759,
+          "fin_s": 1.919
+        },
+        {
+          "mot": "cruches",
+          "debut_s": 1.919,
+          "fin_s": 2.132
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.132,
+          "fin_s": 2.239
+        },
+        {
+          "mot": "whisky.",
+          "debut_s": 2.239,
+          "fin_s": 2.91
+        },
+        {
+          "mot": "La",
+          "debut_s": 2.91,
+          "fin_s": 3.119
+        },
+        {
+          "mot": "police",
+          "debut_s": 3.119,
+          "fin_s": 3.386
+        },
+        {
+          "mot": "l'abat.",
+          "debut_s": 3.386,
+          "fin_s": 3.635
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Personne ne réclame son corps. Le croque-mort l'embaume… et l'expose.",
+      "affiche": "Personne ne réclame son corps. Le croque-mort l'embaume… et l'expose.",
+      "fichier": "blocs/mccurdy/voix/L06.wav",
+      "debut_s": 23.12,
+      "duree_s": 3.92,
+      "mots": [
+        {
+          "mot": "Personne",
+          "debut_s": 0.393,
+          "fin_s": 0.534
+        },
+        {
+          "mot": "ne",
+          "debut_s": 0.534,
+          "fin_s": 0.654
+        },
+        {
+          "mot": "réclame",
+          "debut_s": 0.654,
+          "fin_s": 1.054
+        },
+        {
+          "mot": "son",
+          "debut_s": 1.054,
+          "fin_s": 1.214
+        },
+        {
+          "mot": "corps.",
+          "debut_s": 1.214,
+          "fin_s": 1.805
+        },
+        {
+          "mot": "Le",
+          "debut_s": 1.805,
+          "fin_s": 2.014
+        },
+        {
+          "mot": "croque-mort",
+          "debut_s": 2.014,
+          "fin_s": 2.414
+        },
+        {
+          "mot": "l'embaume…",
+          "debut_s": 2.414,
+          "fin_s": 3.14
+        },
+        {
+          "mot": "et",
+          "debut_s": 3.14,
+          "fin_s": 3.294
+        },
+        {
+          "mot": "l'expose.",
+          "debut_s": 3.294,
+          "fin_s": 3.84
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Pour le voir, on glisse une pièce dans sa bouche.",
+      "affiche": "Pour le voir, on glisse une pièce dans sa bouche.",
+      "fichier": "blocs/mccurdy/voix/L07.wav",
+      "debut_s": 27.255,
+      "duree_s": 2.585,
+      "mots": [
+        {
+          "mot": "Pour",
+          "debut_s": 0.188,
+          "fin_s": 0.239
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.239,
+          "fin_s": 0.359
+        },
+        {
+          "mot": "voir,",
+          "debut_s": 0.359,
+          "fin_s": 0.87
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.87,
+          "fin_s": 1.119
+        },
+        {
+          "mot": "glisse",
+          "debut_s": 1.119,
+          "fin_s": 1.439
+        },
+        {
+          "mot": "une",
+          "debut_s": 1.439,
+          "fin_s": 1.639
+        },
+        {
+          "mot": "pièce",
+          "debut_s": 1.639,
+          "fin_s": 1.932
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.932,
+          "fin_s": 2.119
+        },
+        {
+          "mot": "sa",
+          "debut_s": 2.119,
+          "fin_s": 2.226
+        },
+        {
+          "mot": "bouche.",
+          "debut_s": 2.226,
+          "fin_s": 2.505
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Puis deux forains se font passer pour ses frères, et l'emportent.",
+      "affiche": "Puis deux forains se font passer pour ses frères, et l'emportent.",
+      "fichier": "blocs/mccurdy/voix/L08.wav",
+      "debut_s": 29.98,
+      "duree_s": 3.04,
+      "mots": [
+        {
+          "mot": "Puis",
+          "debut_s": 0.107,
+          "fin_s": 0.394
+        },
+        {
+          "mot": "deux",
+          "debut_s": 0.394,
+          "fin_s": 0.594
+        },
+        {
+          "mot": "forains",
+          "debut_s": 0.594,
+          "fin_s": 0.914
+        },
+        {
+          "mot": "se",
+          "debut_s": 0.914,
+          "fin_s": 1.074
+        },
+        {
+          "mot": "font",
+          "debut_s": 1.074,
+          "fin_s": 1.234
+        },
+        {
+          "mot": "passer",
+          "debut_s": 1.234,
+          "fin_s": 1.474
+        },
+        {
+          "mot": "pour",
+          "debut_s": 1.474,
+          "fin_s": 1.634
+        },
+        {
+          "mot": "ses",
+          "debut_s": 1.634,
+          "fin_s": 1.794
+        },
+        {
+          "mot": "frères,",
+          "debut_s": 1.794,
+          "fin_s": 2.315
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.315,
+          "fin_s": 2.514
+        },
+        {
+          "mot": "l'emportent.",
+          "debut_s": 2.514,
+          "fin_s": 2.96
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Fêtes foraines, musées du crime, trains fantômes : pendant soixante ans, il passe de main en main.",
+      "affiche": "Fêtes foraines, musées du crime, trains fantômes : pendant 60 ans, il passe de main en main.",
+      "fichier": "blocs/mccurdy/voix/L09.wav",
+      "debut_s": 33.12,
+      "duree_s": 4.59,
+      "mots": [
+        {
+          "mot": "Fêtes",
+          "debut_s": 0.175,
+          "fin_s": 0.335
+        },
+        {
+          "mot": "foraines,",
+          "debut_s": 0.335,
+          "fin_s": 0.895
+        },
+        {
+          "mot": "musées",
+          "debut_s": 0.895,
+          "fin_s": 1.175
+        },
+        {
+          "mot": "du",
+          "debut_s": 1.175,
+          "fin_s": 1.295
+        },
+        {
+          "mot": "crime,",
+          "debut_s": 1.295,
+          "fin_s": 1.695
+        },
+        {
+          "mot": "trains",
+          "debut_s": 1.695,
+          "fin_s": 1.935
+        },
+        {
+          "mot": "fantômes :",
+          "debut_s": 1.935,
+          "fin_s": 2.615
+        },
+        {
+          "mot": "pendant",
+          "debut_s": 2.615,
+          "fin_s": 2.855
+        },
+        {
+          "mot": "60",
+          "debut_s": 2.855,
+          "fin_s": 3.295
+        },
+        {
+          "mot": "ans,",
+          "debut_s": 3.295,
+          "fin_s": 3.535
+        },
+        {
+          "mot": "il",
+          "debut_s": 3.535,
+          "fin_s": 3.735
+        },
+        {
+          "mot": "passe",
+          "debut_s": 3.735,
+          "fin_s": 4.015
+        },
+        {
+          "mot": "de",
+          "debut_s": 4.015,
+          "fin_s": 4.175
+        },
+        {
+          "mot": "main",
+          "debut_s": 4.175,
+          "fin_s": 4.295
+        },
+        {
+          "mot": "en",
+          "debut_s": 4.295,
+          "fin_s": 4.41
+        },
+        {
+          "mot": "main.",
+          "debut_s": 4.41,
+          "fin_s": 4.51
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Jusqu'à ce que plus personne ne sache qu'il est vrai.",
+      "affiche": "Jusqu'à ce que plus personne ne sache qu'il est vrai.",
+      "fichier": "blocs/mccurdy/voix/L10.wav",
+      "debut_s": 37.88,
+      "duree_s": 2.54,
+      "mots": [
+        {
+          "mot": "Jusqu'à",
+          "debut_s": 0.137,
+          "fin_s": 0.457
+        },
+        {
+          "mot": "ce",
+          "debut_s": 0.457,
+          "fin_s": 0.537
+        },
+        {
+          "mot": "que",
+          "debut_s": 0.537,
+          "fin_s": 0.777
+        },
+        {
+          "mot": "plus",
+          "debut_s": 0.777,
+          "fin_s": 1.137
+        },
+        {
+          "mot": "personne",
+          "debut_s": 1.137,
+          "fin_s": 1.497
+        },
+        {
+          "mot": "ne",
+          "debut_s": 1.497,
+          "fin_s": 1.697
+        },
+        {
+          "mot": "sache",
+          "debut_s": 1.697,
+          "fin_s": 2.03
+        },
+        {
+          "mot": "qu'il",
+          "debut_s": 2.03,
+          "fin_s": 2.177
+        },
+        {
+          "mot": "est",
+          "debut_s": 2.177,
+          "fin_s": 2.297
+        },
+        {
+          "mot": "vrai.",
+          "debut_s": 2.297,
+          "fin_s": 2.46
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "texte": "Dans sa bouche, le légiste retrouve une pièce de mille neuf cent vingt-quatre.",
+      "affiche": "Dans sa bouche, le légiste retrouve une pièce de 1924.",
+      "fichier": "blocs/mccurdy/voix/L11.wav",
+      "debut_s": 40.685,
+      "duree_s": 3.295,
+      "mots": [
+        {
+          "mot": "Dans",
+          "debut_s": 0.201,
+          "fin_s": 0.252
+        },
+        {
+          "mot": "sa",
+          "debut_s": 0.252,
+          "fin_s": 0.372
+        },
+        {
+          "mot": "bouche,",
+          "debut_s": 0.372,
+          "fin_s": 0.825
+        },
+        {
+          "mot": "le",
+          "debut_s": 0.825,
+          "fin_s": 0.932
+        },
+        {
+          "mot": "légiste",
+          "debut_s": 0.932,
+          "fin_s": 1.412
+        },
+        {
+          "mot": "retrouve",
+          "debut_s": 1.412,
+          "fin_s": 1.732
+        },
+        {
+          "mot": "une",
+          "debut_s": 1.732,
+          "fin_s": 1.852
+        },
+        {
+          "mot": "pièce",
+          "debut_s": 1.852,
+          "fin_s": 2.132
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.132,
+          "fin_s": 2.292
+        },
+        {
+          "mot": "1924.",
+          "debut_s": 2.292,
+          "fin_s": 3.215
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "texte": "En mille neuf cent soixante-dix-sept, on l'enterre enfin, sous du béton, pour qu'il ne bouge plus jamais.",
+      "affiche": "En 1977, on l'enterre enfin, sous du béton, pour qu'il ne bouge plus jamais.",
+      "fichier": "blocs/mccurdy/voix/L12.wav",
+      "debut_s": 44.11,
+      "duree_s": 5.3,
+      "mots": [
+        {
+          "mot": "En",
+          "debut_s": 0.147,
+          "fin_s": 0.2
+        },
+        {
+          "mot": "1977,",
+          "debut_s": 0.2,
+          "fin_s": 1.427
+        },
+        {
+          "mot": "on",
+          "debut_s": 1.427,
+          "fin_s": 1.547
+        },
+        {
+          "mot": "l'enterre",
+          "debut_s": 1.547,
+          "fin_s": 1.907
+        },
+        {
+          "mot": "enfin,",
+          "debut_s": 1.907,
+          "fin_s": 2.355
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.355,
+          "fin_s": 2.627
+        },
+        {
+          "mot": "du",
+          "debut_s": 2.627,
+          "fin_s": 2.787
+        },
+        {
+          "mot": "béton,",
+          "debut_s": 2.787,
+          "fin_s": 3.255
+        },
+        {
+          "mot": "pour",
+          "debut_s": 3.255,
+          "fin_s": 3.48
+        },
+        {
+          "mot": "qu'il",
+          "debut_s": 3.48,
+          "fin_s": 3.667
+        },
+        {
+          "mot": "ne",
+          "debut_s": 3.667,
+          "fin_s": 3.774
+        },
+        {
+          "mot": "bouge",
+          "debut_s": 3.774,
+          "fin_s": 4.147
+        },
+        {
+          "mot": "plus",
+          "debut_s": 4.147,
+          "fin_s": 4.307
+        },
+        {
+          "mot": "jamais.",
+          "debut_s": 4.307,
+          "fin_s": 5.22
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "texte": "Mais vous pouvez encore l'apercevoir… dans un film d'horreur : She Freak, sorti en mille neuf cent soixante-sept.",
+      "affiche": "Mais vous pouvez encore l'apercevoir… dans un film d'horreur : She Freak, sorti en 1967.",
+      "fichier": "blocs/mccurdy/voix/L13.wav",
+      "debut_s": 49.57,
+      "duree_s": 5.58,
+      "mots": [
+        {
+          "mot": "Mais",
+          "debut_s": 0.337,
+          "fin_s": 0.367
+        },
+        {
+          "mot": "vous",
+          "debut_s": 0.367,
+          "fin_s": 0.447
+        },
+        {
+          "mot": "pouvez",
+          "debut_s": 0.447,
+          "fin_s": 0.687
+        },
+        {
+          "mot": "encore",
+          "debut_s": 0.687,
+          "fin_s": 0.967
+        },
+        {
+          "mot": "l'apercevoir…",
+          "debut_s": 0.967,
+          "fin_s": 1.93
+        },
+        {
+          "mot": "dans",
+          "debut_s": 1.93,
+          "fin_s": 2.207
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.207,
+          "fin_s": 2.407
+        },
+        {
+          "mot": "film",
+          "debut_s": 2.407,
+          "fin_s": 2.567
+        },
+        {
+          "mot": "d'horreur :",
+          "debut_s": 2.567,
+          "fin_s": 3.14
+        },
+        {
+          "mot": "She",
+          "debut_s": 3.14,
+          "fin_s": 3.487
+        },
+        {
+          "mot": "Freak,",
+          "debut_s": 3.487,
+          "fin_s": 4.087
+        },
+        {
+          "mot": "sorti",
+          "debut_s": 4.087,
+          "fin_s": 4.367
+        },
+        {
+          "mot": "en",
+          "debut_s": 4.367,
+          "fin_s": 4.474
+        },
+        {
+          "mot": "1967.",
+          "debut_s": 4.474,
+          "fin_s": 5.5
+        }
+      ]
+    }
+  ]
+}

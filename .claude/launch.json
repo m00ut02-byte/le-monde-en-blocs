@@ -1,0 +1,28 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "voix-kyutai",
+      "runtimeExecutable": "C:\\Users\\Shadow\\kyutai-tts\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "tools/voix_kyutai/serveur.py",
+        "--port",
+        "8770"
+      ],
+      "port": 8770
+    },
+    {
+      "name": "studio-blocs",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "remotion",
+        "studio",
+        "src/index.ts",
+        "--port",
+        "3123",
+        "--no-open"
+      ],
+      "port": 3123
+    }
+  ]
+}

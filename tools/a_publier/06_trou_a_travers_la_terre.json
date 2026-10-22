@@ -1,0 +1,22 @@
+{
+  "numero": 6,
+  "nom": "Et si on traversait la Terre",
+  "video": "out/blocs/tunnel/publication/le_monde_en_blocs_06_traverser_la_terre.mp4",
+  "miniature": "out/blocs/tunnel/publication/miniature.png",
+  "titre": "Et si on creusait un trou à travers la Terre ?",
+  "youtube": {
+    "description": "Et si on creusait un trou tout droit à travers la Terre ? Il faudrait creuser près de treize mille kilomètres, alors que notre record est de douze. Et au centre, il fait aussi chaud qu'à la surface du Soleil.\nMais imaginons que le tunnel tienne, et que tu sautes : tu accélères jusqu'à vingt-huit mille kilomètres à l'heure, tu ne pèses plus rien au centre, puis la Terre te freine. Tu arrives de l'autre côté pile à l'arrêt. Durée du voyage : 42 minutes. Et c'est pareil pour n'importe quel tunnel, même Paris-Tokyo.\nLe Monde en Blocs : un monde, un fait, chaque jour. Série ET SI… ? Abonne-toi pour la suite, et à demain !",
+    "hashtags": "#lemondeenblocs #etsi #Shorts #science #terre #insolite",
+    "credit": "Voix : synthèse vocale ElevenLabs. Images, musique et bruitages : créés pour la chaîne."
+  },
+  "instagram": {
+    "legende": "Et si on creusait un trou tout droit à travers la Terre, et qu'on sautait dedans ?\nVingt-huit mille kilomètres à l'heure au centre, plus aucun poids, puis la Terre te freine : tu ressors de l'autre côté pile à l'arrêt. En 42 minutes.\nLe Monde en Blocs : un monde, un fait, chaque jour. Suis la série ET SI… ? À demain !",
+    "hashtags": "#etsi #terre #science #physique #lemondeenblocs #saviezvous",
+    "alt": "Un voyageur en combinaison orange tombe tête en bas dans un tunnel qui traverse la Terre, dans un monde en blocs."
+  },
+  "tiktok": {
+    "legende": "Et si tu sautais dans un trou qui traverse la Terre ? Tu ressors de l'autre côté en 42 minutes. Et le plus fou : Paris-Tokyo en tunnel, c'est 42 minutes aussi.\nLe Monde en Blocs : un monde, un fait, chaque jour. Série ET SI… ? À demain !",
+    "hashtags": "#etsi #terre #science #physique #lemondeenblocs #saviezvous #insolite"
+  },
+  "commentaire": "42 minutes pour traverser la Terre, sans moteur et sans billet. Tu sautes, ou tu restes au bord avec la pelleteuse ?"
+}

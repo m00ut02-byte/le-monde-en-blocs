@@ -1,0 +1,17 @@
+[
+ { "id": "L01", "affiche": "Si tu poses 4 murs de briques sur ton terrain, tu as une maison." },
+ { "id": "L02", "affiche": "Mais l'hiver, l'eau du sol gèle, gonfle, et soulève un coin : le mur se fend." },
+ { "id": "L03", "affiche": "Alors tu creuses sous les murs, plus bas que le gel, et tu coules du béton : les fondations." },
+ { "id": "L04", "affiche": "Mais l'eau du sol grimpe dans les briques comme dans un sucre, et le bas des murs moisit." },
+ { "id": "L05", "affiche": "Alors tu glisses une bande étanche entre le béton et les briques." },
+ { "id": "L06", "affiche": "Tu poses un toit plat. Mais l'eau y stagne, s'infiltre, et il pleut dans ton salon." },
+ { "id": "L07", "affiche": "Alors tu penches le toit et tu le couvres de tuiles qui se chevauchent." },
+ { "id": "L08", "affiche": "Mais toute l'eau tombe au pied des murs et détrempe tes fondations." },
+ { "id": "L09", "affiche": "Alors tu ajoutes une gouttière, et un tuyau qui l'emmène loin de la maison." },
+ { "id": "L10", "affiche": "L'hiver, tu allumes un poêle, mais l'air chaud monte et près d'un tiers de la chaleur file par le toit." },
+ { "id": "L11", "affiche": "Alors tu tapisses le grenier de laine. Sur un toit bien isolé, la neige ne fond presque plus." },
+ { "id": "L12", "affiche": "Mais l'humidité reste coincée dedans : rien qu'en respirant et en se douchant, une famille en rejette 10 litres par jour." },
+ { "id": "L13", "affiche": "Elle se colle aux vitres froides, et des taches noires envahissent les coins." },
+ { "id": "L14", "affiche": "Alors tu installes une ventilation qui aspire l'air humide jour et nuit. C'est une VMC." },
+ { "id": "L15", "affiche": "Ajoute une porte, des volets et un paillasson. Félicitations, tu as construit une maison." }
+]

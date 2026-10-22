@@ -1,0 +1,1697 @@
+{
+ "clac_a": {
+  "fichier": "blocs/maison/son/clac_a.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : une pièce se pose sur la maison : « tak » sec, corps de bois-brique, « tonk » sourd, petit rebond (0,5 s). Impact à 0,0 s. Prise a, la plus grave.",
+  "plans": "partout où une pièce se pose : S06 toit plat, S09 gouttière, S14 bouches, S15 porte / volets / paillasson (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.7,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -2.4,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_b": {
+  "fichier": "blocs/maison/son/clac_b.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise b (médium).",
+  "plans": "idem (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.7,
+  "lufs_i": -19.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_c": {
+  "fichier": "blocs/maison/son/clac_c.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise c (la plus claire).",
+  "plans": "idem (alterner a / b / c)",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -13.7,
+  "lufs_i": -19.4,
+  "crete_vraie_dbfs": -2.3,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "briques_rafale": {
+  "fichier": "blocs/maison/son/briques_rafale.wav",
+  "duree_s": 2.6,
+  "description": "Les murs montent rangée par rangée : douze salves de 4 briques de plus en plus rapprochées et aiguës (0,0-2,05 s), gros tonk du dernier rang à 2,15 s, poussière (2,6 s).",
+  "plans": "S01 les quatre murs de briques montent d'un coup (caler 0,0 s sur la première rangée ; le tonk à 2,15 s sur la dernière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.5,
+  "lufs_i": -16.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "derniere_rangee": 2.05,
+   "tonk": 2.15
+  },
+  "gain_db_conseille": -7.5
+ },
+ "briques_rafale_courte": {
+  "fichier": "blocs/maison/son/briques_rafale_courte.wav",
+  "duree_s": 1.6,
+  "description": "Version courte : sept rangées de briques (0,0-1,1 s), tonk final à 1,2 s (1,6 s).",
+  "plans": "S01 si les murs montent plus vite ; S15 (remontage rapide)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.3,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "derniere_rangee": 1.1,
+   "tonk": 1.2
+  },
+  "gain_db_conseille": -5.7
+ },
+ "tuiles_rafale": {
+  "fichier": "blocs/maison/son/tuiles_rafale.wav",
+  "duree_s": 3.6,
+  "description": "Les tuiles se posent en se chevauchant, du bas vers le faîte : huit rangées de cinq tuiles qui claquent (0,15-2,7 s), de plus en plus aiguës, tonk de faîtage à 2,9 s (3,6 s).",
+  "plans": "S07 les tuiles se posent (caler 0,15 s sur la première rangée ; le tonk à 2,9 s sur le faîte)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.6,
+  "lufs_i": -17.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.15,
+   "derniere_rangee": 2.7,
+   "tonk": 2.9
+  },
+  "gain_db_conseille": -7.4
+ },
+ "tuile_pose_a": {
+  "fichier": "blocs/maison/son/tuile_pose_a.wav",
+  "duree_s": 0.4,
+  "description": "UNE tuile qui se pose : tintement de céramique et petit rebond (0,4 s). Impact à 0,0 s. Prise a.",
+  "plans": "S07 une tuile isolée (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -20.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -2.1
+ },
+ "tuile_pose_b": {
+  "fichier": "blocs/maison/son/tuile_pose_b.wav",
+  "duree_s": 0.4,
+  "description": "Une tuile qui se pose, prise b (plus claire).",
+  "plans": "S07 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -17.9,
+  "lufs_i": -20.9,
+  "crete_vraie_dbfs": -3.7,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -2.1
+ },
+ "dalle_pose": {
+  "fichier": "blocs/maison/son/dalle_pose.wav",
+  "duree_s": 1.3,
+  "description": "Le toit plat (grande dalle) se pose : choc grave et large à 0,0 s, clac sourd, poussière (1,3 s).",
+  "plans": "S06 le toit plat se pose (caler 0,0 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.9,
+  "lufs_i": -20.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.1
+ },
+ "toit_plie": {
+  "fichier": "blocs/maison/son/toit_plie.wav",
+  "duree_s": 2.4,
+  "description": "Le toit plat se plie en deux pentes : poutres qui gémissent (0,0-1,1 s), gros clac de bois à 1,15 s, poussière (2,4 s).",
+  "plans": "S07 le toit bascule en pente (caler 1,15 s sur le clac de fin de pliage)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.3,
+  "lufs_i": -20.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "clac": 1.15
+  },
+  "gain_db_conseille": -4.7
+ },
+ "gouttiere_pose": {
+  "fichier": "blocs/maison/son/gouttiere_pose.wav",
+  "duree_s": 1.4,
+  "description": "Une gouttière de zinc se clipse : tonk métallique creux à 0,0 s, résonance du tube, deux clics de fixation (1,4 s).",
+  "plans": "S09 la gouttière se pose au bord du toit",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -17.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -9.6
+ },
+ "descente_pose": {
+  "fichier": "blocs/maison/son/descente_pose.wav",
+  "duree_s": 1.6,
+  "description": "La descente (tuyau vertical) se pose : tonk plus grave, résonance plus longue (1,6 s).",
+  "plans": "S09 la descente se pose au coin de la maison",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.7,
+  "lufs_i": -17.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "porte_pose": {
+  "fichier": "blocs/maison/son/porte_pose.wav",
+  "duree_s": 2.0,
+  "description": "La porte se pose : air déplacé et gond (0,0-0,4 s), THUD de bois plein à 0,42 s, loquet (0,5 et 0,56 s) (2,0 s).",
+  "plans": "S15 la porte se pose (caler 0,42 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "thud": 0.42,
+   "loquet": 0.5
+  },
+  "gain_db_conseille": -6.6
+ },
+ "volet_clac_a": {
+  "fichier": "blocs/maison/son/volet_clac_a.wav",
+  "duree_s": 0.9,
+  "description": "Volets de bois : petit grincement de gond, clac de planches contre le mur à 0,17 s, rebond (0,9 s). Prise a.",
+  "plans": "S15 les volets se posent de part et d'autre des fenêtres (un par volet, alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.7,
+  "lufs_i": -19.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.17
+  },
+  "gain_db_conseille": -3.3
+ },
+ "volet_clac_b": {
+  "fichier": "blocs/maison/son/volet_clac_b.wav",
+  "duree_s": 0.9,
+  "description": "Volets de bois, prise b (plus claire).",
+  "plans": "S15 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.7,
+  "lufs_i": -18.8,
+  "crete_vraie_dbfs": -1.5,
+  "repere_s": {
+   "clac": 0.17
+  },
+  "gain_db_conseille": -3.3
+ },
+ "paillasson_frotte": {
+  "fichier": "blocs/maison/son/paillasson_frotte.wav",
+  "duree_s": 2.0,
+  "description": "Frotti de paillasson : trois passages de semelle râpeux (0,10 / 0,62 / 1,15 s), petit appui à chaque début (2,0 s).",
+  "plans": "S15 Mondo s'essuie sur le paillasson (petits rebonds)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.7,
+  "lufs_i": -12.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "frotte": [
+    0.1,
+    0.62,
+    1.15
+   ]
+  },
+  "gain_db_conseille": -9.3
+ },
+ "felicitations_ding": {
+  "fichier": "blocs/maison/son/felicitations_ding.wav",
+  "duree_s": 2.6,
+  "description": "Félicitations : arpège de carillon en do majeur (0,0 / 0,09 / 0,18 / 0,27 s), accord de marimba, scintillement (2,6 s).",
+  "plans": "S15 sur « Félicitations » / quand Mondo se tourne vers nous",
+  "categorie": "habillage",
+  "lufs_m_max": -8.0,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "accord": 0.27
+  },
+  "gain_db_conseille": -15.0
+ },
+ "vent_hiver": {
+  "fichier": "blocs/maison/son/vent_hiver.wav",
+  "duree_s": 10.0,
+  "description": "Vent d'hiver glacé : souffle large en rafales, sifflements aigus, grésil de neige. Boucle de 10 s.",
+  "plans": "S02 (dès la bascule en hiver), S10 nuit d'hiver (bas), S11 dehors",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.9
+ },
+ "bascule_hiver": {
+  "fichier": "blocs/maison/son/bascule_hiver.wav",
+  "duree_s": 2.2,
+  "description": "Le décor bascule en hiver : coup de vent glacé qui monte (sommet à 0,9 s), scintillement de givre (2,2 s).",
+  "plans": "S02 début du plan (caler 0,9 s sur la neige qui s'installe)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.5,
+  "lufs_i": -10.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 0.9
+  },
+  "gain_db_conseille": -12.5
+ },
+ "glace_craque_a": {
+  "fichier": "blocs/maison/son/glace_craque_a.wav",
+  "duree_s": 1.5,
+  "description": "Glace qui craque : claquement vitreux net à 0,0 s, résonance cristalline, fissures qui filent, gémissement grave (1,5 s). Prise a.",
+  "plans": "S02 la glace bleue craque (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.0,
+  "lufs_i": -20.6,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -7.0
+ },
+ "glace_craque_b": {
+  "fichier": "blocs/maison/son/glace_craque_b.wav",
+  "duree_s": 1.5,
+  "description": "Glace qui craque, prise b (plus grave).",
+  "plans": "S02 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.0,
+  "lufs_i": -20.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claque": 0.0
+  },
+  "gain_db_conseille": -7.0
+ },
+ "glace_gonfle": {
+  "fichier": "blocs/maison/son/glace_gonfle.wav",
+  "duree_s": 3.0,
+  "description": "L'eau du sol gèle et gonfle : gémissements graves de plus en plus forts (0-2,6 s), craquements de cristaux qui s'accumulent (3,0 s).",
+  "plans": "S02 sur « gèle, gonfle » (début de la glace bleue qui gonfle)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.2,
+  "lufs_i": -18.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -4.8
+ },
+ "coin_souleve": {
+  "fichier": "blocs/maison/son/coin_souleve.wav",
+  "duree_s": 1.8,
+  "description": "Le coin du mur se soulève : pierre qui racle (0-0,9 s), tonk sourd d'arrêt à 1,0 s, grains (1,8 s).",
+  "plans": "S02 sur « soulève » (caler 1,0 s sur le sommet du soulèvement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -12.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "tonk": 1.0
+  },
+  "gain_db_conseille": -8.8
+ },
+ "mur_fend": {
+  "fichier": "blocs/maison/son/mur_fend.wav",
+  "duree_s": 3.0,
+  "description": "Le mur se fend : craquement net à 0,0 s, zigzag (0,15 / 0,3 / 0,42 / 0,58 s), éclats qui tombent, poussière (3,0 s).",
+  "plans": "S02 sur « fend » (caler 0,0 s sur l'apparition de la fissure)",
+  "categorie": "bruitage",
+  "lufs_m_max": -15.0,
+  "lufs_i": -20.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fend": 0.0,
+   "zigzag": [
+    0.15,
+    0.3,
+    0.42,
+    0.58
+   ]
+  },
+  "gain_db_conseille": -5.0
+ },
+ "fissure_ferme": {
+  "fichier": "blocs/maison/son/fissure_ferme.wav",
+  "duree_s": 1.0,
+  "description": "La fissure se referme (craquement à l'envers) : grains qui reviennent, clac sec vers 0,89 s (1,0 s).",
+  "plans": "S03 la maison se repose droite et la fissure disparaît",
+  "categorie": "bruitage",
+  "lufs_m_max": -16.2,
+  "lufs_i": -21.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "claque": 0.89
+  },
+  "gain_db_conseille": -3.8
+ },
+ "tranchee_ouvre": {
+  "fichier": "blocs/maison/son/tranchee_ouvre.wav",
+  "duree_s": 2.8,
+  "description": "La tranchée s'ouvre sous les murs : terre qui racle (0-1,8 s), mottes qui retombent (« pof » sourds), grondement, poussière (2,8 s).",
+  "plans": "S03 sur « creuses » (caler 0,0 s sur le début du creusement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.2,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -8.8
+ },
+ "maison_se_pose": {
+  "fichier": "blocs/maison/son/maison_se_pose.wav",
+  "duree_s": 1.8,
+  "description": "La maison se repose droite sur ses fondations : lourd choc grave à 0,0 s, tassement, grains et poussière (1,8 s).",
+  "plans": "S03 fin du plan (le béton a pris, la maison se repose)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.2,
+  "lufs_i": -20.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.8
+ },
+ "pointilles_bleus": {
+  "fichier": "blocs/maison/son/pointilles_bleus.wav",
+  "duree_s": 1.7,
+  "description": "La ligne pointillée de la limite du gel se dessine : douze tics cristallins qui montent (0,0-1,1 s), ting de givre à 1,2 s (1,7 s).",
+  "plans": "S03 sur « plus bas que le gel » (la ligne bleue se trace)",
+  "categorie": "habillage",
+  "lufs_m_max": -4.6,
+  "lufs_i": -7.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "ting": 1.2
+  },
+  "gain_db_conseille": -18.4
+ },
+ "humidite_grimpe": {
+  "fichier": "blocs/maison/son/humidite_grimpe.wav",
+  "duree_s": 3.8,
+  "description": "L'humidité grimpe dans les briques : grésillement mouillé qui monte en hauteur (0-3,4 s), minuscules plic (3,8 s).",
+  "plans": "S04 sur « grimpe » (tout le plan, la tache sombre qui monte)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -11.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.3
+ },
+ "moisissure_pousse": {
+  "fichier": "blocs/maison/son/moisissure_pousse.wav",
+  "duree_s": 1.5,
+  "description": "La moisissure gagne : quatre bloup mous (0,0 / 0,22 / 0,45 / 0,75 s), léger chuintement (1,5 s).",
+  "plans": "S04 sur « moisit » ; S13 la tache noire qui s'étend dans l'angle",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.8,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -12.2
+ },
+ "sucre_trempe": {
+  "fichier": "blocs/maison/son/sucre_trempe.wav",
+  "duree_s": 2.0,
+  "description": "Le sucre trempé dans le café : blup mou à 0,0 s, effervescence fine qui monte (0,15-1,5 s), pétillements (2,0 s).",
+  "plans": "S04 le médaillon du sucre (caler 0,0 s sur son apparition)",
+  "categorie": "habillage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "blup": 0.0
+  },
+  "gain_db_conseille": -14.5
+ },
+ "bande_glisse": {
+  "fichier": "blocs/maison/son/bande_glisse.wav",
+  "duree_s": 1.3,
+  "description": "La bande étanche glisse (zip) : ratchet qui accélère (60 -> 130/s), friction lisse (0,05-0,85 s), tup d'arrêt à 0,95 s (1,3 s).",
+  "plans": "S05 sur « glisses » (caler 0,95 s sur l'arrêt de la bande entre béton et briques)",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.04,
+   "arret": 0.95
+  },
+  "gain_db_conseille": -8.4
+ },
+ "mur_seche": {
+  "fichier": "blocs/maison/son/mur_seche.wav",
+  "duree_s": 2.2,
+  "description": "Le mur sèche du haut vers le bas : souffle chaud qui descend en hauteur (0-1,7 s), trois étincelles claires (2,2 s).",
+  "plans": "S05 fin du plan (l'humidité s'arrête, le mur sèche)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -10.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "pluie_herbe": {
+  "fichier": "blocs/maison/son/pluie_herbe.wav",
+  "duree_s": 8.0,
+  "description": "Pluie fine sur l'herbe et la terre : voile doux 4-9 kHz, peu de médium, gouttes mates. Boucle de 8 s.",
+  "plans": "S06 fond de pluie dehors (début), S08, S09 jusqu'à la fin de la pluie",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.2,
+  "lufs_i": -9.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -22.4
+ },
+ "pluie_toit": {
+  "fichier": "blocs/maison/son/pluie_toit.wav",
+  "duree_s": 8.0,
+  "description": "Pluie battante sur un toit : voile 3-6 kHz, ruissellement médium, tic-tic de gouttes sur dalle et tuiles. Boucle de 8 s.",
+  "plans": "S06 sur le toit plat, S07 sur les tuiles, S08 (fond)",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.1,
+  "lufs_i": -8.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -23.4
+ },
+ "pluie_cesse": {
+  "fichier": "blocs/maison/son/pluie_cesse.wav",
+  "duree_s": 4.6,
+  "description": "La pluie cesse : le voile s'éteint en 2,5 s, les gouttes s'espacent (dernières à 3-4,2 s) (4,6 s).",
+  "plans": "S09 fin du plan (la pluie cesse une fois l'eau évacuée)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "flaque_grossit": {
+  "fichier": "blocs/maison/son/flaque_grossit.wav",
+  "duree_s": 3.4,
+  "description": "La flaque grossit sur le toit : étalement d'eau qui monte, plic et clapots de plus en plus nombreux (3,4 s).",
+  "plans": "S06 sur « stagne » (la flaque qui grossit sur le toit plat)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.3,
+  "lufs_i": -14.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -10.7
+ },
+ "ploc_seau_a": {
+  "fichier": "blocs/maison/son/ploc_seau_a.wav",
+  "duree_s": 0.6,
+  "description": "Une goutte dans le seau presque vide : plic + résonance métallique (0,6 s). Prise a. Impact à 0,005 s.",
+  "plans": "S06 les gouttes du plafond dans le seau (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ploc": 0.005
+  },
+  "gain_db_conseille": -5.5
+ },
+ "ploc_seau_b": {
+  "fichier": "blocs/maison/son/ploc_seau_b.wav",
+  "duree_s": 0.6,
+  "description": "Goutte dans le seau, prise b (un peu plus plein).",
+  "plans": "S06 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -2.4,
+  "repere_s": {
+   "ploc": 0.005
+  },
+  "gain_db_conseille": -5.5
+ },
+ "ploc_seau_c": {
+  "fichier": "blocs/maison/son/ploc_seau_c.wav",
+  "duree_s": 0.6,
+  "description": "Goutte dans le seau, prise c (bien plein, plus mouillé).",
+  "plans": "S06 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -14.5,
+  "lufs_i": -17.5,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "ploc": 0.005
+  },
+  "gain_db_conseille": -5.5
+ },
+ "seau_gouttes": {
+  "fichier": "blocs/maison/son/seau_gouttes.wav",
+  "duree_s": 6.0,
+  "description": "Le seau sous la fuite : une goutte toutes les 0,5-1,1 s, ploc plus ou moins plein. Boucle de 6 s.",
+  "plans": "S06 fond du salon (tout le plan intérieur)",
+  "categorie": "ambiance",
+  "lufs_m_max": -16.6,
+  "lufs_i": -18.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -13.4
+ },
+ "goutte_tete": {
+  "fichier": "blocs/maison/son/goutte_tete.wav",
+  "duree_s": 0.8,
+  "description": "Une goutte sur la tête de Mondo : plic vif à 0,0 s, petit poc mat, rebond (0,8 s).",
+  "plans": "S06 la goutte touche Mondo (caler 0,0 s sur le contact)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.7,
+  "lufs_i": -16.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.3
+ },
+ "rideau_eau": {
+  "fichier": "blocs/maison/son/rideau_eau.wav",
+  "duree_s": 6.0,
+  "description": "Rideau d'eau qui tombe du bord du toit : chute continue, nappe aiguë fine, éclaboussures au pied. Boucle de 6 s.",
+  "plans": "S08 le rideau d'eau au bord du toit (tout le plan)",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.8,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -22.9
+ },
+ "gouttiere_gargouille": {
+  "fichier": "blocs/maison/son/gouttiere_gargouille.wav",
+  "duree_s": 6.0,
+  "description": "Gouttière qui gargouille : écoulement, trains de gloup, résonance de zinc. Boucle de 6 s.",
+  "plans": "S09 l'eau suit la gouttière puis la descente",
+  "categorie": "ambiance",
+  "lufs_m_max": -9.3,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.5
+ },
+ "eau_tuyau": {
+  "fichier": "blocs/maison/son/eau_tuyau.wav",
+  "duree_s": 6.0,
+  "description": "Eau qui file dans un tuyau enterré : écoulement grave étouffé, gargouillis, résonances creuses. Boucle de 6 s.",
+  "plans": "S09 l'eau dans le tuyau enterré (visible en coupe)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.0
+ },
+ "eau_sort_jardin": {
+  "fichier": "blocs/maison/son/eau_sort_jardin.wav",
+  "duree_s": 3.2,
+  "description": "L'eau ressort loin dans le jardin : jaillissement de glou (0,0-0,9 s), filet sur l'herbe qui s'éteint (3,2 s).",
+  "plans": "S09 fin du plan (sortie du tuyau dans le jardin ; caler 0,0 s sur la sortie)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.7,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sortie": 0.0
+  },
+  "gain_db_conseille": -10.3
+ },
+ "poele_porte": {
+  "fichier": "blocs/maison/son/poele_porte.wav",
+  "duree_s": 1.6,
+  "description": "Porte en fonte du poêle : grincement de gond (0-0,45 s), clong de fonte à 0,5 s, loquet (0,66 / 0,72 s) (1,6 s).",
+  "plans": "S10 le poêle s'ouvre (caler 0,5 s sur le clong)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.4,
+  "lufs_i": -14.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clong": 0.5,
+   "loquet": 0.66
+  },
+  "gain_db_conseille": -9.6
+ },
+ "poele_allume": {
+  "fichier": "blocs/maison/son/poele_allume.wav",
+  "duree_s": 2.6,
+  "description": "Le poêle s'allume : fouf de l'air qui s'enflamme (sommet 0,15 s), coup sourd, crépitement qui s'installe (2,6 s).",
+  "plans": "S10 sur « poêle » (caler 0,15 s sur la flamme)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.6,
+  "lufs_i": -14.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fouf": 0.15
+  },
+  "gain_db_conseille": -10.4
+ },
+ "poele_crepite": {
+  "fichier": "blocs/maison/son/poele_crepite.wav",
+  "duree_s": 6.0,
+  "description": "Feu qui crépite dans le poêle : ronflement grave, craquements de braises, pops, souffle chaud. Boucle de 6 s.",
+  "plans": "S10 et S11 (nuit d'hiver, fond du salon)",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.3,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.2
+ },
+ "whoosh_chaud_a": {
+  "fichier": "blocs/maison/son/whoosh_chaud_a.wav",
+  "duree_s": 1.6,
+  "description": "Souffle chaud qui monte : bande 200-1400 Hz qui s'élève, sommet à 0,65 s (1,6 s).",
+  "plans": "S10 les cubes de chaleur montent du poêle (sur « monte »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -12.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 0.65
+  },
+  "gain_db_conseille": -9.9
+ },
+ "whoosh_chaud_b": {
+  "fichier": "blocs/maison/son/whoosh_chaud_b.wav",
+  "duree_s": 2.6,
+  "description": "Souffle chaud plus long et plus grave, sommet à 1,23 s (2,6 s).",
+  "plans": "S10 la chaleur traverse le plafond, le grenier et le toit (sur « file par le toit »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.1,
+  "lufs_i": -12.6,
+  "crete_vraie_dbfs": -1.3,
+  "repere_s": {
+   "sommet": 1.23
+  },
+  "gain_db_conseille": -9.9
+ },
+ "chaleur_rebondit": {
+  "fichier": "blocs/maison/son/chaleur_rebondit.wav",
+  "duree_s": 1.6,
+  "description": "Les cubes de chaleur rebondissent sous la laine : sept bop mous qui rapetissent (0,0-0,76 s), tassement (1,6 s).",
+  "plans": "S11 la chaleur reste en bas, sous le grenier isolé",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -12.1
+ },
+ "laine_pouf_a": {
+  "fichier": "blocs/maison/son/laine_pouf_a.wav",
+  "duree_s": 0.8,
+  "description": "Un bloc de laine se pose : pouf doux grave, frottement de fibres (0,8 s). Prise a. Impact à 0,0 s.",
+  "plans": "S11 un bloc de laine isolé (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pouf": 0.0
+  },
+  "gain_db_conseille": -11.3
+ },
+ "laine_pouf_b": {
+  "fichier": "blocs/maison/son/laine_pouf_b.wav",
+  "duree_s": 0.8,
+  "description": "Pouf de laine, prise b.",
+  "plans": "S11 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "pouf": 0.0
+  },
+  "gain_db_conseille": -11.3
+ },
+ "laine_pouf_c": {
+  "fichier": "blocs/maison/son/laine_pouf_c.wav",
+  "duree_s": 0.8,
+  "description": "Pouf de laine, prise c (plus aiguë).",
+  "plans": "S11 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.3,
+  "repere_s": {
+   "pouf": 0.0
+  },
+  "gain_db_conseille": -11.3
+ },
+ "laine_remplit": {
+  "fichier": "blocs/maison/son/laine_remplit.wav",
+  "duree_s": 3.2,
+  "description": "Le grenier se remplit de laine : neuf poufs doux de plus en plus serrés (0,0-2,3 s), gros pouf final à 2,5 s, bruissement (3,2 s).",
+  "plans": "S11 sur « tapisses le grenier de laine » (caler 0,0 s sur le premier bloc jaune)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.0,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "pouf_final": 2.5
+  },
+  "gain_db_conseille": -10.0
+ },
+ "douche": {
+  "fichier": "blocs/maison/son/douche.wav",
+  "duree_s": 6.0,
+  "description": "Douche qui coule : jet large 2-9 kHz, gouttes sur le carrelage, résonance de cabine. Boucle de 6 s.",
+  "plans": "S12 la douche fume derrière le rideau (fond du plan)",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.8,
+  "lufs_i": -9.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -22.8
+ },
+ "casserole_fremit": {
+  "fichier": "blocs/maison/son/casserole_fremit.wav",
+  "duree_s": 6.0,
+  "description": "Casserole qui frémit : bulles par grappes, souffle de vapeur, cliquetis de couvercle. Boucle de 6 s.",
+  "plans": "S12 la casserole sur la plaque",
+  "categorie": "ambiance",
+  "lufs_m_max": -12.8,
+  "lufs_i": -14.8,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.2
+ },
+ "souffle_habitant": {
+  "fichier": "blocs/maison/son/souffle_habitant.wav",
+  "duree_s": 1.4,
+  "description": "Un habitant souffle : inspiration (0,0-0,4 s), expiration douce (0,45-1,2 s), sans voix (1,4 s).",
+  "plans": "S12 l'habitant assis souffle de petits nuages (sur « respirant »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -11.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "expire": 0.55
+  },
+  "gain_db_conseille": -11.5
+ },
+ "buee_couine": {
+  "fichier": "blocs/maison/son/buee_couine.wav",
+  "duree_s": 1.7,
+  "description": "La buée gagne la vitre : trois couinements de caoutchouc sur le verre (0,1 / 0,55 / 1,0 s) de plus en plus aigus (1,7 s).",
+  "plans": "S13 sur « vitres froides » (la buée gagne la vitre)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.4,
+  "lufs_i": -7.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.1
+  },
+  "gain_db_conseille": -13.6
+ },
+ "gouttes_vitre": {
+  "fichier": "blocs/maison/son/gouttes_vitre.wav",
+  "duree_s": 2.2,
+  "description": "Gouttes de buée qui glissent sur la vitre : trois traînées mouillées (0,2 / 0,9 / 1,5 s), plic final de chacune (2,2 s).",
+  "plans": "S13 les gouttes qui coulent sur la vitre",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.1,
+  "lufs_i": -15.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "gouttes": [
+    0.2,
+    0.9,
+    1.5
+   ]
+  },
+  "gain_db_conseille": -6.9
+ },
+ "vmc_demarre": {
+  "fichier": "blocs/maison/son/vmc_demarre.wav",
+  "duree_s": 2.8,
+  "description": "La VMC démarre : ventilateur qui prend ses tours (25 -> 108 Hz), souffle d'air qui enfle, tic-tic des pales. Plein régime vers 1,6 s (2,8 s).",
+  "plans": "S14 sur « ventilation » (le ventilateur du caisson prend ses tours ; enchaîner sur vmc_ronron)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.5,
+  "lufs_i": -10.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "plein": 1.6
+  },
+  "gain_db_conseille": -11.5
+ },
+ "vmc_ronron": {
+  "fichier": "blocs/maison/son/vmc_ronron.wav",
+  "duree_s": 6.0,
+  "description": "Ronron doux de la VMC : ventilateur à 108 Hz, souffle d'air, léger sifflement de roulement. Boucle parfaite de 6 s.",
+  "plans": "S14 (après vmc_demarre, jusqu'à la fin du plan), S15 en très bas si la VMC est audible",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.9,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -21.5
+ },
+ "vapeur_aspire": {
+  "fichier": "blocs/maison/son/vapeur_aspire.wav",
+  "duree_s": 2.6,
+  "description": "La VMC aspire la vapeur : souffle d'aspiration qui enfle en montant (0-1,7 s), se coupe, petit tchoup (2,6 s).",
+  "plans": "S14 sur « aspire » (la vapeur part par les bouches)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "pic": 1.7
+  },
+  "gain_db_conseille": -11.9
+ },
+ "air_neuf": {
+  "fichier": "blocs/maison/son/air_neuf.wav",
+  "duree_s": 2.0,
+  "description": "De l'air neuf entre au-dessus de la fenêtre : souffle clair (sommet 0,6 s), trois notes de carillon qui montent (0,5 / 0,62 / 0,74 s) (2,0 s).",
+  "plans": "S14 les cubes bleu clair entrent au-dessus de la fenêtre (sur « jour et nuit »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.2,
+  "lufs_i": -10.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "carillon": 0.5
+  },
+  "gain_db_conseille": -12.8
+ },
+ "vitre_desembue": {
+  "fichier": "blocs/maison/son/vitre_desembue.wav",
+  "duree_s": 1.8,
+  "description": "La vitre se désembue : deux passes de chiffon qui couinent, ting clair à 1,25 s (1,8 s).",
+  "plans": "S14 fin du plan (la vitre redevient claire, sur « VMC »)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.0,
+  "lufs_i": -9.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "ting": 1.25
+  },
+  "gain_db_conseille": -12.0
+ },
+ "oiseaux_printemps": {
+  "fichier": "blocs/maison/son/oiseaux_printemps.wav",
+  "duree_s": 10.0,
+  "description": "Oiseaux de printemps : trilles, sifflements à deux notes, tchip isolés, brise douce. Boucle de 10 s.",
+  "plans": "S01 (dès l'image 0), S03 et S05 (printemps, bas), S15 la maison finie",
+  "categorie": "ambiance",
+  "lufs_m_max": -6.2,
+  "lufs_i": -11.3,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.7
+ },
+ "terre_pelletee_a": {
+  "fichier": "blocs/maison/son/terre_pelletee_a.wav",
+  "duree_s": 0.9,
+  "description": "Une pelletée de terre sur la conduite : chuintement (0-0,35 s), mottes, « pof » sourd à 0,18 s (0,9 s). Prise a. (repris des vidéos précédentes)",
+  "plans": "S03 une pelletée de terre qui retombe au bord de la tranchée (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -16.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pof": 0.18
+  },
+  "gain_db_conseille": -6.6
+ },
+ "terre_pelletee_b": {
+  "fichier": "blocs/maison/son/terre_pelletee_b.wav",
+  "duree_s": 0.9,
+  "description": "Une pelletée de terre, prise b. (repris des vidéos précédentes)",
+  "plans": "S03 idem (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.4,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.3,
+  "repere_s": {
+   "pof": 0.18
+  },
+  "gain_db_conseille": -6.6
+ },
+ "terre_pelletees": {
+  "fichier": "blocs/maison/son/terre_pelletees.wav",
+  "duree_s": 3.4,
+  "description": "Cinq pelletées de terre de suite (départs 0,0 / 0,6 / 1,15 / 1,8 / 2,35 s), tas qui s'écroule à 2,5 s (3,4 s). Les « pof » tombent à 0,18 / 0,78 / 1,33 / 1,98 / 2,53 s. (repris des vidéos précédentes)",
+  "plans": "S03 la tranchée se creuse sous les murs : cinq pelletées de suite (pof à 0,18 / 0,78 / 1,33 / 1,98 / 2,53 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.7,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pof": [
+    0.18,
+    0.78,
+    1.33,
+    1.98,
+    2.53
+   ]
+  },
+  "gain_db_conseille": -7.3
+ },
+ "beton_coule": {
+  "fichier": "blocs/maison/son/beton_coule.wav",
+  "duree_s": 4.5,
+  "description": "Béton qui coule de la goulotte : jet épais (0,2-3,8 s), gargouillis, éclaboussures molles (4,5 s). (repris des vidéos précédentes) (repris des vidéos précédentes)",
+  "plans": "S03 le béton gris coule dans la tranchée (caler 0,15 s sur le début du jet)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.15
+  },
+  "gain_db_conseille": -9.2
+ },
+ "eclaboussure_boue": {
+  "fichier": "blocs/maison/son/eclaboussure_boue.wav",
+  "duree_s": 1.1,
+  "description": "Éclaboussure de boue épaisse : paquet lancé (0,0 s), bulles, plaques qui retombent (0,2-0,95 s) (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S08 la flaque boueuse au pied du mur, éclaboussure du rideau d'eau",
+  "categorie": "bruitage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -17.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -8.4
+ },
+ "boue_succion": {
+  "fichier": "blocs/maison/son/boue_succion.wav",
+  "duree_s": 1.4,
+  "description": "La boue lâche sa proie : « chlorp » qui monte (0-0,55 s), bulles qui éclatent, « ploc » final à 0,62 s (1,4 s). Très grave. (repris des vidéos précédentes)",
+  "plans": "S08 la terre détrempée au pied des murs (succion lente)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ploc": 0.62
+  },
+  "gain_db_conseille": -9.2
+ },
+ "souffle_poussiere": {
+  "fichier": "blocs/maison/son/souffle_poussiere.wav",
+  "duree_s": 0.9,
+  "description": "Bouffée de poussière seule (sans choc), large en stéréo, 0,9 s (reprise de la vidéo 1). (repris des vidéos précédentes)",
+  "plans": "S01 après les briques, S02 le coin qui se soulève, S07 le toit qui se plie (renfort de poussière)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -14.2,
+  "crete_vraie_dbfs": -1.0,
+  "gain_db_conseille": -11.3
+ },
+ "mondo_ohoh": {
+  "fichier": "blocs/maison/son/mondo_ohoh.wav",
+  "duree_s": 1.1,
+  "description": "Mondo grimace « oh oh » : deux notes de marimba qui descendent (0,0 et 0,28 s), petit frisson (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S06 la goutte tombe sur Mondo (sursaut) ; S10 Mondo lève les yeux vers la chaleur qui file (inquiet)",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.9,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "oh": 0.0,
+   "oh2": 0.28
+  },
+  "gain_db_conseille": -14.1
+ },
+ "mondo_sourit": {
+  "fichier": "blocs/maison/son/mondo_sourit.wav",
+  "duree_s": 0.9,
+  "description": "Mondo sourit : trois notes chaudes de marimba qui montent (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S15 Mondo se tourne vers nous, content (reste pour la fin de marque) ; S10 Mondo au chaud (joues roses)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.9
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/maison/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S06, S10, S15 : Mondo surgit à l'écran (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/maison/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "S03 « LIMITE DU GEL » ; S04 médaillon du sucre ; S10 « ≈ 1/3 » (alterner a / b / c)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/maison/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "S12 « 10 L / JOUR » ; S14 « VMC » (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.8,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "pop_etiquette_c": {
+  "fichier": "blocs/maison/son/pop_etiquette_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise c (sol5). (repris des vidéos précédentes)",
+  "plans": "S01 le mot-clé « MAISON » s'allume ; S10, S14 (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -4.1,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -8.9
+ },
+ "tic_compteur_a": {
+  "fichier": "blocs/maison/son/tic_compteur_a.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur à palettes. Clic à 0,007 s. Alterner avec b. (repris des vidéos précédentes)",
+  "plans": "S12 le compteur « 10 L / JOUR » (alterner avec b)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -5.2,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tic_compteur_b": {
+  "fichier": "blocs/maison/son/tic_compteur_b.wav",
+  "duree_s": 0.22,
+  "description": "Tic de compteur, un peu plus grave. Alterner avec a. (repris des vidéos précédentes)",
+  "plans": "S12 (alterner avec a)",
+  "categorie": "habillage",
+  "lufs_m_max": -26.6,
+  "lufs_i": -70.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "tic": 0.007
+  },
+  "gain_db_conseille": 0.0
+ },
+ "tics_roulement_court": {
+  "fichier": "blocs/maison/son/tics_roulement_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE. (repris des vidéos précédentes)",
+  "plans": "S12 roulement court avant l'arrivée de « 10 » (caler la FIN sur le chiffre)",
+  "categorie": "habillage",
+  "lufs_m_max": -20.7,
+  "lufs_i": -24.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -2.3
+ },
+ "compteur_grimpe_court": {
+  "fichier": "blocs/maison/son/compteur_grimpe_court.wav",
+  "duree_s": 1.0,
+  "description": "La même version courte (1,0 s), fin NETTE : caler la FIN sur l'arrivée du chiffre. (repris des vidéos précédentes)",
+  "plans": "S12 version courte du compteur qui grimpe (fin NETTE : caler la FIN sur l'arrivée de « 10 »)",
+  "categorie": "habillage",
+  "lufs_m_max": -15.1,
+  "lufs_i": -21.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "fin": 1.0
+  },
+  "gain_db_conseille": -7.9
+ },
+ "ding_compteur": {
+  "fichier": "blocs/maison/son/ding_compteur.wav",
+  "duree_s": 2.4,
+  "description": "« Ding » clair de compteur : sol6 + sa quinte, 2,4 s. Frappe à 0,0 s (dans la tonalité de do de la musique). (repris des vidéos précédentes)",
+  "plans": "S12 « 10 L / JOUR » : le chiffre se fige (frappe à 0,0 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -3.4,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -19.6
+ },
+ "scintillement_court": {
+  "fichier": "blocs/maison/son/scintillement_court.wav",
+  "duree_s": 0.9,
+  "description": "Petit scintillement (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S14 la vitre qui se désembue ; S15 la maison finie sous le soleil",
+  "categorie": "habillage",
+  "lufs_m_max": -8.8,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/maison/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12, S13->S14 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/maison/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11, S12->S13, S14->S15 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/maison/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S15 le recul sur la maison complète ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "vapeur_siffle": {
+  "fichier": "blocs/maison/son/vapeur_siffle.wav",
+  "duree_s": 6.0,
+  "description": "Vapeur qui monte et siffle doucement : souffle clair, sifflement tremblant, bulles lointaines. Boucle de 6 s (repris de la vidéo 13).",
+  "plans": "S12 la vapeur s'accumule sous le plafond ; S14 la vapeur aspirée (monter/descendre avec le gain)",
+  "categorie": "ambiance",
+  "lufs_m_max": -8.6,
+  "lufs_i": -11.2,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.8
+ },
+ "musique": {
+  "fichier": "blocs/maison/son/musique.wav",
+  "duree_s": 65.3,
+  "description": "Musique de toute la vidéo, « tuto chill » de chantier : pulsation régulière à ≈ 112 bpm, relance avant chaque « Alors… » (L03, L05, L07, L09, L11, L14), mineure sur les « Mais… », majeure sur les « Alors… », chaleureuse en S15. Composée à partir du minutage (0,0 s = image 0). Voir « _musique » pour les sections et les temps forts.",
+  "plans": "S01 à S15 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -21.7,
+  "lra_lu": 4.2,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -14.2,
+  "gain_db_conseille": -3.3,
+  "sonie_par_section_lufs": {
+   "A": -21.8,
+   "B": -22.3,
+   "C": -22.1,
+   "D": -22.2,
+   "E": -22.2,
+   "F": -22.5,
+   "G": -22.4,
+   "H": -22.8
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/maison/son/musique_percussions.wav",
+  "duree_s": 65.3,
+  "description": "Piste séparée de la musique : tambour de bois, grosse peau douce, claps, hochet, woodblock, cymbale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -26.6,
+  "lufs_m_max": -16.4
+ },
+ "musique_basse": {
+  "fichier": "blocs/maison/son/musique_basse.wav",
+  "duree_s": 65.3,
+  "description": "Piste séparée de la musique : basse ronde (do, la, ré, fa, sol, mi). Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -35.7,
+  "lufs_m_max": -30.6
+ },
+ "musique_melodie": {
+  "fichier": "blocs/maison/son/musique_melodie.wav",
+  "duree_s": 65.3,
+  "description": "Piste séparée de la musique : marimba, pizzicati, carillon et cors. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -24.2,
+  "lufs_m_max": -16.7
+ },
+ "musique_nappe": {
+  "fichier": "blocs/maison/son/musique_nappe.wav",
+  "duree_s": 65.3,
+  "description": "Piste séparée de la musique : nappe tenue : sombre sur les phrases « Mais… », claire sur les « Alors… », chaleureuse en S15. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S15",
+  "categorie": "musique",
+  "lufs_i": -29.1,
+  "lufs_m_max": -25.6
+ },
+ "_musique": {
+  "fichier": "blocs/maison/son/musique.wav",
+  "duree_s": 65.3,
+  "premier_temps_s": 0.0,
+  "tonalite": "do majeur / la mineur : phrases « Mais… » en la mineur - ré mineur - fa - mi mineur, phrases « Alors… » en do - fa - sol - do, S15 do majeur 9 - fa majeur 7",
+  "tempos_bpm": {
+   "nominal": 112,
+   "min": 110.4,
+   "max": 116.1
+  },
+  "pas_s_par_segment": [
+   0.5422,
+   0.5229,
+   0.5167,
+   0.5417,
+   0.5271,
+   0.5436,
+   0.541
+  ],
+  "ancres_grille": [
+   {
+    "s": 0.0,
+    "temps": 0
+   },
+   {
+    "s": 8.133,
+    "temps": 15
+   },
+   {
+    "s": 16.5,
+    "temps": 31
+   },
+   {
+    "s": 23.733,
+    "temps": 45
+   },
+   {
+    "s": 30.233,
+    "temps": 57
+   },
+   {
+    "s": 38.667,
+    "temps": 73
+   },
+   {
+    "s": 52.8,
+    "temps": 99
+   },
+   {
+    "s": 59.833,
+    "temps": 112
+   }
+  ],
+  "temps_forts_s": [
+   0.0,
+   2.633,
+   8.133,
+   16.5,
+   23.733,
+   30.233,
+   38.667,
+   52.8,
+   59.833,
+   63.079
+  ],
+  "temps_forts": [
+   {
+    "nom": "depart",
+    "s": 0.0,
+    "image": 0,
+    "note": "image 0 : tambour et carillon, la pulsation démarre (hook « 4 MURS → UNE MAISON »)"
+   },
+   {
+    "nom": "maison",
+    "s": 2.633,
+    "image": 79,
+    "note": "S01 « maison » : arpège de marimba qui monte (le mot-clé s'allume)"
+   },
+   {
+    "nom": "alors_L03",
+    "s": 8.133,
+    "image": 244,
+    "note": "L03 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L05",
+    "s": 16.5,
+    "image": 495,
+    "note": "L05 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L07",
+    "s": 23.733,
+    "image": 712,
+    "note": "L07 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L09",
+    "s": 30.233,
+    "image": 907,
+    "note": "L09 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L11",
+    "s": 38.667,
+    "image": 1160,
+    "note": "L11 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L14",
+    "s": 52.8,
+    "image": 1584,
+    "note": "L14 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "felicitations",
+    "s": 59.833,
+    "image": 1795,
+    "note": "S15 « Félicitations » : do majeur 9, carillon, cors, accord chaleureux"
+   },
+   {
+    "nom": "accord_final",
+    "s": 63.079,
+    "image": 1892,
+    "note": "S15 accord final de do majeur 9, qui s'éteint à la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S02",
+    "debut_s": 0.0,
+    "fin_s": 8.133,
+    "debut_image": 0,
+    "fin_image": 244,
+    "gain_db": -9.1
+   },
+   {
+    "nom": "B",
+    "plan": "S03-S04",
+    "debut_s": 8.133,
+    "fin_s": 16.5,
+    "debut_image": 244,
+    "fin_image": 495,
+    "gain_db": -9.4
+   },
+   {
+    "nom": "C",
+    "plan": "S05-S06",
+    "debut_s": 16.5,
+    "fin_s": 23.733,
+    "debut_image": 495,
+    "fin_image": 712,
+    "gain_db": -9.9
+   },
+   {
+    "nom": "D",
+    "plan": "S07-S08",
+    "debut_s": 23.733,
+    "fin_s": 30.233,
+    "debut_image": 712,
+    "fin_image": 907,
+    "gain_db": -10.0
+   },
+   {
+    "nom": "E",
+    "plan": "S09-S10",
+    "debut_s": 30.233,
+    "fin_s": 38.667,
+    "debut_image": 907,
+    "fin_image": 1160,
+    "gain_db": -9.8
+   },
+   {
+    "nom": "F",
+    "plan": "S11-S13",
+    "debut_s": 38.667,
+    "fin_s": 52.8,
+    "debut_image": 1160,
+    "fin_image": 1584,
+    "gain_db": -9.2
+   },
+   {
+    "nom": "G",
+    "plan": "S14-S15",
+    "debut_s": 52.8,
+    "fin_s": 59.833,
+    "debut_image": 1584,
+    "fin_image": 1795,
+    "gain_db": -9.8
+   },
+   {
+    "nom": "H",
+    "plan": "S15",
+    "debut_s": 59.833,
+    "fin_s": 63.9,
+    "debut_image": 1795,
+    "fin_image": 1917,
+    "gain_db": -12.8
+   }
+  ],
+  "gains_section_db": {
+   "A": -9.1,
+   "B": -9.4,
+   "C": -9.9,
+   "D": -10.0,
+   "E": -9.8,
+   "F": -9.2,
+   "G": -9.8,
+   "H": -12.8
+  },
+  "fin_musique_s": 63.9,
+  "fin_musique_image": 1917,
+  "coupe_musique_image": 1917,
+  "coupure_s": 63.9,
+  "coupure_image": 1917,
+  "stems": {
+   "percussions": "blocs/maison/son/musique_percussions.wav",
+   "basse": "blocs/maison/son/musique_basse.wav",
+   "melodie": "blocs/maison/son/musique_melodie.wav",
+   "nappe": "blocs/maison/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -30.2,
+   "basse": -37.0,
+   "melodie": -26.7,
+   "nappe": -31.5
+  },
+  "minutage": {
+   "duration": 1959,
+   "shots": {
+    "S01": [
+     0,
+     92
+    ],
+    "S02": [
+     92,
+     236
+    ],
+    "S03": [
+     236,
+     366
+    ],
+    "S04": [
+     366,
+     487
+    ],
+    "S05": [
+     487,
+     577
+    ],
+    "S06": [
+     577,
+     704
+    ],
+    "S07": [
+     704,
+     803
+    ],
+    "S08": [
+     803,
+     898
+    ],
+    "S09": [
+     898,
+     1003
+    ],
+    "S10": [
+     1003,
+     1151
+    ],
+    "S11": [
+     1151,
+     1297
+    ],
+    "S12": [
+     1297,
+     1472
+    ],
+    "S13": [
+     1472,
+     1574
+    ],
+    "S14": [
+     1574,
+     1716
+    ],
+    "S15": [
+     1716,
+     1917
+    ]
+   },
+   "voix": {
+    "L01": [
+     3,
+     89
+    ],
+    "L02": [
+     97,
+     225
+    ],
+    "L03": [
+     241,
+     363
+    ],
+    "L04": [
+     371,
+     484
+    ],
+    "L05": [
+     492,
+     570
+    ],
+    "L06": [
+     582,
+     701
+    ],
+    "L07": [
+     709,
+     800
+    ],
+    "L08": [
+     808,
+     895
+    ],
+    "L09": [
+     903,
+     996
+    ],
+    "L10": [
+     1008,
+     1148
+    ],
+    "L11": [
+     1156,
+     1290
+    ],
+    "L12": [
+     1302,
+     1469
+    ],
+    "L13": [
+     1477,
+     1571
+    ],
+    "L14": [
+     1579,
+     1709
+    ],
+    "L15": [
+     1721,
+     1857
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 de la vidéo et dure toute la vidéo. Les 4 pistes ont le même gain que musique.wav (leur somme redonne musique.wav). Pulsation régulière à ≈ 112 bpm (grille élastique de ±4 %) ancrée sur chaque « Alors » (L03, L05, L07, L09, L11, L14 = relances `alors_Lxx` dans temps_forts : roulé de hochet, marimba qui monte, accent de carillon sur le mot) et sur « Félicitations » (S15 : accord chaleureux). La note finale tient jusqu'à la fin de marque où un fondu de 0,8 s l'éteint (rien à couper au mixage). Toujours en sourdine sous la voix : gain_db_conseille ≈ -25 LUFS intégré. Si timing.ts change : python audio/maison_sons.py --seulement musique."
+ },
+ "_info": {
+  "genere_par": "audio/maison_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS, sauf les prises d'un même son (clac a-b-c, tuile a-b, glace a-b, ploc a-b-c, volet a-b, pouf a-b-c, whoosh chaud a-b, tic a-b, whoosh coupe a-b, pop a-b-c) ramenées à la même sonie ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30). Les sons « caler la FIN » (tics_roulement_court, compteur_grimpe_court) : image = image d'arrivée - round(duree_s * 30)",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C2: Cue[] = [{ id: 'c2_toit_plie', image: motDe('L07', 'penches') - im(sons.toit_plie.repere_s.clac), son: 'toit_plie' }];",
+  "regeneration": "python audio/maison_sons.py --seulement musique   (après un changement de timing.ts)"
+ }
+}

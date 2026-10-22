@@ -1,0 +1,784 @@
+{
+  "voix": "ElevenLabs eleven_v4 — Corentin (API)",
+  "credit": "Voix off : ElevenLabs (eleven_v4), voix « Corentin ».",
+  "provisoire": false,
+  "prise": "public/blocs/chicago/voix_eleven/narration.mp3",
+  "note": "Voix ElevenLabs : UNE prise continue (champ `prise`) découpée en un .wav par phrase par tools/voix_eleven/decouper.py. `texte` = ce qui est réellement prononcé (balises de direction retirées), `affiche` = sous-titres. `debut_s` (par ligne) = début du fichier dans la prise continue : timing.ts pose la phrase à VOIX_DEBUT + round(debut_s × 30), on garde donc le rythme naturel de la voix. `mots` = un élément par mot AFFICHÉ (découpe de `affiche` sur les espaces ; une ponctuation seule comme « : » ou « ? » est collée au mot précédent, donc mots.map(m => m.mot).join(' ') === affiche). Un nombre écrit en chiffres couvre tous ses mots prononcés (« 10 » = « dix », « 800 » = « huit cents »). debut_s / fin_s des mots en secondes depuis le début du .wav de la phrase : fin_s d'un mot = debut_s du suivant (la pause qui suit un mot lui est comptée), le dernier finit à la fin mesurée de la voix. Minutage des mots = minutage de chaque caractère fourni par ElevenLabs (aucune reconnaissance vocale ; précision d'environ 0,1 s, l'alignement retarde en moyenne de 0,06 s), recalé sur l'énergie du signal pour un mot qui reprend après une pause (instant où le silence se termine) et pour la fin de chaque phrase (l'alignement peut la donner jusqu'à 0,3 s trop tard). Chaque fichier (48 kHz, mono, 16 bits) va de 30 ms avant l'attaque à 80 ms après la fin de la voix, coupé dans le silence (énergie sous -45 dB), fondus de 5 ms aux bords, aucun autre traitement (ni normalisation ni égalisation). Reproduire : python tools/voix_eleven/decouper.py --help.",
+  "lignes": [
+    {
+      "id": "L01",
+      "texte": "Mille huit cent soixante et un, Chicago. On soulève un hôtel de six étages… avec ses clients DEDANS.",
+      "affiche": "1861, Chicago. On soulève un hôtel de six étages… avec ses clients dedans.",
+      "fichier": "blocs/chicago/voix/L01.wav",
+      "debut_s": 0.01,
+      "duree_s": 5.37,
+      "mots": [
+        {
+          "mot": "1861,",
+          "debut_s": 0.163,
+          "fin_s": 1.315
+        },
+        {
+          "mot": "Chicago.",
+          "debut_s": 1.315,
+          "fin_s": 2.21
+        },
+        {
+          "mot": "On",
+          "debut_s": 2.21,
+          "fin_s": 2.403
+        },
+        {
+          "mot": "soulève",
+          "debut_s": 2.403,
+          "fin_s": 2.683
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.683,
+          "fin_s": 2.803
+        },
+        {
+          "mot": "hôtel",
+          "debut_s": 2.803,
+          "fin_s": 3.123
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.123,
+          "fin_s": 3.363
+        },
+        {
+          "mot": "six",
+          "debut_s": 3.363,
+          "fin_s": 3.603
+        },
+        {
+          "mot": "étages…",
+          "debut_s": 3.603,
+          "fin_s": 4.255
+        },
+        {
+          "mot": "avec",
+          "debut_s": 4.255,
+          "fin_s": 4.643
+        },
+        {
+          "mot": "ses",
+          "debut_s": 4.643,
+          "fin_s": 4.883
+        },
+        {
+          "mot": "clients",
+          "debut_s": 4.883,
+          "fin_s": 5.123
+        },
+        {
+          "mot": "dedans.",
+          "debut_s": 5.123,
+          "fin_s": 5.29
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "texte": "Pourquoi ? La ville est bâtie sur un marais, au ras du lac.",
+      "affiche": "Pourquoi ? La ville est bâtie sur un marais, au ras du lac.",
+      "fichier": "blocs/chicago/voix/L02.wav",
+      "debut_s": 5.83,
+      "duree_s": 3.27,
+      "mots": [
+        {
+          "mot": "Pourquoi ?",
+          "debut_s": 0.254,
+          "fin_s": 0.92
+        },
+        {
+          "mot": "La",
+          "debut_s": 0.92,
+          "fin_s": 1.143
+        },
+        {
+          "mot": "ville",
+          "debut_s": 1.143,
+          "fin_s": 1.263
+        },
+        {
+          "mot": "est",
+          "debut_s": 1.263,
+          "fin_s": 1.383
+        },
+        {
+          "mot": "bâtie",
+          "debut_s": 1.383,
+          "fin_s": 1.703
+        },
+        {
+          "mot": "sur",
+          "debut_s": 1.703,
+          "fin_s": 1.863
+        },
+        {
+          "mot": "un",
+          "debut_s": 1.863,
+          "fin_s": 2.063
+        },
+        {
+          "mot": "marais,",
+          "debut_s": 2.063,
+          "fin_s": 2.503
+        },
+        {
+          "mot": "au",
+          "debut_s": 2.503,
+          "fin_s": 2.663
+        },
+        {
+          "mot": "ras",
+          "debut_s": 2.663,
+          "fin_s": 2.823
+        },
+        {
+          "mot": "du",
+          "debut_s": 2.823,
+          "fin_s": 3.063
+        },
+        {
+          "mot": "lac.",
+          "debut_s": 3.063,
+          "fin_s": 3.19
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "texte": "Les rues sont des bourbiers. On y plante des pancartes : « pas de fond ».",
+      "affiche": "Les rues sont des bourbiers. On y plante des pancartes : « pas de fond ».",
+      "fichier": "blocs/chicago/voix/L03.wav",
+      "debut_s": 9.285,
+      "duree_s": 3.425,
+      "mots": [
+        {
+          "mot": "Les",
+          "debut_s": 0.239,
+          "fin_s": 0.288
+        },
+        {
+          "mot": "rues",
+          "debut_s": 0.288,
+          "fin_s": 0.528
+        },
+        {
+          "mot": "sont",
+          "debut_s": 0.528,
+          "fin_s": 0.768
+        },
+        {
+          "mot": "des",
+          "debut_s": 0.768,
+          "fin_s": 1.008
+        },
+        {
+          "mot": "bourbiers.",
+          "debut_s": 1.008,
+          "fin_s": 1.615
+        },
+        {
+          "mot": "On",
+          "debut_s": 1.615,
+          "fin_s": 1.768
+        },
+        {
+          "mot": "y",
+          "debut_s": 1.768,
+          "fin_s": 1.888
+        },
+        {
+          "mot": "plante",
+          "debut_s": 1.888,
+          "fin_s": 2.088
+        },
+        {
+          "mot": "des",
+          "debut_s": 2.088,
+          "fin_s": 2.248
+        },
+        {
+          "mot": "pancartes : «",
+          "debut_s": 2.248,
+          "fin_s": 2.968
+        },
+        {
+          "mot": "pas",
+          "debut_s": 2.968,
+          "fin_s": 3.128
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.128,
+          "fin_s": 3.245
+        },
+        {
+          "mot": "fond ».",
+          "debut_s": 3.245,
+          "fin_s": 3.345
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "texte": "Sans égouts, l'eau sale stagne… et le choléra frappe.",
+      "affiche": "Sans égouts, l'eau sale stagne… et le choléra frappe.",
+      "fichier": "blocs/chicago/voix/L04.wav",
+      "debut_s": 12.995,
+      "duree_s": 3.35,
+      "mots": [
+        {
+          "mot": "Sans",
+          "debut_s": 0.138,
+          "fin_s": 0.378
+        },
+        {
+          "mot": "égouts,",
+          "debut_s": 0.378,
+          "fin_s": 0.865
+        },
+        {
+          "mot": "l'eau",
+          "debut_s": 0.865,
+          "fin_s": 1.298
+        },
+        {
+          "mot": "sale",
+          "debut_s": 1.298,
+          "fin_s": 1.578
+        },
+        {
+          "mot": "stagne…",
+          "debut_s": 1.578,
+          "fin_s": 2.16
+        },
+        {
+          "mot": "et",
+          "debut_s": 2.16,
+          "fin_s": 2.338
+        },
+        {
+          "mot": "le",
+          "debut_s": 2.338,
+          "fin_s": 2.458
+        },
+        {
+          "mot": "choléra",
+          "debut_s": 2.458,
+          "fin_s": 2.938
+        },
+        {
+          "mot": "frappe.",
+          "debut_s": 2.938,
+          "fin_s": 3.27
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "texte": "La solution : poser les égouts sur les rues, les recouvrir de terre… et remonter TOUTE la ville.",
+      "affiche": "La solution : poser les égouts sur les rues, les recouvrir de terre… et remonter toute la ville.",
+      "fichier": "blocs/chicago/voix/L05.wav",
+      "debut_s": 16.52,
+      "duree_s": 5.11,
+      "mots": [
+        {
+          "mot": "La",
+          "debut_s": 0.137,
+          "fin_s": 0.22
+        },
+        {
+          "mot": "solution :",
+          "debut_s": 0.22,
+          "fin_s": 0.875
+        },
+        {
+          "mot": "poser",
+          "debut_s": 0.875,
+          "fin_s": 1.18
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.18,
+          "fin_s": 1.34
+        },
+        {
+          "mot": "égouts",
+          "debut_s": 1.34,
+          "fin_s": 1.66
+        },
+        {
+          "mot": "sur",
+          "debut_s": 1.66,
+          "fin_s": 1.82
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.82,
+          "fin_s": 1.98
+        },
+        {
+          "mot": "rues,",
+          "debut_s": 1.98,
+          "fin_s": 2.3
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.3,
+          "fin_s": 2.54
+        },
+        {
+          "mot": "recouvrir",
+          "debut_s": 2.54,
+          "fin_s": 3.02
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.02,
+          "fin_s": 3.18
+        },
+        {
+          "mot": "terre…",
+          "debut_s": 3.18,
+          "fin_s": 3.52
+        },
+        {
+          "mot": "et",
+          "debut_s": 3.52,
+          "fin_s": 3.74
+        },
+        {
+          "mot": "remonter",
+          "debut_s": 3.74,
+          "fin_s": 4.433
+        },
+        {
+          "mot": "toute",
+          "debut_s": 4.433,
+          "fin_s": 4.62
+        },
+        {
+          "mot": "la",
+          "debut_s": 4.62,
+          "fin_s": 4.78
+        },
+        {
+          "mot": "ville.",
+          "debut_s": 4.78,
+          "fin_s": 5.03
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "texte": "Les maisons en bois, on les fait rouler sur des rondins… habitants compris.",
+      "affiche": "Les maisons en bois, on les fait rouler sur des rondins… habitants compris.",
+      "fichier": "blocs/chicago/voix/L06.wav",
+      "debut_s": 21.72,
+      "duree_s": 3.25,
+      "mots": [
+        {
+          "mot": "Les",
+          "debut_s": 0.134,
+          "fin_s": 0.22
+        },
+        {
+          "mot": "maisons",
+          "debut_s": 0.22,
+          "fin_s": 0.5
+        },
+        {
+          "mot": "en",
+          "debut_s": 0.5,
+          "fin_s": 0.62
+        },
+        {
+          "mot": "bois,",
+          "debut_s": 0.62,
+          "fin_s": 0.993
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.993,
+          "fin_s": 1.1
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.1,
+          "fin_s": 1.22
+        },
+        {
+          "mot": "fait",
+          "debut_s": 1.22,
+          "fin_s": 1.34
+        },
+        {
+          "mot": "rouler",
+          "debut_s": 1.34,
+          "fin_s": 1.58
+        },
+        {
+          "mot": "sur",
+          "debut_s": 1.58,
+          "fin_s": 1.74
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.74,
+          "fin_s": 1.9
+        },
+        {
+          "mot": "rondins…",
+          "debut_s": 1.9,
+          "fin_s": 2.36
+        },
+        {
+          "mot": "habitants",
+          "debut_s": 2.36,
+          "fin_s": 2.86
+        },
+        {
+          "mot": "compris.",
+          "debut_s": 2.86,
+          "fin_s": 3.17
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "texte": "Pour la brique, on glisse des milliers de vérins sous les murs.",
+      "affiche": "Pour la brique, on glisse des milliers de vérins sous les murs.",
+      "fichier": "blocs/chicago/voix/L07.wav",
+      "debut_s": 25.1,
+      "duree_s": 2.83,
+      "mots": [
+        {
+          "mot": "Pour",
+          "debut_s": 0.12,
+          "fin_s": 0.205
+        },
+        {
+          "mot": "la",
+          "debut_s": 0.205,
+          "fin_s": 0.325
+        },
+        {
+          "mot": "brique,",
+          "debut_s": 0.325,
+          "fin_s": 0.75
+        },
+        {
+          "mot": "on",
+          "debut_s": 0.75,
+          "fin_s": 0.965
+        },
+        {
+          "mot": "glisse",
+          "debut_s": 0.965,
+          "fin_s": 1.245
+        },
+        {
+          "mot": "des",
+          "debut_s": 1.245,
+          "fin_s": 1.565
+        },
+        {
+          "mot": "milliers",
+          "debut_s": 1.565,
+          "fin_s": 1.885
+        },
+        {
+          "mot": "de",
+          "debut_s": 1.885,
+          "fin_s": 2.005
+        },
+        {
+          "mot": "vérins",
+          "debut_s": 2.005,
+          "fin_s": 2.312
+        },
+        {
+          "mot": "sous",
+          "debut_s": 2.312,
+          "fin_s": 2.445
+        },
+        {
+          "mot": "les",
+          "debut_s": 2.445,
+          "fin_s": 2.565
+        },
+        {
+          "mot": "murs.",
+          "debut_s": 2.565,
+          "fin_s": 2.75
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "texte": "Au coup de sifflet, six cents ouvriers donnent un tour de vis… tous en même temps.",
+      "affiche": "Au coup de sifflet, 600 ouvriers donnent un tour de vis… tous en même temps.",
+      "fichier": "blocs/chicago/voix/L08.wav",
+      "debut_s": 28.11,
+      "duree_s": 3.6,
+      "mots": [
+        {
+          "mot": "Au",
+          "debut_s": 0.156,
+          "fin_s": 0.24
+        },
+        {
+          "mot": "coup",
+          "debut_s": 0.24,
+          "fin_s": 0.36
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.36,
+          "fin_s": 0.44
+        },
+        {
+          "mot": "sifflet,",
+          "debut_s": 0.44,
+          "fin_s": 1.04
+        },
+        {
+          "mot": "600",
+          "debut_s": 1.04,
+          "fin_s": 1.44
+        },
+        {
+          "mot": "ouvriers",
+          "debut_s": 1.44,
+          "fin_s": 1.84
+        },
+        {
+          "mot": "donnent",
+          "debut_s": 1.84,
+          "fin_s": 2.027
+        },
+        {
+          "mot": "un",
+          "debut_s": 2.027,
+          "fin_s": 2.12
+        },
+        {
+          "mot": "tour",
+          "debut_s": 2.12,
+          "fin_s": 2.24
+        },
+        {
+          "mot": "de",
+          "debut_s": 2.24,
+          "fin_s": 2.4
+        },
+        {
+          "mot": "vis…",
+          "debut_s": 2.4,
+          "fin_s": 2.865
+        },
+        {
+          "mot": "tous",
+          "debut_s": 2.865,
+          "fin_s": 3.12
+        },
+        {
+          "mot": "en",
+          "debut_s": 3.12,
+          "fin_s": 3.28
+        },
+        {
+          "mot": "même",
+          "debut_s": 3.28,
+          "fin_s": 3.42
+        },
+        {
+          "mot": "temps.",
+          "debut_s": 3.42,
+          "fin_s": 3.52
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "texte": "Un pâté de maisons entier monte d'un mètre quarante en cinq jours, boutiques ouvertes.",
+      "affiche": "Un pâté de maisons entier monte d'1,40 m en 5 jours, boutiques ouvertes.",
+      "fichier": "blocs/chicago/voix/L09.wav",
+      "debut_s": 31.885,
+      "duree_s": 4.68,
+      "mots": [
+        {
+          "mot": "Un",
+          "debut_s": 0.289,
+          "fin_s": 0.345
+        },
+        {
+          "mot": "pâté",
+          "debut_s": 0.345,
+          "fin_s": 0.625
+        },
+        {
+          "mot": "de",
+          "debut_s": 0.625,
+          "fin_s": 0.745
+        },
+        {
+          "mot": "maisons",
+          "debut_s": 0.745,
+          "fin_s": 1.185
+        },
+        {
+          "mot": "entier",
+          "debut_s": 1.185,
+          "fin_s": 1.665
+        },
+        {
+          "mot": "monte",
+          "debut_s": 1.665,
+          "fin_s": 2.305
+        },
+        {
+          "mot": "d'1,40",
+          "debut_s": 2.305,
+          "fin_s": 2.625
+        },
+        {
+          "mot": "m",
+          "debut_s": 2.625,
+          "fin_s": 2.945
+        },
+        {
+          "mot": "en",
+          "debut_s": 2.945,
+          "fin_s": 3.145
+        },
+        {
+          "mot": "5",
+          "debut_s": 3.145,
+          "fin_s": 3.425
+        },
+        {
+          "mot": "jours,",
+          "debut_s": 3.425,
+          "fin_s": 3.905
+        },
+        {
+          "mot": "boutiques",
+          "debut_s": 3.905,
+          "fin_s": 4.265
+        },
+        {
+          "mot": "ouvertes.",
+          "debut_s": 4.265,
+          "fin_s": 4.6
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "texte": "Et à l'hôtel, les clients n'ont rien senti… sauf que l'escalier de l'entrée devenait plus raide chaque jour.",
+      "affiche": "Et à l'hôtel, les clients n'ont rien senti… sauf que l'escalier de l'entrée devenait plus raide chaque jour.",
+      "fichier": "blocs/chicago/voix/L10.wav",
+      "debut_s": 36.8,
+      "duree_s": 5.195,
+      "mots": [
+        {
+          "mot": "Et",
+          "debut_s": 0.248,
+          "fin_s": 0.302
+        },
+        {
+          "mot": "à",
+          "debut_s": 0.302,
+          "fin_s": 0.355
+        },
+        {
+          "mot": "l'hôtel,",
+          "debut_s": 0.355,
+          "fin_s": 1.022
+        },
+        {
+          "mot": "les",
+          "debut_s": 1.022,
+          "fin_s": 1.195
+        },
+        {
+          "mot": "clients",
+          "debut_s": 1.195,
+          "fin_s": 1.395
+        },
+        {
+          "mot": "n'ont",
+          "debut_s": 1.395,
+          "fin_s": 1.675
+        },
+        {
+          "mot": "rien",
+          "debut_s": 1.675,
+          "fin_s": 1.835
+        },
+        {
+          "mot": "senti…",
+          "debut_s": 1.835,
+          "fin_s": 2.44
+        },
+        {
+          "mot": "sauf",
+          "debut_s": 2.44,
+          "fin_s": 2.795
+        },
+        {
+          "mot": "que",
+          "debut_s": 2.795,
+          "fin_s": 2.915
+        },
+        {
+          "mot": "l'escalier",
+          "debut_s": 2.915,
+          "fin_s": 3.355
+        },
+        {
+          "mot": "de",
+          "debut_s": 3.355,
+          "fin_s": 3.422
+        },
+        {
+          "mot": "l'entrée",
+          "debut_s": 3.422,
+          "fin_s": 3.875
+        },
+        {
+          "mot": "devenait",
+          "debut_s": 3.875,
+          "fin_s": 4.275
+        },
+        {
+          "mot": "plus",
+          "debut_s": 4.275,
+          "fin_s": 4.435
+        },
+        {
+          "mot": "raide",
+          "debut_s": 4.435,
+          "fin_s": 4.715
+        },
+        {
+          "mot": "chaque",
+          "debut_s": 4.715,
+          "fin_s": 4.995
+        },
+        {
+          "mot": "jour.",
+          "debut_s": 4.995,
+          "fin_s": 5.115
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "fichier": "S2_c0_L0.0.wav",
+ "duree": 3.53,
+ "voix": "don-ssa",
+ "texte": "Quarante grammes de savon de Marseille, râpé en copeaux.",
+ "mots": [
+  {
+   "mot": "Quarante",
+   "debut": 0.0,
+   "fin": 0.4
+  },
+  {
+   "mot": "grammes",
+   "debut": 0.4,
+   "fin": 0.96
+  },
+  {
+   "mot": "de",
+   "debut": 0.96,
+   "fin": 1.2
+  },
+  {
+   "mot": "savon",
+   "debut": 1.2,
+   "fin": 1.44
+  },
+  {
+   "mot": "de",
+   "debut": 1.44,
+   "fin": 1.6
+  },
+  {
+   "mot": "Marseille,",
+   "debut": 1.6,
+   "fin": 2.32
+  },
+  {
+   "mot": "râpé",
+   "debut": 2.32,
+   "fin": 2.72
+  },
+  {
+   "mot": "en",
+   "debut": 2.72,
+   "fin": 2.88
+  },
+  {
+   "mot": "copeaux.",
+   "debut": 2.88,
+   "fin": 3.28
+  }
+ ]
+}

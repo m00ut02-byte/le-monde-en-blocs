@@ -1,0 +1,1127 @@
+{
+ "clac_a": {
+  "fichier": "blocs/gratteciel/son/clac_a.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : une pièce se pose sur la maison : « tak » sec, corps de bois-brique, « tonk » sourd, petit rebond (0,5 s). Impact à 0,0 s. Prise a, la plus grave.",
+  "plans": "LEITMOTIV : chaque « Alors tu… » pose sa pièce avec un clac (S03 radier, S04 première poutre, S05 noyau, S07 sommet affiné, S09 boule posée, S10 réservoir, S11 palier, S12 paratonnerre) ; alterner a / b / c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_b": {
+  "fichier": "blocs/gratteciel/son/clac_b.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise b (médium).",
+  "plans": "LEITMOTIV : chaque « Alors tu… » pose sa pièce avec un clac (S03 radier, S04 première poutre, S05 noyau, S07 sommet affiné, S09 boule posée, S10 réservoir, S11 palier, S12 paratonnerre) ; alterner a / b / c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "clac_c": {
+  "fichier": "blocs/gratteciel/son/clac_c.wav",
+  "duree_s": 0.5,
+  "description": "LEITMOTIV : clac de pièce posée, prise c (la plus claire).",
+  "plans": "LEITMOTIV : chaque « Alors tu… » pose sa pièce avec un clac (S03 radier, S04 première poutre, S05 noyau, S07 sommet affiné, S09 boule posée, S10 réservoir, S11 palier, S12 paratonnerre) ; alterner a / b / c",
+  "categorie": "leitmotiv",
+  "lufs_m_max": -14.1,
+  "lufs_i": -19.8,
+  "crete_vraie_dbfs": -2.3,
+  "repere_s": {
+   "clac": 0.0
+  },
+  "gain_db_conseille": 0.0
+ },
+ "etage_tombe_a": {
+  "fichier": "blocs/gratteciel/son/etage_tombe_a.wav",
+  "duree_s": 0.55,
+  "description": "Un étage qui tombe sur le précédent : boum grave, choc de béton, petit tak (0,55 s). Impact à 0,0 s. Prise a, la plus grave.",
+  "plans": "S01 un étage isolé qui se pose (alterner a / b / c, du grave à l'aigu quand la tour monte)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.2,
+  "lufs_i": -18.4,
+  "crete_vraie_dbfs": -3.7,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.8
+ },
+ "etage_tombe_b": {
+  "fichier": "blocs/gratteciel/son/etage_tombe_b.wav",
+  "duree_s": 0.55,
+  "description": "Un étage qui tombe, prise b (médium).",
+  "plans": "S01 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.2,
+  "lufs_i": -18.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.8
+ },
+ "etage_tombe_c": {
+  "fichier": "blocs/gratteciel/son/etage_tombe_c.wav",
+  "duree_s": 0.55,
+  "description": "Un étage qui tombe, prise c (la plus aiguë, la tour est haute).",
+  "plans": "S01 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -13.2,
+  "lufs_i": -18.3,
+  "crete_vraie_dbfs": -3.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -6.8
+ },
+ "etages_tombent": {
+  "fichier": "blocs/gratteciel/son/etages_tombent.wav",
+  "duree_s": 3.2,
+  "description": "Les étages s'empilent : 14 thuds de plus en plus aigus et rapprochés (0,0-2,0 s), poussière finale (3,2 s).",
+  "plans": "S01 les étages de béton tombent l'un sur l'autre (caler 0,0 s sur le premier étage, il finit vers 2,0 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.9,
+  "lufs_i": -13.6,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "dernier": 2.0
+  },
+  "gain_db_conseille": -10.1
+ },
+ "tour_senfonce": {
+  "fichier": "blocs/gratteciel/son/tour_senfonce.wav",
+  "duree_s": 3.0,
+  "description": "La tour s'enfonce dans l'argile : grondement grave qui descend (0,0-2,2 s), succion de boue (0,3-2,6 s), glou final à 2,7 s (3,0 s).",
+  "plans": "S02 la tour s'enfonce et penche (caler 0,0 s sur le début de l'enfoncement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "glou": 2.7
+  },
+  "gain_db_conseille": -9.1
+ },
+ "boue_succion": {
+  "fichier": "blocs/gratteciel/son/boue_succion.wav",
+  "duree_s": 1.4,
+  "description": "La boue lâche sa proie : « chlorp » qui monte (0-0,55 s), bulles qui éclatent, « ploc » final à 0,62 s (1,4 s). Très grave. (repris des vidéos précédentes)",
+  "plans": "S02 la boue qui remonte autour de la tour (en complément de tour_senfonce)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ploc": 0.62
+  },
+  "gain_db_conseille": -9.2
+ },
+ "pieu_bang_a": {
+  "fichier": "blocs/gratteciel/son/pieu_bang_a.wav",
+  "duree_s": 1.1,
+  "description": "UN pieu battu : bang métallique sec, résonance du tube, choc sourd dans le sol (1,1 s). Impact à 0,0 s. Prise a.",
+  "plans": "S03 un pieu qui touche le rocher (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.3,
+  "lufs_i": -19.7,
+  "crete_vraie_dbfs": -2.1,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.7
+ },
+ "pieu_bang_b": {
+  "fichier": "blocs/gratteciel/son/pieu_bang_b.wav",
+  "duree_s": 1.1,
+  "description": "UN pieu battu, prise b (plus grave).",
+  "plans": "S03 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.3,
+  "lufs_i": -19.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -7.7
+ },
+ "pieux_battus": {
+  "fichier": "blocs/gratteciel/son/pieux_battus.wav",
+  "duree_s": 3.4,
+  "description": "Cinq pieux battus à la file (0,0 / 0,6 / 1,1 / 1,55 / 1,95 s), de plus en plus sourds, rebond final à 2,6 s (3,4 s).",
+  "plans": "S03 la grille de pieux descend (caler 0,0 s sur le premier ; instants dans repere_s.coups)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.4,
+  "lufs_i": -17.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coups": [
+    0.0,
+    0.6,
+    1.1,
+    1.55,
+    1.95
+   ],
+   "clac": 2.6
+  },
+  "gain_db_conseille": -7.6
+ },
+ "beton_coule": {
+  "fichier": "blocs/gratteciel/son/beton_coule.wav",
+  "duree_s": 4.5,
+  "description": "Béton qui coule de la goulotte : jet épais (0,2-3,8 s), gargouillis, éclaboussures molles (4,5 s). (repris des vidéos précédentes) (repris des vidéos précédentes)",
+  "plans": "S03 le radier se coule (caler 0,15 s sur le début du jet) ; S05 le noyau de béton qui monte",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -12.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.15
+  },
+  "gain_db_conseille": -9.2
+ },
+ "beton_ecrase": {
+  "fichier": "blocs/gratteciel/son/beton_ecrase.wav",
+  "duree_s": 3.4,
+  "description": "Béton qui craque et s'écrase : craquements serrés (0,0-1,3 s), tassement brutal à 1,4 s, éboulis de gravats (1,5-3,4 s).",
+  "plans": "S04 les étages du bas se fissurent puis se tassent (caler 1,4 s sur le tassement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.1,
+  "lufs_i": -18.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "tassement": 1.4
+  },
+  "gain_db_conseille": -7.9
+ },
+ "poutre_clang_a": {
+  "fichier": "blocs/gratteciel/son/poutre_clang_a.wav",
+  "duree_s": 1.3,
+  "description": "Une poutre d'acier qui se pose : clang métallique long, tintement des harmoniques (1,3 s). Impact à 0,0 s. Prise a.",
+  "plans": "S04 une poutre qui se pose (alterner a / b / c)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.6,
+  "lufs_i": -16.8,
+  "crete_vraie_dbfs": -1.4,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -10.4
+ },
+ "poutre_clang_b": {
+  "fichier": "blocs/gratteciel/son/poutre_clang_b.wav",
+  "duree_s": 1.3,
+  "description": "Une poutre d'acier, prise b (plus claire).",
+  "plans": "S04 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.6,
+  "lufs_i": -16.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -10.4
+ },
+ "poutre_clang_c": {
+  "fichier": "blocs/gratteciel/son/poutre_clang_c.wav",
+  "duree_s": 1.3,
+  "description": "Une poutre d'acier, prise c (la plus aiguë).",
+  "plans": "S04 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.6,
+  "lufs_i": -17.2,
+  "crete_vraie_dbfs": -2.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -10.4
+ },
+ "poutres_rafale": {
+  "fichier": "blocs/gratteciel/son/poutres_rafale.wav",
+  "duree_s": 3.0,
+  "description": "Huit poutres d'acier qui se posent de bas en haut (0,0-1,9 s), de plus en plus aiguës et serrées.",
+  "plans": "S04 l'ossature d'acier monte (caler 0,0 s sur la première poutre)",
+  "categorie": "bruitage",
+  "lufs_m_max": -10.8,
+  "lufs_i": -13.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "dernier": 1.9
+  },
+  "gain_db_conseille": -9.2
+ },
+ "vent_fort": {
+  "fichier": "blocs/gratteciel/son/vent_fort.wav",
+  "duree_s": 10.0,
+  "description": "Vent fort d'altitude : souffle large en rafales, sifflements aigus, grondement grave. Boucle de 10 s.",
+  "plans": "S05 le vent pousse la tour (tout le plan, monter avec la flexion), S06, S07",
+  "categorie": "ambiance",
+  "lufs_m_max": -13.2,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -17.1
+ },
+ "tour_plie": {
+  "fichier": "blocs/gratteciel/son/tour_plie.wav",
+  "duree_s": 3.6,
+  "description": "La tour plie comme un roseau : gémissement d'acier grave qui monte (0,0-2,2 s), craquements (0,5-2,5 s), soupir de retour (3,6 s).",
+  "plans": "S05 la tour se courbe (caler 0,0 s sur le début de la flexion, sommet de flexion vers 2,2 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.7,
+  "lufs_i": -8.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "sommet": 2.2
+  },
+  "gain_db_conseille": -13.3
+ },
+ "tourbillons_sifflent": {
+  "fichier": "blocs/gratteciel/son/tourbillons_sifflent.wav",
+  "duree_s": 8.0,
+  "description": "Sifflement des tourbillons : sifflements alternés gauche / droite (alternance toutes les 0,8 s). Boucle de 8 s.",
+  "plans": "S06 tourbillons qui secouent la tour ; S07 baisser quand ils se brisent",
+  "categorie": "ambiance",
+  "lufs_m_max": -11.3,
+  "lufs_i": -12.6,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -19.4
+ },
+ "verre_glisse": {
+  "fichier": "blocs/gratteciel/son/verre_glisse.wav",
+  "duree_s": 1.2,
+  "description": "Un verre qui glisse sur une table : frottement de verre (0,0-0,7 s), tintement d'arrêt à 0,75 s (1,2 s).",
+  "plans": "S08 un verre glisse sur un bureau (caler 0,75 s sur l'arrêt)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.8,
+  "lufs_i": -9.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "arret": 0.75
+  },
+  "gain_db_conseille": -13.2
+ },
+ "tasse_glisse": {
+  "fichier": "blocs/gratteciel/son/tasse_glisse.wav",
+  "duree_s": 1.4,
+  "description": "Une tasse de café qui roule et se renverse : raclement (0,0-0,6 s), tintement d'arrêt à 0,65 s, clapotis (0,8-1,4 s).",
+  "plans": "S08 le café se renverse (caler 0,65 s sur l'arrêt de la tasse)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.2,
+  "lufs_i": -10.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "arret": 0.65
+  },
+  "gain_db_conseille": -12.8
+ },
+ "mal_de_mer": {
+  "fichier": "blocs/gratteciel/son/mal_de_mer.wav",
+  "duree_s": 1.8,
+  "description": "« Oh là là » du mal de mer, MUET : trombone qui se tord en deux houles (0,0-1,6 s), wah-wah qui se ferme (1,8 s).",
+  "plans": "S08 Mondo et les employés ont le mal de mer (caler 0,0 s sur la grimace)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.8,
+  "lufs_i": -9.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -12.2
+ },
+ "mondo_apparait": {
+  "fichier": "blocs/gratteciel/son/mondo_apparait.wav",
+  "duree_s": 0.8,
+  "description": "Mondo surgit : petit souffle qui s'élance et pop joyeux à 0,26 s (0,8 s). (repris des vidéos précédentes)",
+  "plans": "S01, S08, S09, S12 : Mondo surgit (pop à 0,26 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -10.5,
+  "lufs_i": -13.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.26
+  },
+  "gain_db_conseille": -12.5
+ },
+ "mondo_ohoh": {
+  "fichier": "blocs/gratteciel/son/mondo_ohoh.wav",
+  "duree_s": 1.1,
+  "description": "Mondo grimace « oh oh » : deux notes de marimba qui descendent (0,0 et 0,28 s), petit frisson (1,1 s). (repris des vidéos précédentes)",
+  "plans": "S08 Mondo a le teint vert (mal de mer) : caler 0,0 s sur son geste",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.9,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "oh": 0.0,
+   "oh2": 0.28
+  },
+  "gain_db_conseille": -14.1
+ },
+ "mondo_sourit": {
+  "fichier": "blocs/gratteciel/son/mondo_sourit.wav",
+  "duree_s": 0.9,
+  "description": "Mondo sourit : trois notes chaudes de marimba qui montent (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S09 Mondo émerveillé ; S12 Mondo content au sommet",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.2,
+  "lufs_i": -10.5,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -11.8
+ },
+ "pendule_grondement": {
+  "fichier": "blocs/gratteciel/son/pendule_grondement.wav",
+  "duree_s": 6.0,
+  "description": "Le grand pendule de 660 T : grondement grave qui va et vient (un swing toutes les 1,5 s, amorti), clonk de vérin à chaque bout (0,75 / 2,25 / 3,75 / 5,25 s) (6,0 s).",
+  "plans": "S09 la boule part de l'autre côté (caler 0,75 s sur le premier bout de course)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.7,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "bouts": [
+    0.75,
+    2.25,
+    3.75,
+    5.25
+   ]
+  },
+  "gain_db_conseille": -11.3
+ },
+ "robinet_crachote": {
+  "fichier": "blocs/gratteciel/son/robinet_crachote.wav",
+  "duree_s": 4.0,
+  "description": "Robinet qui crachote puis coule : toux d'air et gouttes (0,0-1,8 s), jet qui s'installe à 1,85 s, eau qui coule jusqu'à 4,0 s.",
+  "plans": "S10 le robinet du sommet crachote puis coule (caler 1,85 s sur l'eau qui arrive)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.4,
+  "lufs_i": -11.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "coule": 1.85
+  },
+  "gain_db_conseille": -11.6
+ },
+ "pompes_demarrent": {
+  "fichier": "blocs/gratteciel/son/pompes_demarrent.wav",
+  "duree_s": 3.2,
+  "description": "Des pompes qui démarrent de bas en haut : quatre clonk + montée de ronron (0,0 / 0,6 / 1,2 / 1,8 s), ronron en fond (3,2 s).",
+  "plans": "S10 les pompes s'allument de bas en haut (caler 0,0 s sur la première)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.3,
+  "lufs_i": -14.9,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pompes": [
+    0.0,
+    0.6,
+    1.2,
+    1.8
+   ]
+  },
+  "gain_db_conseille": -7.7
+ },
+ "pompes_ronron": {
+  "fichier": "blocs/gratteciel/son/pompes_ronron.wav",
+  "duree_s": 6.0,
+  "description": "Ronron de pompes qui tournent : bourdonnement grave stable, souffle d'eau dans les tuyaux. Boucle de 6 s.",
+  "plans": "S10 après `pompes_demarrent` (fond bas)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -13.4,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -18.6
+ },
+ "eau_monte": {
+  "fichier": "blocs/gratteciel/son/eau_monte.wav",
+  "duree_s": 4.5,
+  "description": "L'eau monte dans la gaine : glouglou qui monte en hauteur par gloups plus aigus (0,0-4,0 s), ruissellement (4,5 s).",
+  "plans": "S10 l'eau bleue monte par paliers (caler 0,0 s sur le bas de la gaine)",
+  "categorie": "bruitage",
+  "lufs_m_max": -9.4,
+  "lufs_i": -11.7,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -10.6
+ },
+ "eau_tuyau": {
+  "fichier": "blocs/gratteciel/son/eau_tuyau.wav",
+  "duree_s": 6.0,
+  "description": "Eau qui file dans un tuyau enterré : écoulement grave étouffé, gargouillis, résonances creuses. Boucle de 6 s.",
+  "plans": "S09 l'eau dans le tuyau enterré (visible en coupe)",
+  "categorie": "ambiance",
+  "lufs_m_max": -10.9,
+  "lufs_i": -12.0,
+  "crete_vraie_dbfs": -1.0,
+  "boucle": true,
+  "gain_db_conseille": -20.0
+ },
+ "cable_grince": {
+  "fichier": "blocs/gratteciel/son/cable_grince.wav",
+  "duree_s": 3.2,
+  "description": "Un câble d'ascenseur interminable qui s'étire : cinq grincements d'acier qui montent (0,0 / 0,7 / 1,3 / 1,85 / 2,35 s), vibration finale (3,2 s).",
+  "plans": "S11 le câble s'étire et s'amincit (caler 0,0 s sur le début de l'étirement)",
+  "categorie": "bruitage",
+  "lufs_m_max": -8.1,
+  "lufs_i": -10.1,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "grincements": [
+    0.0,
+    0.7,
+    1.3,
+    1.85,
+    2.35
+   ]
+  },
+  "gain_db_conseille": -11.9
+ },
+ "cable_claque": {
+  "fichier": "blocs/gratteciel/son/cable_claque.wav",
+  "duree_s": 1.4,
+  "description": "Une fibre du câble lâche (gag) : ting tendu (0,0-0,2 s), claquement de fouet à 0,22 s, vibration (1,4 s).",
+  "plans": "S11 la fibre lâche (caler 0,22 s sur la rupture)",
+  "categorie": "bruitage",
+  "lufs_m_max": -12.6,
+  "lufs_i": -16.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "claque": 0.22
+  },
+  "gain_db_conseille": -7.4
+ },
+ "ascenseur_ding": {
+  "fichier": "blocs/gratteciel/son/ascenseur_ding.wav",
+  "duree_s": 2.0,
+  "description": "Ding d'ascenseur qui arrive : deux notes de carillon (0,0 s et 0,28 s), résonance douce (2,0 s).",
+  "plans": "S11 la cabine arrive au palier de l'étage 50 (« ding » à 0,0 s)",
+  "categorie": "bruitage",
+  "lufs_m_max": -5.5,
+  "lufs_i": -9.4,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "ding": 0.0
+  },
+  "gain_db_conseille": -14.5
+ },
+ "vitre_pose_a": {
+  "fichier": "blocs/gratteciel/son/vitre_pose_a.wav",
+  "duree_s": 0.9,
+  "description": "Une vitre qui se pose : tink de verre clair, résonance fine, clic de joint (0,9 s). Impact à 0,0 s. Prise a.",
+  "plans": "S12 une vitre isolée (alterner a / b)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.7,
+  "lufs_i": -14.6,
+  "crete_vraie_dbfs": -1.9,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -12.3
+ },
+ "vitre_pose_b": {
+  "fichier": "blocs/gratteciel/son/vitre_pose_b.wav",
+  "duree_s": 0.9,
+  "description": "Une vitre qui se pose, prise b (plus claire).",
+  "plans": "S12 (alterner)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.7,
+  "lufs_i": -14.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "impact": 0.0
+  },
+  "gain_db_conseille": -12.3
+ },
+ "vitres_rafale": {
+  "fichier": "blocs/gratteciel/son/vitres_rafale.wav",
+  "duree_s": 3.0,
+  "description": "Douze vitres posées étage par étage : tink de plus en plus aigus et serrés (0,0-2,0 s), scintillement final (3,0 s).",
+  "plans": "S12 le mur-rideau se pose (caler 0,0 s sur la première vitre)",
+  "categorie": "bruitage",
+  "lufs_m_max": -6.6,
+  "lufs_i": -8.8,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0,
+   "dernier": 2.0
+  },
+  "gain_db_conseille": -13.4
+ },
+ "tonnerre": {
+  "fichier": "blocs/gratteciel/son/tonnerre.wav",
+  "duree_s": 5.0,
+  "description": "Coup de tonnerre : claquement sec à 0,0 s, craquement déchirant, grondement qui roule et s'éloigne (5,0 s).",
+  "plans": "S12 l'éclair frappe le paratonnerre (caler 0,0 s sur le flash)",
+  "categorie": "bruitage",
+  "lufs_m_max": -7.9,
+  "lufs_i": -16.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "coup": 0.0
+  },
+  "gain_db_conseille": -12.1
+ },
+ "felicitations_ding": {
+  "fichier": "blocs/gratteciel/son/felicitations_ding.wav",
+  "duree_s": 2.6,
+  "description": "Félicitations : arpège de carillon en do majeur (0,0 / 0,09 / 0,18 / 0,27 s), accord de marimba, scintillement (2,6 s).",
+  "plans": "S15 sur « Félicitations » / quand Mondo se tourne vers nous",
+  "categorie": "habillage",
+  "lufs_m_max": -8.0,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "accord": 0.27
+  },
+  "gain_db_conseille": -15.0
+ },
+ "scintillement_court": {
+  "fichier": "blocs/gratteciel/son/scintillement_court.wav",
+  "duree_s": 0.9,
+  "description": "Petit scintillement (0,9 s). (repris des vidéos précédentes)",
+  "plans": "S12 les fenêtres qui s'allument au coucher du soleil",
+  "categorie": "habillage",
+  "lufs_m_max": -8.8,
+  "lufs_i": -10.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "debut": 0.0
+  },
+  "gain_db_conseille": -14.2
+ },
+ "pop_etiquette_a": {
+  "fichier": "blocs/gratteciel/son/pop_etiquette_a.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette qui se pose : bulle ronde et élastique + « tic » d'épingle (0,5 s). Prise a (do5). (repris des vidéos précédentes)",
+  "plans": "Étiquettes : S03 « PIEUX », S05 « NOYAU », S09 « 660 T » (alterner a / b / c)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -11.7
+ },
+ "pop_etiquette_b": {
+  "fichier": "blocs/gratteciel/son/pop_etiquette_b.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise b (mi5). (repris des vidéos précédentes)",
+  "plans": "idem : S04 « OSSATURE », S09 « AMORTISSEUR » (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -17.0,
+  "crete_vraie_dbfs": -2.4,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -11.7
+ },
+ "pop_etiquette_c": {
+  "fichier": "blocs/gratteciel/son/pop_etiquette_c.wav",
+  "duree_s": 0.5,
+  "description": "Pop d'étiquette, prise c (sol5). (repris des vidéos précédentes)",
+  "plans": "idem : S01 hook « GRATTE-CIEL », S11 « SKY LOBBY » (alterner)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.3,
+  "lufs_i": -16.9,
+  "crete_vraie_dbfs": -1.2,
+  "repere_s": {
+   "pop": 0.006
+  },
+  "gain_db_conseille": -11.7
+ },
+ "whoosh_recul": {
+  "fichier": "blocs/gratteciel/son/whoosh_recul.wav",
+  "duree_s": 1.8,
+  "description": "Grand souffle de recul : monte et s'élargit 1,3 s, retombe 0,5 s. (repris des vidéos précédentes)",
+  "plans": "S01 la caméra monte avec la tour ; S12 recul final sur la tour finie ; sommet à 1,3 s",
+  "categorie": "habillage",
+  "lufs_m_max": -8.9,
+  "lufs_i": -12.3,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "sommet": 1.3
+  },
+  "gain_db_conseille": -14.1
+ },
+ "whoosh_coupe_a": {
+  "fichier": "blocs/gratteciel/son/whoosh_coupe_a.wav",
+  "duree_s": 0.54,
+  "description": "Whoosh de coupe : bond élastique qui s'arrête sur un petit « tup » (0,34 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S01->S02, S03->S04, S05->S06, S07->S08, S09->S10, S11->S12 (arrivée à 0,34 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.9,
+  "crete_vraie_dbfs": -2.5,
+  "repere_s": {
+   "arrivee": 0.34
+  },
+  "gain_db_conseille": -11.4
+ },
+ "whoosh_coupe_b": {
+  "fichier": "blocs/gratteciel/son/whoosh_coupe_b.wav",
+  "duree_s": 0.62,
+  "description": "Whoosh de coupe, un rien plus long et plus aigu (0,42 s + queue). (repris des vidéos précédentes)",
+  "plans": "Coupes S02->S03, S04->S05, S06->S07, S08->S09, S10->S11 (arrivée à 0,42 s)",
+  "categorie": "habillage",
+  "lufs_m_max": -11.6,
+  "lufs_i": -13.2,
+  "crete_vraie_dbfs": -1.0,
+  "repere_s": {
+   "arrivee": 0.42
+  },
+  "gain_db_conseille": -11.4
+ },
+ "musique": {
+  "fichier": "blocs/gratteciel/son/musique.wav",
+  "duree_s": 60.6,
+  "description": "Musique de toute la vidéo, « tuto chill » de chantier (marimba, percussions de bois) à ≈ 112 bpm : relance sur chaque « Alors » (L03, L04, L05, L07, L09, L10, L11), mineure sur les « Mais… », majeure sur les « Alors… », chaleureuse sur « Félicitations » (L12). Composée à partir du minutage (0,0 s = image 0). Voir « _musique ».",
+  "plans": "S01 à S12 (éteinte à la fin de marque)",
+  "categorie": "musique",
+  "lufs_i": -22.0,
+  "lra_lu": 4.9,
+  "crete_vraie_dbfs": -1.5,
+  "lufs_m_max": -14.2,
+  "gain_db_conseille": -3.0,
+  "sonie_par_section_lufs": {
+   "A": -22.3,
+   "B": -22.4,
+   "C": -22.8,
+   "D": -22.8,
+   "E": -22.6,
+   "F": -22.7,
+   "G": -23.1,
+   "H": -22.5,
+   "I": -23.3
+  }
+ },
+ "musique_percussions": {
+  "fichier": "blocs/gratteciel/son/musique_percussions.wav",
+  "duree_s": 60.6,
+  "description": "Piste séparée de la musique : tambour de bois, grosse peau douce, claps, hochet, woodblock, cymbale. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -26.7,
+  "lufs_m_max": -16.1
+ },
+ "musique_basse": {
+  "fichier": "blocs/gratteciel/son/musique_basse.wav",
+  "duree_s": 60.6,
+  "description": "Piste séparée de la musique : basse ronde. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -36.2,
+  "lufs_m_max": -29.5
+ },
+ "musique_melodie": {
+  "fichier": "blocs/gratteciel/son/musique_melodie.wav",
+  "duree_s": 60.6,
+  "description": "Piste séparée de la musique : marimba, pizzicati, carillon et cors. Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -24.4,
+  "lufs_m_max": -15.8
+ },
+ "musique_nappe": {
+  "fichier": "blocs/gratteciel/son/musique_nappe.wav",
+  "duree_s": 60.6,
+  "description": "Piste séparée de la musique : nappe tenue : sombre sur les « Mais… », claire sur les « Alors… », chaleureuse sur « Félicitations ». Même gain que musique.wav : la somme des 4 pistes redonne musique.wav.",
+  "plans": "S01 à S12",
+  "categorie": "musique",
+  "lufs_i": -29.5,
+  "lufs_m_max": -25.9
+ },
+ "_musique": {
+  "fichier": "blocs/gratteciel/son/musique.wav",
+  "duree_s": 60.6,
+  "duree_images": 1818,
+  "premier_temps_s": 0.0,
+  "tonalite": "la mineur - ré mineur - fa sur les « Mais… », do - fa - sol sur les « Alors… » ; fin do majeur 9 sur « Félicitations »",
+  "tempos_bpm": {
+   "nominal": 112,
+   "min": 108.8,
+   "max": 116.8
+  },
+  "pas_s_par_segment": [
+   0.5359,
+   0.55,
+   0.5515,
+   0.531,
+   0.5139,
+   0.549,
+   0.5429,
+   0.525
+  ],
+  "ancres_grille": [
+   {
+    "s": 0.0,
+    "temps": 0
+   },
+   {
+    "s": 6.967,
+    "temps": 13
+   },
+   {
+    "s": 13.567,
+    "temps": 25
+   },
+   {
+    "s": 19.633,
+    "temps": 36
+   },
+   {
+    "s": 27.067,
+    "temps": 50
+   },
+   {
+    "s": 33.233,
+    "temps": 62
+   },
+   {
+    "s": 42.567,
+    "temps": 79
+   },
+   {
+    "s": 50.167,
+    "temps": 93
+   },
+   {
+    "s": 54.367,
+    "temps": 101
+   }
+  ],
+  "temps_forts_s": [
+   0.0,
+   2.9,
+   6.967,
+   13.567,
+   19.633,
+   27.067,
+   33.233,
+   42.567,
+   50.167,
+   54.367,
+   59.092
+  ],
+  "temps_forts": [
+   {
+    "nom": "depart",
+    "s": 0.0,
+    "image": 0,
+    "note": "image 0 : tambour et carillon, la pulsation démarre (hook « 100 ÉTAGES → UN GRATTE-CIEL »)"
+   },
+   {
+    "nom": "gratte_ciel",
+    "s": 2.9,
+    "image": 87,
+    "note": "S01 « gratte-ciel » : arpège de marimba qui monte (le mot-clé s'allume)"
+   },
+   {
+    "nom": "alors_L03",
+    "s": 6.967,
+    "image": 209,
+    "note": "L03 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L04",
+    "s": 13.567,
+    "image": 407,
+    "note": "L04 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L05",
+    "s": 19.633,
+    "image": 589,
+    "note": "L05 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L07",
+    "s": 27.067,
+    "image": 812,
+    "note": "L07 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L09",
+    "s": 33.233,
+    "image": 997,
+    "note": "L09 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L10",
+    "s": 42.567,
+    "image": 1277,
+    "note": "L10 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "alors_L11",
+    "s": 50.167,
+    "image": 1505,
+    "note": "L11 « Alors » : relance (roulé, marimba qui monte) puis accent sur le premier temps"
+   },
+   {
+    "nom": "felicitations",
+    "s": 54.367,
+    "image": 1631,
+    "note": "S12 « Félicitations » : do majeur 9, carillon, cors, accord chaleureux"
+   },
+   {
+    "nom": "accord_final",
+    "s": 59.092,
+    "image": 1773,
+    "note": "S15 accord final de do majeur 9, qui s'éteint à la fin de marque"
+   }
+  ],
+  "sections": [
+   {
+    "nom": "A",
+    "plan": "S01-S02",
+    "debut_s": 0.0,
+    "fin_s": 6.967,
+    "debut_image": 0,
+    "fin_image": 209,
+    "gain_db": -8.8
+   },
+   {
+    "nom": "B",
+    "plan": "S03-S04",
+    "debut_s": 6.967,
+    "fin_s": 13.567,
+    "debut_image": 209,
+    "fin_image": 407,
+    "gain_db": -10.1
+   },
+   {
+    "nom": "C",
+    "plan": "S04-S05",
+    "debut_s": 13.567,
+    "fin_s": 19.633,
+    "debut_image": 407,
+    "fin_image": 589,
+    "gain_db": -9.4
+   },
+   {
+    "nom": "D",
+    "plan": "S05-S06",
+    "debut_s": 19.633,
+    "fin_s": 27.067,
+    "debut_image": 589,
+    "fin_image": 812,
+    "gain_db": -9.4
+   },
+   {
+    "nom": "E",
+    "plan": "S07-S08",
+    "debut_s": 27.067,
+    "fin_s": 33.233,
+    "debut_image": 812,
+    "fin_image": 997,
+    "gain_db": -10.1
+   },
+   {
+    "nom": "F",
+    "plan": "S09-S10",
+    "debut_s": 33.233,
+    "fin_s": 42.567,
+    "debut_image": 997,
+    "fin_image": 1277,
+    "gain_db": -9.9
+   },
+   {
+    "nom": "G",
+    "plan": "S10-S11",
+    "debut_s": 42.567,
+    "fin_s": 50.167,
+    "debut_image": 1277,
+    "fin_image": 1505,
+    "gain_db": -9.2
+   },
+   {
+    "nom": "H",
+    "plan": "S11-S12",
+    "debut_s": 50.167,
+    "fin_s": 54.367,
+    "debut_image": 1505,
+    "fin_image": 1631,
+    "gain_db": -11.4
+   },
+   {
+    "nom": "I",
+    "plan": "S12",
+    "debut_s": 54.367,
+    "fin_s": 59.2,
+    "debut_image": 1631,
+    "fin_image": 1776,
+    "gain_db": -13.0
+   }
+  ],
+  "gains_section_db": {
+   "A": -8.8,
+   "B": -10.1,
+   "C": -9.4,
+   "D": -9.4,
+   "E": -10.1,
+   "F": -9.9,
+   "G": -9.2,
+   "H": -11.4,
+   "I": -13.0
+  },
+  "fin_musique_s": 59.2,
+  "fin_musique_image": 1776,
+  "coupe_musique_image": 1776,
+  "coupure_s": 59.2,
+  "coupure_image": 1776,
+  "stems": {
+   "percussions": "blocs/gratteciel/son/musique_percussions.wav",
+   "basse": "blocs/gratteciel/son/musique_basse.wav",
+   "melodie": "blocs/gratteciel/son/musique_melodie.wav",
+   "nappe": "blocs/gratteciel/son/musique_nappe.wav"
+  },
+  "rms_stems_dbfs": {
+   "percussions": -30.3,
+   "basse": -37.4,
+   "melodie": -27.0,
+   "nappe": -32.0
+  },
+  "minutage": {
+   "duration": 1818,
+   "shots": {
+    "S01": [
+     0,
+     107
+    ],
+    "S02": [
+     107,
+     200
+    ],
+    "S03": [
+     200,
+     307
+    ],
+    "S04": [
+     307,
+     502
+    ],
+    "S05": [
+     502,
+     687
+    ],
+    "S06": [
+     687,
+     804
+    ],
+    "S07": [
+     804,
+     887
+    ],
+    "S08": [
+     887,
+     988
+    ],
+    "S09": [
+     988,
+     1206
+    ],
+    "S10": [
+     1206,
+     1365
+    ],
+    "S11": [
+     1365,
+     1565
+    ],
+    "S12": [
+     1565,
+     1776
+    ]
+   },
+   "voix": {
+    "L01": [
+     4,
+     104
+    ],
+    "L02": [
+     112,
+     195
+    ],
+    "L03": [
+     205,
+     302
+    ],
+    "L04": [
+     312,
+     497
+    ],
+    "L05": [
+     507,
+     682
+    ],
+    "L06": [
+     692,
+     801
+    ],
+    "L07": [
+     809,
+     882
+    ],
+    "L08": [
+     892,
+     981
+    ],
+    "L09": [
+     993,
+     1199
+    ],
+    "L10": [
+     1211,
+     1360
+    ],
+    "L11": [
+     1370,
+     1556
+    ],
+    "L12": [
+     1570,
+     1696
+    ]
+   }
+  },
+  "note": "musique.wav commence à l'image 0 et dure EXACTEMENT toute la vidéo (DURATION). Les 4 pistes ont le même gain que musique.wav. Pulsation régulière à ≈ 112 bpm ancrée sur chaque « Alors » (L03, L04, L05, L07, L09, L10, L11 : relances `alors_Lxx` dans temps_forts) et sur « Félicitations » (L12 : accord chaleureux). La note finale tient jusqu'à la fin de marque où un fondu de 0,8 s l'éteint. Gain conseillé ≈ -25 LUFS intégré sous la voix. Si timing.ts change : python audio/gratteciel_sons.py --seulement musique (SANS --cache)."
+ },
+ "_info": {
+  "genere_par": "audio/gratteciel_sons.py",
+  "frequence_echantillonnage": 48000,
+  "bits": 16,
+  "canaux": 2,
+  "normalisation": "bruitages : crête vraie à -1 dBFS (prises d'un même son ramenées à la même sonie) ; niveau de mixage = gain_db_conseille (point de départ, voix à -16 LUFS) ; musique et pistes : gain commun, crête vraie <= -1,5 dBFS ; fondu d'entrée de 5 ms sur chaque son non bouclé",
+  "boucles": "les sons marqués boucle=true enchaînent sans couture fin -> début",
+  "reperes": "repere_s = instants utiles à l'intérieur du fichier, en secondes. Un repère de chapitre (Cue.image) marque le DÉBUT du fichier : image du fichier = image de l'événement - round(repere_s * 30).",
+  "exemple_cues": "import sons from '../sons.json'; const im = (s: number) => Math.round(s * 30); export const CUES_C2: Cue[] = [{ id: 'c2_ecrase', image: motDe('L04', 'écrasent') - im(sons.beton_ecrase.repere_s.tassement), son: 'beton_ecrase' }];",
+  "regeneration": "python audio/gratteciel_sons.py --seulement musique   (après un changement de timing.ts, SANS --cache)"
+ }
+}

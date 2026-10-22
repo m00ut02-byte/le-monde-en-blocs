@@ -1,0 +1,68 @@
+{
+ "fichier": "H_c0_L1.0.wav",
+ "duree": 4.07,
+ "voix": "don-ssa",
+ "texte": "Cent euros par an ? Trop cher ! Version maison ? Neuf centimes la machine !",
+ "mots": [
+  {
+   "mot": "Cent",
+   "debut": 0.0,
+   "fin": 0.32
+  },
+  {
+   "mot": "euros",
+   "debut": 0.32,
+   "fin": 0.48
+  },
+  {
+   "mot": "par",
+   "debut": 0.48,
+   "fin": 0.72
+  },
+  {
+   "mot": "an ?",
+   "debut": 0.72,
+   "fin": 1.2
+  },
+  {
+   "mot": "Trop",
+   "debut": 1.2,
+   "fin": 1.44
+  },
+  {
+   "mot": "cher !",
+   "debut": 1.44,
+   "fin": 1.76
+  },
+  {
+   "mot": "Version",
+   "debut": 1.76,
+   "fin": 2.0
+  },
+  {
+   "mot": "maison ?",
+   "debut": 2.0,
+   "fin": 2.56
+  },
+  {
+   "mot": "Neuf",
+   "debut": 2.56,
+   "fin": 2.8
+  },
+  {
+   "mot": "centimes",
+   "debut": 2.8,
+   "fin": 3.12
+  },
+  {
+   "mot": "la",
+   "debut": 3.12,
+   "fin": 3.28
+  },
+  {
+   "mot": "machine !",
+   "debut": 3.28,
+   "fin": 3.82
+  }
+ ]
+}
